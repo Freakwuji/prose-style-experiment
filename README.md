@@ -123,7 +123,8 @@ python code/make_eval_page.py results/eval_specs/h4.json
 tcb.cmd hosting deploy cloudbase\site\eval /eval
 
 # 同步到 GitHub（本仓库的版本对照环节，见下）
-pwsh code/sync.ps1 -Message "arm n4.5: 改段末收尾与环境进入两条装置" -Tag arm-n4.5
+# 注意：这台机器 PowerShell ExecutionPolicy = Restricted，.ps1 一律跑不了，所以入口是 .py
+python code/sync.py -m "arm n4.5: 改段末收尾与环境进入两条装置" -t arm-n4.5
 
 # 解析回传的结果码
 python code/parse_eval_codes.py <结果码>
@@ -142,8 +143,10 @@ python code/parse_eval_codes.py <结果码>
 2. 能命名的阶段打 tag：`arm-*`（新臂）、`eval-*`（新人评轮次）、`retract-*`（撤回结论）；
 3. 本文件 §一/§二 同步更新——**README 与本文件所在提交必须一致**。
 
-`code/sync.ps1` 只做三件事：`add -A` → 提交 → 推送（`-Tag` 时顺便打标签）。
-它**不会**替你判断该不该提交，也不会提交被 `.gitignore` 排除的东西。
+`code/sync.py` 只做三件事：`add -A` → 提交 → 推送（`-t` 时顺便打标签）。
+它**不会**替你判断该不该提交，也不会提交被 `.gitignore` 排除的东西；
+且内置一条硬保护：**暂存区一旦出现 `作品/`、`data/`、`refs/`、`results/corpus_*.json` 就中止**，
+并打印撤销命令——防止哪天一个 `git add -f` 把整本小说推上去。
 
 ---
 
@@ -151,7 +154,7 @@ python code/parse_eval_codes.py <结果码>
 
 | 路径 | 作用 |
 |---|---|
-| `code/` | 全部分析与生成脚本（186 个）。核心：`gate_calibration.py`、`audit_tier1.py`、`compare_arms.py`、`probe_dialogue.py`、`make_eval_page.py` |
+| `code/` | 分析脚本 186 个，另有本仓新增的 `gate_calibration.py`（闸门校准）与 `sync.py`（版本同步）。核心：`audit_tier1.py`、`compare_arms.py`、`probe_dialogue.py`、`make_eval_page.py` |
 | `docs/` | 方法、复盘、报告、人评台账。**先读** `批判性复核-2026-12-02.md` |
 | `plans/` | 各轮设计与预注册（`19` 消融与仪器效度、`20` Tier 化与 200 窗口基线） |
 | `results/samples_*/` | 各代样本（`samples_r25/` = N4） |
