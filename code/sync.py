@@ -124,6 +124,13 @@ def main() -> int:
     r = git("push", "origin", "HEAD", check=False)
     if r.returncode != 0:
         print(f"!! 推送失败：\n{r.stderr.strip()}", file=sys.stderr)
+        err = (r.stderr or "") + (r.stdout or "")
+        if any(k in err for k in ("Connection was reset", "Could not connect",
+                                  "Failed to connect", "timed out")):
+            print("   看起来是 github.com:443 被重置，不是仓库或权限问题。"
+                  "改走 SSH（本机已验证可用）：\n"
+                  "     git remote set-url origin git@github.com:<user>/<repo>.git\n"
+                  "   然后 ssh -T git@github.com 应回 \"Hi <user>!\"。", file=sys.stderr)
         return 1
     if a.tag:
         r = git("push", "origin", a.tag, check=False)

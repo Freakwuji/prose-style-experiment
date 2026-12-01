@@ -143,10 +143,16 @@ python code/parse_eval_codes.py <结果码>
 2. 能命名的阶段打 tag：`arm-*`（新臂）、`eval-*`（新人评轮次）、`retract-*`（撤回结论）；
 3. 本文件 §一/§二 同步更新——**README 与本文件所在提交必须一致**。
 
-`code/sync.py` 只做三件事：`add -A` → 提交 → 推送（`-t` 时顺便打标签）。
-它**不会**替你判断该不该提交，也不会提交被 `.gitignore` 排除的东西；
+`code/sync.py` 只做三件事：`add -A` → 提交 → 推送（`-t` 时顺便打标签）。它**不会**替你判断该不该提交，也不会提交被 `.gitignore` 排除的东西；
 且内置一条硬保护：**暂存区一旦出现 `作品/`、`data/`、`refs/`、`results/corpus_*.json` 就中止**，
 并打印撤销命令——防止哪天一个 `git add -f` 把整本小说推上去。
+
+> **远端走 SSH，不走 HTTPS。** 本机到 `github.com:443` 会被间歇性重置（报
+> `Recv failure: Connection was reset` 或 `Could not connect ... port 443`），
+> 而 `api.github.com` 与 `raw.githubusercontent.com` 一直正常——所以用 `gh` 建仓能成功、
+> `git push` 却挂住。SSH（22 端口）与 `ssh.github.com:443` 都是通的。
+> 远端已设为 `git@github.com:Freakwuji/prose-style-experiment.git`；
+> 若哪天又推不动，先确认 `ssh -T git@github.com` 能回 `Hi Freakwuji!`，再去动网络，别改脚本。
 
 ---
 
@@ -159,7 +165,7 @@ python code/parse_eval_codes.py <结果码>
 | `plans/` | 各轮设计与预注册（`19` 消融与仪器效度、`20` Tier 化与 200 窗口基线） |
 | `results/samples_*/` | 各代样本（`samples_r25/` = N4） |
 | `results/prompts_*/` | 各代提示词 |
-| `results/eval_specs/`、`eval_keys/` | 人评页定义 与 臂名映射（**不要公开 key**） |
+| `results/eval_specs/`、`eval_keys/` | 人评页定义 与 臂名映射（**已随仓库公开**，盲测含义见 §七） |
 | `evals/` | 盲测材料 |
 | `PROGRESS.md` | 主档案。**含已作废段落**，读前必看 `docs/批判性复核-2026-12-02.md` §4 |
 | `文风实验-接管卡-*.md` | 换会话时的入口文件 |
