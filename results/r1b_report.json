@@ -1,0 +1,295 @@
+{
+ "batch": "r1b",
+ "n": 18,
+ "missing": [],
+ "arms": {
+  "A": {
+   "n": 6,
+   "q_median": 0.63,
+   "pshare_median": 6.895,
+   "D_median": 1.068,
+   "cv_median": 0.4275
+  },
+  "B": {
+   "n": 6,
+   "q_median": 2.98,
+   "pshare_median": 15.754999999999999,
+   "D_median": 1.1055000000000001,
+   "cv_median": 0.508
+  },
+  "C": {
+   "n": 6,
+   "q_median": 7.13,
+   "pshare_median": 8.33,
+   "D_median": 1.0365,
+   "cv_median": 0.58
+  }
+ },
+ "effects": {
+  "q": {
+   "B": 2.98,
+   "C": 7.13,
+   "gap_signed": -4.15,
+   "ratio": 1.8120089697322606,
+   "verdict": "弱（反向）"
+  },
+  "pshare": {
+   "B": 15.754999999999999,
+   "C": 8.33,
+   "gap_signed": 7.424999999999999,
+   "ratio": 0.8179727444493684,
+   "verdict": "未检出"
+  },
+  "D": {
+   "B": 1.1055000000000001,
+   "C": 1.0365,
+   "gap_signed": 0.06900000000000017,
+   "ratio": 1.1327617154803746,
+   "verdict": "弱"
+  },
+  "cv": {
+   "B": 0.508,
+   "C": 0.58,
+   "gap_signed": -0.07199999999999995,
+   "ratio": 0.678222840890944,
+   "verdict": "未检出（反向）"
+  }
+ },
+ "branch": "H1b 未生效",
+ "samples": [
+  {
+   "stem": "a1",
+   "arm": "A",
+   "rep": 1,
+   "chars": 1124,
+   "sent": 39,
+   "q": 7.14,
+   "pshare": 23.33,
+   "stratum": "D1",
+   "D": 1.142,
+   "pct": 99.6,
+   "cv": 0.784
+  },
+  {
+   "stem": "a2",
+   "arm": "A",
+   "rep": 2,
+   "chars": 1157,
+   "sent": 30,
+   "q": 0.0,
+   "pshare": 0.0,
+   "stratum": "Q0",
+   "D": 1.058,
+   "pct": 99.5,
+   "cv": 0.379
+  },
+  {
+   "stem": "a3",
+   "arm": "A",
+   "rep": 3,
+   "chars": 1237,
+   "sent": 29,
+   "q": 0.0,
+   "pshare": 0.0,
+   "stratum": "Q0",
+   "D": 1.002,
+   "pct": 99.5,
+   "cv": 0.426
+  },
+  {
+   "stem": "a4",
+   "arm": "A",
+   "rep": 4,
+   "chars": 1123,
+   "sent": 30,
+   "q": 0.0,
+   "pshare": 0.0,
+   "stratum": "Q0",
+   "D": 1.088,
+   "pct": 99.5,
+   "cv": 0.389
+  },
+  {
+   "stem": "a5",
+   "arm": "A",
+   "rep": 5,
+   "chars": 1145,
+   "sent": 30,
+   "q": 1.26,
+   "pshare": 30.0,
+   "stratum": "D1",
+   "D": 1.052,
+   "pct": 99.3,
+   "cv": 0.429
+  },
+  {
+   "stem": "a6",
+   "arm": "A",
+   "rep": 6,
+   "chars": 824,
+   "sent": 34,
+   "q": 5.49,
+   "pshare": 13.79,
+   "stratum": "D1",
+   "D": 1.078,
+   "pct": 99.6,
+   "cv": 0.538
+  },
+  {
+   "stem": "b1",
+   "arm": "B",
+   "rep": 1,
+   "chars": 1123,
+   "sent": 34,
+   "q": 3.7,
+   "pshare": 13.33,
+   "stratum": "D1",
+   "D": 1.086,
+   "pct": 99.6,
+   "cv": 0.647
+  },
+  {
+   "stem": "b2",
+   "arm": "B",
+   "rep": 2,
+   "chars": 1160,
+   "sent": 30,
+   "q": 1.91,
+   "pshare": 7.14,
+   "stratum": "BUF",
+   "D": 1.211,
+   "pct": 100.0,
+   "cv": 0.486
+  },
+  {
+   "stem": "b3",
+   "arm": "B",
+   "rep": 3,
+   "chars": 1234,
+   "sent": 29,
+   "q": 3.34,
+   "pshare": 18.18,
+   "stratum": "D1",
+   "D": 1.077,
+   "pct": 99.6,
+   "cv": 0.498
+  },
+  {
+   "stem": "b4",
+   "arm": "B",
+   "rep": 4,
+   "chars": 1200,
+   "sent": 34,
+   "q": 4.7,
+   "pshare": 10.0,
+   "stratum": "D1",
+   "D": 1.062,
+   "pct": 99.6,
+   "cv": 0.488
+  },
+  {
+   "stem": "b5",
+   "arm": "B",
+   "rep": 5,
+   "chars": 1144,
+   "sent": 30,
+   "q": 2.62,
+   "pshare": 20.0,
+   "stratum": "D1",
+   "D": 1.162,
+   "pct": 100.0,
+   "cv": 0.518
+  },
+  {
+   "stem": "b6",
+   "arm": "B",
+   "rep": 6,
+   "chars": 1244,
+   "sent": 31,
+   "q": 2.42,
+   "pshare": 18.18,
+   "stratum": "D1",
+   "D": 1.125,
+   "pct": 99.6,
+   "cv": 0.861
+  },
+  {
+   "stem": "c1",
+   "arm": "C",
+   "rep": 1,
+   "chars": 1261,
+   "sent": 39,
+   "q": 6.6,
+   "pshare": 18.18,
+   "stratum": "D1",
+   "D": 1.127,
+   "pct": 99.6,
+   "cv": 0.599
+  },
+  {
+   "stem": "c2",
+   "arm": "C",
+   "rep": 2,
+   "chars": 1212,
+   "sent": 32,
+   "q": 0.45,
+   "pshare": 0.0,
+   "stratum": "Q0",
+   "D": 1.137,
+   "pct": 99.5,
+   "cv": 0.463
+  },
+  {
+   "stem": "c3",
+   "arm": "C",
+   "rep": 3,
+   "chars": 1112,
+   "sent": 36,
+   "q": 8.19,
+   "pshare": 33.33,
+   "stratum": "D1",
+   "D": 1.065,
+   "pct": 99.6,
+   "cv": 0.651
+  },
+  {
+   "stem": "c4",
+   "arm": "C",
+   "rep": 4,
+   "chars": 1227,
+   "sent": 35,
+   "q": 7.66,
+   "pshare": 3.33,
+   "stratum": "Q0",
+   "D": 0.975,
+   "pct": 98.4,
+   "cv": 0.566
+  },
+  {
+   "stem": "c5",
+   "arm": "C",
+   "rep": 5,
+   "chars": 1261,
+   "sent": 36,
+   "q": 8.05,
+   "pshare": 0.0,
+   "stratum": "Q0",
+   "D": 1.008,
+   "pct": 99.5,
+   "cv": 0.5
+  },
+  {
+   "stem": "c6",
+   "arm": "C",
+   "rep": 6,
+   "chars": 1146,
+   "sent": 36,
+   "q": 1.93,
+   "pshare": 13.33,
+   "stratum": "D1",
+   "D": 0.966,
+   "pct": 94.7,
+   "cv": 0.594
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "author": {
+    "chain3": 3.5281,
+    "anadiplo": 0.6219,
+    "notx_isy": 0.2904,
+    "de_list": 1.9254,
+    "de_run": 5.26,
+    "first_person": 7.874,
+    "clauses_per_sent": 2.7458
+  },
+  "samples_bon": {
+    "chain3": 2.6703,
+    "anadiplo": 1.2873,
+    "notx_isy": 1.2103,
+    "de_list": 1.8306,
+    "de_run": 2.044,
+    "first_person": 10.089,
+    "clauses_per_sent": 2.4201
+  },
+  "samples_anchor": {
+    "chain3": 3.0028,
+    "anadiplo": 1.5863,
+    "notx_isy": 1.129,
+    "de_list": 1.5757,
+    "de_run": 2.0399,
+    "first_person": 11.6345,
+    "clauses_per_sent": 2.6046
+  },
+  "samples_r5": {
+    "chain3": 0.2832,
+    "anadiplo": 1.778,
+    "notx_isy": 0.1337,
+    "de_list": 1.6465,
+    "de_run": 1.5852,
+    "first_person": 11.9328,
+    "clauses_per_sent": 1.5162
+  },
+  "samples_reg1": {
+    "chain3": 1.8093,
+    "anadiplo": 3.8275,
+    "notx_isy": 1.0587,
+    "de_list": 2.0066,
+    "de_run": 1.7074,
+    "first_person": 11.7149,
+    "clauses_per_sent": 2.1751
+  },
+  "samples_reg2": {
+    "chain3": 2.6566,
+    "anadiplo": 2.8397,
+    "notx_isy": 1.7785,
+    "de_list": 2.2409,
+    "de_run": 2.7883,
+    "first_person": 11.8026,
+    "clauses_per_sent": 2.4619
+  },
+  "samples_reg3": {
+    "chain3": 2.8316,
+    "anadiplo": 4.2776,
+    "notx_isy": 1.8051,
+    "de_list": 2.3232,
+    "de_run": 1.7405,
+    "first_person": 13.4366,
+    "clauses_per_sent": 2.4351
+  },
+  "samples_reg5c": {
+    "chain3": 2.9411,
+    "anadiplo": 4.6209,
+    "notx_isy": 1.6721,
+    "de_list": 2.8307,
+    "de_run": 1.4073,
+    "first_person": 12.763,
+    "clauses_per_sent": 2.3345
+  }
+}

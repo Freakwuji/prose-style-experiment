@@ -1,0 +1,1758 @@
+{
+ "口径": {
+  "窗口": "刘慈欣 700–1300；何夕 900–1200",
+  "句": "metrics.sentences",
+  "语域": "narrative_dims.dialogue_line_share",
+  "Delta": "60 虚词字符，本语域自己的 mu/sd"
+ },
+ "strata": {
+  "Q0": {
+   "dialogue_range": [
+    0.0,
+    5.0
+   ],
+   "n_ref": 262,
+   "n_held": 188,
+   "n_hexie": 37,
+   "n_mine": 222,
+   "scale_author_held": {
+    "n": 188,
+    "P10": 0.625,
+    "P25": 0.681,
+    "P50": 0.747,
+    "P75": 0.817,
+    "P90": 0.89,
+    "min": 0.524,
+    "max": 1.266
+   },
+   "author_held_median": 0.746,
+   "hexie_median": 0.885,
+   "mine_median": 1.172,
+   "hexie_pct": 89.9,
+   "mine_pct": 99.5,
+   "mine_samples": [
+    {
+     "batch": "samples_reg1",
+     "stem": "b_v03",
+     "D": 1.102,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "b_v05",
+     "D": 1.046,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "c_v04",
+     "D": 1.245,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "c_v05",
+     "D": 0.839,
+     "dlg": 0.0,
+     "pct": 81.9
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "c_v08",
+     "D": 0.915,
+     "dlg": 0.0,
+     "pct": 94.1
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pa_b1",
+     "D": 1.108,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pa_b2",
+     "D": 1.052,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pa_c1",
+     "D": 1.172,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pa_c2",
+     "D": 1.012,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pb_b1",
+     "D": 1.156,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pb_b2",
+     "D": 1.202,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pb_c1",
+     "D": 1.019,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pb_c2",
+     "D": 1.195,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pc_b1",
+     "D": 0.934,
+     "dlg": 0.0,
+     "pct": 96.8
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pc_b2",
+     "D": 1.028,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pc_c1",
+     "D": 1.053,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg10",
+     "stem": "pc_c2",
+     "D": 1.072,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qa_b1",
+     "D": 1.039,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qa_b2",
+     "D": 1.042,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qa_c1",
+     "D": 1.155,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qa_c2",
+     "D": 1.044,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qb_b1",
+     "D": 1.002,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qb_b2",
+     "D": 0.974,
+     "dlg": 0.0,
+     "pct": 97.9
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qc_b1",
+     "D": 1.042,
+     "dlg": 4.5,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qc_b2",
+     "D": 0.997,
+     "dlg": 0.0,
+     "pct": 98.9
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qc_c1",
+     "D": 0.912,
+     "dlg": 0.0,
+     "pct": 94.1
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qc_c2",
+     "D": 1.064,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ua_b1",
+     "D": 0.953,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ua_b2",
+     "D": 1.015,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ua_c1",
+     "D": 1.174,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ua_c2",
+     "D": 1.189,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ub_b1",
+     "D": 1.123,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ub_b2",
+     "D": 1.235,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ub_c1",
+     "D": 1.099,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "ub_c2",
+     "D": 1.036,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "uc_b1",
+     "D": 1.018,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "uc_b2",
+     "D": 1.002,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "uc_c1",
+     "D": 0.948,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg12",
+     "stem": "uc_c2",
+     "D": 1.045,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "va_b1",
+     "D": 1.272,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "va_b2",
+     "D": 1.37,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "va_c1",
+     "D": 1.599,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "va_c2",
+     "D": 1.485,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vb_b1",
+     "D": 1.4,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vb_b2",
+     "D": 1.534,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vc_b1",
+     "D": 1.198,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vc_b2",
+     "D": 1.102,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vc_c1",
+     "D": 1.08,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vc_c2",
+     "D": 1.46,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xa_b1",
+     "D": 1.057,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xa_b2",
+     "D": 1.047,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xa_c2",
+     "D": 1.022,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xb_b2",
+     "D": 1.015,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xb_c1",
+     "D": 1.149,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xb_c2",
+     "D": 1.093,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xc_b1",
+     "D": 1.136,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xc_b2",
+     "D": 1.092,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xc_c1",
+     "D": 1.067,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xc_c2",
+     "D": 1.061,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "ya_b1",
+     "D": 1.401,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "ya_b2",
+     "D": 1.199,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "ya_b3",
+     "D": 1.406,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "yb_b1",
+     "D": 1.09,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "yb_b2",
+     "D": 1.163,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "yb_b3",
+     "D": 1.266,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "yb_c1",
+     "D": 1.288,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "yb_c2",
+     "D": 1.473,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "yb_c3",
+     "D": 1.362,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "za_b1",
+     "D": 1.327,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "za_b2",
+     "D": 1.343,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "za_c1",
+     "D": 1.441,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "za_c2",
+     "D": 1.498,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zb_b1",
+     "D": 1.368,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zb_b2",
+     "D": 1.424,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zb_c1",
+     "D": 1.282,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zb_c2",
+     "D": 1.276,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zc_b1",
+     "D": 1.28,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zc_b2",
+     "D": 1.171,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zc_c1",
+     "D": 1.416,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg16",
+     "stem": "zc_c2",
+     "D": 1.409,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "ba_b1",
+     "D": 1.224,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "ba_b2",
+     "D": 1.438,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "ba_c1",
+     "D": 1.491,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "ba_c2",
+     "D": 1.297,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bb_b1",
+     "D": 1.517,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bb_b2",
+     "D": 1.488,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bb_c1",
+     "D": 1.192,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bb_c2",
+     "D": 1.342,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bc_b1",
+     "D": 1.271,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bc_b2",
+     "D": 1.257,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bc_c1",
+     "D": 1.23,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg17",
+     "stem": "bc_c2",
+     "D": 1.397,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "db_b1",
+     "D": 1.296,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "db_b2",
+     "D": 1.351,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "db_b3",
+     "D": 1.338,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "db_b4",
+     "D": 1.651,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "db_b5",
+     "D": 1.34,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "db_b6",
+     "D": 1.498,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "dc_c1",
+     "D": 1.813,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "dc_c2",
+     "D": 1.926,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "dc_c3",
+     "D": 1.878,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "dc_c4",
+     "D": 1.98,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "dc_c5",
+     "D": 1.984,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg18",
+     "stem": "dc_c6",
+     "D": 1.956,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "ea_a1",
+     "D": 1.071,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "ea_a2",
+     "D": 1.198,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "ea_a3",
+     "D": 1.36,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "ea_a4",
+     "D": 1.433,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "ea_a5",
+     "D": 1.491,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "eb_b1",
+     "D": 1.31,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "eb_b2",
+     "D": 1.492,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "eb_b3",
+     "D": 1.526,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "eb_b4",
+     "D": 1.59,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg19",
+     "stem": "eb_b5",
+     "D": 1.742,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "a_v06",
+     "D": 0.923,
+     "dlg": 0.0,
+     "pct": 94.7
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "b_v01",
+     "D": 0.974,
+     "dlg": 0.0,
+     "pct": 97.9
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "b_v02",
+     "D": 0.927,
+     "dlg": 0.0,
+     "pct": 95.7
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "b_v03",
+     "D": 0.927,
+     "dlg": 0.0,
+     "pct": 95.7
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "b_v04",
+     "D": 1.004,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "b_v06",
+     "D": 0.929,
+     "dlg": 0.0,
+     "pct": 95.7
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "c_v02",
+     "D": 1.211,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "c_v05",
+     "D": 1.107,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "c_v06",
+     "D": 1.185,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fa_b1",
+     "D": 1.122,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fa_b2",
+     "D": 1.185,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fa_b3",
+     "D": 1.333,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fa_b4",
+     "D": 1.406,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fb_c1",
+     "D": 1.646,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fb_c2",
+     "D": 2.068,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fb_c3",
+     "D": 2.096,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg20",
+     "stem": "fb_c4",
+     "D": 2.05,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "ga_b1",
+     "D": 1.222,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "ga_b2",
+     "D": 1.361,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "ga_c1",
+     "D": 1.497,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "ga_c2",
+     "D": 1.606,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gb_b1",
+     "D": 1.206,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gb_b2",
+     "D": 1.393,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gb_c1",
+     "D": 1.437,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gb_c2",
+     "D": 1.483,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gc_b1",
+     "D": 1.437,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gc_b2",
+     "D": 1.516,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gc_c1",
+     "D": 1.577,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg21",
+     "stem": "gc_c2",
+     "D": 1.474,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "ha_b1",
+     "D": 1.122,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "ha_b2",
+     "D": 1.255,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "ha_b3",
+     "D": 1.172,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "ha_c1",
+     "D": 1.303,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "ha_c2",
+     "D": 1.293,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "ha_c3",
+     "D": 1.362,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "hb_b1",
+     "D": 0.905,
+     "dlg": 0.0,
+     "pct": 93.1
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "hb_b2",
+     "D": 1.05,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "hb_b3",
+     "D": 1.047,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "hb_c1",
+     "D": 1.247,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "hb_c2",
+     "D": 1.283,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg22",
+     "stem": "hb_c3",
+     "D": 1.371,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ia_b1",
+     "D": 1.03,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ia_b2",
+     "D": 0.938,
+     "dlg": 0.0,
+     "pct": 96.8
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ia_b3",
+     "D": 1.027,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ia_c1",
+     "D": 1.114,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ia_c2",
+     "D": 1.084,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ia_c3",
+     "D": 1.082,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ib_b1",
+     "D": 1.046,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ib_b2",
+     "D": 1.041,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ib_b3",
+     "D": 1.067,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ib_c1",
+     "D": 1.205,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ib_c2",
+     "D": 1.152,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg23",
+     "stem": "ib_c3",
+     "D": 1.163,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_b1",
+     "D": 1.021,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_b2",
+     "D": 1.017,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_b3",
+     "D": 1.184,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_b4",
+     "D": 1.168,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_b5",
+     "D": 1.218,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_c1",
+     "D": 1.075,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_c2",
+     "D": 1.114,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_c3",
+     "D": 0.975,
+     "dlg": 0.0,
+     "pct": 98.4
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_c4",
+     "D": 1.102,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg24",
+     "stem": "ja_c5",
+     "D": 1.217,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "ka_b1",
+     "D": 0.949,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "ka_b2",
+     "D": 0.958,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "ka_c1",
+     "D": 1.208,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "ka_c2",
+     "D": 1.195,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "kb_c1",
+     "D": 1.057,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "kb_c2",
+     "D": 1.232,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg26",
+     "stem": "la_b2",
+     "D": 0.875,
+     "dlg": 0.0,
+     "pct": 89.4
+    },
+    {
+     "batch": "samples_reg26",
+     "stem": "la_c1",
+     "D": 0.815,
+     "dlg": 0.0,
+     "pct": 73.9
+    },
+    {
+     "batch": "samples_reg26",
+     "stem": "la_c2",
+     "D": 0.918,
+     "dlg": 0.0,
+     "pct": 94.1
+    },
+    {
+     "batch": "samples_reg26",
+     "stem": "lb_c1",
+     "D": 0.947,
+     "dlg": 0.0,
+     "pct": 96.8
+    },
+    {
+     "batch": "samples_reg26",
+     "stem": "lb_c2",
+     "D": 1.115,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v04",
+     "D": 0.965,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v05",
+     "D": 1.041,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v06",
+     "D": 1.195,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v07",
+     "D": 0.885,
+     "dlg": 0.0,
+     "pct": 89.9
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "c_v01",
+     "D": 1.233,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "c_v02",
+     "D": 1.399,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "c_v04",
+     "D": 1.117,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "c_v05",
+     "D": 1.219,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "c_v06",
+     "D": 1.284,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "c_v07",
+     "D": 1.01,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "b_v02",
+     "D": 0.857,
+     "dlg": 0.0,
+     "pct": 85.1
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "b_v03",
+     "D": 1.122,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "b_v04",
+     "D": 0.841,
+     "dlg": 0.0,
+     "pct": 81.9
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "c_v01",
+     "D": 0.965,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "c_v02",
+     "D": 0.897,
+     "dlg": 0.0,
+     "pct": 92.0
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "c_v03",
+     "D": 0.965,
+     "dlg": 0.0,
+     "pct": 97.3
+    },
+    {
+     "batch": "samples_reg4",
+     "stem": "c_v04",
+     "D": 1.096,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "b_v01",
+     "D": 1.09,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "b_v02",
+     "D": 1.248,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "b_v03",
+     "D": 1.031,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "c_v01",
+     "D": 1.282,
+     "dlg": 4.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "c_v03",
+     "D": 1.113,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "c_v04",
+     "D": 1.073,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "c_v05",
+     "D": 1.302,
+     "dlg": 0.0,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r0_b",
+     "D": 1.047,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r0_c",
+     "D": 1.244,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r1_b",
+     "D": 1.082,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r1_c",
+     "D": 1.086,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r2_b",
+     "D": 0.893,
+     "dlg": 0.0,
+     "pct": 91.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r2_c",
+     "D": 1.044,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r3_b",
+     "D": 1.063,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r3_c",
+     "D": 1.014,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r4_b",
+     "D": 1.1,
+     "dlg": 0.0,
+     "pct": 99.5
+    },
+    {
+     "batch": "samples_reg9",
+     "stem": "r4_c",
+     "D": 1.113,
+     "dlg": 0.0,
+     "pct": 99.5
+    }
+   ]
+  },
+  "D1": {
+   "dialogue_range": [
+    10.0,
+    40.0
+   ],
+   "n_ref": 367,
+   "n_held": 281,
+   "n_hexie": 158,
+   "n_mine": 20,
+   "scale_author_held": {
+    "n": 281,
+    "P10": 0.638,
+    "P25": 0.707,
+    "P50": 0.76,
+    "P75": 0.833,
+    "P90": 0.917,
+    "min": 0.547,
+    "max": 1.143
+   },
+   "author_held_median": 0.76,
+   "hexie_median": 0.868,
+   "mine_median": 1.167,
+   "hexie_pct": 82.2,
+   "mine_pct": 100.0,
+   "mine_samples": [
+    {
+     "batch": "samples_reg1",
+     "stem": "a_v05",
+     "D": 0.977,
+     "dlg": 39.1,
+     "pct": 96.1
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "b_v01",
+     "D": 0.934,
+     "dlg": 10.0,
+     "pct": 91.8
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "b_v06",
+     "D": 1.163,
+     "dlg": 13.6,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "c_v01",
+     "D": 1.323,
+     "dlg": 36.7,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "c_v02",
+     "D": 1.192,
+     "dlg": 12.5,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg1",
+     "stem": "c_v03",
+     "D": 0.862,
+     "dlg": 13.3,
+     "pct": 82.2
+    },
+    {
+     "batch": "samples_reg11",
+     "stem": "qb_c2",
+     "D": 1.123,
+     "dlg": 15.0,
+     "pct": 99.6
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vb_c1",
+     "D": 1.509,
+     "dlg": 14.3,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg13",
+     "stem": "vb_c2",
+     "D": 1.293,
+     "dlg": 22.2,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg14",
+     "stem": "xa_c1",
+     "D": 1.035,
+     "dlg": 35.3,
+     "pct": 98.6
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "ya_c1",
+     "D": 1.317,
+     "dlg": 22.2,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg15",
+     "stem": "ya_c3",
+     "D": 1.345,
+     "dlg": 26.7,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg2",
+     "stem": "a_v02",
+     "D": 1.021,
+     "dlg": 20.0,
+     "pct": 98.6
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "kb_b1",
+     "D": 1.043,
+     "dlg": 33.3,
+     "pct": 98.9
+    },
+    {
+     "batch": "samples_reg25",
+     "stem": "kb_b2",
+     "D": 1.18,
+     "dlg": 21.1,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg26",
+     "stem": "lb_b2",
+     "D": 0.936,
+     "dlg": 31.2,
+     "pct": 92.2
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v01",
+     "D": 1.17,
+     "dlg": 23.8,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v02",
+     "D": 1.171,
+     "dlg": 22.2,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg3",
+     "stem": "b_v03",
+     "D": 1.181,
+     "dlg": 17.6,
+     "pct": 100.0
+    },
+    {
+     "batch": "samples_reg5c",
+     "stem": "c_v02",
+     "D": 1.115,
+     "dlg": 13.3,
+     "pct": 99.6
+    }
+   ]
+  }
+ }
+}

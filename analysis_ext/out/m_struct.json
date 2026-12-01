@@ -1,0 +1,44 @@
+{
+ "段数": {
+  "sd_arm": 0.385,
+  "sd_noise_n4": 0.275,
+  "ratio": 1.4,
+  "mean_abs_dev": 0.271
+ },
+ "段均长": {
+  "sd_arm": 0.452,
+  "sd_noise_n4": 0.275,
+  "ratio": 1.64,
+  "mean_abs_dev": 0.407
+ },
+ "逗号/句": {
+  "sd_arm": 0.339,
+  "sd_noise_n4": 0.227,
+  "ratio": 1.49,
+  "mean_abs_dev": 0.312
+ },
+ "句长CV": {
+  "sd_arm": 0.164,
+  "sd_noise_n4": 0.145,
+  "ratio": 1.13,
+  "mean_abs_dev": 0.249
+ },
+ "D": {
+  "sd_arm": 0.076,
+  "sd_noise_n4": 0.088,
+  "ratio": 0.86,
+  "mean_abs_dev": 0.21
+ },
+ "stance": {
+  "sd_arm": 0.94,
+  "sd_noise_n4": NaN,
+  "ratio": NaN,
+  "mean_abs_dev": 1.117
+ },
+ "char_ttr": {
+  "sd_arm": 0.059,
+  "sd_noise_n4": 0.045,
+  "ratio": 1.3,
+  "mean_abs_dev": 0.051
+ }
+}

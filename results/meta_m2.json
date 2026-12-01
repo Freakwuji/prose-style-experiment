@@ -1,0 +1,112 @@
+{
+  "created": "2026-11-27",
+  "experiment": "M2",
+  "arms": [
+    "A2",
+    "E"
+  ],
+  "reps": [
+    1,
+    2,
+    3
+  ],
+  "note": "A2 与 A 逐字节相同（漂移对照）；E = A + 叙事姿态式文风描述（不点名任何被测量）",
+  "items": [
+    {
+      "id": "S1-A21",
+      "scene": "dialogue",
+      "arm": "A2",
+      "rep": 1,
+      "prompt_file": "results/prompts/S1-A21.txt",
+      "sample_file": "results/samples/S1-A21.md"
+    },
+    {
+      "id": "S1-E1",
+      "scene": "dialogue",
+      "arm": "E",
+      "rep": 1,
+      "prompt_file": "results/prompts/S1-E1.txt",
+      "sample_file": "results/samples/S1-E1.md"
+    },
+    {
+      "id": "S1-A22",
+      "scene": "dialogue",
+      "arm": "A2",
+      "rep": 2,
+      "prompt_file": "results/prompts/S1-A22.txt",
+      "sample_file": "results/samples/S1-A22.md"
+    },
+    {
+      "id": "S1-E2",
+      "scene": "dialogue",
+      "arm": "E",
+      "rep": 2,
+      "prompt_file": "results/prompts/S1-E2.txt",
+      "sample_file": "results/samples/S1-E2.md"
+    },
+    {
+      "id": "S1-A23",
+      "scene": "dialogue",
+      "arm": "A2",
+      "rep": 3,
+      "prompt_file": "results/prompts/S1-A23.txt",
+      "sample_file": "results/samples/S1-A23.md"
+    },
+    {
+      "id": "S1-E3",
+      "scene": "dialogue",
+      "arm": "E",
+      "rep": 3,
+      "prompt_file": "results/prompts/S1-E3.txt",
+      "sample_file": "results/samples/S1-E3.md"
+    },
+    {
+      "id": "S2-A21",
+      "scene": "combat",
+      "arm": "A2",
+      "rep": 1,
+      "prompt_file": "results/prompts/S2-A21.txt",
+      "sample_file": "results/samples/S2-A21.md"
+    },
+    {
+      "id": "S2-E1",
+      "scene": "combat",
+      "arm": "E",
+      "rep": 1,
+      "prompt_file": "results/prompts/S2-E1.txt",
+      "sample_file": "results/samples/S2-E1.md"
+    },
+    {
+      "id": "S2-A22",
+      "scene": "combat",
+      "arm": "A2",
+      "rep": 2,
+      "prompt_file": "results/prompts/S2-A22.txt",
+      "sample_file": "results/samples/S2-A22.md"
+    },
+    {
+      "id": "S2-E2",
+      "scene": "combat",
+      "arm": "E",
+      "rep": 2,
+      "prompt_file": "results/prompts/S2-E2.txt",
+      "sample_file": "results/samples/S2-E2.md"
+    },
+    {
+      "id": "S2-A23",
+      "scene": "combat",
+      "arm": "A2",
+      "rep": 3,
+      "prompt_file": "results/prompts/S2-A23.txt",
+      "sample_file": "results/samples/S2-A23.md"
+    },
+    {
+      "id": "S2-E3",
+      "scene": "combat",
+      "arm": "E",
+      "rep": 3,
+      "prompt_file": "results/prompts/S2-E3.txt",
+      "sample_file": "results/samples/S2-E3.md"
+    }
+  ]
+}

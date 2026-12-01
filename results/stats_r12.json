@@ -1,0 +1,178 @@
+{
+ "design": "R12：l 臂分场景区间目标（对话上移到 30–34）+ 自检含字数",
+ "alpha_bonferroni": 0.0125,
+ "cells": {
+  "a/combat": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 20.903,
+    "sent_len_cv": 0.744,
+    "share_le12": 35.768,
+    "share_gt35": 15.783,
+    "dash_per1k": 2.648,
+    "quote_any_per1k": 6.842
+   },
+   "mean_distance": 1.0011,
+   "outside_band": [],
+   "chars_mean": 1017.2,
+   "n_over_1200": 0
+  },
+  "a/dialogue": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 13.908,
+    "sent_len_cv": 0.919,
+    "share_le12": 54.627,
+    "share_gt35": 7.337,
+    "dash_per1k": 1.454,
+    "quote_any_per1k": 36.282
+   },
+   "mean_distance": 3.8878,
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "chars_mean": 1215.8,
+   "n_over_1200": 3
+  },
+  "k/combat": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 26.89,
+    "sent_len_cv": 0.83,
+    "share_le12": 39.755,
+    "share_gt35": 25.925,
+    "dash_per1k": 0.305,
+    "quote_any_per1k": 2.319
+   },
+   "mean_distance": 1.1529,
+   "outside_band": [],
+   "chars_mean": 1086.8,
+   "n_over_1200": 0
+  },
+  "k/dialogue": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 20.433,
+    "sent_len_cv": 0.9,
+    "share_le12": 48.932,
+    "share_gt35": 21.1,
+    "dash_per1k": 0.426,
+    "quote_any_per1k": 22.688
+   },
+   "mean_distance": 2.6292,
+   "outside_band": [
+    "share_le12"
+   ],
+   "chars_mean": 1166.7,
+   "n_over_1200": 0
+  },
+  "l/combat": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 27.27,
+    "sent_len_cv": 0.86,
+    "share_le12": 39.74,
+    "share_gt35": 24.105,
+    "dash_per1k": 1.121,
+    "quote_any_per1k": 6.302
+   },
+   "mean_distance": 1.1076,
+   "outside_band": [],
+   "chars_mean": 1094.3,
+   "n_over_1200": 0
+  },
+  "l/dialogue": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 26.427,
+    "sent_len_cv": 0.876,
+    "share_le12": 41.28,
+    "share_gt35": 29.298,
+    "dash_per1k": 0.729,
+    "quote_any_per1k": 15.014
+   },
+   "mean_distance": 1.8289,
+   "outside_band": [],
+   "chars_mean": 1183.0,
+   "n_over_1200": 1
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "H-R12a 对话 ≤12 句（l vs k）",
+   "scene": "dialogue",
+   "metric": "share_le12",
+   "arm_a": "k",
+   "arm_b": "l",
+   "mean_a": 48.9317,
+   "mean_b": 41.28,
+   "obs_b_minus_a": -7.6517,
+   "d": -0.778,
+   "p_onesided": 0.1061,
+   "p_twosided": 0.2121,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": false,
+   "alpha": 0.0125
+  },
+  {
+   "contrast": "H-R12b 战斗 cv（l vs k）",
+   "scene": "combat",
+   "metric": "sent_len_cv",
+   "arm_a": "k",
+   "arm_b": "l",
+   "mean_a": 0.8305,
+   "mean_b": 0.8595,
+   "obs_b_minus_a": 0.029,
+   "d": 0.626,
+   "p_onesided": 0.1429,
+   "p_twosided": 0.2857,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": false,
+   "alpha": 0.0125
+  },
+  {
+   "contrast": "H-R12c 战斗 >35 句（l vs k）",
+   "scene": "combat",
+   "metric": "share_gt35",
+   "arm_a": "k",
+   "arm_b": "l",
+   "mean_a": 25.925,
+   "mean_b": 24.105,
+   "obs_b_minus_a": -1.82,
+   "d": -0.52,
+   "p_onesided": 0.2587,
+   "p_twosided": 0.5173,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": false,
+   "alpha": 0.0125
+  },
+  {
+   "contrast": "H-R12d 对话 句长（l vs k）",
+   "scene": "dialogue",
+   "metric": "mean_sent_len",
+   "arm_a": "k",
+   "arm_b": "l",
+   "mean_a": 20.4333,
+   "mean_b": 26.4267,
+   "obs_b_minus_a": 5.9933,
+   "d": 1.616,
+   "p_onesided": 0.0097,
+   "p_twosided": 0.0195,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": true,
+   "alpha": 0.0125
+  }
+ ],
+ "n_pass_bonferroni": 1,
+ "note": "对照 R11 k（同配方但对话档偏低）与 R6 a'（基线）；主判据为带外轴数"
+}

@@ -1,0 +1,55 @@
+{
+ "design": "N2：a 基线 / b 定量目标（作者自身值）/ c 体裁内示范；2 场景 × 3 次 = 18",
+ "targets": "均句长（每句平均字数）在 26 字左右；12 字以内的短句不超过 30%；35 字以上的长句不少于 20%。",
+ "arms": {
+  "a-dialogue": {
+   "chars": 251,
+   "files": [
+    "results\\prompts_n2\\a-dialogue-r1.txt",
+    "results\\prompts_n2\\a-dialogue-r2.txt",
+    "results\\prompts_n2\\a-dialogue-r3.txt"
+   ]
+  },
+  "a-combat": {
+   "chars": 231,
+   "files": [
+    "results\\prompts_n2\\a-combat-r1.txt",
+    "results\\prompts_n2\\a-combat-r2.txt",
+    "results\\prompts_n2\\a-combat-r3.txt"
+   ]
+  },
+  "b-dialogue": {
+   "chars": 341,
+   "files": [
+    "results\\prompts_n2\\b-dialogue-r1.txt",
+    "results\\prompts_n2\\b-dialogue-r2.txt",
+    "results\\prompts_n2\\b-dialogue-r3.txt"
+   ]
+  },
+  "b-combat": {
+   "chars": 321,
+   "files": [
+    "results\\prompts_n2\\b-combat-r1.txt",
+    "results\\prompts_n2\\b-combat-r2.txt",
+    "results\\prompts_n2\\b-combat-r3.txt"
+   ]
+  },
+  "c-dialogue": {
+   "chars": 1073,
+   "files": [
+    "results\\prompts_n2\\c-dialogue-r1.txt",
+    "results\\prompts_n2\\c-dialogue-r2.txt",
+    "results\\prompts_n2\\c-dialogue-r3.txt"
+   ]
+  },
+  "c-combat": {
+   "chars": 1084,
+   "files": [
+    "results\\prompts_n2\\c-combat-r1.txt",
+    "results\\prompts_n2\\c-combat-r2.txt",
+    "results\\prompts_n2\\c-combat-r3.txt"
+   ]
+  }
+ },
+ "reps": 3
+}

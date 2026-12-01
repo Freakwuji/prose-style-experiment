@@ -1,0 +1,92 @@
+{
+ "q01": {
+  "scene": "s1",
+  "control": false,
+  "original_label": "乙",
+  "labels": {
+   "甲": "G",
+   "乙": "原件",
+   "丙": "H_rep1"
+  },
+  "chars": {
+   "G": 1275,
+   "原件": 963,
+   "H_rep1": 1329
+  }
+ },
+ "q02": {
+  "scene": "s2",
+  "control": false,
+  "original_label": "丙",
+  "labels": {
+   "甲": "G",
+   "乙": "H_rep1",
+   "丙": "原件"
+  },
+  "chars": {
+   "G": 1208,
+   "H_rep1": 1222,
+   "原件": 1030
+  }
+ },
+ "q03": {
+  "scene": "s3",
+  "control": false,
+  "original_label": "甲",
+  "labels": {
+   "甲": "原件",
+   "乙": "G",
+   "丙": "H_rep1"
+  },
+  "chars": {
+   "原件": 1057,
+   "G": 1200,
+   "H_rep1": 1306
+  }
+ },
+ "q04": {
+  "scene": "s4",
+  "control": false,
+  "original_label": "甲",
+  "labels": {
+   "甲": "原件",
+   "乙": "H_rep1",
+   "丙": "G"
+  },
+  "chars": {
+   "原件": 1141,
+   "H_rep1": 903,
+   "G": 1255
+  }
+ },
+ "q05": {
+  "scene": "s1",
+  "control": true,
+  "original_label": null,
+  "labels": {
+   "甲": "E",
+   "乙": "D",
+   "丙": "H_rep2"
+  },
+  "chars": {
+   "E": 1156,
+   "D": 1327,
+   "H_rep2": 1327
+  }
+ },
+ "q06": {
+  "scene": "s4",
+  "control": true,
+  "original_label": null,
+  "labels": {
+   "甲": "D",
+   "乙": "H_rep2",
+   "丙": "E"
+  },
+  "chars": {
+   "D": 1145,
+   "H_rep2": 1197,
+   "E": 1005
+  }
+ }
+}

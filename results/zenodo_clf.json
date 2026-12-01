@@ -1,0 +1,56 @@
+{
+ "cv_auc": 0.9977,
+ "features": [
+  "char_ttr",
+  "bigram_div",
+  "rare_share",
+  "mean_sentence_length",
+  "sentence_cv",
+  "punct_entropy",
+  "dialogue_share",
+  "function_density",
+  "stance_density",
+  "trigram_repetition",
+  "emphatic_density"
+ ],
+ "人类-留出": {
+  "n": 773,
+  "p_ai": 0.0002
+ },
+ "人类-何夕": {
+  "n": 311,
+  "p_ai": 0.0007
+ },
+ "我的288": {
+  "n": 288,
+  "p_ai": 0.9906
+ },
+ "r6-A": {
+  "n": 4,
+  "p_ai": 0.9878
+ },
+ "r6-B": {
+  "n": 4,
+  "p_ai": 0.8512
+ },
+ "r6-D": {
+  "n": 4,
+  "p_ai": 0.9578
+ },
+ "r7-E": {
+  "n": 4,
+  "p_ai": 0.9901
+ },
+ "r8-F": {
+  "n": 4,
+  "p_ai": 0.9031
+ },
+ "r9-G": {
+  "n": 4,
+  "p_ai": 0.764
+ },
+ "r10-H": {
+  "n": 4,
+  "p_ai": 0.026
+ }
+}

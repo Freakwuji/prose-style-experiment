@@ -1,0 +1,232 @@
+{
+  "dirs": {
+    "de_per1k": -1,
+    "di_per1k": -1,
+    "mean_sent_len": -1,
+    "sent_len_cv": 1,
+    "share_le12": 1,
+    "share_gt35": -1,
+    "para_mean_len": -1,
+    "share_short_para": 1,
+    "dash_per1k": 1,
+    "quote_any_per1k": 1,
+    "dunhao_per1k": 1,
+    "num_unit_per1k": -1,
+    "exposition_para_share": -1,
+    "dialogue_line_share": -1,
+    "term_quote_share": -1,
+    "time_jump_per1k": -1,
+    "simile_per1k": -1,
+    "pause_para_share": 1,
+    "action_line_share": 1,
+    "fw_delta": 1
+  },
+  "singles": {
+    "de_per1k": 0.9577,
+    "di_per1k": 0.7159,
+    "mean_sent_len": 0.8408,
+    "sent_len_cv": 0.5522,
+    "share_le12": 0.7764,
+    "share_gt35": 0.8397,
+    "para_mean_len": 0.9247,
+    "share_short_para": 0.8765,
+    "dash_per1k": 0.8652,
+    "quote_any_per1k": 0.6759,
+    "dunhao_per1k": 0.7242,
+    "num_unit_per1k": 0.847,
+    "exposition_para_share": 0.937,
+    "dialogue_line_share": 0.6056,
+    "term_quote_share": 0.728,
+    "time_jump_per1k": 0.8473,
+    "simile_per1k": 0.8939,
+    "pause_para_share": 0.6839,
+    "action_line_share": 0.6393,
+    "fw_delta": 0.8335
+  },
+  "greedy_best": {
+    "auc": 0.9179,
+    "feats": [
+      "de_per1k"
+    ]
+  },
+  "combo_best": {
+    "auc": 0.9265,
+    "feats": [
+      "de_per1k",
+      "dash_per1k"
+    ]
+  },
+  "center_scale": {
+    "de_per1k": {
+      "center": 43.0991,
+      "scale": 8.9862
+    },
+    "di_per1k": {
+      "center": 6.5696,
+      "scale": 4.8503
+    },
+    "mean_sent_len": {
+      "center": 30.6364,
+      "scale": 11.8013
+    },
+    "sent_len_cv": {
+      "center": 0.913,
+      "scale": 0.2468
+    },
+    "share_le12": {
+      "center": 34.5722,
+      "scale": 17.556
+    },
+    "share_gt35": {
+      "center": 35.5531,
+      "scale": 17.6688
+    },
+    "para_mean_len": {
+      "center": 100.1026,
+      "scale": 81.8183
+    },
+    "share_short_para": {
+      "center": 9.0622,
+      "scale": 10.6342
+    },
+    "dash_per1k": {
+      "center": 0.3699,
+      "scale": 2.7308
+    },
+    "quote_any_per1k": {
+      "center": 10.9607,
+      "scale": 7.8528
+    },
+    "dunhao_per1k": {
+      "center": 0.8659,
+      "scale": 2.1595
+    },
+    "num_unit_per1k": {
+      "center": 6.897,
+      "scale": 8.23
+    },
+    "exposition_para_share": {
+      "center": 4.0923,
+      "scale": 9.6555
+    },
+    "dialogue_line_share": {
+      "center": 36.5747,
+      "scale": 24.7748
+    },
+    "term_quote_share": {
+      "center": 24.7376,
+      "scale": 20.8247
+    },
+    "time_jump_per1k": {
+      "center": 0.4009,
+      "scale": 0.8638
+    },
+    "simile_per1k": {
+      "center": 1.0226,
+      "scale": 1.4408
+    },
+    "pause_para_share": {
+      "center": 16.4926,
+      "scale": 18.5961
+    },
+    "action_line_share": {
+      "center": 8.5289,
+      "scale": 14.6351
+    },
+    "fw_delta": {
+      "center": 0.7601,
+      "scale": 0.114
+    }
+  },
+  "funcword_center": {
+    "的": 43.0991,
+    "了": 13.65648,
+    "着": 5.13877,
+    "过": 3.1088,
+    "是": 12.89502,
+    "在": 12.58444,
+    "和": 3.93656,
+    "与": 1.08161,
+    "而": 1.38731,
+    "就": 4.04853,
+    "都": 3.30018,
+    "也": 3.00371,
+    "又": 1.23226,
+    "很": 2.70322,
+    "不": 8.72911,
+    "没": 3.00363,
+    "被": 1.41069,
+    "把": 1.8593,
+    "给": 0.71688,
+    "对": 3.07139,
+    "从": 1.94801,
+    "向": 1.92143,
+    "于": 1.91687,
+    "之": 1.4963,
+    "其": 1.3716,
+    "此": 0.47304,
+    "那": 5.82254,
+    "才": 0.87772,
+    "还": 2.1691,
+    "便": 0.18085,
+    "即": 0.33138,
+    "则": 0.29055,
+    "虽": 0.25096,
+    "但": 2.81645,
+    "却": 0.32515,
+    "因": 0.79278,
+    "为": 2.85909,
+    "以": 2.90408,
+    "所": 1.74133,
+    "者": 1.53122,
+    "地": 6.56963,
+    "得": 2.17655
+  },
+  "funcword_scale": {
+    "的": 8.98622,
+    "了": 5.68677,
+    "着": 3.57857,
+    "过": 2.36948,
+    "是": 5.40312,
+    "在": 4.68388,
+    "和": 2.85054,
+    "与": 1.49811,
+    "而": 1.52918,
+    "就": 2.75503,
+    "都": 2.38185,
+    "也": 2.17222,
+    "又": 1.50519,
+    "很": 2.29365,
+    "不": 4.61437,
+    "没": 2.38343,
+    "被": 1.70946,
+    "把": 1.98789,
+    "给": 1.19692,
+    "对": 2.57793,
+    "从": 1.79187,
+    "向": 2.10696,
+    "于": 1.87442,
+    "之": 1.65489,
+    "其": 1.58875,
+    "此": 1.03536,
+    "那": 3.88425,
+    "才": 1.14355,
+    "还": 1.92383,
+    "便": 0.52637,
+    "即": 0.70142,
+    "则": 0.7303,
+    "虽": 0.60327,
+    "但": 1.97878,
+    "却": 0.71398,
+    "因": 1.24122,
+    "为": 2.37113,
+    "以": 2.30652,
+    "所": 1.87647,
+    "者": 2.49203,
+    "地": 4.85027,
+    "得": 1.87253
+  },
+  "n_ref": 1342,
+  "n_held": 773,
+  "n_ai": 207
+}

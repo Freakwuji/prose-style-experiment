@@ -1,0 +1,74 @@
+{
+  "a_v01": {
+    "clusters": 1,
+    "tag": "C1"
+  },
+  "a_v02": {
+    "clusters": 1,
+    "tag": "C1"
+  },
+  "a_v03": {
+    "clusters": 2,
+    "tag": "C2"
+  },
+  "a_v04": {
+    "clusters": 2,
+    "tag": "C2"
+  },
+  "a_v05": {
+    "clusters": 3,
+    "tag": "C3"
+  },
+  "a_v06": {
+    "clusters": 3,
+    "tag": "C3"
+  },
+  "b_v01": {
+    "clusters": 1,
+    "tag": "C1"
+  },
+  "b_v02": {
+    "clusters": 1,
+    "tag": "C1"
+  },
+  "b_v03": {
+    "clusters": 2,
+    "tag": "C2"
+  },
+  "b_v04": {
+    "clusters": 2,
+    "tag": "C2"
+  },
+  "b_v05": {
+    "clusters": 3,
+    "tag": "C3"
+  },
+  "b_v06": {
+    "clusters": 3,
+    "tag": "C3"
+  },
+  "c_v01": {
+    "clusters": 1,
+    "tag": "C1"
+  },
+  "c_v02": {
+    "clusters": 1,
+    "tag": "C1"
+  },
+  "c_v03": {
+    "clusters": 2,
+    "tag": "C2"
+  },
+  "c_v04": {
+    "clusters": 2,
+    "tag": "C2"
+  },
+  "c_v05": {
+    "clusters": 3,
+    "tag": "C3"
+  },
+  "c_v06": {
+    "clusters": 3,
+    "tag": "C3"
+  }
+}

@@ -1,0 +1,247 @@
+{
+ "meta": {
+  "pipeline": "python analysis_ext/m_deco.py",
+  "boot": 2000,
+  "seed": 20261201,
+  "note": "人类池=刘慈欣留出+何夕窗；feats 复用 code/probe_arms.py",
+  "judge_delta_src": "PROGRESS §十九/二十一 的 校正差（E 视为 0 基准）"
+ },
+ "human": {
+  "band_p10_p90": {
+   "sim": [
+    0.0,
+    6.182
+   ],
+   "aa": [
+    1.296,
+    9.808
+   ],
+   "de": [
+    32.078,
+    52.46
+   ]
+  },
+  "median": {
+   "sim": 2.198,
+   "aa": 4.27,
+   "de": 41.81
+  },
+  "noise_n4_log": {
+   "sim": 0.558,
+   "aa": 0.433,
+   "de": 0.107
+  },
+  "n_windows": 1084
+ },
+ "arms": {
+  "r7/e": {
+   "n": 4,
+   "judge_delta": 0.0,
+   "sim": {
+    "median": 3.001,
+    "ratio": 1.366,
+    "log_dev": 0.312,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "aa": {
+    "median": 6.012,
+    "ratio": 1.408,
+    "log_dev": 0.342,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "de": {
+    "median": 35.108,
+    "ratio": 0.84,
+    "log_dev": -0.175,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   }
+  },
+  "r14/m1": {
+   "n": 4,
+   "judge_delta": 0.0,
+   "sim": {
+    "median": 3.383,
+    "ratio": 1.539,
+    "log_dev": 0.431,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "aa": {
+    "median": 4.393,
+    "ratio": 1.029,
+    "log_dev": 0.028,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "de": {
+    "median": 40.985,
+    "ratio": 0.98,
+    "log_dev": -0.02,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   }
+  },
+  "r14/m2": {
+   "n": 4,
+   "judge_delta": 1.0,
+   "sim": {
+    "median": 3.808,
+    "ratio": 1.733,
+    "log_dev": 0.55,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "aa": {
+    "median": 6.244,
+    "ratio": 1.462,
+    "log_dev": 0.38,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "de": {
+    "median": 32.477,
+    "ratio": 0.777,
+    "log_dev": -0.253,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   }
+  },
+  "r16/m3": {
+   "n": 4,
+   "judge_delta": -3.0,
+   "sim": {
+    "median": 5.079,
+    "ratio": 2.311,
+    "log_dev": 0.838,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "aa": {
+    "median": 5.002,
+    "ratio": 1.171,
+    "log_dev": 0.158,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "de": {
+    "median": 39.208,
+    "ratio": 0.938,
+    "log_dev": -0.064,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   }
+  },
+  "r17/m4": {
+   "n": 4,
+   "judge_delta": -2.0,
+   "sim": {
+    "median": 2.699,
+    "ratio": 1.228,
+    "log_dev": 0.205,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "aa": {
+    "median": 4.047,
+    "ratio": 0.948,
+    "log_dev": -0.054,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "de": {
+    "median": 31.271,
+    "ratio": 0.748,
+    "log_dev": -0.29,
+    "sym_dist": 0.025,
+    "excess": 0.0
+   }
+  },
+  "r18/m5": {
+   "n": 4,
+   "judge_delta": 1.0,
+   "sim": {
+    "median": 0.0,
+    "ratio": 0.0,
+    "log_dev": NaN,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "aa": {
+    "median": 2.833,
+    "ratio": 0.663,
+    "log_dev": -0.411,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   },
+   "de": {
+    "median": 35.766,
+    "ratio": 0.855,
+    "log_dev": -0.156,
+    "sym_dist": 0.0,
+    "excess": 0.0
+   }
+  },
+  "r15/p0": {
+   "n": 4,
+   "judge_delta": -4.0,
+   "sim": {
+    "median": 11.291,
+    "ratio": 5.138,
+    "log_dev": 1.637,
+    "sym_dist": 0.602,
+    "excess": 0.602
+   },
+   "aa": {
+    "median": 11.797,
+    "ratio": 2.762,
+    "log_dev": 1.016,
+    "sym_dist": 0.185,
+    "excess": 0.185
+   },
+   "de": {
+    "median": 59.357,
+    "ratio": 1.42,
+    "log_dev": 0.35,
+    "sym_dist": 0.124,
+    "excess": 0.124
+   }
+  }
+ },
+ "resolution": {
+  "sim": {
+   "sd_arm": 0.479,
+   "noise_n4": 0.558,
+   "ratio": 0.86
+  },
+  "aa": {
+   "sd_arm": 0.412,
+   "noise_n4": 0.433,
+   "ratio": 0.95
+  },
+  "de": {
+   "sd_arm": 0.199,
+   "noise_n4": 0.107,
+   "ratio": 1.86
+  }
+ },
+ "spearman": {
+  "sym_dist": {
+   "sim": -0.624,
+   "aa": -0.624,
+   "de": -0.68
+  },
+  "excess": {
+   "sim": -0.624,
+   "aa": -0.624,
+   "de": -0.624
+  },
+  "log_dev": {
+   "sim": -0.164,
+   "aa": -0.346,
+   "de": -0.455
+  }
+ }
+}

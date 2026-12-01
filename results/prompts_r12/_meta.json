@@ -1,0 +1,22 @@
+{
+ "s1k": {
+  "arm": "K",
+  "scene": "s1",
+  "reps": 3
+ },
+ "s2k": {
+  "arm": "K",
+  "scene": "s2",
+  "reps": 3
+ },
+ "s3k": {
+  "arm": "K",
+  "scene": "s3",
+  "reps": 3
+ },
+ "s4k": {
+  "arm": "K",
+  "scene": "s4",
+  "reps": 3
+ }
+}

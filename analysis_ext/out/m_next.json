@@ -1,0 +1,442 @@
+{
+ "meta": {
+  "seed": 20261201,
+  "B": 2000,
+  "dispersion": "pstdev",
+  "mde_power": 0.8,
+  "n_common": 4,
+  "axes9": [
+   "段数",
+   "段均长",
+   "逗号/句",
+   "句长CV",
+   "引号%",
+   "D",
+   "stance",
+   "emphatic",
+   "char_ttr"
+  ],
+  "pipeline": "python analysis_ext/m_next.py"
+ },
+ "M2_mde": {
+  "4": {
+   "段数": {
+    "mde_up": 2.387,
+    "mde_down": 0.391,
+    "fpr_any": 0.0125
+   },
+   "段均长": {
+    "mde_up": 2.387,
+    "mde_down": 0.43,
+    "fpr_any": 0.025
+   },
+   "逗号/句": {
+    "mde_up": 2.024,
+    "mde_down": 0.468,
+    "fpr_any": 0.024
+   },
+   "句长CV": {
+    "mde_up": 1.545,
+    "mde_down": 0.592,
+    "fpr_any": 0.0125
+   },
+   "引号%": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "D": {
+    "mde_up": 1.336,
+    "mde_down": 0.763,
+    "fpr_any": 0.0175
+   },
+   "stance": {
+    "mde_up": 2.843,
+    "mde_down": 0.231,
+    "fpr_any": 0.023
+   },
+   "emphatic": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "char_ttr": {
+    "mde_up": 1.156,
+    "mde_down": 0.861,
+    "fpr_any": 0.019
+   }
+  },
+  "6": {
+   "段数": {
+    "mde_up": 2.237,
+    "mde_down": 0.409,
+    "fpr_any": 0.0065
+   },
+   "段均长": {
+    "mde_up": 2.351,
+    "mde_down": 0.454,
+    "fpr_any": 0.008
+   },
+   "逗号/句": {
+    "mde_up": 1.944,
+    "mde_down": 0.47,
+    "fpr_any": 0.0035
+   },
+   "句长CV": {
+    "mde_up": 1.514,
+    "mde_down": 0.6,
+    "fpr_any": 0.006
+   },
+   "引号%": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "D": {
+    "mde_up": 1.317,
+    "mde_down": 0.767,
+    "fpr_any": 0.004
+   },
+   "stance": {
+    "mde_up": 2.829,
+    "mde_down": 0.241,
+    "fpr_any": 0.0075
+   },
+   "emphatic": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "char_ttr": {
+    "mde_up": 1.156,
+    "mde_down": 0.865,
+    "fpr_any": 0.007
+   }
+  },
+  "8": {
+   "段数": {
+    "mde_up": 2.237,
+    "mde_down": 0.43,
+    "fpr_any": 0.0015
+   },
+   "段均长": {
+    "mde_up": 2.305,
+    "mde_down": 0.461,
+    "fpr_any": 0.002
+   },
+   "逗号/句": {
+    "mde_up": 1.944,
+    "mde_down": 0.487,
+    "fpr_any": 0.0005
+   },
+   "句长CV": {
+    "mde_up": 1.492,
+    "mde_down": 0.61,
+    "fpr_any": 0.001
+   },
+   "引号%": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "D": {
+    "mde_up": 1.317,
+    "mde_down": 0.775,
+    "fpr_any": 0.0025
+   },
+   "stance": {
+    "mde_up": 2.664,
+    "mde_down": 0.252,
+    "fpr_any": 0.0025
+   },
+   "emphatic": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "char_ttr": {
+    "mde_up": 1.145,
+    "mde_down": 0.865,
+    "fpr_any": 0.0015
+   }
+  },
+  "14": {
+   "段数": {
+    "mde_up": 2.237,
+    "mde_down": 0.43,
+    "fpr_any": 0.0
+   },
+   "段均长": {
+    "mde_up": 2.259,
+    "mde_down": 0.482,
+    "fpr_any": 0.0
+   },
+   "逗号/句": {
+    "mde_up": 1.887,
+    "mde_down": 0.499,
+    "fpr_any": 0.0
+   },
+   "句长CV": {
+    "mde_up": 1.462,
+    "mde_down": 0.622,
+    "fpr_any": 0.0
+   },
+   "引号%": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "D": {
+    "mde_up": 1.297,
+    "mde_down": 0.787,
+    "fpr_any": 0.0
+   },
+   "stance": {
+    "mde_up": 2.497,
+    "mde_down": 0.259,
+    "fpr_any": 0.0005
+   },
+   "emphatic": {
+    "mde": null,
+    "why": "带下限为 0，比值不可定义"
+   },
+   "char_ttr": {
+    "mde_up": 1.139,
+    "mde_down": 0.874,
+    "fpr_any": 0.0
+   }
+  }
+ },
+ "M3_nmatched": {
+  "r6b/a": {
+   "n": 6,
+   "n_sub": 2000,
+   "mean": 4.721,
+   "p5": 4.0,
+   "p95": 6.0,
+   "p_le2": 0.0,
+   "p_ge5": 0.658
+  },
+  "r6b/b": {
+   "n": 6,
+   "n_sub": 2000,
+   "mean": 3.141,
+   "p5": 2.0,
+   "p95": 4.0,
+   "p_le2": 0.26,
+   "p_ge5": 0.0
+  },
+  "r7/e": {
+   "n": 4,
+   "n_sub": 1,
+   "mean": 4.0,
+   "p5": 4.0,
+   "p95": 4.0,
+   "p_le2": 0.0,
+   "p_ge5": 0.0
+  },
+  "r8/f": {
+   "n": 4,
+   "n_sub": 1,
+   "mean": 2.0,
+   "p5": 2.0,
+   "p95": 2.0,
+   "p_le2": 1.0,
+   "p_ge5": 0.0
+  },
+  "r9/g": {
+   "n": 4,
+   "n_sub": 1,
+   "mean": 5.0,
+   "p5": 5.0,
+   "p95": 5.0,
+   "p_le2": 0.0,
+   "p_ge5": 1.0
+  },
+  "r10/h": {
+   "n": 4,
+   "n_sub": 1,
+   "mean": 3.0,
+   "p5": 3.0,
+   "p95": 3.0,
+   "p_le2": 0.0,
+   "p_ge5": 0.0
+  },
+  "r11/h": {
+   "n": 8,
+   "n_sub": 2000,
+   "mean": 3.264,
+   "p5": 2.0,
+   "p95": 4.0,
+   "p_le2": 0.141,
+   "p_ge5": 0.0
+  },
+  "r12/k": {
+   "n": 14,
+   "n_sub": 2000,
+   "mean": 3.971,
+   "p5": 3.0,
+   "p95": 5.0,
+   "p_le2": 0.028,
+   "p_ge5": 0.242
+  },
+  "r13/l": {
+   "n": 10,
+   "n_sub": 2000,
+   "mean": 3.908,
+   "p5": 3.0,
+   "p95": 5.0,
+   "p_le2": 0.0,
+   "p_ge5": 0.204
+  }
+ },
+ "M4_judge": {
+  "per_q": {
+   "q01": {
+    "control": false,
+    "k_side": [
+     "乙"
+    ],
+    "opp": [
+     "r7/e"
+    ],
+    "n": 6,
+    "k_won": 0,
+    "picks": {
+     "甲": 6
+    }
+   },
+   "q02": {
+    "control": false,
+    "k_side": [
+     "甲"
+    ],
+    "opp": [
+     "r8/f"
+    ],
+    "n": 6,
+    "k_won": 1,
+    "picks": {
+     "甲": 1,
+     "乙": 5
+    }
+   },
+   "q03": {
+    "control": false,
+    "k_side": [
+     "甲"
+    ],
+    "opp": [
+     "r7/e"
+    ],
+    "n": 6,
+    "k_won": 0,
+    "picks": {
+     "乙": 6
+    }
+   },
+   "q04": {
+    "control": false,
+    "k_side": [
+     "乙"
+    ],
+    "opp": [
+     "r9/g"
+    ],
+    "n": 6,
+    "k_won": 4,
+    "picks": {
+     "甲": 2,
+     "乙": 4
+    }
+   },
+   "q05": {
+    "control": true,
+    "k_side": [
+     "甲",
+     "乙"
+    ],
+    "opp": [],
+    "n": 6,
+    "k_won": 6,
+    "picks": {
+     "甲": 6
+    }
+   },
+   "q06": {
+    "control": true,
+    "k_side": [
+     "甲",
+     "乙"
+    ],
+    "opp": [],
+    "n": 6,
+    "k_won": 6,
+    "picks": {
+     "甲": 6
+    }
+   }
+  },
+  "by_opp": {
+   "r7/e": {
+    "n": 12,
+    "k_won": 0
+   },
+   "r8/f": {
+    "n": 6,
+    "k_won": 1
+   },
+   "r9/g": {
+    "n": 6,
+    "k_won": 4
+   }
+  },
+  "by_side": {
+   "乙": {
+    "n": 12,
+    "k_won": 4
+   },
+   "甲": {
+    "n": 12,
+    "k_won": 1
+   }
+  },
+  "pairs": [
+   {
+    "opp": "r7/e",
+    "k_fail": 6,
+    "opp_fail": 4,
+    "pred_k_worse": true,
+    "pred_k_better": false,
+    "obs_k_rate": 0.0,
+    "obs_k_won": 0,
+    "obs_n": 12,
+    "direction_ok": true
+   },
+   {
+    "opp": "r8/f",
+    "k_fail": 6,
+    "opp_fail": 2,
+    "pred_k_worse": true,
+    "pred_k_better": false,
+    "obs_k_rate": 0.167,
+    "obs_k_won": 1,
+    "obs_n": 6,
+    "direction_ok": true
+   },
+   {
+    "opp": "r9/g",
+    "k_fail": 6,
+    "opp_fail": 5,
+    "pred_k_worse": true,
+    "pred_k_better": false,
+    "obs_k_rate": 0.667,
+    "obs_k_won": 4,
+    "obs_n": 6,
+    "direction_ok": false
+   }
+  ],
+  "n_judges": 6
+ },
+ "human_ref_n4": {
+  "mean": 0.161,
+  "median": 0.0,
+  "p90": 1.0,
+  "max": 6,
+  "share_ge1": 0.12,
+  "share_ge2": 0.03
+ }
+}

@@ -1,0 +1,42 @@
+# ---- 不入库：未授权的整本语料（体积 + 版权，二者都是硬理由） ----
+# 作品/ 下是 8 部完整小说（刘慈欣合集、诡秘之主、走进修仙…），data/ 是抓取语料与衍生缓存。
+# 本仓库只放方法与结果，不放语料原文；复现时请自备同源语料（见 README「语料与版权」）。
+/作品/
+/data/
+
+# ---- 不入库：外部参考文件（PDF/压缩包，约 46MB 二进制） ----
+/refs/
+
+# ---- 不入库：由语料派生的缓存（内含原文片段，最大 6.9MB） ----
+/results/corpus_*.json
+
+# ---- 不入库：历史快照（可由 git 提交历史替代，且重复体积大） ----
+/results_snapshot_v2/
+/results_snapshot_v3/
+/results_snapshot_v4/
+/docs_snapshot_v2/
+/docs_snapshot_v3/
+/docs_snapshot_v4/
+/mega/
+
+# ---- 不入库：临时目录与废弃结果 ----
+/tmp/
+/_scratch_ha/
+/_scratch_r24a/
+/.tmp_r22/
+/.tmp_r23/
+/results/_stale/
+/results/scratch/
+
+# ---- 依赖与构建产物 ----
+/cloudbase/tmp/
+node_modules/
+__pycache__/
+*.pyc
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+~$*

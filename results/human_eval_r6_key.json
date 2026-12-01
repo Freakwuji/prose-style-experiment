@@ -1,0 +1,117 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "answer": "B",
+      "ai": {
+        "arm": "samples_bon",
+        "file": "c_v07.md",
+        "score": -0.0894
+      },
+      "real_works": [
+        28,
+        47,
+        50
+      ]
+    },
+    {
+      "item": 2,
+      "answer": "D",
+      "ai": {
+        "arm": "samples_anchor",
+        "file": "c_v03.md",
+        "score": -0.3656
+      },
+      "real_works": [
+        32,
+        25,
+        34
+      ]
+    },
+    {
+      "item": 3,
+      "answer": "C",
+      "ai": {
+        "arm": "samples_bon",
+        "file": "c_v08.md",
+        "score": -0.7959
+      },
+      "real_works": [
+        50,
+        47,
+        28
+      ]
+    },
+    {
+      "item": 4,
+      "answer": "D",
+      "ai": {
+        "arm": "samples_anchor",
+        "file": "b_v05.md",
+        "score": -0.9879
+      },
+      "real_works": [
+        34,
+        32,
+        25
+      ]
+    },
+    {
+      "item": 5,
+      "answer": "B",
+      "ai": {
+        "arm": "samples_anchor",
+        "file": "a_v03.md",
+        "score": -1.1593
+      },
+      "real_works": [
+        47,
+        50,
+        28
+      ]
+    },
+    {
+      "item": 6,
+      "answer": "A",
+      "ai": {
+        "arm": "samples_anchor",
+        "file": "a_v01.md",
+        "score": -1.388
+      },
+      "real_works": [
+        25,
+        34,
+        32
+      ]
+    },
+    {
+      "item": 7,
+      "answer": "C",
+      "ai": {
+        "arm": "samples_r2",
+        "file": "a_v02.md",
+        "score": -1.5629
+      },
+      "real_works": [
+        47,
+        50,
+        28
+      ]
+    },
+    {
+      "item": 8,
+      "answer": "A",
+      "ai": {
+        "arm": "samples_bon",
+        "file": "a_v03.md",
+        "score": -2.2363
+      },
+      "real_works": [
+        32,
+        25,
+        34
+      ]
+    }
+  ],
+  "note": "真品取自留出池 6 篇，全程未参与任何参数估计；四段等长"
+}

@@ -1,0 +1,22 @@
+{
+ "s1g": {
+  "arm": "G",
+  "scene": "s1",
+  "rep": 1
+ },
+ "s2g": {
+  "arm": "G",
+  "scene": "s2",
+  "rep": 1
+ },
+ "s3g": {
+  "arm": "G",
+  "scene": "s3",
+  "rep": 1
+ },
+ "s4g": {
+  "arm": "G",
+  "scene": "s4",
+  "rep": 1
+ }
+}

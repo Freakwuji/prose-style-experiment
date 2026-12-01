@@ -1,0 +1,42 @@
+{
+  "ka_b1": {
+    "arm": "KA",
+    "scene": "b",
+    "rep": 1
+  },
+  "ka_b2": {
+    "arm": "KA",
+    "scene": "b",
+    "rep": 2
+  },
+  "ka_c1": {
+    "arm": "KA",
+    "scene": "c",
+    "rep": 1
+  },
+  "ka_c2": {
+    "arm": "KA",
+    "scene": "c",
+    "rep": 2
+  },
+  "kb_b1": {
+    "arm": "KB",
+    "scene": "b",
+    "rep": 1
+  },
+  "kb_b2": {
+    "arm": "KB",
+    "scene": "b",
+    "rep": 2
+  },
+  "kb_c1": {
+    "arm": "KB",
+    "scene": "c",
+    "rep": 1
+  },
+  "kb_c2": {
+    "arm": "KB",
+    "scene": "c",
+    "rep": 2
+  }
+}

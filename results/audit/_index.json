@@ -1,0 +1,56 @@
+{
+ "generated": "2026-12-01T08:11:13",
+ "python": "3.12.14",
+ "runs": [
+  {
+   "key": "bias",
+   "script": "code/audit_bias.py",
+   "script_sha256": "4e1cd0f096e46ac5ea4752cfdd592bd0bea8d8172ca8bdb9d5ff4582c7958986",
+   "output": "results/audit/bias.txt",
+   "exit": 0,
+   "elapsed_s": 5.0,
+   "lines": 67,
+   "at": "2026-12-01T08:11:17"
+  },
+  {
+   "key": "validity",
+   "script": "code/audit_validity.py",
+   "script_sha256": "035e501b9d5dbf2b86b015e02648f61e7ac556889cee1acee4306e480f58d2cd",
+   "output": "results/audit/validity.txt",
+   "exit": 0,
+   "elapsed_s": 2.5,
+   "lines": 23,
+   "at": "2026-12-01T08:11:20"
+  },
+  {
+   "key": "decomp",
+   "script": "code/audit_decomp.py",
+   "script_sha256": "55562d158cf14d6237a56ebf4fe5b9e8faac27ce59ee1955f648b8c02c2a32fd",
+   "output": "results/audit/decomp.txt",
+   "exit": 0,
+   "elapsed_s": 0.2,
+   "lines": 26,
+   "at": "2026-12-01T08:11:20"
+  },
+  {
+   "key": "variants",
+   "script": "code/audit_metric_variants.py",
+   "script_sha256": "33cc6009591fbf7cc6b68c7f59aed9ad2d30a292bf0f65cc204a74134c0e9591",
+   "output": "results/audit/variants.txt",
+   "exit": 0,
+   "elapsed_s": 1.1,
+   "lines": 35,
+   "at": "2026-12-01T08:11:21"
+  },
+  {
+   "key": "peers",
+   "script": "code/audit_peers.py",
+   "script_sha256": "b48850c5d16ba57361fb06f22d12ec94e3c48c6f9888c25b5b637bdeae6e26eb",
+   "output": "results/audit/peers.txt",
+   "exit": 0,
+   "elapsed_s": 3.8,
+   "lines": 42,
+   "at": "2026-12-01T08:11:25"
+  }
+ ]
+}

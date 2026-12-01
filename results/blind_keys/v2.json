@@ -1,0 +1,90 @@
+{
+ "q01": {
+  "control": false,
+  "human_label": "甲",
+  "human_src": "何夕",
+  "options": [
+   "人:何夕",
+   "r2-b4#B",
+   "r4-d3#D",
+   "r2-c4#C"
+  ]
+ },
+ "q02": {
+  "control": false,
+  "human_label": "乙",
+  "human_src": "刘慈欣",
+  "options": [
+   "r4-b2#B",
+   "人:刘慈欣",
+   "r2-a1#A",
+   "r2-a6#A"
+  ]
+ },
+ "q03": {
+  "control": false,
+  "human_label": "乙",
+  "human_src": "何夕",
+  "options": [
+   "r2-a3#A",
+   "人:何夕",
+   "r4-d1#D",
+   "r2-b6#B"
+  ]
+ },
+ "q04": {
+  "control": false,
+  "human_label": "甲",
+  "human_src": "刘慈欣",
+  "options": [
+   "人:刘慈欣",
+   "r4-b3#B",
+   "r2-b2#B",
+   "r1c-b23#B2"
+  ]
+ },
+ "q05": {
+  "control": true,
+  "human_label": null,
+  "human_src": null,
+  "options": [
+   "r4-b4#B",
+   "r1c-b25#B2",
+   "r4-a4#A",
+   "r4-d2#D"
+  ]
+ },
+ "q06": {
+  "control": false,
+  "human_label": "丁",
+  "human_src": "刘慈欣",
+  "options": [
+   "r2-c3#C",
+   "r2-c2#C",
+   "r4-c4#C",
+   "人:刘慈欣"
+  ]
+ },
+ "q07": {
+  "control": true,
+  "human_label": null,
+  "human_src": null,
+  "options": [
+   "r2-b1#B",
+   "r4-a3#A",
+   "r2-b5#B",
+   "r2-c1#C"
+  ]
+ },
+ "q08": {
+  "control": false,
+  "human_label": "丁",
+  "human_src": "刘慈欣",
+  "options": [
+   "r4-b1#B",
+   "r2-a5#A",
+   "r2-b3#B",
+   "人:刘慈欣"
+  ]
+ }
+}

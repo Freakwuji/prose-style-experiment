@@ -1,0 +1,10 @@
+{
+  "name": "submit-answer",
+  "version": "1.0.0",
+  "description": "文风阅读实验：接收受试者作答并写入 answers 集合",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "3.18.8",
+    "wx-server-sdk": "latest"
+  }
+}

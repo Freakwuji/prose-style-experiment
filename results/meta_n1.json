@@ -1,0 +1,67 @@
+{
+ "design": "N1：任务形式 × 姿态，内容恒定（同一场景），对话场景，同会话 3 次重复",
+ "bias_note": "P2 姿态句只声明身份，不含任何文风词；T2 前文为中性直叙，非作者原文",
+ "cells": {
+  "T1P1": {
+   "task": "T1",
+   "stance": "P1",
+   "chars": 252,
+   "files": [
+    "results\\prompts_n1\\T1P1-r1.txt",
+    "results\\prompts_n1\\T1P1-r2.txt",
+    "results\\prompts_n1\\T1P1-r3.txt"
+   ]
+  },
+  "T1P2": {
+   "task": "T1",
+   "stance": "P2",
+   "chars": 280,
+   "files": [
+    "results\\prompts_n1\\T1P2-r1.txt",
+    "results\\prompts_n1\\T1P2-r2.txt",
+    "results\\prompts_n1\\T1P2-r3.txt"
+   ]
+  },
+  "T2P1": {
+   "task": "T2",
+   "stance": "P1",
+   "chars": 356,
+   "files": [
+    "results\\prompts_n1\\T2P1-r1.txt",
+    "results\\prompts_n1\\T2P1-r2.txt",
+    "results\\prompts_n1\\T2P1-r3.txt"
+   ]
+  },
+  "T2P2": {
+   "task": "T2",
+   "stance": "P2",
+   "chars": 384,
+   "files": [
+    "results\\prompts_n1\\T2P2-r1.txt",
+    "results\\prompts_n1\\T2P2-r2.txt",
+    "results\\prompts_n1\\T2P2-r3.txt"
+   ]
+  },
+  "T3P1": {
+   "task": "T3",
+   "stance": "P1",
+   "chars": 476,
+   "files": [
+    "results\\prompts_n1\\T3P1-r1.txt",
+    "results\\prompts_n1\\T3P1-r2.txt",
+    "results\\prompts_n1\\T3P1-r3.txt"
+   ]
+  },
+  "T3P2": {
+   "task": "T3",
+   "stance": "P2",
+   "chars": 504,
+   "files": [
+    "results\\prompts_n1\\T3P2-r1.txt",
+    "results\\prompts_n1\\T3P2-r2.txt",
+    "results\\prompts_n1\\T3P2-r3.txt"
+   ]
+  }
+ },
+ "reps": 3
+}

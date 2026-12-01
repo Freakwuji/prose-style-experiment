@@ -1,0 +1,62 @@
+{
+  "pa_b1": {
+    "arm": "PA",
+    "scene": "b",
+    "rep": 1
+  },
+  "pa_b2": {
+    "arm": "PA",
+    "scene": "b",
+    "rep": 2
+  },
+  "pa_c1": {
+    "arm": "PA",
+    "scene": "c",
+    "rep": 1
+  },
+  "pa_c2": {
+    "arm": "PA",
+    "scene": "c",
+    "rep": 2
+  },
+  "pb_b1": {
+    "arm": "PB",
+    "scene": "b",
+    "rep": 1
+  },
+  "pb_b2": {
+    "arm": "PB",
+    "scene": "b",
+    "rep": 2
+  },
+  "pb_c1": {
+    "arm": "PB",
+    "scene": "c",
+    "rep": 1
+  },
+  "pb_c2": {
+    "arm": "PB",
+    "scene": "c",
+    "rep": 2
+  },
+  "pc_b1": {
+    "arm": "PC",
+    "scene": "b",
+    "rep": 1
+  },
+  "pc_b2": {
+    "arm": "PC",
+    "scene": "b",
+    "rep": 2
+  },
+  "pc_c1": {
+    "arm": "PC",
+    "scene": "c",
+    "rep": 1
+  },
+  "pc_c2": {
+    "arm": "PC",
+    "scene": "c",
+    "rep": 2
+  }
+}

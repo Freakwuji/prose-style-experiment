@@ -1,0 +1,100 @@
+{
+ "q01": {
+  "variant": "p0",
+  "scene": "s1",
+  "order": 0,
+  "var_label": "甲",
+  "chars": {
+   "甲": 1319,
+   "乙": 1156
+  }
+ },
+ "q02": {
+  "variant": "p0",
+  "scene": "s1",
+  "order": 1,
+  "var_label": "乙",
+  "chars": {
+   "甲": 1156,
+   "乙": 1319
+  }
+ },
+ "q03": {
+  "variant": "p0",
+  "scene": "s2",
+  "order": 0,
+  "var_label": "甲",
+  "chars": {
+   "甲": 1474,
+   "乙": 1180
+  }
+ },
+ "q04": {
+  "variant": "p0",
+  "scene": "s2",
+  "order": 1,
+  "var_label": "乙",
+  "chars": {
+   "甲": 1180,
+   "乙": 1474
+  }
+ },
+ "q05": {
+  "variant": "p0",
+  "scene": "s3",
+  "order": 0,
+  "var_label": "甲",
+  "chars": {
+   "甲": 1361,
+   "乙": 1261
+  }
+ },
+ "q06": {
+  "variant": "p0",
+  "scene": "s3",
+  "order": 1,
+  "var_label": "乙",
+  "chars": {
+   "甲": 1261,
+   "乙": 1361
+  }
+ },
+ "q07": {
+  "variant": "p0",
+  "scene": "s4",
+  "order": 0,
+  "var_label": "甲",
+  "chars": {
+   "甲": 1267,
+   "乙": 1023
+  }
+ },
+ "q08": {
+  "variant": "p0",
+  "scene": "s4",
+  "order": 1,
+  "var_label": "乙",
+  "chars": {
+   "甲": 1023,
+   "乙": 1267
+  }
+ },
+ "_assign": {
+  "j1": [
+   "q01",
+   "q04"
+  ],
+  "j2": [
+   "q03",
+   "q06"
+  ],
+  "j3": [
+   "q05",
+   "q08"
+  ],
+  "j4": [
+   "q07",
+   "q02"
+  ]
+ }
+}

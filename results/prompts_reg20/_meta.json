@@ -1,0 +1,42 @@
+{
+  "fa_b1": {
+    "arm": "FA",
+    "scene": "b",
+    "rep": 1
+  },
+  "fa_b2": {
+    "arm": "FA",
+    "scene": "b",
+    "rep": 2
+  },
+  "fa_b3": {
+    "arm": "FA",
+    "scene": "b",
+    "rep": 3
+  },
+  "fa_b4": {
+    "arm": "FA",
+    "scene": "b",
+    "rep": 4
+  },
+  "fb_c1": {
+    "arm": "FB",
+    "scene": "c",
+    "rep": 1
+  },
+  "fb_c2": {
+    "arm": "FB",
+    "scene": "c",
+    "rep": 2
+  },
+  "fb_c3": {
+    "arm": "FB",
+    "scene": "c",
+    "rep": 3
+  },
+  "fb_c4": {
+    "arm": "FB",
+    "scene": "c",
+    "rep": 4
+  }
+}

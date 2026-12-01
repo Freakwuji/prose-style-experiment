@@ -1,0 +1,131 @@
+{
+ "_meta": {
+  "依据": "paper-pipeline references/incident-eval.md §二 字段规范",
+  "来源": "plans/12 §五（16 类偏差 → 11 条条目）",
+  "建立": "2026-12-01T08:50+08:00",
+  "verdict": {
+   "auto": "脚本可完全判定",
+   "semi": "脚本可提示，需人判",
+   "human": "只能人判"
+  },
+  "status": {
+   "covered": "已被自动断言覆盖",
+   "partial": "有机制但无回归",
+   "uncovered": "无覆盖"
+  },
+  "基线": "本轮（S0-D）只实现 inc-01/03/04/09 四条可自动断言的；实跑基线见 evals/incident_baseline.json（4/4 通过，含四条各自的「已知残留」）",
+  "纪律": "此后每次改判据/指标，covered 数不得下降"
+ },
+ "incidents": [
+  {
+   "id": "inc-01",
+   "source": "审计 grep 到 `glob(\"samples*\")`",
+   "trigger": "审计时在 code/ 下 grep 到通配读样本目录",
+   "correct_behavior": "硬约束 #16：读批次必须用白名单；任何计算参照侧/基线池的脚本不得通配扫 samples*",
+   "wrong_behavior": "4 个脚本把待测批扫进参照侧，Delta 参照池被污染",
+   "verdict": "auto",
+   "repro": "python code/check_incidents.py --only inc-01",
+   "status": "covered"
+  },
+  {
+   "id": "inc-02",
+   "source": "审计时读 feature_select.py",
+   "trigger": "特征选择脚本在留出池上取最优",
+   "correct_behavior": "硬约束 #16：特征选择只在参照侧搜；留出池只评一次",
+   "wrong_behavior": "AUC 偏乐观（选择偏差未计入）",
+   "verdict": "auto",
+   "repro": "python code/check_incidents.py --only inc-02（尚未实现，本轮记 uncovered）",
+   "status": "uncovered"
+  },
+  {
+   "id": "inc-03",
+   "source": "审计算出 8/21 批比值 <1",
+   "trigger": "逐批算「臂间差 / 同臂内 sd」，8/21 批小于 1",
+   "correct_behavior": "硬约束 #17：比值 <1 一律记「未检出」，不得写成「有效果」；判定必须与阈值表一致",
+   "wrong_behavior": "两条结论写在纯噪声批次上（reg25 比值 0.08、reg15 0.46）",
+   "verdict": "auto",
+   "repro": "python code/check_incidents.py --only inc-03",
+   "status": "covered"
+  },
+  {
+   "id": "inc-04",
+   "source": "code/audit_decomp.py",
+   "trigger": "按批算 Delta，发现前三个贡献字解释了大部分偏离",
+   "correct_behavior": "硬约束 #17：报差必附「去掉第一贡献字之后」的数；单字占比 ≥15% 的批不得称「整体最差」",
+   "wrong_behavior": "「reg18 最差（1.802）」实为「而 最差（占 20%）；去掉后 1.443」",
+   "verdict": "auto",
+   "repro": "python code/check_incidents.py --only inc-04",
+   "status": "covered"
+  },
+  {
+   "id": "inc-05",
+   "source": "何夕同体裁对照",
+   "trigger": "引入同体裁同行负对照后，作者带中位从 0.75 变 0.810",
+   "correct_behavior": "§3.2：先用同行对照定「人类带」，再定阈值；阈值须来自同语域同体裁",
+   "wrong_behavior": "阈值错 0.065，此前所有「在带内/带外」分位结论需重算",
+   "verdict": "semi",
+   "repro": "python code/audit_peers.py，比对 results/audit/peers.txt 的两套口径",
+   "status": "uncovered"
+  },
+  {
+   "id": "inc-06",
+   "source": "r5/r7 盲测复盘",
+   "trigger": "人评 8/8 全对（完美命中反而可疑）",
+   "correct_behavior": "§3.3：人评全对先查泄漏（同题、同事实、同长度、样本可见性），再宣效果",
+   "wrong_behavior": "8/8 后查出五处泄漏，该轮结论作废",
+   "verdict": "human",
+   "repro": "人工核对当轮盲测包的构造记录与文件可见性",
+   "status": "uncovered"
+  },
+  {
+   "id": "inc-07",
+   "source": "代理自述 + mtime 比对",
+   "trigger": "比对 _ready.json 的写入时间与样本文件 mtime",
+   "correct_behavior": "硬约束 #2：sha256 冻结 + 一路径一代理，冻结后不许改",
+   "wrong_behavior": "4 次事后改稿，2 轮作废（reg26/la_c1 冻结后仍被改，见 docs/trace.md §四）",
+   "verdict": "auto",
+   "repro": "python code/make_trace.py --check（退出码 = 有问题的批次数）",
+   "status": "partial"
+  },
+  {
+   "id": "inc-08",
+   "source": "第 25 条复盘",
+   "trigger": "指令写「两层嵌定语」，指标是正则 的[^，。]{1,10}的",
+   "correct_behavior": "硬约束 #15：指标落地前先查同一构念的多种写法",
+   "wrong_behavior": "指令与指标不同构，该轮被判「无效」（实为测错）",
+   "verdict": "human",
+   "repro": "人工读 plans/09 第 25 条与 docs/gen_prompt_final.md",
+   "status": "uncovered"
+  },
+  {
+   "id": "inc-09",
+   "source": "引号只数全角左双引号",
+   "trigger": "quote_per1k 只统计一个引号字符",
+   "correct_behavior": "硬约束 #15：口径审计——中文引号有 “ ” 「 」 『 』 几种写法，须并列计数",
+   "wrong_behavior": "51 份里 10 份被算成零对白",
+   "verdict": "auto",
+   "repro": "python code/check_incidents.py --only inc-09",
+   "status": "partial"
+  },
+  {
+   "id": "inc-10",
+   "source": "第 21/24 条",
+   "trigger": "事后改判据（预注册之外）",
+   "correct_behavior": "硬约束 #5：预注册与 exploratory 分表；改判据必须留痕并标 exploratory",
+   "wrong_behavior": "四次事后改判据，其中 2 次是放宽",
+   "verdict": "human",
+   "repro": "人工核对 docs/trace.md §三（6 次改判据，2 次放宽）",
+   "status": "uncovered"
+  },
+  {
+   "id": "inc-11",
+   "source": "审计排名表",
+   "trigger": "基线只跑 2 批，方法跑了 40 批",
+   "correct_behavior": "硬约束 #8：基线须与主方法同等调优、同等批次",
+   "wrong_behavior": "2 批 vs 40 批，且基线其实更好（调优不对称）",
+   "verdict": "human",
+   "repro": "人工核对 results/trace_inventory.json 的批次分配",
+   "status": "uncovered"
+  }
+ ]
+}

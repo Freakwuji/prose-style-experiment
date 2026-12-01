@@ -1,0 +1,68 @@
+{
+ "note": "AI 样本的引号形态统计：作者用中文弯引号“”，AI 有相当比例写成「」或 ASCII 直引号。quote_any_per1k 三种都计数，所以既有的引号密度对比不受影响，但形态本身是一个可见差异。",
+ "batches": [
+  "n2",
+  "r6",
+  "r6b",
+  "r7",
+  "r8",
+  "r9",
+  "r10",
+  "r11",
+  "r12"
+ ],
+ "per_batch": {
+  "n2": {
+   "corner": 12,
+   "jiao": 3,
+   "ascii": 2,
+   "none": 1
+  },
+  "r6": {
+   "ascii": 3,
+   "corner": 12,
+   "jiao": 9
+  },
+  "r6b": {
+   "jiao": 7,
+   "ascii": 3,
+   "corner": 2
+  },
+  "r7": {
+   "jiao": 5,
+   "corner": 3,
+   "ascii": 4
+  },
+  "r8": {
+   "ascii": 5,
+   "jiao": 5,
+   "corner": 8
+  },
+  "r9": {
+   "corner": 14,
+   "jiao": 4
+  },
+  "r10": {
+   "corner": 8,
+   "jiao": 4
+  },
+  "r11": {
+   "corner": 11,
+   "jiao": 1
+  },
+  "r12": {
+   "corner": 11,
+   "ascii": 1
+  }
+ },
+ "total": {
+  "corner": 81,
+  "jiao": 38,
+  "ascii": 18,
+  "none": 1
+ },
+ "n_samples": 138,
+ "corner": 81,
+ "jiao": 38,
+ "ascii": 18
+}

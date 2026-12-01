@@ -1,0 +1,125 @@
+{
+ "batch": "r1c",
+ "n": 6,
+ "missing": [],
+ "arms": {
+  "B2": {
+   "n": 6,
+   "q_median": 22.395,
+   "pshare_median": 35.894999999999996,
+   "D_median": 1.1179999999999999,
+   "cv_median": 0.6345000000000001
+  }
+ },
+ "effects": {
+  "q": {
+   "B": NaN,
+   "C": NaN,
+   "gap_signed": NaN,
+   "ratio": NaN,
+   "verdict": "未检出"
+  },
+  "pshare": {
+   "B": NaN,
+   "C": NaN,
+   "gap_signed": NaN,
+   "ratio": NaN,
+   "verdict": "未检出"
+  },
+  "D": {
+   "B": NaN,
+   "C": NaN,
+   "gap_signed": NaN,
+   "ratio": NaN,
+   "verdict": "未检出"
+  },
+  "cv": {
+   "B": NaN,
+   "C": NaN,
+   "gap_signed": NaN,
+   "ratio": NaN,
+   "verdict": "未检出"
+  }
+ },
+ "branch": "H1c 部分生效/有代价",
+ "samples": [
+  {
+   "stem": "b21",
+   "arm": "B2",
+   "rep": 1,
+   "chars": 1263,
+   "sent": 38,
+   "q": 20.56,
+   "pshare": 38.46,
+   "stratum": "D1",
+   "D": 1.177,
+   "pct": 100.0,
+   "cv": 0.679
+  },
+  {
+   "stem": "b22",
+   "arm": "B2",
+   "rep": 2,
+   "chars": 1258,
+   "sent": 37,
+   "q": 24.62,
+   "pshare": 54.55,
+   "stratum": "D1",
+   "D": 1.009,
+   "pct": 97.9,
+   "cv": 0.578
+  },
+  {
+   "stem": "b23",
+   "arm": "B2",
+   "rep": 3,
+   "chars": 1351,
+   "sent": 38,
+   "q": 20.62,
+   "pshare": 54.55,
+   "stratum": "D1",
+   "D": 1.186,
+   "pct": 100.0,
+   "cv": 0.498
+  },
+  {
+   "stem": "b24",
+   "arm": "B2",
+   "rep": 4,
+   "chars": 1303,
+   "sent": 47,
+   "q": 22.07,
+   "pshare": 33.33,
+   "stratum": "D1",
+   "D": 1.13,
+   "pct": 99.6,
+   "cv": 0.79
+  },
+  {
+   "stem": "b25",
+   "arm": "B2",
+   "rep": 5,
+   "chars": 1291,
+   "sent": 36,
+   "q": 26.14,
+   "pshare": 16.67,
+   "stratum": "D1",
+   "D": 1.06,
+   "pct": 99.3,
+   "cv": 0.837
+  },
+  {
+   "stem": "b26",
+   "arm": "B2",
+   "rep": 6,
+   "chars": 1253,
+   "sent": 38,
+   "q": 22.72,
+   "pshare": 10.0,
+   "stratum": "D1",
+   "D": 1.106,
+   "pct": 99.6,
+   "cv": 0.59
+  }
+ ]
+}

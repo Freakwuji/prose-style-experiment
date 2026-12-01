@@ -1,0 +1,42 @@
+{
+  "ja_b1.md": {
+    "sha256": "f6f9bd0e0008d357d961a1e3d7126e327ee88684c52adbd895596b748bd64513",
+    "chars": 1319
+  },
+  "ja_b2.md": {
+    "sha256": "9deced6572aaf0782e502a36f9006f97001744326203484baabc6cd929ac098c",
+    "chars": 1319
+  },
+  "ja_b3.md": {
+    "sha256": "333ebf357452f842bea4911abc0a32fd997752214d6893015e38f90f88232414",
+    "chars": 1243
+  },
+  "ja_b4.md": {
+    "sha256": "7a21e0dc1dc24f0ffcfef2f73e7fa27e4433710395a5004f4fee9e598c4105c7",
+    "chars": 1216
+  },
+  "ja_b5.md": {
+    "sha256": "df856570123d31fc085d278e5d12f07fae77e8f7ab2140dd0216f981bd9262d4",
+    "chars": 1187
+  },
+  "ja_c1.md": {
+    "sha256": "d0c00f36232934f19fcadac1799178220dd0762aee9f20722d337b9d188f2018",
+    "chars": 1392
+  },
+  "ja_c2.md": {
+    "sha256": "938ed14579d3f3b00b770e66613b0ed9b77cdb9938d4cdac8d2409971c657da0",
+    "chars": 1271
+  },
+  "ja_c3.md": {
+    "sha256": "2e8a1b95acbb1a3a40b2d66b9fcd822a42c4242cc7ed5acaae9703c9ce99f312",
+    "chars": 1291
+  },
+  "ja_c4.md": {
+    "sha256": "6b0387637c30e8d7b728d448c807494705daa73ceec60dc2680bb03fb925f22d",
+    "chars": 1351
+  },
+  "ja_c5.md": {
+    "sha256": "07d7592bf7e9b2d1039905999bf15ad04d192e16d33b134fe3e04751d77cbf47",
+    "chars": 1383
+  }
+}

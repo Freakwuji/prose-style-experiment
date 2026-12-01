@@ -1,0 +1,142 @@
+{
+ "design": "R6：a'(基线+字数约束) vs b'(数值目标+字数约束)，2 场景 × 6 次",
+ "prereg": "H-R6a/b 对话句长与 ≤12；H-R6c/d 战斗句长与 ≤12；Bonferroni α=0.0125",
+ "n_per_cell": 6,
+ "cells": {
+  "a/dialogue": {
+   "mean_distance": 3.8878,
+   "metrics": {
+    "mean_sent_len": 13.908,
+    "sent_len_cv": 0.919,
+    "share_le12": 54.627,
+    "share_gt35": 7.337,
+    "dash_per1k": 1.454,
+    "quote_any_per1k": 36.282
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 6,
+   "chars_mean": 1215.8,
+   "n_over_1200": 3
+  },
+  "b/dialogue": {
+   "mean_distance": 2.1164,
+   "metrics": {
+    "mean_sent_len": 20.583,
+    "sent_len_cv": 0.87,
+    "share_le12": 41.672,
+    "share_gt35": 23.0,
+    "dash_per1k": 0.858,
+    "quote_any_per1k": 19.795
+   },
+   "outside_band": [],
+   "n": 6,
+   "chars_mean": 1145.7,
+   "n_over_1200": 0
+  },
+  "a/combat": {
+   "mean_distance": 1.0011,
+   "metrics": {
+    "mean_sent_len": 20.903,
+    "sent_len_cv": 0.744,
+    "share_le12": 35.768,
+    "share_gt35": 15.783,
+    "dash_per1k": 2.648,
+    "quote_any_per1k": 6.842
+   },
+   "outside_band": [],
+   "n": 6,
+   "chars_mean": 1017.2,
+   "n_over_1200": 0
+  },
+  "b/combat": {
+   "mean_distance": 1.156,
+   "metrics": {
+    "mean_sent_len": 25.675,
+    "sent_len_cv": 0.551,
+    "share_le12": 21.345,
+    "share_gt35": 23.195,
+    "dash_per1k": 1.676,
+    "quote_any_per1k": 5.378
+   },
+   "outside_band": [
+    "sent_len_cv",
+    "share_le12"
+   ],
+   "n": 6,
+   "chars_mean": 1061.3,
+   "n_over_1200": 0
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "H-R6a 句长（对话）",
+   "scene": "dialogue",
+   "metric": "mean_sent_len",
+   "prereg": true,
+   "mean_a": 13.9083,
+   "mean_b": 20.5833,
+   "obs_b_minus_a": 6.675,
+   "d": 5.055,
+   "p_onesided": 0.0011,
+   "p_twosided": 0.0022,
+   "min_attainable_p": 0.001082,
+   "separated": true,
+   "direction_ok": true,
+   "passes_bonferroni": true
+  },
+  {
+   "contrast": "H-R6b ≤12（对话）",
+   "scene": "dialogue",
+   "metric": "share_le12",
+   "prereg": true,
+   "mean_a": 54.6267,
+   "mean_b": 41.6717,
+   "obs_b_minus_a": -12.955,
+   "d": -2.517,
+   "p_onesided": 0.0022,
+   "p_twosided": 0.0043,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": true
+  },
+  {
+   "contrast": "H-R6c 句长（战斗）",
+   "scene": "combat",
+   "metric": "mean_sent_len",
+   "prereg": true,
+   "mean_a": 20.9033,
+   "mean_b": 25.675,
+   "obs_b_minus_a": 4.7717,
+   "d": 2.79,
+   "p_onesided": 0.0022,
+   "p_twosided": 0.0043,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": true
+  },
+  {
+   "contrast": "H-R6d ≤12（战斗）",
+   "scene": "combat",
+   "metric": "share_le12",
+   "prereg": true,
+   "mean_a": 35.7683,
+   "mean_b": 21.345,
+   "obs_b_minus_a": -14.4233,
+   "d": -2.113,
+   "p_onesided": 0.0043,
+   "p_twosided": 0.0087,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": true
+  }
+ ],
+ "n_pass_bonferroni": 4,
+ "n_separated": 1
+}

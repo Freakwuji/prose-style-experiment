@@ -1,0 +1,46 @@
+{
+  "primary": {
+    "samples_bon": {
+      "n": 24,
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_with_simile": 0,
+      "share_with_simile": 0.0,
+      "expected_similes": 32.56,
+      "observed_similes": 0,
+      "poisson_p_le": 7.237e-15
+    },
+    "samples_anchor": {
+      "n": 18,
+      "mean": 0.0459,
+      "sd": 0.1892,
+      "n_with_simile": 1,
+      "share_with_simile": 0.0556,
+      "expected_similes": 25.92,
+      "observed_similes": 1,
+      "poisson_p_le": 1.485e-10
+    },
+    "diff": 0.0459,
+    "perm_p": 0.4271
+  },
+  "secondary": {
+    "a": {
+      "single_bon": -1.0071,
+      "single_anchor": -0.9228,
+      "bon6": -0.6293,
+      "anchor6": -0.5383
+    },
+    "b": {
+      "single_bon": -0.2193,
+      "single_anchor": -0.0722,
+      "bon6": 0.2171,
+      "anchor6": 0.2869
+    },
+    "c": {
+      "single_bon": -0.4354,
+      "single_anchor": -0.3706,
+      "bon6": 0.0504,
+      "anchor6": 0.1606
+    }
+  }
+}

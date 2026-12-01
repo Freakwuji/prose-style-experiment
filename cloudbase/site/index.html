@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>阅读判断 · 小实验</title>
+<style>
+  :root{ --fg:#1b1b1f; --muted:#6b6b73; --line:#e3e3e8; --bg:#fafafa; --accent:#0f62fe; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-text-size-adjust:100%}
+  .wrap{max-width:720px;margin:0 auto;padding:18px 16px 96px}
+  h1{font-size:19px;margin:8px 0 12px}
+  p{color:#333}
+  .muted{color:var(--muted);font-size:14px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin:12px 0}
+  .q{font-size:16px;font-weight:600;margin:0 0 10px}
+  .txt{white-space:pre-wrap;word-break:break-word;font-size:16px;line-height:1.9;
+    -webkit-user-select:none;user-select:none;max-height:52vh;overflow:auto;
+    padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fcfcfd}
+  .lbl{font-size:13px;color:var(--muted);margin:14px 0 6px;letter-spacing:.04em}
+  details.ref summary{cursor:pointer;font-size:14px;color:var(--accent);padding:6px 0}
+  .btns{display:flex;gap:10px;margin:18px 0 0}
+  .btn{flex:1;appearance:none;border:1px solid var(--line);background:#fff;color:var(--fg);
+    border-radius:10px;padding:14px 10px;font-size:16px;font-weight:600;cursor:pointer}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn:active{transform:scale(.99)}
+  .btn:disabled{opacity:.5}
+  .bar{height:4px;background:#eee;border-radius:2px;overflow:hidden;margin:10px 0 18px}
+  .bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+  .ok{color:#0a7d33;font-weight:600}
+  .err{color:#b42318;font-weight:600}
+  textarea{width:100%;height:120px;font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;
+    border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:8px}
+  .hidden{display:none}
+  .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);
+    border-radius:999px;padding:2px 8px;margin-left:6px}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script src="data.js"></script>
+<script type="module" src="sdk/cloudbase.esm.js"></script>
+<script type="module">
+const D = window.EXP_DATA;
+const LS = 'wf_exp_v1';
+
+if (!D || !D.kits) {
+  document.getElementById('app').innerHTML =
+    '<h1 class="err">页面数据没有加载出来</h1><div class="card"><p>请刷新一次；如果仍然这样，请把这段文字截图发给邀请你的人。</p></div>';
+  throw new Error('EXP_DATA missing');
+}
+
+function rid(){ return 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2,10); }
+function save(){ try{ localStorage.setItem(LS, JSON.stringify(st)); }catch(e){} }
+function load(){ try{ return JSON.parse(localStorage.getItem(LS)||'null'); }catch(e){ return null; } }
+
+let st = load();
+if (!st || !D.kits[st.kit]) {
+  const kits = Object.keys(D.kits);
+  st = { uid: rid(), kit: kits[Math.floor(Math.random()*kits.length)],
+         idx: 0, answers: [], t0: Date.now(), done: false };
+  save();
+}
+const items = D.kits[st.kit];
+// 预试模式：?pilot=1 只走 3 屏（前两题 + 控制题），用于验证链路，数据标 kit 后缀 P
+const PILOT = /[?&]pilot=1/.test(location.search);
+const flow = PILOT ? items.slice(0,2).concat([items[items.length-1]]) : items;
+const app = document.getElementById('app');
+let tick = Date.now();
+
+// 禁用复制/右键：受试者不该把材料贴给别处
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('contextmenu', e => e.preventDefault());
+
+function esc(s){ return String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+function screenIntro(){
+  app.innerHTML = `
+    <h1>阅读判断 · 小实验</h1>
+    <div class="card">
+      <p>你好，这是一个关于<b>文字写法</b>的小实验，大约需要 <b>10–12 分钟</b>。</p>
+      <p>你会看到 <b>5 组</b>材料，每组两段文字，各约 1000 字。<b>请把两段都读完再选</b>。</p>
+      <p>其中<b>最后一组会和前面某组重复</b>，这是有意的，请照常作答、不用回看。</p>
+      <p>没有标准答案，也不需要专业背景，按你的直觉选即可。</p>
+      <p class="muted">本页不收集你的姓名、手机号、微信号，也不会记录位置；只保存你选了哪一段和用时。可随时关闭退出。</p>
+    </div>
+    <div class="btns"><button class="btn primary" id="go">开始</button></div>`;
+  document.getElementById('go').onclick = () => { st.idx = 0; save(); screenItem(); };
+}
+
+function screenItem(){
+  if (st.idx >= flow.length) return finish();
+  const it = flow[st.idx];
+  const pct = Math.round(st.idx / flow.length * 100);
+  let refHtml = '';
+  if (it.ref) {
+    refHtml = `<details class="ref" open><summary>【参照】人类作家原文（点是/否可收起）</summary>
+      <div class="txt">${esc(it.ref)}</div></details>`;
+  }
+  app.innerHTML = `
+    <div class="muted">第 ${st.idx+1} / ${items.length} 组<span class="tag">${it.kind==='c2'?'判断真伪':'对照写法'}</span></div>
+    <div class="bar"><i style="width:${pct}%"></i></div>
+    <div class="q">${esc(it.q)}</div>
+    ${refHtml}
+    <div class="lbl">甲</div><div class="txt">${esc(it.opt['甲'])}</div>
+    <div class="lbl">乙</div><div class="txt">${esc(it.opt['乙'])}</div>
+    <div class="btns">
+      <button class="btn primary" data-p="甲">选 甲</button>
+      <button class="btn" data-p="乙">选 乙</button>
+    </div>`;
+  tick = Date.now();
+  app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
+    const pick = b.dataset.p;
+    const ms = Date.now() - tick;
+    st.answers.push({ q: it.kind + ':' + (it.scene||''), pick, ms });
+    st.idx += 1; save();
+    app.querySelectorAll('[data-p]').forEach(x => x.disabled = true);
+    setTimeout(screenItem, 180);
+  });
+  window.scrollTo(0,0);
+}
+
+function flagsOf(ans){
+  const f = [];
+  if (ans.some(a => a.ms != null && a.ms < 30000)) f.push('fast');
+  // 末题是本卷第一题的重复（文本与顺序完全相同），按**位置**比对，
+  // 不能按 q 字符串比——控制题的 q 前缀是 ctrl:，与第一题的 c1: 不同。
+  if (ans.length >= flow.length && ans.length >= 2 &&
+      ans[0].pick !== ans[ans.length - 1].pick) f.push('ctrl_mismatch');
+  if (ans.length < flow.length) f.push('incomplete');
+  return f;
+}
+
+async function pushToCloud(payload){
+  // 一通道：SDK 匿名登录直写（数据库开通后即可用，返回写入 id 才算数）
+  let sdkErr = null;
+  try {
+    if (window.cloudbase) {
+      const appx = window.cloudbase.init({ env: D.envId });
+      const auth = appx.auth({ persistence: 'local' });
+      if (auth.signInAnonymously) await auth.signInAnonymously();
+      else if (auth.anonymousAuthProvider) await auth.anonymousAuthProvider().signIn();
+      const db = appx.database();
+      const res = await db.collection('answers').add(payload);
+      const id = res && (res.id || (res.ids && res.ids[0]));
+      if (id) return { ok: true, id };
+      sdkErr = 'no_id';
+    } else { sdkErr = 'sdk_missing'; }
+  } catch (e) {
+    sdkErr = (e && (e.message || e.errMsg || e.code)) || String(e);
+  }
+  // 二通道：尽力投递到云函数（数据库开通前它会落空，但不会丢在本地）
+  try {
+    await fetch(D.fnUrl, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(payload), keepalive: true
+    });
+  } catch (e) {}
+  return { ok: false, err: sdkErr || 'sdk_failed' };
+}
+
+function makeCode(payload){
+  const s = JSON.stringify(payload);
+  return btoa(unescape(encodeURIComponent(s)));
+}
+
+async function finish(){
+  const payload = {
+    uid: st.uid, kit: st.kit + (PILOT ? 'P' : ''), version: '1',
+    answers: st.answers.map(a => ({ q: a.q, pick: a.pick, ms: a.ms })),
+    flags: flagsOf(st.answers),
+    totalMs: Date.now() - st.t0,
+    ua: navigator.userAgent.slice(0, 160)
+  };
+  app.innerHTML = `<h1>提交中…</h1><p class="muted">正在上传你的作答，请稍候。</p>`;
+  const r = await pushToCloud(payload);
+  st.done = true; save();
+  if (r.ok) {
+    app.innerHTML = `<h1 class="ok">已完成，感谢你！</h1>
+      <div class="card"><p>你的作答已经记录。可以关闭这个页面了。</p>
+      <p class="muted">本次共 ${payload.answers.length} 组，用时 ${Math.round(payload.totalMs/1000)} 秒。</p></div>`;
+    return;
+  }
+  const code = makeCode(payload);
+  app.innerHTML = `<h1>已完成，还差最后一步</h1>
+    <div class="card">
+      <p>你的作答已经生成好了。<b>请点下面按钮复制这段代码，发回给邀请你的人</b>（微信直接粘贴发送即可），这样才算提交成功。</p>
+      <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
+      <textarea id="ta" readonly>${esc(code)}</textarea>
+      <p class="muted">如果按钮没反应，就长按上面方框里的文字，全选 → 复制。</p>
+    </div>`;
+  const ta = document.getElementById('ta');
+  document.getElementById('cp').onclick = async () => {
+    ta.select();
+    try { await navigator.clipboard.writeText(code); }
+    catch (e) { document.execCommand('copy'); }
+    document.getElementById('cp').textContent = '已复制 ✓';
+  };
+}
+
+if (st.done) {
+  app.innerHTML = `<h1 class="ok">你已经完成了</h1><div class="card"><p>感谢参与，可以关闭页面。</p></div>`;
+} else if (st.idx > 0) {
+  screenItem();   // 断点续答
+} else {
+  screenIntro();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "ia_b1": {
+    "arm": "IA",
+    "scene": "b",
+    "rep": 1
+  },
+  "ia_b2": {
+    "arm": "IA",
+    "scene": "b",
+    "rep": 2
+  },
+  "ia_b3": {
+    "arm": "IA",
+    "scene": "b",
+    "rep": 3
+  },
+  "ia_c1": {
+    "arm": "IA",
+    "scene": "c",
+    "rep": 1
+  },
+  "ia_c2": {
+    "arm": "IA",
+    "scene": "c",
+    "rep": 2
+  },
+  "ia_c3": {
+    "arm": "IA",
+    "scene": "c",
+    "rep": 3
+  },
+  "ib_b1": {
+    "arm": "IB",
+    "scene": "b",
+    "rep": 1
+  },
+  "ib_b2": {
+    "arm": "IB",
+    "scene": "b",
+    "rep": 2
+  },
+  "ib_b3": {
+    "arm": "IB",
+    "scene": "b",
+    "rep": 3
+  },
+  "ib_c1": {
+    "arm": "IB",
+    "scene": "c",
+    "rep": 1
+  },
+  "ib_c2": {
+    "arm": "IB",
+    "scene": "c",
+    "rep": 2
+  },
+  "ib_c3": {
+    "arm": "IB",
+    "scene": "c",
+    "rep": 3
+  }
+}

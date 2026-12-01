@@ -1,0 +1,59 @@
+{
+  "author": {
+    "n": 1342,
+    "ar": 2.135,
+    "cn": 3.124,
+    "ar_share": 0.2178,
+    "relpos": 0.4123,
+    "sent_r": 0.2903
+  },
+  "samples_bon": {
+    "n": 24,
+    "ar": 0.177,
+    "cn": 24.444,
+    "ar_share": 0.0074,
+    "relpos": 0.5414
+  },
+  "samples_anchor": {
+    "n": 18,
+    "ar": 0.0,
+    "cn": 25.836,
+    "ar_share": 0.0,
+    "relpos": 0.5761
+  },
+  "samples_r5": {
+    "n": 6,
+    "ar": 0.0,
+    "cn": 9.378,
+    "ar_share": 0.0,
+    "relpos": 0.4219
+  },
+  "samples_reg1": {
+    "n": 24,
+    "ar": 3.507,
+    "cn": 11.572,
+    "ar_share": 0.0726,
+    "relpos": 0.5097
+  },
+  "samples_reg2": {
+    "n": 18,
+    "ar": 6.095,
+    "cn": 4.378,
+    "ar_share": 0.4957,
+    "relpos": 0.5742
+  },
+  "samples_reg3": {
+    "n": 21,
+    "ar": 3.404,
+    "cn": 5.392,
+    "ar_share": 0.0464,
+    "relpos": 0.5338
+  },
+  "samples_reg5c": {
+    "n": 15,
+    "ar": 0.0,
+    "cn": 5.882,
+    "ar_share": 0.0,
+    "relpos": 0.4881
+  }
+}

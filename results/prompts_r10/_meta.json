@@ -1,0 +1,22 @@
+{
+ "s1h": {
+  "arm": "H",
+  "scene": "s1",
+  "rep": 1
+ },
+ "s2h": {
+  "arm": "H",
+  "scene": "s2",
+  "rep": 1
+ },
+ "s3h": {
+  "arm": "H",
+  "scene": "s3",
+  "rep": 1
+ },
+ "s4h": {
+  "arm": "H",
+  "scene": "s4",
+  "rep": 1
+ }
+}

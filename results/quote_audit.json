@@ -1,0 +1,554 @@
+{
+ "note": "quote_per1k 只数 “”，quote_any_per1k 数 “”「」ASCII\" 四种开引号",
+ "rows": [
+  {
+   "source": "results.json:S1-A1",
+   "chars": 1026,
+   "quote_per1k": 27.29,
+   "quote_any_per1k": 27.29,
+   "differs": false,
+   "recorded_quote_per1k": 27.29
+  },
+  {
+   "source": "results.json:S1-A2",
+   "chars": 1244,
+   "quote_per1k": 24.116,
+   "quote_any_per1k": 24.116,
+   "differs": false,
+   "recorded_quote_per1k": 24.116
+  },
+  {
+   "source": "results.json:S1-A3",
+   "chars": 1153,
+   "quote_per1k": 26.886,
+   "quote_any_per1k": 26.886,
+   "differs": false,
+   "recorded_quote_per1k": 26.886
+  },
+  {
+   "source": "results.json:S1-B1",
+   "chars": 1119,
+   "quote_per1k": 37.534,
+   "quote_any_per1k": 37.534,
+   "differs": false,
+   "recorded_quote_per1k": 37.534
+  },
+  {
+   "source": "results.json:S1-B2",
+   "chars": 1148,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 73.171,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S1-B3",
+   "chars": 1345,
+   "quote_per1k": 43.866,
+   "quote_any_per1k": 43.866,
+   "differs": false,
+   "recorded_quote_per1k": 43.866
+  },
+  {
+   "source": "results.json:S1-C1",
+   "chars": 1412,
+   "quote_per1k": 26.204,
+   "quote_any_per1k": 26.204,
+   "differs": false,
+   "recorded_quote_per1k": 26.204
+  },
+  {
+   "source": "results.json:S1-C2",
+   "chars": 1441,
+   "quote_per1k": 23.595,
+   "quote_any_per1k": 23.595,
+   "differs": false,
+   "recorded_quote_per1k": 23.595
+  },
+  {
+   "source": "results.json:S1-C3",
+   "chars": 1183,
+   "quote_per1k": 34.658,
+   "quote_any_per1k": 34.658,
+   "differs": false,
+   "recorded_quote_per1k": 34.658
+  },
+  {
+   "source": "results.json:S1-D1",
+   "chars": 1028,
+   "quote_per1k": 30.156,
+   "quote_any_per1k": 30.156,
+   "differs": false,
+   "recorded_quote_per1k": 30.156
+  },
+  {
+   "source": "results.json:S1-D2",
+   "chars": 1027,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 28.238,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S1-D3",
+   "chars": 1065,
+   "quote_per1k": 35.681,
+   "quote_any_per1k": 35.681,
+   "differs": false,
+   "recorded_quote_per1k": 35.681
+  },
+  {
+   "source": "results.json:S2-A1",
+   "chars": 1391,
+   "quote_per1k": 9.346,
+   "quote_any_per1k": 9.346,
+   "differs": false,
+   "recorded_quote_per1k": 9.346
+  },
+  {
+   "source": "results.json:S2-A2",
+   "chars": 1147,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 6.975,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S2-A3",
+   "chars": 1033,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 2.904,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S2-B1",
+   "chars": 1039,
+   "quote_per1k": 9.625,
+   "quote_any_per1k": 9.625,
+   "differs": false,
+   "recorded_quote_per1k": 9.625
+  },
+  {
+   "source": "results.json:S2-B2",
+   "chars": 1004,
+   "quote_per1k": 8.964,
+   "quote_any_per1k": 8.964,
+   "differs": false,
+   "recorded_quote_per1k": 8.964
+  },
+  {
+   "source": "results.json:S2-B3",
+   "chars": 1054,
+   "quote_per1k": 14.231,
+   "quote_any_per1k": 14.231,
+   "differs": false,
+   "recorded_quote_per1k": 14.231
+  },
+  {
+   "source": "results.json:S2-C1",
+   "chars": 992,
+   "quote_per1k": 4.032,
+   "quote_any_per1k": 4.032,
+   "differs": false,
+   "recorded_quote_per1k": 4.032
+  },
+  {
+   "source": "results.json:S2-C2",
+   "chars": 1175,
+   "quote_per1k": 0.851,
+   "quote_any_per1k": 0.851,
+   "differs": false,
+   "recorded_quote_per1k": 0.851
+  },
+  {
+   "source": "results.json:S2-C3",
+   "chars": 937,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 10.672,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S2-D1",
+   "chars": 924,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 3.247,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S2-D2",
+   "chars": 934,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 0.0,
+   "differs": false,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results.json:S2-D3",
+   "chars": 997,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 0.0,
+   "differs": false,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results_m2.json:S1-A21",
+   "chars": 1185,
+   "quote_per1k": 23.629,
+   "quote_any_per1k": 23.629,
+   "differs": false,
+   "recorded_quote_per1k": 23.629
+  },
+  {
+   "source": "results_m2.json:S1-E1",
+   "chars": 903,
+   "quote_per1k": 22.148,
+   "quote_any_per1k": 22.148,
+   "differs": false,
+   "recorded_quote_per1k": 22.148
+  },
+  {
+   "source": "results_m2.json:S1-A22",
+   "chars": 1340,
+   "quote_per1k": 23.881,
+   "quote_any_per1k": 23.881,
+   "differs": false,
+   "recorded_quote_per1k": 23.881
+  },
+  {
+   "source": "results_m2.json:S1-E2",
+   "chars": 1051,
+   "quote_per1k": 21.884,
+   "quote_any_per1k": 22.835,
+   "differs": true,
+   "recorded_quote_per1k": 21.884
+  },
+  {
+   "source": "results_m2.json:S1-A23",
+   "chars": 1164,
+   "quote_per1k": 22.337,
+   "quote_any_per1k": 22.337,
+   "differs": false,
+   "recorded_quote_per1k": 22.337
+  },
+  {
+   "source": "results_m2.json:S1-E3",
+   "chars": 1140,
+   "quote_per1k": 21.053,
+   "quote_any_per1k": 21.053,
+   "differs": false,
+   "recorded_quote_per1k": 21.053
+  },
+  {
+   "source": "results_m2.json:S2-A21",
+   "chars": 1146,
+   "quote_per1k": 7.853,
+   "quote_any_per1k": 7.853,
+   "differs": false,
+   "recorded_quote_per1k": 7.853
+  },
+  {
+   "source": "results_m2.json:S2-E1",
+   "chars": 1014,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 0.0,
+   "differs": false,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results_m2.json:S2-A22",
+   "chars": 1008,
+   "quote_per1k": 2.976,
+   "quote_any_per1k": 2.976,
+   "differs": false,
+   "recorded_quote_per1k": 2.976
+  },
+  {
+   "source": "results_m2.json:S2-E2",
+   "chars": 1062,
+   "quote_per1k": 8.475,
+   "quote_any_per1k": 8.475,
+   "differs": false,
+   "recorded_quote_per1k": 8.475
+  },
+  {
+   "source": "results_m2.json:S2-A23",
+   "chars": 1116,
+   "quote_per1k": 3.584,
+   "quote_any_per1k": 3.584,
+   "differs": false,
+   "recorded_quote_per1k": 3.584
+  },
+  {
+   "source": "results_m2.json:S2-E3",
+   "chars": 842,
+   "quote_per1k": 2.375,
+   "quote_any_per1k": 2.375,
+   "differs": false,
+   "recorded_quote_per1k": 2.375
+  },
+  {
+   "source": "results_m3.json:S1-A31",
+   "chars": 1156,
+   "quote_per1k": 19.896,
+   "quote_any_per1k": 19.896,
+   "differs": false,
+   "recorded_quote_per1k": 19.896
+  },
+  {
+   "source": "results_m3.json:S1-C21",
+   "chars": 1282,
+   "quote_per1k": 29.641,
+   "quote_any_per1k": 29.641,
+   "differs": false,
+   "recorded_quote_per1k": 29.641
+  },
+  {
+   "source": "results_m3.json:S1-D21",
+   "chars": 1039,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 20.212,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results_m3.json:S1-A32",
+   "chars": 899,
+   "quote_per1k": 26.696,
+   "quote_any_per1k": 26.696,
+   "differs": false,
+   "recorded_quote_per1k": 26.696
+  },
+  {
+   "source": "results_m3.json:S1-C22",
+   "chars": 1203,
+   "quote_per1k": 34.081,
+   "quote_any_per1k": 34.081,
+   "differs": false,
+   "recorded_quote_per1k": 34.081
+  },
+  {
+   "source": "results_m3.json:S1-D22",
+   "chars": 1191,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 33.585,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results_m3.json:S1-A33",
+   "chars": 1150,
+   "quote_per1k": 26.087,
+   "quote_any_per1k": 26.087,
+   "differs": false,
+   "recorded_quote_per1k": 26.087
+  },
+  {
+   "source": "results_m3.json:S1-C23",
+   "chars": 882,
+   "quote_per1k": 30.612,
+   "quote_any_per1k": 30.612,
+   "differs": false,
+   "recorded_quote_per1k": 30.612
+  },
+  {
+   "source": "results_m3.json:S1-D23",
+   "chars": 1053,
+   "quote_per1k": 30.389,
+   "quote_any_per1k": 30.389,
+   "differs": false,
+   "recorded_quote_per1k": 30.389
+  },
+  {
+   "source": "results_m3.json:S1-A34",
+   "chars": 1386,
+   "quote_per1k": 28.139,
+   "quote_any_per1k": 28.139,
+   "differs": false,
+   "recorded_quote_per1k": 28.139
+  },
+  {
+   "source": "results_m3.json:S1-C24",
+   "chars": 1294,
+   "quote_per1k": 26.275,
+   "quote_any_per1k": 26.275,
+   "differs": false,
+   "recorded_quote_per1k": 26.275
+  },
+  {
+   "source": "results_m3.json:S1-D24",
+   "chars": 1226,
+   "quote_per1k": 25.285,
+   "quote_any_per1k": 25.285,
+   "differs": false,
+   "recorded_quote_per1k": 25.285
+  },
+  {
+   "source": "results_m3.json:S1-A35",
+   "chars": 1232,
+   "quote_per1k": 18.669,
+   "quote_any_per1k": 18.669,
+   "differs": false,
+   "recorded_quote_per1k": 18.669
+  },
+  {
+   "source": "results_m3.json:S1-C25",
+   "chars": 1393,
+   "quote_per1k": 0.0,
+   "quote_any_per1k": 47.38,
+   "differs": true,
+   "recorded_quote_per1k": 0.0
+  },
+  {
+   "source": "results_m3.json:S1-D25",
+   "chars": 1072,
+   "quote_per1k": 28.918,
+   "quote_any_per1k": 28.918,
+   "differs": false,
+   "recorded_quote_per1k": 28.918
+  },
+  {
+   "source": "作者第第01章：我，机器人，结丹章",
+   "chars": 3596,
+   "quote_per1k": 8.065,
+   "quote_any_per1k": 8.065,
+   "differs": false,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第02章：融合之躯，异道金丹章",
+   "chars": 3341,
+   "quote_per1k": 5.986,
+   "quote_any_per1k": 6.585,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第03章：十七亿年章",
+   "chars": 3522,
+   "quote_per1k": 3.975,
+   "quote_any_per1k": 6.246,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第04章：破灭天堂章",
+   "chars": 3365,
+   "quote_per1k": 2.377,
+   "quote_any_per1k": 2.377,
+   "differs": false,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第05章：熔炉章",
+   "chars": 3363,
+   "quote_per1k": 2.379,
+   "quote_any_per1k": 2.379,
+   "differs": false,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第06章：天外来客，清道夫章",
+   "chars": 4345,
+   "quote_per1k": 7.135,
+   "quote_any_per1k": 7.365,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第07章：双辉驿章",
+   "chars": 2737,
+   "quote_per1k": 0.365,
+   "quote_any_per1k": 0.365,
+   "differs": false,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "作者第第08章：星间烟火章",
+   "chars": 3912,
+   "quote_per1k": 7.157,
+   "quote_any_per1k": 7.413,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "note": "刘慈欣与网文只做整体口径说明，不逐篇重算",
+   "liu_files": 41,
+   "liu_quote": 9.631
+  },
+  {
+   "source": "网文:完美世界(前20万字)",
+   "chars": 194555,
+   "quote_per1k": 10.136,
+   "quote_any_per1k": 10.167,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "网文:深海余烬 远瞳(前20万字)",
+   "chars": 196367,
+   "quote_per1k": 10.715,
+   "quote_any_per1k": 11.321,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "网文:诡秘之主(前20万字)",
+   "chars": 194616,
+   "quote_per1k": 13.981,
+   "quote_any_per1k": 15.564,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "网文:走进修仙(前20万字)",
+   "chars": 195532,
+   "quote_per1k": 13.824,
+   "quote_any_per1k": 14.617,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "网文:这游戏也太真实了(前20万字)",
+   "chars": 192742,
+   "quote_per1k": 11.715,
+   "quote_any_per1k": 11.845,
+   "differs": true,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "网文:道诡异仙(前20万字)",
+   "chars": 194742,
+   "quote_per1k": 11.739,
+   "quote_any_per1k": 11.739,
+   "differs": false,
+   "recorded_quote_per1k": null
+  },
+  {
+   "source": "网文:龙族[1-3部全](前20万字)",
+   "chars": 195985,
+   "quote_per1k": 16.083,
+   "quote_any_per1k": 17.501,
+   "differs": true,
+   "recorded_quote_per1k": null
+  }
+ ],
+ "summary": {
+  "old_samples_checked": 51,
+  "old_samples_affected": 10,
+  "affected_ids": [
+   "results.json:S1-B2",
+   "results.json:S1-D2",
+   "results.json:S2-A2",
+   "results.json:S2-A3",
+   "results.json:S2-C3",
+   "results.json:S2-D1",
+   "results_m2.json:S1-E2",
+   "results_m3.json:S1-D21",
+   "results_m3.json:S1-D22",
+   "results_m3.json:S1-C25"
+  ]
+ }
+}

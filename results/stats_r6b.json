@@ -1,0 +1,101 @@
+{
+ "design": "R6b：战斗场景独立重测 a' vs b'，各 6 次",
+ "alpha_bonferroni": 0.0167,
+ "cells": {
+  "a/combat": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 20.373,
+    "sent_len_cv": 0.775,
+    "share_le12": 41.907,
+    "share_gt35": 19.613,
+    "dash_per1k": 4.367,
+    "quote_any_per1k": 7.769
+   },
+   "mean_distance": 1.3076,
+   "outside_band": [
+    "dash_per1k"
+   ],
+   "chars_mean": 1005.5,
+   "n_over_1200": 0
+  },
+  "b/combat": {
+   "n": 6,
+   "metrics": {
+    "mean_sent_len": 31.557,
+    "sent_len_cv": 0.669,
+    "share_le12": 25.572,
+    "share_gt35": 37.263,
+    "dash_per1k": 1.526,
+    "quote_any_per1k": 5.157
+   },
+   "mean_distance": 1.2943,
+   "outside_band": [
+    "mean_sent_len",
+    "sent_len_cv",
+    "share_le12",
+    "share_gt35"
+   ],
+   "chars_mean": 980.5,
+   "n_over_1200": 0
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "H-R6b1 句长",
+   "scene": "combat",
+   "metric": "mean_sent_len",
+   "arm_a": "a",
+   "arm_b": "b",
+   "mean_a": 20.3733,
+   "mean_b": 31.5567,
+   "obs_b_minus_a": 11.1833,
+   "d": 1.201,
+   "p_onesided": 0.0032,
+   "p_twosided": 0.0065,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": true,
+   "alpha": 0.0167
+  },
+  {
+   "contrast": "H-R6b2 ≤12 句",
+   "scene": "combat",
+   "metric": "share_le12",
+   "arm_a": "a",
+   "arm_b": "b",
+   "mean_a": 41.9067,
+   "mean_b": 25.5717,
+   "obs_b_minus_a": -16.335,
+   "d": -1.907,
+   "p_onesided": 0.0076,
+   "p_twosided": 0.0152,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": true,
+   "alpha": 0.0167
+  },
+  {
+   "contrast": "H-R6b3 句长方差",
+   "scene": "combat",
+   "metric": "sent_len_cv",
+   "arm_a": "a",
+   "arm_b": "b",
+   "mean_a": 0.7747,
+   "mean_b": 0.6693,
+   "obs_b_minus_a": -0.1053,
+   "d": -1.039,
+   "p_onesided": 0.0455,
+   "p_twosided": 0.0909,
+   "min_attainable_p": 0.001082,
+   "separated": false,
+   "direction_ok": true,
+   "passes_bonferroni": false,
+   "alpha": 0.0167
+  }
+ ],
+ "n_pass_bonferroni": 2,
+ "note": "H-R6b3 是机制指标：R6 的 b 臂把 cv 压到 0.610（体裁带下缘 0.702）"
+}

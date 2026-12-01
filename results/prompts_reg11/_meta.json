@@ -1,0 +1,62 @@
+{
+  "qa_b1": {
+    "arm": "QA",
+    "scene": "b",
+    "rep": 1
+  },
+  "qa_b2": {
+    "arm": "QA",
+    "scene": "b",
+    "rep": 2
+  },
+  "qa_c1": {
+    "arm": "QA",
+    "scene": "c",
+    "rep": 1
+  },
+  "qa_c2": {
+    "arm": "QA",
+    "scene": "c",
+    "rep": 2
+  },
+  "qb_b1": {
+    "arm": "QB",
+    "scene": "b",
+    "rep": 1
+  },
+  "qb_b2": {
+    "arm": "QB",
+    "scene": "b",
+    "rep": 2
+  },
+  "qb_c1": {
+    "arm": "QB",
+    "scene": "c",
+    "rep": 1
+  },
+  "qb_c2": {
+    "arm": "QB",
+    "scene": "c",
+    "rep": 2
+  },
+  "qc_b1": {
+    "arm": "QC",
+    "scene": "b",
+    "rep": 1
+  },
+  "qc_b2": {
+    "arm": "QC",
+    "scene": "b",
+    "rep": 2
+  },
+  "qc_c1": {
+    "arm": "QC",
+    "scene": "c",
+    "rep": 1
+  },
+  "qc_c2": {
+    "arm": "QC",
+    "scene": "c",
+    "rep": 2
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "s1_z0_01": {
+    "scene": "a",
+    "sent": "S1",
+    "num": "Z0"
+  },
+  "s1_z0_02": {
+    "scene": "b",
+    "sent": "S1",
+    "num": "Z0"
+  },
+  "s1_z2_01": {
+    "scene": "c",
+    "sent": "S1",
+    "num": "Z2"
+  },
+  "s1_z2_02": {
+    "scene": "a",
+    "sent": "S1",
+    "num": "Z2"
+  },
+  "s2_z0_01": {
+    "scene": "b",
+    "sent": "S2",
+    "num": "Z0"
+  },
+  "s2_z0_02": {
+    "scene": "c",
+    "sent": "S2",
+    "num": "Z0"
+  },
+  "s2_z2_01": {
+    "scene": "a",
+    "sent": "S2",
+    "num": "Z2"
+  },
+  "s2_z2_02": {
+    "scene": "b",
+    "sent": "S2",
+    "num": "Z2"
+  },
+  "s3_z0_01": {
+    "scene": "c",
+    "sent": "S3",
+    "num": "Z0"
+  },
+  "s3_z0_02": {
+    "scene": "a",
+    "sent": "S3",
+    "num": "Z0"
+  },
+  "s3_z2_01": {
+    "scene": "b",
+    "sent": "S3",
+    "num": "Z2"
+  },
+  "s3_z2_02": {
+    "scene": "c",
+    "sent": "S3",
+    "num": "Z2"
+  }
+}

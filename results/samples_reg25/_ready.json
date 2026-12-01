@@ -1,0 +1,34 @@
+{
+  "ka_b1.md": {
+    "sha256": "f2312bd8417309155ca56338404ae50cbe981a7795a69ffdd8ce443b9fdd6e41",
+    "chars": 1385
+  },
+  "ka_b2.md": {
+    "sha256": "f104cf7a4dd3a9c799a178cd0bc5d5e816995f7ba78b05d287c7ab7232859229",
+    "chars": 1263
+  },
+  "ka_c1.md": {
+    "sha256": "65c54e297328babc7bd3f3988829cbd58ce72ffb6baeadf520e365fae209561e",
+    "chars": 1262
+  },
+  "ka_c2.md": {
+    "sha256": "e855b4dd2766ca1d9a6ea822d80697fc05093a27da54f60fe200e21f5fffdf86",
+    "chars": 1174
+  },
+  "kb_b1.md": {
+    "sha256": "d7013a12234221000a4285fac97f269618b5f1d468b2ff04166b10fe80cf4fac",
+    "chars": 1312
+  },
+  "kb_b2.md": {
+    "sha256": "a1dc944ebc6a7e600f2a90256e4a9122b86194922832bd5690b2587b956566e2",
+    "chars": 1108
+  },
+  "kb_c1.md": {
+    "sha256": "565575578a275a78350cfc4c215d1729a6c84df7ed8c8fe021a4143972d48585",
+    "chars": 984
+  },
+  "kb_c2.md": {
+    "sha256": "6ef5946d9b95ca0ff7ae4058b26332dd84150c35c21c6367cad4a91504833e08",
+    "chars": 1068
+  }
+}

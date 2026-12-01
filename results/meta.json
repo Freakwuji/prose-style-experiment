@@ -1,0 +1,234 @@
+{
+  "created": "2026-11-27",
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "reps": [
+    1,
+    2,
+    3
+  ],
+  "items": [
+    {
+      "id": "S1-A1",
+      "scene": "dialogue",
+      "arm": "A",
+      "rep": 1,
+      "prompt_file": "results/prompts/S1-A1.txt",
+      "prompt_chars": 251,
+      "sample_file": "results/samples/S1-A1.md"
+    },
+    {
+      "id": "S1-A2",
+      "scene": "dialogue",
+      "arm": "A",
+      "rep": 2,
+      "prompt_file": "results/prompts/S1-A2.txt",
+      "prompt_chars": 251,
+      "sample_file": "results/samples/S1-A2.md"
+    },
+    {
+      "id": "S1-A3",
+      "scene": "dialogue",
+      "arm": "A",
+      "rep": 3,
+      "prompt_file": "results/prompts/S1-A3.txt",
+      "prompt_chars": 251,
+      "sample_file": "results/samples/S1-A3.md"
+    },
+    {
+      "id": "S1-B1",
+      "scene": "dialogue",
+      "arm": "B",
+      "rep": 1,
+      "prompt_file": "results/prompts/S1-B1.txt",
+      "prompt_chars": 298,
+      "sample_file": "results/samples/S1-B1.md"
+    },
+    {
+      "id": "S1-B2",
+      "scene": "dialogue",
+      "arm": "B",
+      "rep": 2,
+      "prompt_file": "results/prompts/S1-B2.txt",
+      "prompt_chars": 298,
+      "sample_file": "results/samples/S1-B2.md"
+    },
+    {
+      "id": "S1-B3",
+      "scene": "dialogue",
+      "arm": "B",
+      "rep": 3,
+      "prompt_file": "results/prompts/S1-B3.txt",
+      "prompt_chars": 298,
+      "sample_file": "results/samples/S1-B3.md"
+    },
+    {
+      "id": "S1-C1",
+      "scene": "dialogue",
+      "arm": "C",
+      "rep": 1,
+      "prompt_file": "results/prompts/S1-C1.txt",
+      "prompt_chars": 535,
+      "sample_file": "results/samples/S1-C1.md"
+    },
+    {
+      "id": "S1-C2",
+      "scene": "dialogue",
+      "arm": "C",
+      "rep": 2,
+      "prompt_file": "results/prompts/S1-C2.txt",
+      "prompt_chars": 535,
+      "sample_file": "results/samples/S1-C2.md"
+    },
+    {
+      "id": "S1-C3",
+      "scene": "dialogue",
+      "arm": "C",
+      "rep": 3,
+      "prompt_file": "results/prompts/S1-C3.txt",
+      "prompt_chars": 535,
+      "sample_file": "results/samples/S1-C3.md"
+    },
+    {
+      "id": "S1-D1",
+      "scene": "dialogue",
+      "arm": "D",
+      "rep": 1,
+      "prompt_file": "results/prompts/S1-D1.txt",
+      "prompt_chars": 744,
+      "sample_file": "results/samples/S1-D1.md"
+    },
+    {
+      "id": "S1-D2",
+      "scene": "dialogue",
+      "arm": "D",
+      "rep": 2,
+      "prompt_file": "results/prompts/S1-D2.txt",
+      "prompt_chars": 744,
+      "sample_file": "results/samples/S1-D2.md"
+    },
+    {
+      "id": "S1-D3",
+      "scene": "dialogue",
+      "arm": "D",
+      "rep": 3,
+      "prompt_file": "results/prompts/S1-D3.txt",
+      "prompt_chars": 744,
+      "sample_file": "results/samples/S1-D3.md"
+    },
+    {
+      "id": "S2-A1",
+      "scene": "combat",
+      "arm": "A",
+      "rep": 1,
+      "prompt_file": "results/prompts/S2-A1.txt",
+      "prompt_chars": 231,
+      "sample_file": "results/samples/S2-A1.md"
+    },
+    {
+      "id": "S2-A2",
+      "scene": "combat",
+      "arm": "A",
+      "rep": 2,
+      "prompt_file": "results/prompts/S2-A2.txt",
+      "prompt_chars": 231,
+      "sample_file": "results/samples/S2-A2.md"
+    },
+    {
+      "id": "S2-A3",
+      "scene": "combat",
+      "arm": "A",
+      "rep": 3,
+      "prompt_file": "results/prompts/S2-A3.txt",
+      "prompt_chars": 231,
+      "sample_file": "results/samples/S2-A3.md"
+    },
+    {
+      "id": "S2-B1",
+      "scene": "combat",
+      "arm": "B",
+      "rep": 1,
+      "prompt_file": "results/prompts/S2-B1.txt",
+      "prompt_chars": 278,
+      "sample_file": "results/samples/S2-B1.md"
+    },
+    {
+      "id": "S2-B2",
+      "scene": "combat",
+      "arm": "B",
+      "rep": 2,
+      "prompt_file": "results/prompts/S2-B2.txt",
+      "prompt_chars": 278,
+      "sample_file": "results/samples/S2-B2.md"
+    },
+    {
+      "id": "S2-B3",
+      "scene": "combat",
+      "arm": "B",
+      "rep": 3,
+      "prompt_file": "results/prompts/S2-B3.txt",
+      "prompt_chars": 278,
+      "sample_file": "results/samples/S2-B3.md"
+    },
+    {
+      "id": "S2-C1",
+      "scene": "combat",
+      "arm": "C",
+      "rep": 1,
+      "prompt_file": "results/prompts/S2-C1.txt",
+      "prompt_chars": 692,
+      "sample_file": "results/samples/S2-C1.md"
+    },
+    {
+      "id": "S2-C2",
+      "scene": "combat",
+      "arm": "C",
+      "rep": 2,
+      "prompt_file": "results/prompts/S2-C2.txt",
+      "prompt_chars": 692,
+      "sample_file": "results/samples/S2-C2.md"
+    },
+    {
+      "id": "S2-C3",
+      "scene": "combat",
+      "arm": "C",
+      "rep": 3,
+      "prompt_file": "results/prompts/S2-C3.txt",
+      "prompt_chars": 692,
+      "sample_file": "results/samples/S2-C3.md"
+    },
+    {
+      "id": "S2-D1",
+      "scene": "combat",
+      "arm": "D",
+      "rep": 1,
+      "prompt_file": "results/prompts/S2-D1.txt",
+      "prompt_chars": 901,
+      "sample_file": "results/samples/S2-D1.md"
+    },
+    {
+      "id": "S2-D2",
+      "scene": "combat",
+      "arm": "D",
+      "rep": 2,
+      "prompt_file": "results/prompts/S2-D2.txt",
+      "prompt_chars": 901,
+      "sample_file": "results/samples/S2-D2.md"
+    },
+    {
+      "id": "S2-D3",
+      "scene": "combat",
+      "arm": "D",
+      "rep": 3,
+      "prompt_file": "results/prompts/S2-D3.txt",
+      "prompt_chars": 901,
+      "sample_file": "results/samples/S2-D3.md"
+    }
+  ],
+  "anchors_source": "results/anchors.json",
+  "note": "四臂提示词除【文风】段外逐字相同；未注入目标章开头片段（避免与文风臂混淆，属已知限制）。"
+}

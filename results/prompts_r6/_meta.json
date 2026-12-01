@@ -1,0 +1,62 @@
+{
+ "s1a": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 1
+ },
+ "s1b": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 1
+ },
+ "s1d": {
+  "arm": "D",
+  "scene": "s1",
+  "rep": 1
+ },
+ "s2a": {
+  "arm": "A",
+  "scene": "s2",
+  "rep": 1
+ },
+ "s2b": {
+  "arm": "B",
+  "scene": "s2",
+  "rep": 1
+ },
+ "s2d": {
+  "arm": "D",
+  "scene": "s2",
+  "rep": 1
+ },
+ "s3a": {
+  "arm": "A",
+  "scene": "s3",
+  "rep": 1
+ },
+ "s3b": {
+  "arm": "B",
+  "scene": "s3",
+  "rep": 1
+ },
+ "s3d": {
+  "arm": "D",
+  "scene": "s3",
+  "rep": 1
+ },
+ "s4a": {
+  "arm": "A",
+  "scene": "s4",
+  "rep": 1
+ },
+ "s4b": {
+  "arm": "B",
+  "scene": "s4",
+  "rep": 1
+ },
+ "s4d": {
+  "arm": "D",
+  "scene": "s4",
+  "rep": 1
+ }
+}

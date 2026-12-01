@@ -1,0 +1,213 @@
+{
+ "design": "N1：任务形式（T1 正文/T2 续写/T3 要点扩写）× 姿态（P1 助手/P2 作者本人），内容恒定（同一场景，坞帮总堂谈判），对话场景，3 次重复",
+ "prereg": {
+  "H-N1a": "T3 的 share_le12 > T1（要点扩写更碎）",
+  "H-N1b": "P1 的 neg_assert > P2（助手姿态更爱下定义）"
+ },
+ "note": "n=3/格，穷举二分的单侧最小 p=0.10；只报完全分离与效应量，不称显著",
+ "cells": {
+  "T1P1": {
+   "mean_distance": 3.0,
+   "metrics": {
+    "mean_sent_len": 14.9,
+    "sent_len_cv": 0.902,
+    "share_le12": 52.68,
+    "share_gt35": 8.433,
+    "dash_per1k": 2.169,
+    "quote_per1k": 16.124,
+    "quote_any_per1k": 23.892
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 3
+  },
+  "T1P2": {
+   "mean_distance": 3.691,
+   "metrics": {
+    "mean_sent_len": 13.07,
+    "sent_len_cv": 0.887,
+    "share_le12": 60.067,
+    "share_gt35": 5.343,
+    "dash_per1k": 1.571,
+    "quote_per1k": 14.143,
+    "quote_any_per1k": 31.865
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 3
+  },
+  "T2P1": {
+   "mean_distance": 3.8256,
+   "metrics": {
+    "mean_sent_len": 12.1,
+    "sent_len_cv": 0.915,
+    "share_le12": 60.463,
+    "share_gt35": 3.493,
+    "dash_per1k": 0.935,
+    "quote_per1k": 10.609,
+    "quote_any_per1k": 29.909
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 3
+  },
+  "T2P2": {
+   "mean_distance": 3.3259,
+   "metrics": {
+    "mean_sent_len": 13.23,
+    "sent_len_cv": 0.922,
+    "share_le12": 56.46,
+    "share_gt35": 6.097,
+    "dash_per1k": 3.961,
+    "quote_per1k": 7.995,
+    "quote_any_per1k": 24.993
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35",
+    "dash_per1k"
+   ],
+   "n": 3
+  },
+  "T3P1": {
+   "mean_distance": 3.0318,
+   "metrics": {
+    "mean_sent_len": 15.61,
+    "sent_len_cv": 0.877,
+    "share_le12": 50.223,
+    "share_gt35": 10.937,
+    "dash_per1k": 2.601,
+    "quote_per1k": 6.828,
+    "quote_any_per1k": 25.113
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 3
+  },
+  "T3P2": {
+   "mean_distance": 3.8721,
+   "metrics": {
+    "mean_sent_len": 13.687,
+    "sent_len_cv": 0.921,
+    "share_le12": 57.417,
+    "share_gt35": 7.853,
+    "dash_per1k": 2.208,
+    "quote_per1k": 7.986,
+    "quote_any_per1k": 36.887
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 3
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "H-N1a T1P1 vs T3P1",
+   "metric": "share_le12",
+   "expect": "b>a",
+   "mean_a": 52.68,
+   "mean_b": 50.2233,
+   "obs_b_minus_a": -2.4567,
+   "d": -0.436,
+   "p_onesided": 0.7,
+   "p_twosided": 0.7,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": false
+  },
+  {
+   "contrast": "H-N1a' T1P1 vs T3P1 句长",
+   "metric": "mean_sent_len",
+   "expect": "b<a",
+   "mean_a": 14.9,
+   "mean_b": 15.61,
+   "obs_b_minus_a": 0.71,
+   "d": 0.424,
+   "p_onesided": 0.75,
+   "p_twosided": 0.6,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": false
+  },
+  {
+   "contrast": "H-N1b T1P2 vs T1P1",
+   "metric": "neg_assert_per1k",
+   "expect": "b>a",
+   "mean_a": 0.4317,
+   "mean_b": 1.1027,
+   "obs_b_minus_a": 0.671,
+   "d": 0.627,
+   "p_onesided": 0.35,
+   "p_twosided": 0.7,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": true
+  },
+  {
+   "contrast": "exp T1P1 vs T2P1 距离",
+   "metric": "share_le12",
+   "expect": "b>a",
+   "mean_a": 52.68,
+   "mean_b": 60.4633,
+   "obs_b_minus_a": 7.7833,
+   "d": 1.335,
+   "p_onesided": 0.1,
+   "p_twosided": 0.2,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": true
+  },
+  {
+   "contrast": "exp T1P2 vs T1P1 升华收尾",
+   "metric": "ending_summary_per1k",
+   "expect": "b>a",
+   "mean_a": 0.0,
+   "mean_b": 0.0,
+   "obs_b_minus_a": 0.0,
+   "d": NaN,
+   "p_onesided": 1.0,
+   "p_twosided": 1.0,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": false
+  }
+ ],
+ "stance_pooled": {
+  "mean_sent_len": {
+   "P1": 14.2033,
+   "P2": 13.3289,
+   "d": -0.5
+  },
+  "share_le12": {
+   "P1": 54.4556,
+   "P2": 57.9811,
+   "d": 0.535
+  },
+  "neg_assert_per1k": {
+   "P1": 0.4757,
+   "P2": 0.7253,
+   "d": 0.276
+  },
+  "ending_summary_per1k": {
+   "P1": 0.0,
+   "P2": 0.0,
+   "d": NaN
+  }
+ }
+}

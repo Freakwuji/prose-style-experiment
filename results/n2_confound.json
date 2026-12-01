@@ -1,0 +1,289 @@
+{
+ "note": "nar_* = 删掉引号内对白后，仅叙述句的指标",
+ "rows": [
+  {
+   "id": "a-dialogue-r1",
+   "arm": "a",
+   "scene": "dialogue",
+   "quote_any_per1k": 22.094,
+   "full_mean_sent_len": 14.87,
+   "full_share_le12": 54.29,
+   "nar_n_sent": 29,
+   "nar_mean_sent_len": 21.172,
+   "nar_share_le12": 37.931,
+   "nar_chars": 614
+  },
+  {
+   "id": "a-dialogue-r2",
+   "arm": "a",
+   "scene": "dialogue",
+   "quote_any_per1k": 34.439,
+   "full_mean_sent_len": 11.53,
+   "full_share_le12": 57.35,
+   "nar_n_sent": 28,
+   "nar_mean_sent_len": 17.393,
+   "nar_share_le12": 39.286,
+   "nar_chars": 487
+  },
+  {
+   "id": "a-dialogue-r3",
+   "arm": "a",
+   "scene": "dialogue",
+   "quote_any_per1k": 60.1,
+   "full_mean_sent_len": 11.52,
+   "full_share_le12": 64.42,
+   "nar_n_sent": 36,
+   "nar_mean_sent_len": 16.0,
+   "nar_share_le12": 47.222,
+   "nar_chars": 577
+  },
+  {
+   "id": "a-combat-r1",
+   "arm": "a",
+   "scene": "combat",
+   "quote_any_per1k": 2.301,
+   "full_mean_sent_len": 24.14,
+   "full_share_le12": 30.56,
+   "nar_n_sent": 34,
+   "nar_mean_sent_len": 25.176,
+   "nar_share_le12": 26.471,
+   "nar_chars": 856
+  },
+  {
+   "id": "a-combat-r2",
+   "arm": "a",
+   "scene": "combat",
+   "quote_any_per1k": 4.592,
+   "full_mean_sent_len": 21.77,
+   "full_share_le12": 35.0,
+   "nar_n_sent": 38,
+   "nar_mean_sent_len": 22.658,
+   "nar_share_le12": 31.579,
+   "nar_chars": 861
+  },
+  {
+   "id": "a-combat-r3",
+   "arm": "a",
+   "scene": "combat",
+   "quote_any_per1k": 5.141,
+   "full_mean_sent_len": 24.31,
+   "full_share_le12": 31.25,
+   "nar_n_sent": 30,
+   "nar_mean_sent_len": 25.367,
+   "nar_share_le12": 26.667,
+   "nar_chars": 761
+  },
+  {
+   "id": "b-dialogue-r1",
+   "arm": "b",
+   "scene": "dialogue",
+   "quote_any_per1k": 18.396,
+   "full_mean_sent_len": 20.28,
+   "full_share_le12": 47.76,
+   "nar_n_sent": 24,
+   "nar_mean_sent_len": 24.75,
+   "nar_share_le12": 25.0,
+   "nar_chars": 594
+  },
+  {
+   "id": "b-dialogue-r2",
+   "arm": "b",
+   "scene": "dialogue",
+   "quote_any_per1k": 21.39,
+   "full_mean_sent_len": 19.34,
+   "full_share_le12": 41.38,
+   "nar_n_sent": 23,
+   "nar_mean_sent_len": 24.435,
+   "nar_share_le12": 21.739,
+   "nar_chars": 562
+  },
+  {
+   "id": "b-dialogue-r3",
+   "arm": "b",
+   "scene": "dialogue",
+   "quote_any_per1k": 14.073,
+   "full_mean_sent_len": 20.47,
+   "full_share_le12": 35.59,
+   "nar_n_sent": 28,
+   "nar_mean_sent_len": 25.857,
+   "nar_share_le12": 17.857,
+   "nar_chars": 724
+  },
+  {
+   "id": "b-combat-r1",
+   "arm": "b",
+   "scene": "combat",
+   "quote_any_per1k": 1.038,
+   "full_mean_sent_len": 28.32,
+   "full_share_le12": 8.82,
+   "nar_n_sent": 33,
+   "nar_mean_sent_len": 29.0,
+   "nar_share_le12": 6.061,
+   "nar_chars": 957
+  },
+  {
+   "id": "b-combat-r2",
+   "arm": "b",
+   "scene": "combat",
+   "quote_any_per1k": 0.968,
+   "full_mean_sent_len": 26.49,
+   "full_share_le12": 20.51,
+   "nar_n_sent": 38,
+   "nar_mean_sent_len": 27.026,
+   "nar_share_le12": 18.421,
+   "nar_chars": 1027
+  },
+  {
+   "id": "b-combat-r3",
+   "arm": "b",
+   "scene": "combat",
+   "quote_any_per1k": 0.0,
+   "full_mean_sent_len": 26.41,
+   "full_share_le12": 10.26,
+   "nar_n_sent": 39,
+   "nar_mean_sent_len": 26.41,
+   "nar_share_le12": 10.256,
+   "nar_chars": 1030
+  },
+  {
+   "id": "c-dialogue-r1",
+   "arm": "c",
+   "scene": "dialogue",
+   "quote_any_per1k": 30.553,
+   "full_mean_sent_len": 12.88,
+   "full_share_le12": 61.7,
+   "nar_n_sent": 36,
+   "nar_mean_sent_len": 18.306,
+   "nar_share_le12": 52.778,
+   "nar_chars": 659
+  },
+  {
+   "id": "c-dialogue-r2",
+   "arm": "c",
+   "scene": "dialogue",
+   "quote_any_per1k": 26.042,
+   "full_mean_sent_len": 14.22,
+   "full_share_le12": 53.7,
+   "nar_n_sent": 24,
+   "nar_mean_sent_len": 18.458,
+   "nar_share_le12": 41.667,
+   "nar_chars": 443
+  },
+  {
+   "id": "c-dialogue-r3",
+   "arm": "c",
+   "scene": "dialogue",
+   "quote_any_per1k": 27.261,
+   "full_mean_sent_len": 13.91,
+   "full_share_le12": 58.62,
+   "nar_n_sent": 20,
+   "nar_mean_sent_len": 21.55,
+   "nar_share_le12": 50.0,
+   "nar_chars": 431
+  },
+  {
+   "id": "c-combat-r1",
+   "arm": "c",
+   "scene": "combat",
+   "quote_any_per1k": 3.425,
+   "full_mean_sent_len": 23.05,
+   "full_share_le12": 26.32,
+   "nar_n_sent": 37,
+   "nar_mean_sent_len": 22.865,
+   "nar_share_le12": 27.027,
+   "nar_chars": 846
+  },
+  {
+   "id": "c-combat-r2",
+   "arm": "c",
+   "scene": "combat",
+   "quote_any_per1k": 2.513,
+   "full_mean_sent_len": 22.74,
+   "full_share_le12": 22.86,
+   "nar_n_sent": 33,
+   "nar_mean_sent_len": 23.121,
+   "nar_share_le12": 18.182,
+   "nar_chars": 763
+  },
+  {
+   "id": "c-combat-r3",
+   "arm": "c",
+   "scene": "combat",
+   "quote_any_per1k": 7.293,
+   "full_mean_sent_len": 24.38,
+   "full_share_le12": 35.56,
+   "nar_n_sent": 40,
+   "nar_mean_sent_len": 25.8,
+   "nar_share_le12": 30.0,
+   "nar_chars": 1032
+  }
+ ],
+ "by_arm": {
+  "a/dialogue": {
+   "quote_any_per1k": 38.878,
+   "full_mean_sent_len": 12.64,
+   "nar_mean_sent_len": 18.188,
+   "nar_share_le12": 41.48,
+   "n": 3
+  },
+  "a/combat": {
+   "quote_any_per1k": 4.011,
+   "full_mean_sent_len": 23.407,
+   "nar_mean_sent_len": 24.4,
+   "nar_share_le12": 28.239,
+   "n": 3
+  },
+  "b/dialogue": {
+   "quote_any_per1k": 17.953,
+   "full_mean_sent_len": 20.03,
+   "nar_mean_sent_len": 25.014,
+   "nar_share_le12": 21.532,
+   "n": 3
+  },
+  "b/combat": {
+   "quote_any_per1k": 0.669,
+   "full_mean_sent_len": 27.073,
+   "nar_mean_sent_len": 27.479,
+   "nar_share_le12": 11.579,
+   "n": 3
+  },
+  "c/dialogue": {
+   "quote_any_per1k": 27.952,
+   "full_mean_sent_len": 13.67,
+   "nar_mean_sent_len": 19.438,
+   "nar_share_le12": 48.148,
+   "n": 3
+  },
+  "c/combat": {
+   "quote_any_per1k": 4.41,
+   "full_mean_sent_len": 23.39,
+   "nar_mean_sent_len": 23.929,
+   "nar_share_le12": 25.07,
+   "n": 3
+  }
+ },
+ "narration_contrasts": [
+  {
+   "scene": "dialogue",
+   "metric": "nar_mean_sent_len（仅叙述）",
+   "mean_a": 18.188,
+   "mean_b": 25.014,
+   "obs_b_minus_a": 6.826,
+   "d": 3.474,
+   "p_onesided_right": 0.05,
+   "p_twosided": 0.1,
+   "separated": true
+  },
+  {
+   "scene": "combat",
+   "metric": "nar_mean_sent_len（仅叙述）",
+   "mean_a": 24.4,
+   "mean_b": 27.479,
+   "obs_b_minus_a": 3.078,
+   "d": 2.146,
+   "p_onesided_right": 0.05,
+   "p_twosided": 0.1,
+   "separated": true
+  }
+ ]
+}

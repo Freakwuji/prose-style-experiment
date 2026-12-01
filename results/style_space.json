@@ -1,0 +1,1239 @@
+{
+  "note": "d_common 统一用作者 σ，只让 μ 不同，因此两列可比；d_own 为各自 σ 口径（沿用既有报告）",
+  "n_samples": 51,
+  "sigma_by_corpus": {
+    "chapters": {
+      "mean_sent_len": {
+        "author": 5.485,
+        "liu": 6.762
+      },
+      "sent_len_cv": {
+        "author": 0.066,
+        "liu": 0.115
+      },
+      "share_le12": {
+        "author": 8.279,
+        "liu": 8.54
+      },
+      "share_gt35": {
+        "author": 8.533,
+        "liu": 9.589
+      },
+      "dash_per1k": {
+        "author": 0.987,
+        "liu": 1.754
+      },
+      "quote_per1k": {
+        "author": 2.623,
+        "liu": 2.593
+      }
+    },
+    "windows": {
+      "mean_sent_len": {
+        "author": 7.666,
+        "liu": 11.715
+      },
+      "sent_len_cv": {
+        "author": 0.155,
+        "liu": 0.247
+      },
+      "share_le12": {
+        "author": 13.162,
+        "liu": 17.591
+      },
+      "share_gt35": {
+        "author": 13.905,
+        "liu": 17.933
+      },
+      "dash_per1k": {
+        "author": 2.399,
+        "liu": 2.121
+      },
+      "quote_per1k": {
+        "author": 4.222,
+        "liu": 7.503
+      }
+    },
+    "dialogue_dense": {
+      "mean_sent_len": {
+        "author": 4.092,
+        "liu": 8.18
+      },
+      "sent_len_cv": {
+        "author": 0.118,
+        "liu": 0.215
+      },
+      "share_le12": {
+        "author": 6.258,
+        "liu": 13.842
+      },
+      "share_gt35": {
+        "author": 8.389,
+        "liu": 12.958
+      },
+      "dash_per1k": {
+        "author": 1.86,
+        "liu": 0.945
+      },
+      "quote_per1k": {
+        "author": 2.32,
+        "liu": 5.745
+      }
+    },
+    "action_dense": {
+      "mean_sent_len": {
+        "author": 6.543,
+        "liu": 12.856
+      },
+      "sent_len_cv": {
+        "author": 0.16,
+        "liu": 0.242
+      },
+      "share_le12": {
+        "author": 12.51,
+        "liu": 17.203
+      },
+      "share_gt35": {
+        "author": 11.272,
+        "liu": 18.768
+      },
+      "dash_per1k": {
+        "author": 2.012,
+        "liu": 0.914
+      },
+      "quote_per1k": {
+        "author": 4.664,
+        "liu": 6.813
+      }
+    }
+  },
+  "by_arm": {
+    "A": {
+      "n": 6,
+      "d_author": 1.6450443645825752,
+      "d_liu": 1.8518387111462247,
+      "diff": 0.20679434656364973,
+      "frac_closer_to_author": 0.5,
+      "d_author_own": 1.6450443645825752,
+      "d_liu_own": 1.2333281332074824,
+      "diff_own": -0.41171623137509283
+    },
+    "A2": {
+      "n": 6,
+      "d_author": 1.3325878823849127,
+      "d_liu": 1.6139334397088863,
+      "diff": 0.28134555732397354,
+      "frac_closer_to_author": 0.667,
+      "d_author_own": 1.3325878823849127,
+      "d_liu_own": 1.1390862434208875,
+      "diff_own": -0.19350163896402503
+    },
+    "A3": {
+      "n": 5,
+      "d_author": 2.212814292597115,
+      "d_liu": 2.032226944320383,
+      "diff": -0.18058734827673173,
+      "frac_closer_to_author": 0.4,
+      "d_author_own": 2.212814292597115,
+      "d_liu_own": 1.1236250667664898,
+      "diff_own": -1.0891892258306248
+    },
+    "B": {
+      "n": 6,
+      "d_author": 2.5843349698620828,
+      "d_liu": 2.8368309979203743,
+      "diff": 0.25249602805829113,
+      "frac_closer_to_author": 0.667,
+      "d_author_own": 2.5843349698620828,
+      "d_liu_own": 1.590743149165523,
+      "diff_own": -0.9935918206965603
+    },
+    "C": {
+      "n": 6,
+      "d_author": 1.7144827824934448,
+      "d_liu": 2.013521237327122,
+      "diff": 0.2990384548336768,
+      "frac_closer_to_author": 0.5,
+      "d_author_own": 1.7144827824934448,
+      "d_liu_own": 1.4061254146154278,
+      "diff_own": -0.30835736787801676
+    },
+    "C2": {
+      "n": 5,
+      "d_author": 2.7986901779172926,
+      "d_liu": 2.8722835420454302,
+      "diff": 0.07359336412813766,
+      "frac_closer_to_author": 0.6,
+      "d_author_own": 2.7986901779172926,
+      "d_liu_own": 1.602885391637427,
+      "diff_own": -1.1958047862798655
+    },
+    "D": {
+      "n": 6,
+      "d_author": 2.014248650904883,
+      "d_liu": 2.060759573304502,
+      "diff": 0.0465109223996192,
+      "frac_closer_to_author": 0.667,
+      "d_author_own": 2.014248650904883,
+      "d_liu_own": 1.1220793072533037,
+      "diff_own": -0.8921693436515793
+    },
+    "D2": {
+      "n": 5,
+      "d_author": 2.679377529268174,
+      "d_liu": 2.5537438928787517,
+      "diff": -0.1256336363894222,
+      "frac_closer_to_author": 0.6,
+      "d_author_own": 2.679377529268174,
+      "d_liu_own": 1.2691215976236,
+      "diff_own": -1.4102559316445737
+    },
+    "E": {
+      "n": 6,
+      "d_author": 1.4545233973694005,
+      "d_liu": 1.572419576573034,
+      "diff": 0.11789617920363361,
+      "frac_closer_to_author": 0.5,
+      "d_author_own": 1.4545233973694005,
+      "d_liu_own": 0.9781682547960392,
+      "diff_own": -0.47635514257336126
+    }
+  },
+  "author_chapters_common": {
+    "d_author": 0.8121454046036146,
+    "d_liu": 1.794672552168493
+  },
+  "liu_works_common": {
+    "d_self": 0.9498776907556171,
+    "d_author": 1.8887507851902385
+  },
+  "detectors_per1k": {
+    "neg_assert_per1k": {
+      "author": 0.035,
+      "liu": 0.116,
+      "ai": 0.542
+    },
+    "dash_clause_per1k": {
+      "author": 2.023,
+      "liu": 0.178,
+      "ai": 0.908
+    },
+    "single_sent_para_per1k": {
+      "author": 7.913,
+      "liu": 0.907,
+      "ai": 3.913
+    },
+    "ending_summary_per1k": {
+      "author": 0.035,
+      "liu": 0.021,
+      "ai": 0.087
+    },
+    "ai_word_per1k": {
+      "author": 1.632,
+      "liu": 1.308,
+      "ai": 0.192
+    },
+    "quote_per1k": {
+      "author": 4.932,
+      "liu": 9.537,
+      "ai": 17.049
+    },
+    "mean_sent_len": {
+      "author": 25.55,
+      "liu": 28.07,
+      "ai": 14.22
+    },
+    "_chars": {
+      "author": 29743,
+      "liu": 2236358,
+      "ai": 60558
+    }
+  },
+  "samples": [
+    {
+      "id": "S1-A1",
+      "arm": "A",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1026,
+      "d_author_own": 2.7743,
+      "d_liu_own": 1.2407,
+      "d_author": 2.7743,
+      "d_liu": 2.3851,
+      "diff": -0.3893,
+      "diff_own": -1.5336
+    },
+    {
+      "id": "S1-A2",
+      "arm": "A",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1244,
+      "d_author_own": 2.3177,
+      "d_liu_own": 1.2951,
+      "d_author": 2.3177,
+      "d_liu": 2.2622,
+      "diff": -0.0555,
+      "diff_own": -1.0226
+    },
+    {
+      "id": "S1-A3",
+      "arm": "A",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1153,
+      "d_author_own": 2.6949,
+      "d_liu_own": 1.5163,
+      "d_author": 2.6949,
+      "d_liu": 2.528,
+      "diff": -0.1668,
+      "diff_own": -1.1786
+    },
+    {
+      "id": "S1-B1",
+      "arm": "B",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1119,
+      "d_author_own": 4.0215,
+      "d_liu_own": 1.8975,
+      "d_author": 4.0215,
+      "d_liu": 3.9298,
+      "diff": -0.0917,
+      "diff_own": -2.124
+    },
+    {
+      "id": "S1-B2",
+      "arm": "B",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1148,
+      "d_author_own": 2.8971,
+      "d_liu_own": 1.6495,
+      "d_author": 2.8971,
+      "d_liu": 3.3255,
+      "diff": 0.4284,
+      "diff_own": -1.2475
+    },
+    {
+      "id": "S1-B3",
+      "arm": "B",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1345,
+      "d_author_own": 4.646,
+      "d_liu_own": 2.0947,
+      "d_author": 4.646,
+      "d_liu": 4.4243,
+      "diff": -0.2217,
+      "diff_own": -2.5513
+    },
+    {
+      "id": "S1-C1",
+      "arm": "C",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1412,
+      "d_author_own": 2.2782,
+      "d_liu_own": 1.3418,
+      "d_author": 2.2782,
+      "d_liu": 2.2616,
+      "diff": -0.0165,
+      "diff_own": -0.9363
+    },
+    {
+      "id": "S1-C2",
+      "arm": "C",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1441,
+      "d_author_own": 2.462,
+      "d_liu_own": 1.4468,
+      "d_author": 2.462,
+      "d_liu": 2.2951,
+      "diff": -0.1668,
+      "diff_own": -1.0152
+    },
+    {
+      "id": "S1-C3",
+      "arm": "C",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1183,
+      "d_author_own": 3.4699,
+      "d_liu_own": 1.6974,
+      "d_author": 3.4699,
+      "d_liu": 3.2089,
+      "diff": -0.261,
+      "diff_own": -1.7724
+    },
+    {
+      "id": "S1-D1",
+      "arm": "D",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1028,
+      "d_author_own": 3.3972,
+      "d_liu_own": 1.4019,
+      "d_author": 3.3972,
+      "d_liu": 2.8563,
+      "diff": -0.5409,
+      "diff_own": -1.9952
+    },
+    {
+      "id": "S1-D2",
+      "arm": "D",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1027,
+      "d_author_own": 2.4092,
+      "d_liu_own": 1.4394,
+      "d_author": 2.4092,
+      "d_liu": 2.8687,
+      "diff": 0.4595,
+      "diff_own": -0.9698
+    },
+    {
+      "id": "S1-D3",
+      "arm": "D",
+      "scene": "dialogue",
+      "batch": "主实验",
+      "chars": 1065,
+      "d_author_own": 3.5367,
+      "d_liu_own": 1.5776,
+      "d_author": 3.5367,
+      "d_liu": 3.2642,
+      "diff": -0.2725,
+      "diff_own": -1.9591
+    },
+    {
+      "id": "S2-A1",
+      "arm": "A",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1391,
+      "d_author_own": 0.792,
+      "d_liu_own": 0.657,
+      "d_author": 0.792,
+      "d_liu": 0.9941,
+      "diff": 0.2021,
+      "diff_own": -0.1349
+    },
+    {
+      "id": "S2-A2",
+      "arm": "A",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1147,
+      "d_author_own": 0.6185,
+      "d_liu_own": 1.4721,
+      "d_author": 0.6185,
+      "d_liu": 1.5162,
+      "diff": 0.8976,
+      "diff_own": 0.8535
+    },
+    {
+      "id": "S2-A3",
+      "arm": "A",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1033,
+      "d_author_own": 0.6729,
+      "d_liu_own": 1.2187,
+      "d_author": 0.6729,
+      "d_liu": 1.4255,
+      "diff": 0.7527,
+      "diff_own": 0.5458
+    },
+    {
+      "id": "S2-B1",
+      "arm": "B",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1039,
+      "d_author_own": 1.1302,
+      "d_liu_own": 1.3956,
+      "d_author": 1.1302,
+      "d_liu": 1.7394,
+      "diff": 0.6092,
+      "diff_own": 0.2654
+    },
+    {
+      "id": "S2-B2",
+      "arm": "B",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1004,
+      "d_author_own": 1.382,
+      "d_liu_own": 1.3693,
+      "d_author": 1.382,
+      "d_liu": 1.8845,
+      "diff": 0.5026,
+      "diff_own": -0.0127
+    },
+    {
+      "id": "S2-B3",
+      "arm": "B",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1054,
+      "d_author_own": 1.4293,
+      "d_liu_own": 1.1379,
+      "d_author": 1.4293,
+      "d_liu": 1.7174,
+      "diff": 0.2881,
+      "diff_own": -0.2913
+    },
+    {
+      "id": "S2-C1",
+      "arm": "C",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 992,
+      "d_author_own": 0.7307,
+      "d_liu_own": 1.5781,
+      "d_author": 0.7307,
+      "d_liu": 1.5387,
+      "diff": 0.808,
+      "diff_own": 0.8474
+    },
+    {
+      "id": "S2-C2",
+      "arm": "C",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 1175,
+      "d_author_own": 0.6621,
+      "d_liu_own": 1.3128,
+      "d_author": 0.6621,
+      "d_liu": 1.4719,
+      "diff": 0.8099,
+      "diff_own": 0.6507
+    },
+    {
+      "id": "S2-C3",
+      "arm": "C",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 937,
+      "d_author_own": 0.6841,
+      "d_liu_own": 1.0598,
+      "d_author": 0.6841,
+      "d_liu": 1.3048,
+      "diff": 0.6207,
+      "diff_own": 0.3757
+    },
+    {
+      "id": "S2-D1",
+      "arm": "D",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 924,
+      "d_author_own": 0.5838,
+      "d_liu_own": 0.6531,
+      "d_author": 0.5838,
+      "d_liu": 0.8695,
+      "diff": 0.2856,
+      "diff_own": 0.0692
+    },
+    {
+      "id": "S2-D2",
+      "arm": "D",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 934,
+      "d_author_own": 1.1681,
+      "d_liu_own": 0.965,
+      "d_author": 1.1681,
+      "d_liu": 1.4768,
+      "diff": 0.3087,
+      "diff_own": -0.2031
+    },
+    {
+      "id": "S2-D3",
+      "arm": "D",
+      "scene": "combat",
+      "batch": "主实验",
+      "chars": 997,
+      "d_author_own": 0.9906,
+      "d_liu_own": 0.6956,
+      "d_author": 0.9906,
+      "d_liu": 1.0292,
+      "diff": 0.0386,
+      "diff_own": -0.295
+    },
+    {
+      "id": "S1-A21",
+      "arm": "A2",
+      "scene": "dialogue",
+      "batch": "M2",
+      "chars": 1185,
+      "d_author_own": 2.191,
+      "d_liu_own": 0.9303,
+      "d_author": 2.191,
+      "d_liu": 1.8139,
+      "diff": -0.377,
+      "diff_own": -1.2607
+    },
+    {
+      "id": "S1-E1",
+      "arm": "E",
+      "scene": "dialogue",
+      "batch": "M2",
+      "chars": 903,
+      "d_author_own": 2.1103,
+      "d_liu_own": 1.0887,
+      "d_author": 2.1103,
+      "d_liu": 2.0864,
+      "diff": -0.0239,
+      "diff_own": -1.0216
+    },
+    {
+      "id": "S1-A22",
+      "arm": "A2",
+      "scene": "dialogue",
+      "batch": "M2",
+      "chars": 1340,
+      "d_author_own": 2.1382,
+      "d_liu_own": 1.0981,
+      "d_author": 2.1382,
+      "d_liu": 1.9379,
+      "diff": -0.2004,
+      "diff_own": -1.0401
+    },
+    {
+      "id": "S1-E2",
+      "arm": "E",
+      "scene": "dialogue",
+      "batch": "M2",
+      "chars": 1051,
+      "d_author_own": 2.1978,
+      "d_liu_own": 0.8932,
+      "d_author": 2.1978,
+      "d_liu": 1.7501,
+      "diff": -0.4476,
+      "diff_own": -1.3045
+    },
+    {
+      "id": "S1-A23",
+      "arm": "A2",
+      "scene": "dialogue",
+      "batch": "M2",
+      "chars": 1164,
+      "d_author_own": 2.1813,
+      "d_liu_own": 1.2175,
+      "d_author": 2.1813,
+      "d_liu": 2.2628,
+      "diff": 0.0815,
+      "diff_own": -0.9639
+    },
+    {
+      "id": "S1-E3",
+      "arm": "E",
+      "scene": "dialogue",
+      "batch": "M2",
+      "chars": 1140,
+      "d_author_own": 1.8805,
+      "d_liu_own": 0.9954,
+      "d_author": 1.8805,
+      "d_liu": 1.7816,
+      "diff": -0.0989,
+      "diff_own": -0.8851
+    },
+    {
+      "id": "S2-A21",
+      "arm": "A2",
+      "scene": "combat",
+      "batch": "M2",
+      "chars": 1146,
+      "d_author_own": 0.4655,
+      "d_liu_own": 0.7868,
+      "d_author": 0.4655,
+      "d_liu": 0.9955,
+      "diff": 0.5301,
+      "diff_own": 0.3214
+    },
+    {
+      "id": "S2-E1",
+      "arm": "E",
+      "scene": "combat",
+      "batch": "M2",
+      "chars": 1014,
+      "d_author_own": 0.8055,
+      "d_liu_own": 0.6038,
+      "d_author": 0.8055,
+      "d_liu": 0.9145,
+      "diff": 0.1089,
+      "diff_own": -0.2017
+    },
+    {
+      "id": "S2-A22",
+      "arm": "A2",
+      "scene": "combat",
+      "batch": "M2",
+      "chars": 1008,
+      "d_author_own": 0.5785,
+      "d_liu_own": 1.3858,
+      "d_author": 0.5785,
+      "d_liu": 1.4761,
+      "diff": 0.8976,
+      "diff_own": 0.8074
+    },
+    {
+      "id": "S2-E2",
+      "arm": "E",
+      "scene": "combat",
+      "batch": "M2",
+      "chars": 1062,
+      "d_author_own": 1.1729,
+      "d_liu_own": 1.0023,
+      "d_author": 1.1729,
+      "d_liu": 1.5254,
+      "diff": 0.3526,
+      "diff_own": -0.1705
+    },
+    {
+      "id": "S2-A23",
+      "arm": "A2",
+      "scene": "combat",
+      "batch": "M2",
+      "chars": 1116,
+      "d_author_own": 0.441,
+      "d_liu_own": 1.416,
+      "d_author": 0.441,
+      "d_liu": 1.1974,
+      "diff": 0.7563,
+      "diff_own": 0.9749
+    },
+    {
+      "id": "S2-E3",
+      "arm": "E",
+      "scene": "combat",
+      "batch": "M2",
+      "chars": 842,
+      "d_author_own": 0.5601,
+      "d_liu_own": 1.2855,
+      "d_author": 0.5601,
+      "d_liu": 1.3765,
+      "diff": 0.8164,
+      "diff_own": 0.7253
+    },
+    {
+      "id": "S1-A31",
+      "arm": "A3",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1156,
+      "d_author_own": 1.8618,
+      "d_liu_own": 1.1453,
+      "d_author": 1.8618,
+      "d_liu": 1.8903,
+      "diff": 0.0285,
+      "diff_own": -0.7165
+    },
+    {
+      "id": "S1-C21",
+      "arm": "C2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1282,
+      "d_author_own": 2.9194,
+      "d_liu_own": 2.0797,
+      "d_author": 2.9194,
+      "d_liu": 3.2695,
+      "diff": 0.3501,
+      "diff_own": -0.8398
+    },
+    {
+      "id": "S1-D21",
+      "arm": "D2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 951,
+      "d_author_own": 2.2958,
+      "d_liu_own": 1.2924,
+      "d_author": 2.2958,
+      "d_liu": 2.6169,
+      "diff": 0.3211,
+      "diff_own": -1.0034
+    },
+    {
+      "id": "S1-A32",
+      "arm": "A3",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 899,
+      "d_author_own": 2.5481,
+      "d_liu_own": 1.149,
+      "d_author": 2.5481,
+      "d_liu": 2.2756,
+      "diff": -0.2725,
+      "diff_own": -1.3991
+    },
+    {
+      "id": "S1-C22",
+      "arm": "C2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1203,
+      "d_author_own": 3.501,
+      "d_liu_own": 1.5623,
+      "d_author": 3.501,
+      "d_liu": 3.148,
+      "diff": -0.3529,
+      "diff_own": -1.9386
+    },
+    {
+      "id": "S1-D22",
+      "arm": "D2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1203,
+      "d_author_own": 2.7407,
+      "d_liu_own": 1.3937,
+      "d_author": 2.7407,
+      "d_liu": 2.8274,
+      "diff": 0.0866,
+      "diff_own": -1.347
+    },
+    {
+      "id": "S1-A33",
+      "arm": "A3",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1150,
+      "d_author_own": 2.7808,
+      "d_liu_own": 1.1485,
+      "d_author": 2.7808,
+      "d_liu": 2.2852,
+      "diff": -0.4957,
+      "diff_own": -1.6323
+    },
+    {
+      "id": "S1-C23",
+      "arm": "C2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 882,
+      "d_author_own": 3.1402,
+      "d_liu_own": 1.5461,
+      "d_author": 3.1402,
+      "d_liu": 2.9687,
+      "diff": -0.1715,
+      "diff_own": -1.5941
+    },
+    {
+      "id": "S1-D23",
+      "arm": "D2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1053,
+      "d_author_own": 3.4687,
+      "d_liu_own": 1.4424,
+      "d_author": 3.4687,
+      "d_liu": 2.9278,
+      "diff": -0.5409,
+      "diff_own": -2.0263
+    },
+    {
+      "id": "S1-A34",
+      "arm": "A3",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1386,
+      "d_author_own": 2.651,
+      "d_liu_own": 1.3105,
+      "d_author": 2.651,
+      "d_liu": 2.4105,
+      "diff": -0.2404,
+      "diff_own": -1.3405
+    },
+    {
+      "id": "S1-C24",
+      "arm": "C2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1294,
+      "d_author_own": 2.251,
+      "d_liu_own": 1.4925,
+      "d_author": 2.251,
+      "d_liu": 2.4838,
+      "diff": 0.2328,
+      "diff_own": -0.7585
+    },
+    {
+      "id": "S1-D24",
+      "arm": "D2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1226,
+      "d_author_own": 1.7881,
+      "d_liu_own": 0.9572,
+      "d_author": 1.7881,
+      "d_liu": 1.834,
+      "diff": 0.0458,
+      "diff_own": -0.831
+    },
+    {
+      "id": "S1-A35",
+      "arm": "A3",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1232,
+      "d_author_own": 1.2224,
+      "d_liu_own": 0.8649,
+      "d_author": 1.2224,
+      "d_liu": 1.2995,
+      "diff": 0.0771,
+      "diff_own": -0.3575
+    },
+    {
+      "id": "S1-C25",
+      "arm": "C2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1393,
+      "d_author_own": 2.1818,
+      "d_liu_own": 1.3338,
+      "d_author": 2.1818,
+      "d_liu": 2.4913,
+      "diff": 0.3095,
+      "diff_own": -0.848
+    },
+    {
+      "id": "S1-D25",
+      "arm": "D2",
+      "scene": "dialogue",
+      "batch": "M3",
+      "chars": 1072,
+      "d_author_own": 3.1035,
+      "d_liu_own": 1.2599,
+      "d_author": 3.1035,
+      "d_liu": 2.5627,
+      "diff": -0.5409,
+      "diff_own": -1.8436
+    }
+  ],
+  "reference_kinds": [
+    {
+      "name": "作者 8 章",
+      "kind": "作者",
+      "mu": {
+        "mean_sent_len": 26.81,
+        "sent_len_cv": 0.751,
+        "share_le12": 27.705,
+        "share_gt35": 26.51,
+        "dash_per1k": 2.978,
+        "quote_per1k": 4.68
+      },
+      "distance_to_author": 0.0,
+      "z_vs_author": {
+        "mean_sent_len": 0.0,
+        "sent_len_cv": 0.0,
+        "share_le12": 0.0,
+        "share_gt35": 0.0,
+        "dash_per1k": 0.0,
+        "quote_per1k": 0.0
+      }
+    },
+    {
+      "name": "刘慈欣 41 部",
+      "kind": "小说·科幻",
+      "mu": {
+        "mean_sent_len": 29.139,
+        "sent_len_cv": 0.966,
+        "share_le12": 36.877,
+        "share_gt35": 33.642,
+        "dash_per1k": 0.797,
+        "quote_per1k": 9.631
+      },
+      "distance_to_author": 1.6205,
+      "z_vs_author": {
+        "mean_sent_len": 0.42,
+        "sent_len_cv": 3.26,
+        "share_le12": 1.11,
+        "share_gt35": 0.84,
+        "dash_per1k": 2.21,
+        "quote_per1k": 1.89
+      },
+      "works": 41,
+      "chars": 2197769
+    },
+    {
+      "name": "这游戏也太真实了",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 20.006,
+        "sent_len_cv": 0.922,
+        "share_le12": 46.454,
+        "share_gt35": 22.22,
+        "dash_per1k": 0.542,
+        "quote_per1k": 11.208
+      },
+      "distance_to_author": 1.9259,
+      "z_vs_author": {
+        "mean_sent_len": 1.24,
+        "sent_len_cv": 2.59,
+        "share_le12": 2.26,
+        "share_gt35": 0.5,
+        "dash_per1k": 2.47,
+        "quote_per1k": 2.49
+      },
+      "chars": 6977748,
+      "windows": 1500
+    },
+    {
+      "name": "走进修仙",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 18.935,
+        "sent_len_cv": 0.858,
+        "share_le12": 40.856,
+        "share_gt35": 14.462,
+        "dash_per1k": 2.393,
+        "quote_per1k": 12.974
+      },
+      "distance_to_author": 1.6353,
+      "z_vs_author": {
+        "mean_sent_len": 1.44,
+        "sent_len_cv": 1.62,
+        "share_le12": 1.59,
+        "share_gt35": 1.41,
+        "dash_per1k": 0.59,
+        "quote_per1k": 3.16
+      },
+      "chars": 6983957,
+      "windows": 1500
+    },
+    {
+      "name": "完美世界",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 24.901,
+        "sent_len_cv": 0.702,
+        "share_le12": 32.83,
+        "share_gt35": 32.24,
+        "dash_per1k": 0.077,
+        "quote_per1k": 8.52
+      },
+      "distance_to_author": 1.1307,
+      "z_vs_author": {
+        "mean_sent_len": 0.35,
+        "sent_len_cv": 0.74,
+        "share_le12": 0.62,
+        "share_gt35": 0.67,
+        "dash_per1k": 2.94,
+        "quote_per1k": 1.46
+      },
+      "chars": 6680211,
+      "windows": 1500
+    },
+    {
+      "name": "诡秘之主",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 25.262,
+        "sent_len_cv": 0.957,
+        "share_le12": 39.313,
+        "share_gt35": 26.715,
+        "dash_per1k": 0.23,
+        "quote_per1k": 16.055
+      },
+      "distance_to_author": 1.9917,
+      "z_vs_author": {
+        "mean_sent_len": 0.28,
+        "sent_len_cv": 3.12,
+        "share_le12": 1.4,
+        "share_gt35": 0.02,
+        "dash_per1k": 2.78,
+        "quote_per1k": 4.34
+      },
+      "chars": 4521885,
+      "windows": 1500
+    },
+    {
+      "name": "道诡异仙",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 23.031,
+        "sent_len_cv": 0.788,
+        "share_le12": 37.591,
+        "share_gt35": 26.206,
+        "dash_per1k": 0.162,
+        "quote_per1k": 11.311
+      },
+      "distance_to_author": 1.3101,
+      "z_vs_author": {
+        "mean_sent_len": 0.69,
+        "sent_len_cv": 0.56,
+        "share_le12": 1.19,
+        "share_gt35": 0.04,
+        "dash_per1k": 2.85,
+        "quote_per1k": 2.53
+      },
+      "chars": 4335157,
+      "windows": 1500
+    },
+    {
+      "name": "深海余烬 远瞳",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 30.467,
+        "sent_len_cv": 1.131,
+        "share_le12": 45.485,
+        "share_gt35": 34.235,
+        "dash_per1k": 3.15,
+        "quote_per1k": 11.972
+      },
+      "distance_to_author": 2.0719,
+      "z_vs_author": {
+        "mean_sent_len": 0.67,
+        "sent_len_cv": 5.76,
+        "share_le12": 2.15,
+        "share_gt35": 0.91,
+        "dash_per1k": 0.17,
+        "quote_per1k": 2.78
+      },
+      "chars": 2611731,
+      "windows": 1500
+    },
+    {
+      "name": "龙族[1-3部全]",
+      "kind": "小说·网文",
+      "mu": {
+        "mean_sent_len": 26.587,
+        "sent_len_cv": 0.842,
+        "share_le12": 34.901,
+        "share_gt35": 29.767,
+        "dash_per1k": 0.039,
+        "quote_per1k": 11.47
+      },
+      "distance_to_author": 1.3728,
+      "z_vs_author": {
+        "mean_sent_len": 0.04,
+        "sent_len_cv": 1.38,
+        "share_le12": 0.87,
+        "share_gt35": 0.38,
+        "dash_per1k": 2.98,
+        "quote_per1k": 2.59
+      },
+      "chars": 1811077,
+      "windows": 1500
+    },
+    {
+      "name": "原神文本",
+      "kind": "说明文·游戏",
+      "mu": {
+        "mean_sent_len": 23.434,
+        "sent_len_cv": 0.647,
+        "share_le12": 30.993,
+        "share_gt35": 20.087,
+        "dash_per1k": 1.288,
+        "quote_per1k": 0.0
+      },
+      "distance_to_author": 1.1396,
+      "z_vs_author": {
+        "mean_sent_len": 0.62,
+        "sent_len_cv": 1.58,
+        "share_le12": 0.4,
+        "share_gt35": 0.75,
+        "dash_per1k": 1.71,
+        "quote_per1k": 1.78
+      },
+      "files": 579,
+      "chars": 1642724,
+      "windows": 1987
+    },
+    {
+      "name": "星铁书籍",
+      "kind": "说明文·游戏",
+      "mu": {
+        "mean_sent_len": 26.741,
+        "sent_len_cv": 0.685,
+        "share_le12": 28.485,
+        "share_gt35": 28.395,
+        "dash_per1k": 2.272,
+        "quote_per1k": 0.015
+      },
+      "distance_to_author": 0.6369,
+      "z_vs_author": {
+        "mean_sent_len": 0.01,
+        "sent_len_cv": 1.0,
+        "share_le12": 0.09,
+        "share_gt35": 0.22,
+        "dash_per1k": 0.72,
+        "quote_per1k": 1.78
+      },
+      "files": 831,
+      "chars": 822428,
+      "windows": 762
+    },
+    {
+      "name": "AI 生成（51 份池化）",
+      "kind": "AI",
+      "mu": {
+        "mean_sent_len": 15.853,
+        "sent_len_cv": 0.851,
+        "share_le12": 52.002,
+        "share_gt35": 10.065,
+        "dash_per1k": 1.382,
+        "quote_per1k": 16.508
+      },
+      "distance_to_author": 2.4163,
+      "z_vs_author": {
+        "mean_sent_len": 2.0,
+        "sent_len_cv": 1.51,
+        "share_le12": 2.93,
+        "share_gt35": 1.93,
+        "dash_per1k": 1.62,
+        "quote_per1k": 4.51
+      }
+    }
+  ],
+  "genre_band": {
+    "source": "7 本热门网文（窗口口径）",
+    "band": {
+      "mean_sent_len": [
+        18.935,
+        30.467
+      ],
+      "sent_len_cv": [
+        0.702,
+        1.131
+      ],
+      "share_le12": [
+        32.83,
+        46.454
+      ],
+      "share_gt35": [
+        14.462,
+        34.235
+      ],
+      "dash_per1k": [
+        0.039,
+        3.15
+      ],
+      "quote_per1k": [
+        8.52,
+        16.055
+      ]
+    },
+    "author_position": {
+      "mean_sent_len": "in",
+      "sent_len_cv": "in",
+      "share_le12": "low",
+      "share_gt35": "in",
+      "dash_per1k": "in",
+      "quote_per1k": "low"
+    },
+    "ai_position": {
+      "mean_sent_len": "low",
+      "sent_len_cv": "in",
+      "share_le12": "high",
+      "share_gt35": "low",
+      "dash_per1k": "in",
+      "quote_per1k": "high"
+    }
+  },
+  "note_v2": "距离统一用作者整章 σ；reference_kinds 把作者/刘慈欣/网文/说明文/AI 放同一把尺子"
+}

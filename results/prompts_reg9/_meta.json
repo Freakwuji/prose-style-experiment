@@ -1,0 +1,42 @@
+{
+  "r0_b": {
+    "arm": "R0",
+    "scene": "b"
+  },
+  "r0_c": {
+    "arm": "R0",
+    "scene": "c"
+  },
+  "r1_b": {
+    "arm": "R1",
+    "scene": "b"
+  },
+  "r1_c": {
+    "arm": "R1",
+    "scene": "c"
+  },
+  "r2_b": {
+    "arm": "R2",
+    "scene": "b"
+  },
+  "r2_c": {
+    "arm": "R2",
+    "scene": "c"
+  },
+  "r3_b": {
+    "arm": "R3",
+    "scene": "b"
+  },
+  "r3_c": {
+    "arm": "R3",
+    "scene": "c"
+  },
+  "r4_b": {
+    "arm": "R4",
+    "scene": "b"
+  },
+  "r4_c": {
+    "arm": "R4",
+    "scene": "c"
+  }
+}

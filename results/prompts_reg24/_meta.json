@@ -1,0 +1,52 @@
+{
+  "ja_b1": {
+    "arm": "JA",
+    "scene": "b",
+    "rep": 1
+  },
+  "ja_b2": {
+    "arm": "JA",
+    "scene": "b",
+    "rep": 2
+  },
+  "ja_b3": {
+    "arm": "JA",
+    "scene": "b",
+    "rep": 3
+  },
+  "ja_b4": {
+    "arm": "JA",
+    "scene": "b",
+    "rep": 4
+  },
+  "ja_b5": {
+    "arm": "JA",
+    "scene": "b",
+    "rep": 5
+  },
+  "ja_c1": {
+    "arm": "JA",
+    "scene": "c",
+    "rep": 1
+  },
+  "ja_c2": {
+    "arm": "JA",
+    "scene": "c",
+    "rep": 2
+  },
+  "ja_c3": {
+    "arm": "JA",
+    "scene": "c",
+    "rep": 3
+  },
+  "ja_c4": {
+    "arm": "JA",
+    "scene": "c",
+    "rep": 4
+  },
+  "ja_c5": {
+    "arm": "JA",
+    "scene": "c",
+    "rep": 5
+  }
+}

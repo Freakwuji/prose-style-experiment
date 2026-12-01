@@ -1,0 +1,62 @@
+{
+  "va_b1": {
+    "arm": "VA",
+    "scene": "b",
+    "rep": 1
+  },
+  "va_b2": {
+    "arm": "VA",
+    "scene": "b",
+    "rep": 2
+  },
+  "va_c1": {
+    "arm": "VA",
+    "scene": "c",
+    "rep": 1
+  },
+  "va_c2": {
+    "arm": "VA",
+    "scene": "c",
+    "rep": 2
+  },
+  "vb_b1": {
+    "arm": "VB",
+    "scene": "b",
+    "rep": 1
+  },
+  "vb_b2": {
+    "arm": "VB",
+    "scene": "b",
+    "rep": 2
+  },
+  "vb_c1": {
+    "arm": "VB",
+    "scene": "c",
+    "rep": 1
+  },
+  "vb_c2": {
+    "arm": "VB",
+    "scene": "c",
+    "rep": 2
+  },
+  "vc_b1": {
+    "arm": "VC",
+    "scene": "b",
+    "rep": 1
+  },
+  "vc_b2": {
+    "arm": "VC",
+    "scene": "b",
+    "rep": 2
+  },
+  "vc_c1": {
+    "arm": "VC",
+    "scene": "c",
+    "rep": 1
+  },
+  "vc_c2": {
+    "arm": "VC",
+    "scene": "c",
+    "rep": 2
+  }
+}

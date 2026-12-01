@@ -1,0 +1,82 @@
+{
+ "s1h_r1": {
+  "char_ttr": 0.46924829157175396,
+  "stance_density": 4.0,
+  "emphatic_density": 5.0,
+  "sentence_cv": 0.7135963548282648,
+  "function_density": 167.4259681093394,
+  "D": 0.9258623800543508,
+  "段": 7,
+  "引号": 15.03
+ },
+ "s1h_r2": {
+  "char_ttr": 0.43798882681564244,
+  "stance_density": 4.0,
+  "emphatic_density": 5.0,
+  "sentence_cv": 0.48542125437724687,
+  "function_density": 159.77653631284915,
+  "D": 0.7795900932584442,
+  "段": 7,
+  "引号": 6.39
+ },
+ "s2h_r1": {
+  "char_ttr": 0.45464725643896975,
+  "stance_density": 1.0,
+  "emphatic_density": 4.0,
+  "sentence_cv": 0.877545348395291,
+  "function_density": 151.1758118701008,
+  "D": 0.9786282672353476,
+  "段": 7,
+  "引号": 12.22
+ },
+ "s2h_r2": {
+  "char_ttr": 0.45424107142857145,
+  "stance_density": 2.0,
+  "emphatic_density": 3.0,
+  "sentence_cv": 0.6821578971383505,
+  "function_density": 150.66964285714286,
+  "D": 0.8975676325907855,
+  "段": 11,
+  "引号": 13.37
+ },
+ "s3h_r1": {
+  "char_ttr": 0.4994246260069045,
+  "stance_density": 3.0,
+  "emphatic_density": 4.0,
+  "sentence_cv": 0.6317814302047943,
+  "function_density": 163.40621403912542,
+  "D": 0.9075208630756703,
+  "段": 7,
+  "引号": 12.41
+ },
+ "s3h_r2": {
+  "char_ttr": 0.48329621380846327,
+  "stance_density": 4.0,
+  "emphatic_density": 3.0,
+  "sentence_cv": 0.4568880056814073,
+  "function_density": 167.03786191536747,
+  "D": 0.8738029092110503,
+  "段": 7,
+  "引号": 15.29
+ },
+ "s4h_r1": {
+  "char_ttr": 0.46691635455680397,
+  "stance_density": 6.644518272425249,
+  "emphatic_density": 7.751937984496124,
+  "sentence_cv": 0.5165859612795562,
+  "function_density": 168.53932584269663,
+  "D": 0.9808235778522404,
+  "段": 6,
+  "引号": 24.13
+ },
+ "s4h_r2": {
+  "char_ttr": 0.447520184544406,
+  "stance_density": 5.0,
+  "emphatic_density": 8.0,
+  "sentence_cv": 0.624678810602562,
+  "function_density": 155.70934256055364,
+  "D": 0.8905416968647807,
+  "段": 7,
+  "引号": 17.82
+ }
+}

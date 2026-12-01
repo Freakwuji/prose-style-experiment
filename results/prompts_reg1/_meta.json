@@ -1,0 +1,194 @@
+{
+  "a_v01": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "a_v02": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "a_v03": {
+    "tier": 0,
+    "register": "L1",
+    "target": [
+      0.0,
+      2.77
+    ]
+  },
+  "a_v04": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "a_v05": {
+    "tier": 3,
+    "register": "L4",
+    "target": [
+      16.32,
+      null
+    ]
+  },
+  "a_v06": {
+    "tier": 0,
+    "register": "L1",
+    "target": [
+      0.0,
+      2.77
+    ]
+  },
+  "a_v07": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "a_v08": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "b_v01": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "b_v02": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "b_v03": {
+    "tier": 0,
+    "register": "L1",
+    "target": [
+      0.0,
+      2.77
+    ]
+  },
+  "b_v04": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "b_v05": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "b_v06": {
+    "tier": 0,
+    "register": "L1",
+    "target": [
+      0.0,
+      2.77
+    ]
+  },
+  "b_v07": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "b_v08": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "c_v01": {
+    "tier": 0,
+    "register": "L1",
+    "target": [
+      0.0,
+      2.77
+    ]
+  },
+  "c_v02": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "c_v03": {
+    "tier": 3,
+    "register": "L4",
+    "target": [
+      16.32,
+      null
+    ]
+  },
+  "c_v04": {
+    "tier": 0,
+    "register": "L1",
+    "target": [
+      0.0,
+      2.77
+    ]
+  },
+  "c_v05": {
+    "tier": 2,
+    "register": "L3",
+    "target": [
+      6.34,
+      16.32
+    ]
+  },
+  "c_v06": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "c_v07": {
+    "tier": 1,
+    "register": "L2",
+    "target": [
+      2.77,
+      6.34
+    ]
+  },
+  "c_v08": {
+    "tier": 3,
+    "register": "L4",
+    "target": [
+      16.32,
+      null
+    ]
+  }
+}

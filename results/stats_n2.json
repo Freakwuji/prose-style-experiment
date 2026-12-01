@@ -1,0 +1,238 @@
+{
+ "design": "N2：a 基线 / b 定量目标（作者自身值）/ c 体裁内示范段；2 场景 × 3 次 = 18",
+ "prereg": {
+  "H-N2a": "b 均句长 > a",
+  "H-N2b": "c 的 ≤12 字句占比 < a"
+ },
+ "note": "n=3/格；穷举二分单侧最小 p=0.10；不称显著",
+ "author_quote_any": {
+  "mu": 5.0994,
+  "sd": 2.7393
+ },
+ "cells": {
+  "a/dialogue": {
+   "mean_distance": 4.2422,
+   "metrics": {
+    "mean_sent_len": 12.64,
+    "sent_len_cv": 0.892,
+    "share_le12": 58.687,
+    "share_gt35": 4.63,
+    "dash_per1k": 1.712,
+    "quote_any_per1k": 38.878
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35"
+   ],
+   "n": 3
+  },
+  "b/dialogue": {
+   "mean_distance": 1.9855,
+   "metrics": {
+    "mean_sent_len": 20.03,
+    "sent_len_cv": 0.826,
+    "share_le12": 41.577,
+    "share_gt35": 21.01,
+    "dash_per1k": 0.981,
+    "quote_any_per1k": 17.953
+   },
+   "outside_band": [],
+   "n": 3
+  },
+  "c/dialogue": {
+   "mean_distance": 3.3467,
+   "metrics": {
+    "mean_sent_len": 13.67,
+    "sent_len_cv": 0.946,
+    "share_le12": 58.007,
+    "share_gt35": 7.38,
+    "dash_per1k": 3.208,
+    "quote_any_per1k": 27.952
+   },
+   "outside_band": [
+    "mean_sent_len",
+    "share_le12",
+    "share_gt35",
+    "dash_per1k"
+   ],
+   "n": 3
+  },
+  "a/combat": {
+   "mean_distance": 0.8131,
+   "metrics": {
+    "mean_sent_len": 23.407,
+    "sent_len_cv": 0.635,
+    "share_le12": 32.27,
+    "share_gt35": 20.973,
+    "dash_per1k": 2.773,
+    "quote_any_per1k": 4.011
+   },
+   "outside_band": [
+    "sent_len_cv",
+    "share_le12"
+   ],
+   "n": 3
+  },
+  "b/combat": {
+   "mean_distance": 1.9786,
+   "metrics": {
+    "mean_sent_len": 27.073,
+    "sent_len_cv": 0.41,
+    "share_le12": 13.197,
+    "share_gt35": 25.19,
+    "dash_per1k": 0.323,
+    "quote_any_per1k": 0.669
+   },
+   "outside_band": [
+    "sent_len_cv",
+    "share_le12"
+   ],
+   "n": 3
+  },
+  "c/combat": {
+   "mean_distance": 1.2021,
+   "metrics": {
+    "mean_sent_len": 23.39,
+    "sent_len_cv": 0.712,
+    "share_le12": 28.247,
+    "share_gt35": 19.867,
+    "dash_per1k": 3.611,
+    "quote_any_per1k": 4.41
+   },
+   "outside_band": [
+    "share_le12",
+    "dash_per1k"
+   ],
+   "n": 3
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "H-N2a b vs a（dialogue）",
+   "scene": "dialogue",
+   "metric": "mean_sent_len",
+   "mean_a": 12.64,
+   "mean_b": 20.03,
+   "obs_b_minus_a": 7.39,
+   "d": 5.164,
+   "p_onesided": 0.05,
+   "p_twosided": 0.1,
+   "min_attainable_p": 0.05,
+   "separated": true,
+   "direction_ok": true
+  },
+  {
+   "contrast": "H-N2b c vs a（dialogue）",
+   "scene": "dialogue",
+   "metric": "share_le12",
+   "mean_a": 58.6867,
+   "mean_b": 58.0067,
+   "obs_b_minus_a": -0.68,
+   "d": -0.146,
+   "p_onesided": 0.45,
+   "p_twosided": 0.9,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": true
+  },
+  {
+   "contrast": "exp b 的 ≤12（dialogue）",
+   "scene": "dialogue",
+   "metric": "share_le12",
+   "mean_a": 58.6867,
+   "mean_b": 41.5767,
+   "obs_b_minus_a": -17.11,
+   "d": -3.023,
+   "p_onesided": 0.05,
+   "p_twosided": 0.1,
+   "min_attainable_p": 0.05,
+   "separated": true,
+   "direction_ok": true
+  },
+  {
+   "contrast": "exp c 的句长（dialogue）",
+   "scene": "dialogue",
+   "metric": "mean_sent_len",
+   "mean_a": 12.64,
+   "mean_b": 13.67,
+   "obs_b_minus_a": 1.03,
+   "d": 0.709,
+   "p_onesided": 0.2,
+   "p_twosided": 0.4,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": true
+  },
+  {
+   "contrast": "H-N2a b vs a（combat）",
+   "scene": "combat",
+   "metric": "mean_sent_len",
+   "mean_a": 23.4067,
+   "mean_b": 27.0733,
+   "obs_b_minus_a": 3.6667,
+   "d": 2.906,
+   "p_onesided": 0.05,
+   "p_twosided": 0.1,
+   "min_attainable_p": 0.05,
+   "separated": true,
+   "direction_ok": true
+  },
+  {
+   "contrast": "H-N2b c vs a（combat）",
+   "scene": "combat",
+   "metric": "share_le12",
+   "mean_a": 32.27,
+   "mean_b": 28.2467,
+   "obs_b_minus_a": -4.0233,
+   "d": -0.814,
+   "p_onesided": 0.25,
+   "p_twosided": 0.5,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": true
+  },
+  {
+   "contrast": "exp b 的 ≤12（combat）",
+   "scene": "combat",
+   "metric": "share_le12",
+   "mean_a": 32.27,
+   "mean_b": 13.1967,
+   "obs_b_minus_a": -19.0733,
+   "d": -3.962,
+   "p_onesided": 0.05,
+   "p_twosided": 0.1,
+   "min_attainable_p": 0.05,
+   "separated": true,
+   "direction_ok": true
+  },
+  {
+   "contrast": "exp c 的句长（combat）",
+   "scene": "combat",
+   "metric": "mean_sent_len",
+   "mean_a": 23.4067,
+   "mean_b": 23.39,
+   "obs_b_minus_a": -0.0167,
+   "d": -0.014,
+   "p_onesided": 0.55,
+   "p_twosided": 1.0,
+   "min_attainable_p": 0.05,
+   "separated": false,
+   "direction_ok": false
+  }
+ ],
+ "arm_pooled": {
+  "a": {
+   "mean_sent_len": 18.0233,
+   "share_le12": 45.4783
+  },
+  "b": {
+   "mean_sent_len": 23.5517,
+   "share_le12": 27.3867
+  },
+  "c": {
+   "mean_sent_len": 18.53,
+   "share_le12": 43.1267
+  }
+ }
+}

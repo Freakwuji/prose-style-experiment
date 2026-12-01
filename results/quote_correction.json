@@ -1,0 +1,273 @@
+{
+ "note": "quote_per1k 只数 “”；quote_any 数 “”「」ASCII\"。作者基线与复合距离两种口径都算一遍",
+ "author_baseline": {
+  "quote_old": 4.6799,
+  "quote_new": 5.0994
+ },
+ "cells": {
+  "action/A": {
+   "d_old": 1.2196,
+   "d_new": 1.2155,
+   "delta": -0.0041,
+   "n": 3
+  },
+  "action/A2": {
+   "d_old": 0.8265,
+   "d_new": 0.8296,
+   "delta": 0.0031,
+   "n": 3
+  },
+  "action/B": {
+   "d_old": 2.1565,
+   "d_new": 2.1141,
+   "delta": -0.0424,
+   "n": 3
+  },
+  "action/C": {
+   "d_old": 1.1282,
+   "d_new": 1.1455,
+   "delta": 0.0173,
+   "n": 3
+  },
+  "action/D": {
+   "d_old": 1.4368,
+   "d_new": 1.4497,
+   "delta": 0.0129,
+   "n": 3
+  },
+  "action/E": {
+   "d_old": 1.3701,
+   "d_new": 1.3689,
+   "delta": -0.0012,
+   "n": 3
+  },
+  "dialogue/A": {
+   "d_old": 3.612,
+   "d_new": 3.5287,
+   "delta": -0.0833,
+   "n": 3
+  },
+  "dialogue/A2": {
+   "d_old": 3.2498,
+   "d_new": 3.1741,
+   "delta": -0.0757,
+   "n": 3
+  },
+  "dialogue/A3": {
+   "d_old": 3.3017,
+   "d_new": 3.2243,
+   "delta": -0.0774,
+   "n": 5
+  },
+  "dialogue/B": {
+   "d_old": 4.3745,
+   "d_new": 4.2971,
+   "delta": -0.0775,
+   "n": 3
+  },
+  "dialogue/C": {
+   "d_old": 3.7265,
+   "d_new": 3.6377,
+   "delta": -0.0888,
+   "n": 3
+  },
+  "dialogue/C2": {
+   "d_old": 3.5099,
+   "d_new": 3.4371,
+   "delta": -0.0728,
+   "n": 5
+  },
+  "dialogue/D": {
+   "d_old": 3.8796,
+   "d_new": 3.8161,
+   "delta": -0.0635,
+   "n": 3
+  },
+  "dialogue/D2": {
+   "d_old": 3.4085,
+   "d_new": 3.3602,
+   "delta": -0.0482,
+   "n": 5
+  },
+  "dialogue/E": {
+   "d_old": 3.1528,
+   "d_new": 3.0814,
+   "delta": -0.0714,
+   "n": 3
+  }
+ },
+ "contrasts": {
+  "H1 C vs B (dialogue)": {
+   "old": {
+    "obs_b_minus_a": -0.648,
+    "d": -0.644,
+    "p_onesided_left": 0.25,
+    "p_twosided": 0.5,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "new": {
+    "obs_b_minus_a": -0.6594,
+    "d": -0.693,
+    "p_onesided_left": 0.25,
+    "p_twosided": 0.5,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "verdict_flipped": false
+  },
+  "H1 C vs B (combat)": {
+   "old": {
+    "obs_b_minus_a": -1.0283,
+    "d": -3.85,
+    "p_onesided_left": 0.05,
+    "p_twosided": 0.1,
+    "min_p": 0.05,
+    "separated": true,
+    "closer": "C"
+   },
+   "new": {
+    "obs_b_minus_a": -0.9686,
+    "d": -3.634,
+    "p_onesided_left": 0.05,
+    "p_twosided": 0.1,
+    "min_p": 0.05,
+    "separated": true,
+    "closer": "C"
+   },
+   "verdict_flipped": false
+  },
+  "H2 D vs C (dialogue)": {
+   "old": {
+    "obs_b_minus_a": 0.153,
+    "d": 0.166,
+    "p_onesided_left": 0.65,
+    "p_twosided": 0.8,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "new": {
+    "obs_b_minus_a": 0.1784,
+    "d": 0.203,
+    "p_onesided_left": 0.65,
+    "p_twosided": 0.8,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "verdict_flipped": false
+  },
+  "H2 D vs C (combat)": {
+   "old": {
+    "obs_b_minus_a": 0.3086,
+    "d": 0.709,
+    "p_onesided_left": 0.75,
+    "p_twosided": 0.6,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "new": {
+    "obs_b_minus_a": 0.3043,
+    "d": 0.697,
+    "p_onesided_left": 0.75,
+    "p_twosided": 0.6,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "verdict_flipped": false
+  },
+  "post A vs B (dialogue)": {
+   "old": {
+    "obs_b_minus_a": 0.7626,
+    "d": 0.814,
+    "p_onesided_left": 0.85,
+    "p_twosided": 0.4,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "A"
+   },
+   "new": {
+    "obs_b_minus_a": 0.7684,
+    "d": 0.871,
+    "p_onesided_left": 0.85,
+    "p_twosided": 0.4,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "A"
+   },
+   "verdict_flipped": false
+  },
+  "post A vs C (dialogue)": {
+   "old": {
+    "obs_b_minus_a": 0.1146,
+    "d": 0.249,
+    "p_onesided_left": 0.6,
+    "p_twosided": 0.9,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "A"
+   },
+   "new": {
+    "obs_b_minus_a": 0.109,
+    "d": 0.242,
+    "p_onesided_left": 0.6,
+    "p_twosided": 0.9,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "A"
+   },
+   "verdict_flipped": false
+  },
+  "post A vs B (combat)": {
+   "old": {
+    "obs_b_minus_a": 0.9369,
+    "d": 3.129,
+    "p_onesided_left": 1.0,
+    "p_twosided": 0.1,
+    "min_p": 0.05,
+    "separated": true,
+    "closer": "A"
+   },
+   "new": {
+    "obs_b_minus_a": 0.8986,
+    "d": 3.185,
+    "p_onesided_left": 1.0,
+    "p_twosided": 0.1,
+    "min_p": 0.05,
+    "separated": true,
+    "closer": "A"
+   },
+   "verdict_flipped": false
+  },
+  "post A vs C (combat)": {
+   "old": {
+    "obs_b_minus_a": -0.0914,
+    "d": -0.336,
+    "p_onesided_left": 0.3,
+    "p_twosided": 0.6,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "new": {
+    "obs_b_minus_a": -0.07,
+    "d": -0.271,
+    "p_onesided_left": 0.3,
+    "p_twosided": 0.6,
+    "min_p": 0.05,
+    "separated": false,
+    "closer": "C"
+   },
+   "verdict_flipped": false
+  }
+ },
+ "summary": {
+  "n_contrasts": 8,
+  "flipped": []
+ }
+}

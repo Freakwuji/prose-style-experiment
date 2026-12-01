@@ -1,0 +1,34 @@
+{
+  "la_b1.md": {
+    "sha256": "56b3ea181055a1753eee7c9ad7a32c8524974f58bfafc55b9e06ba08b5cb798a",
+    "chars": 1406
+  },
+  "la_b2.md": {
+    "sha256": "33e3db4ddf4a770b7b4a53da00f371c4178d47a8d9444e45cce2d65c81e8d79c",
+    "chars": 1101
+  },
+  "la_c1.md": {
+    "sha256": "9cd6431ded6194bdf74c6992717e3a34f850eadf44e7e00fc2f5d01fab1b1bea",
+    "chars": 938
+  },
+  "la_c2.md": {
+    "sha256": "ac98ee62eae8691eac20ce99fd082a537f4a1d45867b0c926b4795384e0ffb50",
+    "chars": 874
+  },
+  "lb_b1.md": {
+    "sha256": "ff589041e25ff89e4ecd31ef9e21fd95ca7a2de2a1ca7de3bdd1e7c0d1c662be",
+    "chars": 1024
+  },
+  "lb_b2.md": {
+    "sha256": "e9ca15c5a6aaab97fb58c42249cc7abe2247b82f2e768e65ba2fe3898dc9f544",
+    "chars": 1077
+  },
+  "lb_c1.md": {
+    "sha256": "59c7c5ccc2930caf6c9078a4ae6754f76d50ddaadd648548e9e49e4aabd38242",
+    "chars": 1059
+  },
+  "lb_c2.md": {
+    "sha256": "23a26c893056db3e6a44baada60754d4c54eb287b8481fec41abb3dfe15aaaa5",
+    "chars": 993
+  }
+}

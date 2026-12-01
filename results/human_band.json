@@ -1,0 +1,259 @@
+{
+ "note": "N0：八股标记的人写带（窗口 700–1300 字，最多 800 窗/类）",
+ "metrics": [
+  "neg_assert_per1k",
+  "ending_summary_per1k",
+  "dash_clause_per1k",
+  "single_sent_para_per1k",
+  "ai_word_per1k"
+ ],
+ "sources": {
+  "作者 8 章": {
+   "name": "作者 8 章",
+   "windows_used": 38,
+   "windows_total": 38,
+   "neg_assert_per1k": {
+    "mean": 0.0358,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 1.361
+   },
+   "ending_summary_per1k": {
+    "mean": 0.0352,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 1.337
+   },
+   "dash_clause_per1k": {
+    "mean": 1.9814,
+    "p25": 0.0,
+    "p75": 2.7988,
+    "max": 9.887
+   },
+   "single_sent_para_per1k": {
+    "mean": 7.7496,
+    "p25": 3.0435,
+    "p75": 10.182,
+    "max": 20.053
+   },
+   "ai_word_per1k": {
+    "mean": 1.6212,
+    "p25": 0.0,
+    "p75": 2.6395,
+    "max": 6.039
+   }
+  },
+  "刘慈欣 41 部": {
+   "name": "刘慈欣 41 部",
+   "windows_used": 800,
+   "windows_total": 2731,
+   "neg_assert_per1k": {
+    "mean": 0.1279,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 2.849
+   },
+   "ending_summary_per1k": {
+    "mean": 0.0235,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 4.274
+   },
+   "dash_clause_per1k": {
+    "mean": 0.1727,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 2.766
+   },
+   "single_sent_para_per1k": {
+    "mean": 0.975,
+    "p25": 0.0,
+    "p75": 1.377,
+    "max": 37.037
+   },
+   "ai_word_per1k": {
+    "mean": 1.3338,
+    "p25": 0.0,
+    "p75": 2.287,
+    "max": 10.638
+   }
+  },
+  "7 本网文": {
+   "name": "7 本网文",
+   "windows_used": 800,
+   "windows_total": 46443,
+   "neg_assert_per1k": {
+    "mean": 0.1389,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 2.805
+   },
+   "ending_summary_per1k": {
+    "mean": 0.0085,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 1.385
+   },
+   "dash_clause_per1k": {
+    "mean": 0.5721,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 8.523
+   },
+   "single_sent_para_per1k": {
+    "mean": 4.3717,
+    "p25": 1.372,
+    "p75": 6.3993,
+    "max": 98.291
+   },
+   "ai_word_per1k": {
+    "mean": 1.054,
+    "p25": 0.0,
+    "p75": 1.412,
+    "max": 9.818
+   }
+  },
+  "原神文本": {
+   "name": "原神文本",
+   "windows_used": 800,
+   "windows_total": 2248,
+   "neg_assert_per1k": {
+    "mean": 0.0892,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 2.829
+   },
+   "ending_summary_per1k": {
+    "mean": 0.012,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 1.412
+   },
+   "dash_clause_per1k": {
+    "mean": 0.752,
+    "p25": 0.0,
+    "p75": 1.3875,
+    "max": 8.415
+   },
+   "single_sent_para_per1k": {
+    "mean": 11.0877,
+    "p25": 1.3695,
+    "p75": 13.7957,
+    "max": 89.362
+   },
+   "ai_word_per1k": {
+    "mean": 0.8607,
+    "p25": 0.0,
+    "p75": 1.401,
+    "max": 6.605
+   }
+  },
+  "星铁书籍": {
+   "name": "星铁书籍",
+   "windows_used": 800,
+   "windows_total": 1114,
+   "neg_assert_per1k": {
+    "mean": 0.0992,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 4.065
+   },
+   "ending_summary_per1k": {
+    "mean": 0.007,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 1.412
+   },
+   "dash_clause_per1k": {
+    "mean": 1.6267,
+    "p25": 0.0,
+    "p75": 2.714,
+    "max": 19.943
+   },
+   "single_sent_para_per1k": {
+    "mean": 12.2952,
+    "p25": 2.827,
+    "p75": 17.07,
+    "max": 109.531
+   },
+   "ai_word_per1k": {
+    "mean": 0.8174,
+    "p25": 0.0,
+    "p75": 1.3855,
+    "max": 9.777
+   }
+  },
+  "AI 样本 51 份": {
+   "name": "AI 样本 51 份",
+   "windows_used": 78,
+   "windows_total": 78,
+   "neg_assert_per1k": {
+    "mean": 0.5441,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 5.298
+   },
+   "ending_summary_per1k": {
+    "mean": 0.0891,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 1.429
+   },
+   "dash_clause_per1k": {
+    "mean": 0.9108,
+    "p25": 0.0,
+    "p75": 1.399,
+    "max": 5.45
+   },
+   "single_sent_para_per1k": {
+    "mean": 3.9447,
+    "p25": 1.3533,
+    "p75": 5.6073,
+    "max": 17.094
+   },
+   "ai_word_per1k": {
+    "mean": 0.1933,
+    "p25": 0.0,
+    "p75": 0.0,
+    "max": 2.649
+   }
+  }
+ },
+ "ai_vs_human": {
+  "neg_assert_per1k": {
+   "ai_mean": 0.5441,
+   "human_p75_max": 0.0,
+   "human_max": 4.065,
+   "outside_p75": true,
+   "outside_max": false
+  },
+  "ending_summary_per1k": {
+   "ai_mean": 0.0891,
+   "human_p75_max": 0.0,
+   "human_max": 4.274,
+   "outside_p75": true,
+   "outside_max": false
+  },
+  "dash_clause_per1k": {
+   "ai_mean": 0.9108,
+   "human_p75_max": 2.799,
+   "human_max": 19.943,
+   "outside_p75": false,
+   "outside_max": false
+  },
+  "single_sent_para_per1k": {
+   "ai_mean": 3.9447,
+   "human_p75_max": 17.07,
+   "human_max": 109.531,
+   "outside_p75": false,
+   "outside_max": false
+  },
+  "ai_word_per1k": {
+   "ai_mean": 0.1933,
+   "human_p75_max": 2.639,
+   "human_max": 10.638,
+   "outside_p75": false,
+   "outside_max": false
+  }
+ }
+}

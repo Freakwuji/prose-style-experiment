@@ -1,0 +1,74 @@
+{
+  "a1.md": {
+    "sha256": "4a73cc83ca8dc276c03d10b99529808acd14c809ca0db14ac13a5889398f0ab2",
+    "chars": 1215
+  },
+  "a2.md": {
+    "sha256": "0de5bba922f05f93c82c40460e03c5305a6ef5c64dd1b1879c404dd0683357b4",
+    "chars": 1290
+  },
+  "a3.md": {
+    "sha256": "605ccaa608df5dc000bd98433415a8b9b3c570099aac86a0908f31777a819acf",
+    "chars": 1262
+  },
+  "a4.md": {
+    "sha256": "29fcba2dd2c7a3e83fd4f18653f80792904c76e35b52ee58a15a7fc9bc865f32",
+    "chars": 1220
+  },
+  "a5.md": {
+    "sha256": "f98e39423d36836184142d46e99d9362c7a4fe5da5d695c4fb577581efffdd79",
+    "chars": 1247
+  },
+  "a6.md": {
+    "sha256": "5b142bd279acd6a8afc9c0494f27ad860b080589e0a14ae52bee08785c5de4dd",
+    "chars": 1275
+  },
+  "b1.md": {
+    "sha256": "6358c41b70d42c363bb4190938ead6ad19a5cdd3cef7210eaa35bd9210788838",
+    "chars": 1255
+  },
+  "b2.md": {
+    "sha256": "ec90570b73ddb4cee02fff409de143edee8cc389720e51cc13d9ddaa45be7022",
+    "chars": 1272
+  },
+  "b3.md": {
+    "sha256": "6df94024259dea3ca9c28a0272e649e1ca323e310b2b2b454530e1d9d03f3e03",
+    "chars": 1234
+  },
+  "b4.md": {
+    "sha256": "ed61fa0baa80c8a748ecf9a1378c11cc435b128f842b1524807294dc373f1823",
+    "chars": 1245
+  },
+  "b5.md": {
+    "sha256": "c3cc4065fdbd5a98558914f5f51a98fd9f893255bdc495ca3a36f1a6f5f2e817",
+    "chars": 1308
+  },
+  "b6.md": {
+    "sha256": "820637a5856b3003039de4bd4740535518ad1a44fa0c3857e7091e794406192f",
+    "chars": 1277
+  },
+  "c1.md": {
+    "sha256": "661f37621da1193f56849510d98a44a746d8e33e17e31497f2d18cd465bcabb6",
+    "chars": 1324
+  },
+  "c2.md": {
+    "sha256": "7a732b607daf7ee6585723677790214ad90d75f36f3233afedb24119cc7215dd",
+    "chars": 1000
+  },
+  "c3.md": {
+    "sha256": "569618b81b4c44f64e1c98710b686920af0080277662af7121627ba4cae1a0a8",
+    "chars": 1280
+  },
+  "c4.md": {
+    "sha256": "383eb0b59aeac1a40fd82ec0a9dcba4d75fa2d96a058663974ec5f93a96de214",
+    "chars": 1280
+  },
+  "c5.md": {
+    "sha256": "a192cc3824131a9fb6ac70a0fbc2be5b462b6699a3f3ccbaec44d24ef417c17a",
+    "chars": 1285
+  },
+  "c6.md": {
+    "sha256": "8274d3d180e90e7610bf1c8558921e61e0d0019ec7bf82595a68befd8314d59a",
+    "chars": 973
+  }
+}

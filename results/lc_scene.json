@@ -1,0 +1,267 @@
+{
+  "window": [
+    700,
+    1300
+  ],
+  "all": {
+    "n": 1342,
+    "mean_sent_len": {
+      "mean": 30.636,
+      "sd": 11.801
+    },
+    "sent_len_cv": {
+      "mean": 0.913,
+      "sd": 0.247
+    },
+    "share_le12": {
+      "mean": 34.572,
+      "sd": 17.556
+    },
+    "share_gt35": {
+      "mean": 35.553,
+      "sd": 17.669
+    },
+    "dash_per1k": {
+      "mean": 0.37,
+      "sd": 2.731
+    },
+    "quote_any_per1k": {
+      "mean": 10.961,
+      "sd": 7.853
+    },
+    "para_mean_len": {
+      "mean": 100.103,
+      "sd": 81.818
+    },
+    "share_short_para": {
+      "mean": 9.062,
+      "sd": 10.634
+    },
+    "ai_word_per1k": {
+      "mean": 1.265,
+      "sd": 1.502
+    },
+    "neg_assert_per1k": {
+      "mean": 0.116,
+      "sd": 0.374
+    },
+    "empty_bigword_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "connective_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "translationese_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "cliche_metaphor_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "not_but_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "omni_verb_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "colon_enum_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "paren_ru_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "quote_combo_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "adj_para_sim": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "para_head_repeat": {
+      "mean": 0.0,
+      "sd": 0.0
+    }
+  },
+  "dialogue_dense": {
+    "n": 397,
+    "mean_sent_len": {
+      "mean": 20.568,
+      "sd": 6.811
+    },
+    "sent_len_cv": {
+      "mean": 1.115,
+      "sd": 0.194
+    },
+    "share_le12": {
+      "mean": 51.385,
+      "sd": 10.914
+    },
+    "share_gt35": {
+      "mean": 21.076,
+      "sd": 10.288
+    },
+    "dash_per1k": {
+      "mean": 0.243,
+      "sd": 0.668
+    },
+    "quote_any_per1k": {
+      "mean": 20.691,
+      "sd": 4.839
+    },
+    "para_mean_len": {
+      "mean": 53.019,
+      "sd": 22.11
+    },
+    "share_short_para": {
+      "mean": 13.004,
+      "sd": 10.84
+    },
+    "ai_word_per1k": {
+      "mean": 0.945,
+      "sd": 1.225
+    },
+    "neg_assert_per1k": {
+      "mean": 0.107,
+      "sd": 0.361
+    },
+    "empty_bigword_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "connective_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "translationese_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "cliche_metaphor_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "not_but_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "omni_verb_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "colon_enum_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "paren_ru_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "quote_combo_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "adj_para_sim": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "para_head_repeat": {
+      "mean": 0.0,
+      "sd": 0.0
+    }
+  },
+  "action_dense": {
+    "n": 128,
+    "mean_sent_len": {
+      "mean": 34.999,
+      "sd": 14.612
+    },
+    "sent_len_cv": {
+      "mean": 0.856,
+      "sd": 0.239
+    },
+    "share_le12": {
+      "mean": 29.738,
+      "sd": 17.466
+    },
+    "share_gt35": {
+      "mean": 42.203,
+      "sd": 20.612
+    },
+    "dash_per1k": {
+      "mean": 0.201,
+      "sd": 0.617
+    },
+    "quote_any_per1k": {
+      "mean": 10.681,
+      "sd": 7.098
+    },
+    "para_mean_len": {
+      "mean": 122.616,
+      "sd": 120.498
+    },
+    "share_short_para": {
+      "mean": 7.047,
+      "sd": 10.173
+    },
+    "ai_word_per1k": {
+      "mean": 1.358,
+      "sd": 1.568
+    },
+    "neg_assert_per1k": {
+      "mean": 0.076,
+      "sd": 0.297
+    },
+    "empty_bigword_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "connective_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "translationese_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "cliche_metaphor_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "not_but_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "omni_verb_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "colon_enum_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "paren_ru_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "quote_combo_per1k": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "adj_para_sim": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "para_head_repeat": {
+      "mean": 0.0,
+      "sd": 0.0
+    }
+  }
+}

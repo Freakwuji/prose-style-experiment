@@ -1,0 +1,4088 @@
+{
+ "generated": "2026-12-01T08:07:49",
+ "root": "D:\\My World\\Study\\项目\\文风",
+ "batches": [
+  {
+   "batch": "reg1",
+   "dir": "results\\samples_reg1",
+   "n": 24,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 789,
+   "chars_max": 1324,
+   "chars_sum": 24480,
+   "first_write": "2026-11-30T08:10:05",
+   "last_write": "2026-11-30T08:13:38",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1324,
+     "mtime": "2026-11-30T08:10:25"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 1009,
+     "mtime": "2026-11-30T08:10:14"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1001,
+     "mtime": "2026-11-30T08:10:27"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 789,
+     "mtime": "2026-11-30T08:10:52"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 948,
+     "mtime": "2026-11-30T08:10:19"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 1039,
+     "mtime": "2026-11-30T08:10:36"
+    },
+    {
+     "file": "a_v07.md",
+     "chars": 1028,
+     "mtime": "2026-11-30T08:11:28"
+    },
+    {
+     "file": "a_v08.md",
+     "chars": 1015,
+     "mtime": "2026-11-30T08:10:27"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 1279,
+     "mtime": "2026-11-30T08:10:40"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 996,
+     "mtime": "2026-11-30T08:10:14"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1026,
+     "mtime": "2026-11-30T08:10:05"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 1034,
+     "mtime": "2026-11-30T08:13:29"
+    },
+    {
+     "file": "b_v05.md",
+     "chars": 1004,
+     "mtime": "2026-11-30T08:10:19"
+    },
+    {
+     "file": "b_v06.md",
+     "chars": 841,
+     "mtime": "2026-11-30T08:10:55"
+    },
+    {
+     "file": "b_v07.md",
+     "chars": 1002,
+     "mtime": "2026-11-30T08:11:28"
+    },
+    {
+     "file": "b_v08.md",
+     "chars": 1111,
+     "mtime": "2026-11-30T08:13:24"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 1102,
+     "mtime": "2026-11-30T08:10:52"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 1068,
+     "mtime": "2026-11-30T08:10:30"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 966,
+     "mtime": "2026-11-30T08:10:42"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 981,
+     "mtime": "2026-11-30T08:13:32"
+    },
+    {
+     "file": "c_v05.md",
+     "chars": 1091,
+     "mtime": "2026-11-30T08:10:31"
+    },
+    {
+     "file": "c_v06.md",
+     "chars": 979,
+     "mtime": "2026-11-30T08:12:50"
+    },
+    {
+     "file": "c_v07.md",
+     "chars": 812,
+     "mtime": "2026-11-30T08:11:28"
+    },
+    {
+     "file": "c_v08.md",
+     "chars": 1035,
+     "mtime": "2026-11-30T08:13:38"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg1",
+   "prompts_n": 24,
+   "prompts_mtime": "2026-11-30T08:07:37",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg1\\_meta.json"
+  },
+  {
+   "batch": "reg2",
+   "dir": "results\\samples_reg2",
+   "n": 18,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 709,
+   "chars_max": 1087,
+   "chars_sum": 17012,
+   "first_write": "2026-11-30T08:16:58",
+   "last_write": "2026-11-30T08:20:52",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1006,
+     "mtime": "2026-11-30T08:20:52"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 737,
+     "mtime": "2026-11-30T08:16:58"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1021,
+     "mtime": "2026-11-30T08:17:42"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 709,
+     "mtime": "2026-11-30T08:19:41"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 988,
+     "mtime": "2026-11-30T08:18:18"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 1060,
+     "mtime": "2026-11-30T08:17:02"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 1011,
+     "mtime": "2026-11-30T08:20:52"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 816,
+     "mtime": "2026-11-30T08:17:29"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1020,
+     "mtime": "2026-11-30T08:17:26"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 794,
+     "mtime": "2026-11-30T08:19:48"
+    },
+    {
+     "file": "b_v05.md",
+     "chars": 1001,
+     "mtime": "2026-11-30T08:18:18"
+    },
+    {
+     "file": "b_v06.md",
+     "chars": 1034,
+     "mtime": "2026-11-30T08:16:58"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 1024,
+     "mtime": "2026-11-30T08:20:52"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 798,
+     "mtime": "2026-11-30T08:17:29"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 1053,
+     "mtime": "2026-11-30T08:17:26"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 793,
+     "mtime": "2026-11-30T08:19:38"
+    },
+    {
+     "file": "c_v05.md",
+     "chars": 1087,
+     "mtime": "2026-11-30T08:18:57"
+    },
+    {
+     "file": "c_v06.md",
+     "chars": 1060,
+     "mtime": "2026-11-30T08:17:16"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg2",
+   "prompts_n": 18,
+   "prompts_mtime": "2026-11-30T08:14:53",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg2\\_meta.json"
+  },
+  {
+   "batch": "reg3",
+   "dir": "results\\samples_reg3",
+   "n": 21,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 707,
+   "chars_max": 1132,
+   "chars_sum": 20145,
+   "first_write": "2026-11-30T08:20:49",
+   "last_write": "2026-11-30T08:25:45",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1097,
+     "mtime": "2026-11-30T08:21:32"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 709,
+     "mtime": "2026-11-30T08:25:05"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1002,
+     "mtime": "2026-11-30T08:22:00"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 1022,
+     "mtime": "2026-11-30T08:21:10"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 1003,
+     "mtime": "2026-11-30T08:21:44"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 707,
+     "mtime": "2026-11-30T08:22:31"
+    },
+    {
+     "file": "a_v07.md",
+     "chars": 1073,
+     "mtime": "2026-11-30T08:23:03"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 1124,
+     "mtime": "2026-11-30T08:22:20"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 794,
+     "mtime": "2026-11-30T08:25:45"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1013,
+     "mtime": "2026-11-30T08:22:27"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 1113,
+     "mtime": "2026-11-30T08:21:38"
+    },
+    {
+     "file": "b_v05.md",
+     "chars": 1053,
+     "mtime": "2026-11-30T08:22:27"
+    },
+    {
+     "file": "b_v06.md",
+     "chars": 773,
+     "mtime": "2026-11-30T08:21:37"
+    },
+    {
+     "file": "b_v07.md",
+     "chars": 856,
+     "mtime": "2026-11-30T08:23:18"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 1132,
+     "mtime": "2026-11-30T08:23:16"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 779,
+     "mtime": "2026-11-30T08:20:49"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 938,
+     "mtime": "2026-11-30T08:22:29"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 1046,
+     "mtime": "2026-11-30T08:21:28"
+    },
+    {
+     "file": "c_v05.md",
+     "chars": 1024,
+     "mtime": "2026-11-30T08:22:05"
+    },
+    {
+     "file": "c_v06.md",
+     "chars": 776,
+     "mtime": "2026-11-30T08:21:37"
+    },
+    {
+     "file": "c_v07.md",
+     "chars": 1111,
+     "mtime": "2026-11-30T08:23:53"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg3",
+   "prompts_n": 21,
+   "prompts_mtime": "2026-11-30T08:19:18",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg3\\_meta.json"
+  },
+  {
+   "batch": "reg4",
+   "dir": "results\\samples_reg4",
+   "n": 12,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 945,
+   "chars_max": 1135,
+   "chars_sum": 12679,
+   "first_write": "2026-11-30T08:25:31",
+   "last_write": "2026-11-30T08:34:40",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 959,
+     "mtime": "2026-11-30T08:34:02"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 1121,
+     "mtime": "2026-11-30T08:26:29"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1119,
+     "mtime": "2026-11-30T08:29:21"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 1011,
+     "mtime": "2026-11-30T08:26:12"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 945,
+     "mtime": "2026-11-30T08:34:11"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 1105,
+     "mtime": "2026-11-30T08:26:29"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1135,
+     "mtime": "2026-11-30T08:28:40"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 1050,
+     "mtime": "2026-11-30T08:25:31"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 1010,
+     "mtime": "2026-11-30T08:34:40"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 1081,
+     "mtime": "2026-11-30T08:26:16"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 1090,
+     "mtime": "2026-11-30T08:29:25"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 1053,
+     "mtime": "2026-11-30T08:26:12"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg4",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T08:20:17",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg4\\_meta.json"
+  },
+  {
+   "batch": "reg5c",
+   "dir": "results\\samples_reg5c",
+   "n": 15,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 729,
+   "chars_max": 1117,
+   "chars_sum": 13580,
+   "first_write": "2026-11-30T08:30:24",
+   "last_write": "2026-11-30T08:37:39",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1001,
+     "mtime": "2026-11-30T08:31:28"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 980,
+     "mtime": "2026-11-30T08:31:42"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 871,
+     "mtime": "2026-11-30T08:33:14"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 920,
+     "mtime": "2026-11-30T08:36:58"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 730,
+     "mtime": "2026-11-30T08:36:50"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 1002,
+     "mtime": "2026-11-30T08:31:58"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 957,
+     "mtime": "2026-11-30T08:31:58"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1051,
+     "mtime": "2026-11-30T08:36:45"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 787,
+     "mtime": "2026-11-30T08:34:45"
+    },
+    {
+     "file": "b_v05.md",
+     "chars": 729,
+     "mtime": "2026-11-30T08:37:15"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 988,
+     "mtime": "2026-11-30T08:30:24"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 908,
+     "mtime": "2026-11-30T08:33:14"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 1117,
+     "mtime": "2026-11-30T08:36:18"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 788,
+     "mtime": "2026-11-30T08:37:39"
+    },
+    {
+     "file": "c_v05.md",
+     "chars": 751,
+     "mtime": "2026-11-30T08:37:22"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "reg9",
+   "dir": "results\\samples_reg9",
+   "n": 10,
+   "arms": [
+    "r0",
+    "r1",
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "chars_min": 799,
+   "chars_max": 1178,
+   "chars_sum": 10399,
+   "first_write": "2026-11-30T11:56:08",
+   "last_write": "2026-11-30T12:04:15",
+   "files": [
+    {
+     "file": "r0_b.md",
+     "chars": 801,
+     "mtime": "2026-11-30T11:56:18"
+    },
+    {
+     "file": "r0_c.md",
+     "chars": 799,
+     "mtime": "2026-11-30T11:56:08"
+    },
+    {
+     "file": "r1_b.md",
+     "chars": 1143,
+     "mtime": "2026-11-30T11:57:48"
+    },
+    {
+     "file": "r1_c.md",
+     "chars": 1055,
+     "mtime": "2026-11-30T11:57:44"
+    },
+    {
+     "file": "r2_b.md",
+     "chars": 1133,
+     "mtime": "2026-11-30T11:56:56"
+    },
+    {
+     "file": "r2_c.md",
+     "chars": 1178,
+     "mtime": "2026-11-30T11:57:16"
+    },
+    {
+     "file": "r3_b.md",
+     "chars": 1110,
+     "mtime": "2026-11-30T11:57:24"
+    },
+    {
+     "file": "r3_c.md",
+     "chars": 1032,
+     "mtime": "2026-11-30T12:04:15"
+    },
+    {
+     "file": "r4_b.md",
+     "chars": 1080,
+     "mtime": "2026-11-30T12:03:35"
+    },
+    {
+     "file": "r4_c.md",
+     "chars": 1068,
+     "mtime": "2026-11-30T12:03:45"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg9",
+   "prompts_n": 10,
+   "prompts_mtime": "2026-11-30T11:51:28",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg9\\_meta.json"
+  },
+  {
+   "batch": "reg10",
+   "dir": "results\\samples_reg10",
+   "n": 12,
+   "arms": [
+    "pa",
+    "pb",
+    "pc"
+   ],
+   "chars_min": 716,
+   "chars_max": 1160,
+   "chars_sum": 12206,
+   "first_write": "2026-11-30T12:08:22",
+   "last_write": "2026-11-30T12:13:03",
+   "files": [
+    {
+     "file": "pa_b1.md",
+     "chars": 1058,
+     "mtime": "2026-11-30T12:13:02"
+    },
+    {
+     "file": "pa_b2.md",
+     "chars": 1052,
+     "mtime": "2026-11-30T12:13:03"
+    },
+    {
+     "file": "pa_c1.md",
+     "chars": 1077,
+     "mtime": "2026-11-30T12:12:43"
+    },
+    {
+     "file": "pa_c2.md",
+     "chars": 1160,
+     "mtime": "2026-11-30T12:08:22"
+    },
+    {
+     "file": "pb_b1.md",
+     "chars": 1122,
+     "mtime": "2026-11-30T12:09:01"
+    },
+    {
+     "file": "pb_b2.md",
+     "chars": 1122,
+     "mtime": "2026-11-30T12:09:24"
+    },
+    {
+     "file": "pb_c1.md",
+     "chars": 849,
+     "mtime": "2026-11-30T12:10:53"
+    },
+    {
+     "file": "pb_c2.md",
+     "chars": 716,
+     "mtime": "2026-11-30T12:08:40"
+    },
+    {
+     "file": "pc_b1.md",
+     "chars": 828,
+     "mtime": "2026-11-30T12:10:48"
+    },
+    {
+     "file": "pc_b2.md",
+     "chars": 1078,
+     "mtime": "2026-11-30T12:09:02"
+    },
+    {
+     "file": "pc_c1.md",
+     "chars": 1091,
+     "mtime": "2026-11-30T12:09:26"
+    },
+    {
+     "file": "pc_c2.md",
+     "chars": 1053,
+     "mtime": "2026-11-30T12:09:26"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg10",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T12:04:26",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg10\\_meta.json"
+  },
+  {
+   "batch": "reg11",
+   "dir": "results\\samples_reg11",
+   "n": 12,
+   "arms": [
+    "qa",
+    "qb",
+    "qc"
+   ],
+   "chars_min": 993,
+   "chars_max": 1145,
+   "chars_sum": 12997,
+   "first_write": "2026-11-30T12:18:30",
+   "last_write": "2026-11-30T12:23:43",
+   "files": [
+    {
+     "file": "qa_b1.md",
+     "chars": 1145,
+     "mtime": "2026-11-30T12:21:41"
+    },
+    {
+     "file": "qa_b2.md",
+     "chars": 1118,
+     "mtime": "2026-11-30T12:21:41"
+    },
+    {
+     "file": "qa_c1.md",
+     "chars": 1068,
+     "mtime": "2026-11-30T12:21:41"
+    },
+    {
+     "file": "qa_c2.md",
+     "chars": 1126,
+     "mtime": "2026-11-30T12:20:31"
+    },
+    {
+     "file": "qb_b1.md",
+     "chars": 1036,
+     "mtime": "2026-11-30T12:22:57"
+    },
+    {
+     "file": "qb_b2.md",
+     "chars": 993,
+     "mtime": "2026-11-30T12:23:43"
+    },
+    {
+     "file": "qb_c1.md",
+     "chars": 1097,
+     "mtime": "2026-11-30T12:18:30"
+    },
+    {
+     "file": "qb_c2.md",
+     "chars": 1086,
+     "mtime": "2026-11-30T12:19:08"
+    },
+    {
+     "file": "qc_b1.md",
+     "chars": 1081,
+     "mtime": "2026-11-30T12:20:34"
+    },
+    {
+     "file": "qc_b2.md",
+     "chars": 1097,
+     "mtime": "2026-11-30T12:23:14"
+    },
+    {
+     "file": "qc_c1.md",
+     "chars": 1076,
+     "mtime": "2026-11-30T12:22:36"
+    },
+    {
+     "file": "qc_c2.md",
+     "chars": 1074,
+     "mtime": "2026-11-30T12:23:24"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg11",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T12:15:38",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg11\\_meta.json"
+  },
+  {
+   "batch": "reg12",
+   "dir": "results\\samples_reg12",
+   "n": 12,
+   "arms": [
+    "ua",
+    "ub",
+    "uc"
+   ],
+   "chars_min": 988,
+   "chars_max": 1185,
+   "chars_sum": 12953,
+   "first_write": "2026-11-30T12:27:30",
+   "last_write": "2026-11-30T12:32:49",
+   "files": [
+    {
+     "file": "ua_b1.md",
+     "chars": 1087,
+     "mtime": "2026-11-30T12:27:30"
+    },
+    {
+     "file": "ua_b2.md",
+     "chars": 1088,
+     "mtime": "2026-11-30T12:28:15"
+    },
+    {
+     "file": "ua_c1.md",
+     "chars": 1185,
+     "mtime": "2026-11-30T12:32:49"
+    },
+    {
+     "file": "ua_c2.md",
+     "chars": 1074,
+     "mtime": "2026-11-30T12:32:02"
+    },
+    {
+     "file": "ub_b1.md",
+     "chars": 1111,
+     "mtime": "2026-11-30T12:32:38"
+    },
+    {
+     "file": "ub_b2.md",
+     "chars": 1087,
+     "mtime": "2026-11-30T12:32:47"
+    },
+    {
+     "file": "ub_c1.md",
+     "chars": 1076,
+     "mtime": "2026-11-30T12:30:32"
+    },
+    {
+     "file": "ub_c2.md",
+     "chars": 1162,
+     "mtime": "2026-11-30T12:31:34"
+    },
+    {
+     "file": "uc_b1.md",
+     "chars": 1043,
+     "mtime": "2026-11-30T12:31:34"
+    },
+    {
+     "file": "uc_b2.md",
+     "chars": 1014,
+     "mtime": "2026-11-30T12:29:14"
+    },
+    {
+     "file": "uc_c1.md",
+     "chars": 1038,
+     "mtime": "2026-11-30T12:29:26"
+    },
+    {
+     "file": "uc_c2.md",
+     "chars": 988,
+     "mtime": "2026-11-30T12:29:35"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg12",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T12:23:45",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg12\\_meta.json"
+  },
+  {
+   "batch": "reg13",
+   "dir": "results\\samples_reg13",
+   "n": 12,
+   "arms": [
+    "va",
+    "vb",
+    "vc"
+   ],
+   "chars_min": 798,
+   "chars_max": 1167,
+   "chars_sum": 12126,
+   "first_write": "2026-11-30T12:37:10",
+   "last_write": "2026-11-30T12:46:34",
+   "files": [
+    {
+     "file": "va_b1.md",
+     "chars": 1067,
+     "mtime": "2026-11-30T12:44:24"
+    },
+    {
+     "file": "va_b2.md",
+     "chars": 1020,
+     "mtime": "2026-11-30T12:44:02"
+    },
+    {
+     "file": "va_c1.md",
+     "chars": 956,
+     "mtime": "2026-11-30T12:44:41"
+    },
+    {
+     "file": "va_c2.md",
+     "chars": 1167,
+     "mtime": "2026-11-30T12:41:52"
+    },
+    {
+     "file": "vb_b1.md",
+     "chars": 1081,
+     "mtime": "2026-11-30T12:41:25"
+    },
+    {
+     "file": "vb_b2.md",
+     "chars": 1095,
+     "mtime": "2026-11-30T12:41:52"
+    },
+    {
+     "file": "vb_c1.md",
+     "chars": 1081,
+     "mtime": "2026-11-30T12:46:12"
+    },
+    {
+     "file": "vb_c2.md",
+     "chars": 1073,
+     "mtime": "2026-11-30T12:46:34"
+    },
+    {
+     "file": "vc_b1.md",
+     "chars": 1048,
+     "mtime": "2026-11-30T12:46:12"
+    },
+    {
+     "file": "vc_b2.md",
+     "chars": 928,
+     "mtime": "2026-11-30T12:37:10"
+    },
+    {
+     "file": "vc_c1.md",
+     "chars": 798,
+     "mtime": "2026-11-30T12:37:43"
+    },
+    {
+     "file": "vc_c2.md",
+     "chars": 812,
+     "mtime": "2026-11-30T12:37:43"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg13",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T12:33:39",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg13\\_meta.json"
+  },
+  {
+   "batch": "reg14",
+   "dir": "results\\samples_reg14",
+   "n": 12,
+   "arms": [
+    "xa",
+    "xb",
+    "xc"
+   ],
+   "chars_min": 1080,
+   "chars_max": 1235,
+   "chars_sum": 13523,
+   "first_write": "2026-11-30T12:45:28",
+   "last_write": "2026-11-30T12:53:47",
+   "files": [
+    {
+     "file": "xa_b1.md",
+     "chars": 1180,
+     "mtime": "2026-11-30T12:51:15"
+    },
+    {
+     "file": "xa_b2.md",
+     "chars": 1109,
+     "mtime": "2026-11-30T12:51:15"
+    },
+    {
+     "file": "xa_c1.md",
+     "chars": 1235,
+     "mtime": "2026-11-30T12:50:41"
+    },
+    {
+     "file": "xa_c2.md",
+     "chars": 1141,
+     "mtime": "2026-11-30T12:49:35"
+    },
+    {
+     "file": "xb_b1.md",
+     "chars": 1106,
+     "mtime": "2026-11-30T12:53:19"
+    },
+    {
+     "file": "xb_b2.md",
+     "chars": 1094,
+     "mtime": "2026-11-30T12:53:47"
+    },
+    {
+     "file": "xb_c1.md",
+     "chars": 1113,
+     "mtime": "2026-11-30T12:45:55"
+    },
+    {
+     "file": "xb_c2.md",
+     "chars": 1106,
+     "mtime": "2026-11-30T12:47:10"
+    },
+    {
+     "file": "xc_b1.md",
+     "chars": 1123,
+     "mtime": "2026-11-30T12:46:51"
+    },
+    {
+     "file": "xc_b2.md",
+     "chars": 1080,
+     "mtime": "2026-11-30T12:45:28"
+    },
+    {
+     "file": "xc_c1.md",
+     "chars": 1132,
+     "mtime": "2026-11-30T12:47:16"
+    },
+    {
+     "file": "xc_c2.md",
+     "chars": 1104,
+     "mtime": "2026-11-30T12:46:53"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg14",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T12:43:19",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg14\\_meta.json"
+  },
+  {
+   "batch": "reg15",
+   "dir": "results\\samples_reg15",
+   "n": 12,
+   "arms": [
+    "ya",
+    "yb"
+   ],
+   "chars_min": 989,
+   "chars_max": 1152,
+   "chars_sum": 12739,
+   "first_write": "2026-11-30T13:01:35",
+   "last_write": "2026-11-30T13:07:03",
+   "files": [
+    {
+     "file": "ya_b1.md",
+     "chars": 1041,
+     "mtime": "2026-11-30T13:04:26"
+    },
+    {
+     "file": "ya_b2.md",
+     "chars": 989,
+     "mtime": "2026-11-30T13:04:26"
+    },
+    {
+     "file": "ya_b3.md",
+     "chars": 993,
+     "mtime": "2026-11-30T13:04:48"
+    },
+    {
+     "file": "ya_c1.md",
+     "chars": 1091,
+     "mtime": "2026-11-30T13:04:16"
+    },
+    {
+     "file": "ya_c2.md",
+     "chars": 1137,
+     "mtime": "2026-11-30T13:04:03"
+    },
+    {
+     "file": "ya_c3.md",
+     "chars": 1048,
+     "mtime": "2026-11-30T13:04:26"
+    },
+    {
+     "file": "yb_b1.md",
+     "chars": 1152,
+     "mtime": "2026-11-30T13:01:35"
+    },
+    {
+     "file": "yb_b2.md",
+     "chars": 1083,
+     "mtime": "2026-11-30T13:02:09"
+    },
+    {
+     "file": "yb_b3.md",
+     "chars": 1083,
+     "mtime": "2026-11-30T13:04:46"
+    },
+    {
+     "file": "yb_c1.md",
+     "chars": 1053,
+     "mtime": "2026-11-30T13:07:03"
+    },
+    {
+     "file": "yb_c2.md",
+     "chars": 1005,
+     "mtime": "2026-11-30T13:07:03"
+    },
+    {
+     "file": "yb_c3.md",
+     "chars": 1064,
+     "mtime": "2026-11-30T13:07:03"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg15",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T12:54:47",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg15\\_meta.json"
+  },
+  {
+   "batch": "reg16",
+   "dir": "results\\samples_reg16",
+   "n": 12,
+   "arms": [
+    "za",
+    "zb",
+    "zc"
+   ],
+   "chars_min": 1040,
+   "chars_max": 1279,
+   "chars_sum": 13708,
+   "first_write": "2026-11-30T13:17:36",
+   "last_write": "2026-11-30T13:29:04",
+   "files": [
+    {
+     "file": "za_b1.md",
+     "chars": 1279,
+     "mtime": "2026-11-30T13:21:09"
+    },
+    {
+     "file": "za_b2.md",
+     "chars": 1158,
+     "mtime": "2026-11-30T13:21:48"
+    },
+    {
+     "file": "za_c1.md",
+     "chars": 1150,
+     "mtime": "2026-11-30T13:21:09"
+    },
+    {
+     "file": "za_c2.md",
+     "chars": 1040,
+     "mtime": "2026-11-30T13:24:48"
+    },
+    {
+     "file": "zb_b1.md",
+     "chars": 1057,
+     "mtime": "2026-11-30T13:25:13"
+    },
+    {
+     "file": "zb_b2.md",
+     "chars": 1063,
+     "mtime": "2026-11-30T13:25:36"
+    },
+    {
+     "file": "zb_c1.md",
+     "chars": 1267,
+     "mtime": "2026-11-30T13:28:35"
+    },
+    {
+     "file": "zb_c2.md",
+     "chars": 1200,
+     "mtime": "2026-11-30T13:28:35"
+    },
+    {
+     "file": "zc_b1.md",
+     "chars": 1270,
+     "mtime": "2026-11-30T13:29:04"
+    },
+    {
+     "file": "zc_b2.md",
+     "chars": 1069,
+     "mtime": "2026-11-30T13:17:36"
+    },
+    {
+     "file": "zc_c1.md",
+     "chars": 1083,
+     "mtime": "2026-11-30T13:21:48"
+    },
+    {
+     "file": "zc_c2.md",
+     "chars": 1072,
+     "mtime": "2026-11-30T13:22:30"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg16",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T13:08:43",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg16\\_meta.json"
+  },
+  {
+   "batch": "reg17",
+   "dir": "results\\samples_reg17",
+   "n": 12,
+   "arms": [
+    "ba",
+    "bb",
+    "bc"
+   ],
+   "chars_min": 1054,
+   "chars_max": 1250,
+   "chars_sum": 13530,
+   "first_write": "2026-11-30T13:38:30",
+   "last_write": "2026-11-30T13:50:10",
+   "files": [
+    {
+     "file": "ba_b1.md",
+     "chars": 1112,
+     "mtime": "2026-11-30T13:44:07"
+    },
+    {
+     "file": "ba_b2.md",
+     "chars": 1089,
+     "mtime": "2026-11-30T13:45:51"
+    },
+    {
+     "file": "ba_c1.md",
+     "chars": 1059,
+     "mtime": "2026-11-30T13:45:00"
+    },
+    {
+     "file": "ba_c2.md",
+     "chars": 1166,
+     "mtime": "2026-11-30T13:40:25"
+    },
+    {
+     "file": "bb_b1.md",
+     "chars": 1113,
+     "mtime": "2026-11-30T13:40:40"
+    },
+    {
+     "file": "bb_b2.md",
+     "chars": 1054,
+     "mtime": "2026-11-30T13:39:28"
+    },
+    {
+     "file": "bb_c1.md",
+     "chars": 1250,
+     "mtime": "2026-11-30T13:38:30"
+    },
+    {
+     "file": "bb_c2.md",
+     "chars": 1082,
+     "mtime": "2026-11-30T13:49:25"
+    },
+    {
+     "file": "bc_b1.md",
+     "chars": 1136,
+     "mtime": "2026-11-30T13:48:19"
+    },
+    {
+     "file": "bc_b2.md",
+     "chars": 1167,
+     "mtime": "2026-11-30T13:50:10"
+    },
+    {
+     "file": "bc_c1.md",
+     "chars": 1175,
+     "mtime": "2026-11-30T13:48:34"
+    },
+    {
+     "file": "bc_c2.md",
+     "chars": 1127,
+     "mtime": "2026-11-30T13:49:37"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg17",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T13:29:12",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg17\\_meta.json"
+  },
+  {
+   "batch": "reg18",
+   "dir": "results\\samples_reg18",
+   "n": 12,
+   "arms": [
+    "db",
+    "dc"
+   ],
+   "chars_min": 938,
+   "chars_max": 1352,
+   "chars_sum": 12928,
+   "first_write": "2026-11-30T14:14:31",
+   "last_write": "2026-11-30T14:23:09",
+   "files": [
+    {
+     "file": "db_b1.md",
+     "chars": 1009,
+     "mtime": "2026-11-30T14:14:31"
+    },
+    {
+     "file": "db_b2.md",
+     "chars": 1013,
+     "mtime": "2026-11-30T14:16:00"
+    },
+    {
+     "file": "db_b3.md",
+     "chars": 1020,
+     "mtime": "2026-11-30T14:16:00"
+    },
+    {
+     "file": "db_b4.md",
+     "chars": 987,
+     "mtime": "2026-11-30T14:16:00"
+    },
+    {
+     "file": "db_b5.md",
+     "chars": 960,
+     "mtime": "2026-11-30T14:14:31"
+    },
+    {
+     "file": "db_b6.md",
+     "chars": 938,
+     "mtime": "2026-11-30T14:16:20"
+    },
+    {
+     "file": "dc_c1.md",
+     "chars": 1138,
+     "mtime": "2026-11-30T14:22:07"
+    },
+    {
+     "file": "dc_c2.md",
+     "chars": 1352,
+     "mtime": "2026-11-30T14:19:59"
+    },
+    {
+     "file": "dc_c3.md",
+     "chars": 1219,
+     "mtime": "2026-11-30T14:22:07"
+    },
+    {
+     "file": "dc_c4.md",
+     "chars": 1118,
+     "mtime": "2026-11-30T14:22:07"
+    },
+    {
+     "file": "dc_c5.md",
+     "chars": 1102,
+     "mtime": "2026-11-30T14:22:33"
+    },
+    {
+     "file": "dc_c6.md",
+     "chars": 1072,
+     "mtime": "2026-11-30T14:23:09"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg18",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T13:50:50",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg18\\_meta.json"
+  },
+  {
+   "batch": "reg19",
+   "dir": "results\\samples_reg19",
+   "n": 10,
+   "arms": [
+    "ea",
+    "eb"
+   ],
+   "chars_min": 1088,
+   "chars_max": 1201,
+   "chars_sum": 11417,
+   "first_write": "2026-11-30T14:31:03",
+   "last_write": "2026-11-30T14:48:20",
+   "files": [
+    {
+     "file": "ea_a1.md",
+     "chars": 1166,
+     "mtime": "2026-11-30T14:31:03"
+    },
+    {
+     "file": "ea_a2.md",
+     "chars": 1110,
+     "mtime": "2026-11-30T14:45:16"
+    },
+    {
+     "file": "ea_a3.md",
+     "chars": 1151,
+     "mtime": "2026-11-30T14:45:24"
+    },
+    {
+     "file": "ea_a4.md",
+     "chars": 1111,
+     "mtime": "2026-11-30T14:41:24"
+    },
+    {
+     "file": "ea_a5.md",
+     "chars": 1201,
+     "mtime": "2026-11-30T14:45:16"
+    },
+    {
+     "file": "eb_b1.md",
+     "chars": 1174,
+     "mtime": "2026-11-30T14:34:18"
+    },
+    {
+     "file": "eb_b2.md",
+     "chars": 1181,
+     "mtime": "2026-11-30T14:38:32"
+    },
+    {
+     "file": "eb_b3.md",
+     "chars": 1136,
+     "mtime": "2026-11-30T14:48:07"
+    },
+    {
+     "file": "eb_b4.md",
+     "chars": 1099,
+     "mtime": "2026-11-30T14:47:42"
+    },
+    {
+     "file": "eb_b5.md",
+     "chars": 1088,
+     "mtime": "2026-11-30T14:48:20"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg19",
+   "prompts_n": 10,
+   "prompts_mtime": "2026-11-30T14:23:51",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg19\\_meta.json"
+  },
+  {
+   "batch": "reg20",
+   "dir": "results\\samples_reg20",
+   "n": 8,
+   "arms": [
+    "fa",
+    "fb"
+   ],
+   "chars_min": 997,
+   "chars_max": 1312,
+   "chars_sum": 9070,
+   "first_write": "2026-11-30T15:01:27",
+   "last_write": "2026-11-30T15:12:00",
+   "files": [
+    {
+     "file": "fa_b1.md",
+     "chars": 1269,
+     "mtime": "2026-11-30T15:08:37"
+    },
+    {
+     "file": "fa_b2.md",
+     "chars": 1312,
+     "mtime": "2026-11-30T15:07:50"
+    },
+    {
+     "file": "fa_b3.md",
+     "chars": 1266,
+     "mtime": "2026-11-30T15:08:00"
+    },
+    {
+     "file": "fa_b4.md",
+     "chars": 1211,
+     "mtime": "2026-11-30T15:08:48"
+    },
+    {
+     "file": "fb_c1.md",
+     "chars": 1010,
+     "mtime": "2026-11-30T15:01:27"
+    },
+    {
+     "file": "fb_c2.md",
+     "chars": 1002,
+     "mtime": "2026-11-30T15:12:00"
+    },
+    {
+     "file": "fb_c3.md",
+     "chars": 1003,
+     "mtime": "2026-11-30T15:12:00"
+    },
+    {
+     "file": "fb_c4.md",
+     "chars": 997,
+     "mtime": "2026-11-30T15:10:53"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_reg20",
+   "prompts_n": 8,
+   "prompts_mtime": "2026-11-30T14:48:15",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg20\\_meta.json"
+  },
+  {
+   "batch": "reg21",
+   "dir": "results\\samples_reg21",
+   "n": 12,
+   "arms": [
+    "ga",
+    "gb",
+    "gc"
+   ],
+   "chars_min": 1024,
+   "chars_max": 1229,
+   "chars_sum": 13302,
+   "first_write": "2026-11-30T15:30:04",
+   "last_write": "2026-11-30T15:46:34",
+   "files": [
+    {
+     "file": "ga_b1.md",
+     "chars": 1229,
+     "mtime": "2026-11-30T15:32:36"
+    },
+    {
+     "file": "ga_b2.md",
+     "chars": 1136,
+     "mtime": "2026-11-30T15:38:32"
+    },
+    {
+     "file": "ga_c1.md",
+     "chars": 1119,
+     "mtime": "2026-11-30T15:42:18"
+    },
+    {
+     "file": "ga_c2.md",
+     "chars": 1085,
+     "mtime": "2026-11-30T15:46:34"
+    },
+    {
+     "file": "gb_b1.md",
+     "chars": 1153,
+     "mtime": "2026-11-30T15:31:50"
+    },
+    {
+     "file": "gb_b2.md",
+     "chars": 1100,
+     "mtime": "2026-11-30T15:35:22"
+    },
+    {
+     "file": "gb_c1.md",
+     "chars": 1110,
+     "mtime": "2026-11-30T15:38:09"
+    },
+    {
+     "file": "gb_c2.md",
+     "chars": 1195,
+     "mtime": "2026-11-30T15:41:20"
+    },
+    {
+     "file": "gc_b1.md",
+     "chars": 1071,
+     "mtime": "2026-11-30T15:30:04"
+    },
+    {
+     "file": "gc_b2.md",
+     "chars": 1051,
+     "mtime": "2026-11-30T15:36:59"
+    },
+    {
+     "file": "gc_c1.md",
+     "chars": 1029,
+     "mtime": "2026-11-30T15:40:07"
+    },
+    {
+     "file": "gc_c2.md",
+     "chars": 1024,
+     "mtime": "2026-11-30T15:43:26"
+    }
+   ],
+   "ready": {
+    "has_ready": true,
+    "n_entries": 12,
+    "mismatch": [],
+    "missing": [],
+    "extra": [],
+    "ok": true
+   },
+   "prompts_dir": "results\\prompts_reg21",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T15:22:35",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg21\\_meta.json"
+  },
+  {
+   "batch": "reg22",
+   "dir": "results\\samples_reg22",
+   "n": 12,
+   "arms": [
+    "ha",
+    "hb"
+   ],
+   "chars_min": 862,
+   "chars_max": 1329,
+   "chars_sum": 13863,
+   "first_write": "2026-11-30T16:00:02",
+   "last_write": "2026-11-30T16:24:54",
+   "files": [
+    {
+     "file": "ha_b1.md",
+     "chars": 1196,
+     "mtime": "2026-11-30T16:00:56"
+    },
+    {
+     "file": "ha_b2.md",
+     "chars": 1186,
+     "mtime": "2026-11-30T16:05:36"
+    },
+    {
+     "file": "ha_b3.md",
+     "chars": 1076,
+     "mtime": "2026-11-30T16:09:58"
+    },
+    {
+     "file": "ha_c1.md",
+     "chars": 1099,
+     "mtime": "2026-11-30T16:14:24"
+    },
+    {
+     "file": "ha_c2.md",
+     "chars": 1002,
+     "mtime": "2026-11-30T16:17:51"
+    },
+    {
+     "file": "ha_c3.md",
+     "chars": 862,
+     "mtime": "2026-11-30T16:18:40"
+    },
+    {
+     "file": "hb_b1.md",
+     "chars": 1280,
+     "mtime": "2026-11-30T16:00:02"
+    },
+    {
+     "file": "hb_b2.md",
+     "chars": 1207,
+     "mtime": "2026-11-30T16:04:26"
+    },
+    {
+     "file": "hb_b3.md",
+     "chars": 1135,
+     "mtime": "2026-11-30T16:09:38"
+    },
+    {
+     "file": "hb_c1.md",
+     "chars": 1243,
+     "mtime": "2026-11-30T16:14:29"
+    },
+    {
+     "file": "hb_c2.md",
+     "chars": 1248,
+     "mtime": "2026-11-30T16:19:46"
+    },
+    {
+     "file": "hb_c3.md",
+     "chars": 1329,
+     "mtime": "2026-11-30T16:24:54"
+    }
+   ],
+   "ready": {
+    "has_ready": true,
+    "n_entries": 12,
+    "mismatch": [],
+    "missing": [],
+    "extra": [],
+    "ok": true
+   },
+   "prompts_dir": "results\\prompts_reg22",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T15:49:03",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg22\\_meta.json"
+  },
+  {
+   "batch": "reg23",
+   "dir": "results\\samples_reg23",
+   "n": 12,
+   "arms": [
+    "ia",
+    "ib"
+   ],
+   "chars_min": 877,
+   "chars_max": 1271,
+   "chars_sum": 13100,
+   "first_write": "2026-11-30T16:33:42",
+   "last_write": "2026-11-30T17:21:11",
+   "files": [
+    {
+     "file": "ia_b1.md",
+     "chars": 1199,
+     "mtime": "2026-11-30T16:33:42"
+    },
+    {
+     "file": "ia_b2.md",
+     "chars": 961,
+     "mtime": "2026-11-30T16:35:02"
+    },
+    {
+     "file": "ia_b3.md",
+     "chars": 877,
+     "mtime": "2026-11-30T16:35:55"
+    },
+    {
+     "file": "ia_c1.md",
+     "chars": 921,
+     "mtime": "2026-11-30T16:37:51"
+    },
+    {
+     "file": "ia_c2.md",
+     "chars": 1016,
+     "mtime": "2026-11-30T16:38:39"
+    },
+    {
+     "file": "ia_c3.md",
+     "chars": 1035,
+     "mtime": "2026-11-30T16:39:39"
+    },
+    {
+     "file": "ib_b1.md",
+     "chars": 1271,
+     "mtime": "2026-11-30T16:49:17"
+    },
+    {
+     "file": "ib_b2.md",
+     "chars": 1253,
+     "mtime": "2026-11-30T16:56:23"
+    },
+    {
+     "file": "ib_b3.md",
+     "chars": 1164,
+     "mtime": "2026-11-30T17:01:23"
+    },
+    {
+     "file": "ib_c1.md",
+     "chars": 1145,
+     "mtime": "2026-11-30T17:21:11"
+    },
+    {
+     "file": "ib_c2.md",
+     "chars": 1151,
+     "mtime": "2026-11-30T17:12:45"
+    },
+    {
+     "file": "ib_c3.md",
+     "chars": 1107,
+     "mtime": "2026-11-30T17:21:01"
+    }
+   ],
+   "ready": {
+    "has_ready": true,
+    "n_entries": 12,
+    "mismatch": [],
+    "missing": [],
+    "extra": [],
+    "ok": true
+   },
+   "prompts_dir": "results\\prompts_reg23",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-30T16:28:11",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg23\\_meta.json"
+  },
+  {
+   "batch": "reg24",
+   "dir": "results\\samples_reg24",
+   "n": 10,
+   "arms": [
+    "ja"
+   ],
+   "chars_min": 1087,
+   "chars_max": 1278,
+   "chars_sum": 11898,
+   "first_write": "2026-11-30T17:39:31",
+   "last_write": "2026-11-30T18:16:59",
+   "files": [
+    {
+     "file": "ja_b1.md",
+     "chars": 1216,
+     "mtime": "2026-11-30T17:39:31"
+    },
+    {
+     "file": "ja_b2.md",
+     "chars": 1214,
+     "mtime": "2026-11-30T17:46:00"
+    },
+    {
+     "file": "ja_b3.md",
+     "chars": 1140,
+     "mtime": "2026-11-30T17:50:43"
+    },
+    {
+     "file": "ja_b4.md",
+     "chars": 1114,
+     "mtime": "2026-11-30T17:54:31"
+    },
+    {
+     "file": "ja_b5.md",
+     "chars": 1087,
+     "mtime": "2026-11-30T17:57:05"
+    },
+    {
+     "file": "ja_c1.md",
+     "chars": 1278,
+     "mtime": "2026-11-30T17:47:05"
+    },
+    {
+     "file": "ja_c2.md",
+     "chars": 1167,
+     "mtime": "2026-11-30T18:11:19"
+    },
+    {
+     "file": "ja_c3.md",
+     "chars": 1184,
+     "mtime": "2026-11-30T18:11:23"
+    },
+    {
+     "file": "ja_c4.md",
+     "chars": 1235,
+     "mtime": "2026-11-30T18:16:54"
+    },
+    {
+     "file": "ja_c5.md",
+     "chars": 1263,
+     "mtime": "2026-11-30T18:16:59"
+    }
+   ],
+   "ready": {
+    "has_ready": true,
+    "n_entries": 10,
+    "mismatch": [],
+    "missing": [],
+    "extra": [],
+    "ok": true
+   },
+   "prompts_dir": "results\\prompts_reg24",
+   "prompts_n": 10,
+   "prompts_mtime": "2026-11-30T17:25:55",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg24\\_meta.json"
+  },
+  {
+   "batch": "reg25",
+   "dir": "results\\samples_reg25",
+   "n": 8,
+   "arms": [
+    "ka",
+    "kb"
+   ],
+   "chars_min": 870,
+   "chars_max": 1277,
+   "chars_sum": 8573,
+   "first_write": "2026-11-30T21:46:10",
+   "last_write": "2026-11-30T21:46:48",
+   "files": [
+    {
+     "file": "ka_b1.md",
+     "chars": 1277,
+     "mtime": "2026-11-30T21:46:39"
+    },
+    {
+     "file": "ka_b2.md",
+     "chars": 1159,
+     "mtime": "2026-11-30T21:46:39"
+    },
+    {
+     "file": "ka_c1.md",
+     "chars": 1153,
+     "mtime": "2026-11-30T21:46:48"
+    },
+    {
+     "file": "ka_c2.md",
+     "chars": 1070,
+     "mtime": "2026-11-30T21:46:48"
+    },
+    {
+     "file": "kb_b1.md",
+     "chars": 1153,
+     "mtime": "2026-11-30T21:46:10"
+    },
+    {
+     "file": "kb_b2.md",
+     "chars": 960,
+     "mtime": "2026-11-30T21:46:10"
+    },
+    {
+     "file": "kb_c1.md",
+     "chars": 870,
+     "mtime": "2026-11-30T21:46:44"
+    },
+    {
+     "file": "kb_c2.md",
+     "chars": 931,
+     "mtime": "2026-11-30T21:46:44"
+    }
+   ],
+   "ready": {
+    "has_ready": true,
+    "n_entries": 8,
+    "mismatch": [],
+    "missing": [],
+    "extra": [],
+    "ok": true
+   },
+   "prompts_dir": "results\\prompts_reg25",
+   "prompts_n": 8,
+   "prompts_mtime": "2026-11-30T21:42:38",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg25\\_meta.json"
+  },
+  {
+   "batch": "reg26",
+   "dir": "results\\samples_reg26",
+   "n": 8,
+   "arms": [
+    "la",
+    "lb"
+   ],
+   "chars_min": 867,
+   "chars_max": 1257,
+   "chars_sum": 8344,
+   "first_write": "2026-11-30T21:43:55",
+   "last_write": "2026-11-30T21:46:09",
+   "files": [
+    {
+     "file": "la_b1.md",
+     "chars": 1235,
+     "mtime": "2026-11-30T21:44:50"
+    },
+    {
+     "file": "la_b2.md",
+     "chars": 1257,
+     "mtime": "2026-11-30T21:45:47"
+    },
+    {
+     "file": "la_c1.md",
+     "chars": 1182,
+     "mtime": "2026-11-30T21:45:59"
+    },
+    {
+     "file": "la_c2.md",
+     "chars": 1037,
+     "mtime": "2026-11-30T21:46:09"
+    },
+    {
+     "file": "lb_b1.md",
+     "chars": 887,
+     "mtime": "2026-11-30T21:43:55"
+    },
+    {
+     "file": "lb_b2.md",
+     "chars": 948,
+     "mtime": "2026-11-30T21:44:49"
+    },
+    {
+     "file": "lb_c1.md",
+     "chars": 931,
+     "mtime": "2026-11-30T21:44:41"
+    },
+    {
+     "file": "lb_c2.md",
+     "chars": 867,
+     "mtime": "2026-11-30T21:44:19"
+    }
+   ],
+   "ready": {
+    "has_ready": true,
+    "n_entries": 8,
+    "mismatch": [
+     "la_b2.md",
+     "la_c1.md",
+     "la_c2.md"
+    ],
+    "missing": [],
+    "extra": [],
+    "ok": false
+   },
+   "prompts_dir": "results\\prompts_reg26",
+   "prompts_n": 8,
+   "prompts_mtime": "2026-11-30T21:42:38",
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": "results\\prompts_reg26\\_meta.json"
+  },
+  {
+   "batch": "base",
+   "dir": "results\\samples",
+   "n": 51,
+   "arms": [
+    "S1-A1",
+    "S1-A2",
+    "S1-A21",
+    "S1-A22",
+    "S1-A23",
+    "S1-A3",
+    "S1-A31",
+    "S1-A32",
+    "S1-A33",
+    "S1-A34",
+    "S1-A35",
+    "S1-B1",
+    "S1-B2",
+    "S1-B3",
+    "S1-C1",
+    "S1-C2",
+    "S1-C21",
+    "S1-C22",
+    "S1-C23",
+    "S1-C24",
+    "S1-C25",
+    "S1-C3",
+    "S1-D1",
+    "S1-D2",
+    "S1-D21",
+    "S1-D22",
+    "S1-D23",
+    "S1-D24",
+    "S1-D25",
+    "S1-D3",
+    "S1-E1",
+    "S1-E2",
+    "S1-E3",
+    "S2-A1",
+    "S2-A2",
+    "S2-A21",
+    "S2-A22",
+    "S2-A23",
+    "S2-A3",
+    "S2-B1",
+    "S2-B2",
+    "S2-B3",
+    "S2-C1",
+    "S2-C2",
+    "S2-C3",
+    "S2-D1",
+    "S2-D2",
+    "S2-D3",
+    "S2-E1",
+    "S2-E2",
+    "S2-E3"
+   ],
+   "chars_min": 701,
+   "chars_max": 1205,
+   "chars_sum": 47446,
+   "first_write": "2026-11-27T20:45:36",
+   "last_write": "2026-11-27T22:24:03",
+   "files": [
+    {
+     "file": "S1-A1.md",
+     "chars": 830,
+     "mtime": "2026-11-27T20:45:36"
+    },
+    {
+     "file": "S1-A2.md",
+     "chars": 1014,
+     "mtime": "2026-11-27T20:46:11"
+    },
+    {
+     "file": "S1-A21.md",
+     "chars": 991,
+     "mtime": "2026-11-27T22:04:32"
+    },
+    {
+     "file": "S1-A22.md",
+     "chars": 1095,
+     "mtime": "2026-11-27T22:04:20"
+    },
+    {
+     "file": "S1-A23.md",
+     "chars": 944,
+     "mtime": "2026-11-27T22:03:49"
+    },
+    {
+     "file": "S1-A3.md",
+     "chars": 933,
+     "mtime": "2026-11-27T20:45:57"
+    },
+    {
+     "file": "S1-A31.md",
+     "chars": 956,
+     "mtime": "2026-11-27T22:20:39"
+    },
+    {
+     "file": "S1-A32.md",
+     "chars": 743,
+     "mtime": "2026-11-27T22:21:08"
+    },
+    {
+     "file": "S1-A33.md",
+     "chars": 934,
+     "mtime": "2026-11-27T22:20:33"
+    },
+    {
+     "file": "S1-A34.md",
+     "chars": 1140,
+     "mtime": "2026-11-27T22:20:55"
+    },
+    {
+     "file": "S1-A35.md",
+     "chars": 1019,
+     "mtime": "2026-11-27T22:20:45"
+    },
+    {
+     "file": "S1-B1.md",
+     "chars": 872,
+     "mtime": "2026-11-27T20:45:46"
+    },
+    {
+     "file": "S1-B2.md",
+     "chars": 911,
+     "mtime": "2026-11-27T20:45:52"
+    },
+    {
+     "file": "S1-B3.md",
+     "chars": 1025,
+     "mtime": "2026-11-27T20:47:14"
+    },
+    {
+     "file": "S1-C1.md",
+     "chars": 1150,
+     "mtime": "2026-11-27T20:47:20"
+    },
+    {
+     "file": "S1-C2.md",
+     "chars": 1197,
+     "mtime": "2026-11-27T20:47:54"
+    },
+    {
+     "file": "S1-C21.md",
+     "chars": 1026,
+     "mtime": "2026-11-27T22:21:44"
+    },
+    {
+     "file": "S1-C22.md",
+     "chars": 953,
+     "mtime": "2026-11-27T22:21:43"
+    },
+    {
+     "file": "S1-C23.md",
+     "chars": 701,
+     "mtime": "2026-11-27T22:22:43"
+    },
+    {
+     "file": "S1-C24.md",
+     "chars": 1060,
+     "mtime": "2026-11-27T22:21:37"
+    },
+    {
+     "file": "S1-C25.md",
+     "chars": 1162,
+     "mtime": "2026-11-27T22:21:38"
+    },
+    {
+     "file": "S1-C3.md",
+     "chars": 939,
+     "mtime": "2026-11-27T20:47:08"
+    },
+    {
+     "file": "S1-D1.md",
+     "chars": 840,
+     "mtime": "2026-11-27T20:47:43"
+    },
+    {
+     "file": "S1-D2.md",
+     "chars": 833,
+     "mtime": "2026-11-27T20:49:27"
+    },
+    {
+     "file": "S1-D21.md",
+     "chars": 872,
+     "mtime": "2026-11-27T22:24:03"
+    },
+    {
+     "file": "S1-D22.md",
+     "chars": 968,
+     "mtime": "2026-11-27T22:24:00"
+    },
+    {
+     "file": "S1-D23.md",
+     "chars": 861,
+     "mtime": "2026-11-27T22:23:42"
+    },
+    {
+     "file": "S1-D24.md",
+     "chars": 1006,
+     "mtime": "2026-11-27T22:23:35"
+    },
+    {
+     "file": "S1-D25.md",
+     "chars": 878,
+     "mtime": "2026-11-27T22:23:38"
+    },
+    {
+     "file": "S1-D3.md",
+     "chars": 850,
+     "mtime": "2026-11-27T20:49:58"
+    },
+    {
+     "file": "S1-E1.md",
+     "chars": 731,
+     "mtime": "2026-11-27T22:03:57"
+    },
+    {
+     "file": "S1-E2.md",
+     "chars": 860,
+     "mtime": "2026-11-27T22:03:23"
+    },
+    {
+     "file": "S1-E3.md",
+     "chars": 921,
+     "mtime": "2026-11-27T22:04:09"
+    },
+    {
+     "file": "S2-A1.md",
+     "chars": 1205,
+     "mtime": "2026-11-27T20:49:15"
+    },
+    {
+     "file": "S2-A2.md",
+     "chars": 999,
+     "mtime": "2026-11-27T20:49:15"
+    },
+    {
+     "file": "S2-A21.md",
+     "chars": 982,
+     "mtime": "2026-11-27T22:05:26"
+    },
+    {
+     "file": "S2-A22.md",
+     "chars": 872,
+     "mtime": "2026-11-27T22:05:57"
+    },
+    {
+     "file": "S2-A23.md",
+     "chars": 962,
+     "mtime": "2026-11-27T22:06:25"
+    },
+    {
+     "file": "S2-A3.md",
+     "chars": 902,
+     "mtime": "2026-11-27T20:48:53"
+    },
+    {
+     "file": "S2-B1.md",
+     "chars": 862,
+     "mtime": "2026-11-27T20:52:36"
+    },
+    {
+     "file": "S2-B2.md",
+     "chars": 838,
+     "mtime": "2026-11-27T20:52:45"
+    },
+    {
+     "file": "S2-B3.md",
+     "chars": 883,
+     "mtime": "2026-11-27T20:51:56"
+    },
+    {
+     "file": "S2-C1.md",
+     "chars": 857,
+     "mtime": "2026-11-27T20:51:49"
+    },
+    {
+     "file": "S2-C2.md",
+     "chars": 1036,
+     "mtime": "2026-11-27T20:51:47"
+    },
+    {
+     "file": "S2-C3.md",
+     "chars": 794,
+     "mtime": "2026-11-27T20:53:32"
+    },
+    {
+     "file": "S2-D1.md",
+     "chars": 811,
+     "mtime": "2026-11-27T20:54:20"
+    },
+    {
+     "file": "S2-D2.md",
+     "chars": 829,
+     "mtime": "2026-11-27T20:54:56"
+    },
+    {
+     "file": "S2-D3.md",
+     "chars": 895,
+     "mtime": "2026-11-27T20:53:53"
+    },
+    {
+     "file": "S2-E1.md",
+     "chars": 883,
+     "mtime": "2026-11-27T22:06:08"
+    },
+    {
+     "file": "S2-E2.md",
+     "chars": 891,
+     "mtime": "2026-11-27T22:05:37"
+    },
+    {
+     "file": "S2-E3.md",
+     "chars": 730,
+     "mtime": "2026-11-27T22:05:47"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "anchor",
+   "dir": "results\\samples_anchor",
+   "n": 18,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 821,
+   "chars_max": 1192,
+   "chars_sum": 18979,
+   "first_write": "2026-11-29T14:22:43",
+   "last_write": "2026-11-29T14:23:59",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 821,
+     "mtime": "2026-11-29T14:23:37"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 1074,
+     "mtime": "2026-11-29T14:23:59"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1092,
+     "mtime": "2026-11-29T14:23:03"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 1104,
+     "mtime": "2026-11-29T14:23:09"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 974,
+     "mtime": "2026-11-29T14:22:44"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 1192,
+     "mtime": "2026-11-29T14:23:26"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 973,
+     "mtime": "2026-11-29T14:23:51"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 1131,
+     "mtime": "2026-11-29T14:23:59"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1060,
+     "mtime": "2026-11-29T14:23:17"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 1094,
+     "mtime": "2026-11-29T14:23:22"
+    },
+    {
+     "file": "b_v05.md",
+     "chars": 1080,
+     "mtime": "2026-11-29T14:23:12"
+    },
+    {
+     "file": "b_v06.md",
+     "chars": 1162,
+     "mtime": "2026-11-29T14:23:03"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 1082,
+     "mtime": "2026-11-29T14:22:43"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 1081,
+     "mtime": "2026-11-29T14:23:59"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 1033,
+     "mtime": "2026-11-29T14:23:41"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 1035,
+     "mtime": "2026-11-29T14:23:35"
+    },
+    {
+     "file": "c_v05.md",
+     "chars": 999,
+     "mtime": "2026-11-29T14:23:52"
+    },
+    {
+     "file": "c_v06.md",
+     "chars": 992,
+     "mtime": "2026-11-29T14:23:15"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "bon",
+   "dir": "results\\samples_bon",
+   "n": 24,
+   "arms": [
+    "a",
+    "b",
+    "c"
+   ],
+   "chars_min": 771,
+   "chars_max": 1116,
+   "chars_sum": 23886,
+   "first_write": "2026-11-29T14:11:47",
+   "last_write": "2026-11-29T14:16:29",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1030,
+     "mtime": "2026-11-29T14:11:47"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 1063,
+     "mtime": "2026-11-29T14:15:01"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1116,
+     "mtime": "2026-11-29T14:13:36"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 865,
+     "mtime": "2026-11-29T14:12:15"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 1009,
+     "mtime": "2026-11-29T14:12:15"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 1003,
+     "mtime": "2026-11-29T14:15:04"
+    },
+    {
+     "file": "a_v07.md",
+     "chars": 1050,
+     "mtime": "2026-11-29T14:12:18"
+    },
+    {
+     "file": "a_v08.md",
+     "chars": 774,
+     "mtime": "2026-11-29T14:14:31"
+    },
+    {
+     "file": "b_v01.md",
+     "chars": 1062,
+     "mtime": "2026-11-29T14:12:23"
+    },
+    {
+     "file": "b_v02.md",
+     "chars": 1077,
+     "mtime": "2026-11-29T14:16:29"
+    },
+    {
+     "file": "b_v03.md",
+     "chars": 1080,
+     "mtime": "2026-11-29T14:13:40"
+    },
+    {
+     "file": "b_v04.md",
+     "chars": 866,
+     "mtime": "2026-11-29T14:13:06"
+    },
+    {
+     "file": "b_v05.md",
+     "chars": 1108,
+     "mtime": "2026-11-29T14:12:26"
+    },
+    {
+     "file": "b_v06.md",
+     "chars": 1063,
+     "mtime": "2026-11-29T14:15:22"
+    },
+    {
+     "file": "b_v07.md",
+     "chars": 1038,
+     "mtime": "2026-11-29T14:12:33"
+    },
+    {
+     "file": "b_v08.md",
+     "chars": 800,
+     "mtime": "2026-11-29T14:12:15"
+    },
+    {
+     "file": "c_v01.md",
+     "chars": 1028,
+     "mtime": "2026-11-29T14:12:11"
+    },
+    {
+     "file": "c_v02.md",
+     "chars": 1052,
+     "mtime": "2026-11-29T14:15:23"
+    },
+    {
+     "file": "c_v03.md",
+     "chars": 1037,
+     "mtime": "2026-11-29T14:13:53"
+    },
+    {
+     "file": "c_v04.md",
+     "chars": 771,
+     "mtime": "2026-11-29T14:13:11"
+    },
+    {
+     "file": "c_v05.md",
+     "chars": 1049,
+     "mtime": "2026-11-29T14:12:15"
+    },
+    {
+     "file": "c_v06.md",
+     "chars": 1024,
+     "mtime": "2026-11-29T14:15:25"
+    },
+    {
+     "file": "c_v07.md",
+     "chars": 1086,
+     "mtime": "2026-11-29T14:14:15"
+    },
+    {
+     "file": "c_v08.md",
+     "chars": 835,
+     "mtime": "2026-11-29T14:14:34"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "n1",
+   "dir": "results\\samples_n1",
+   "n": 18,
+   "arms": [
+    "T1P1-r1",
+    "T1P1-r2",
+    "T1P1-r3",
+    "T1P2-r1",
+    "T1P2-r2",
+    "T1P2-r3",
+    "T2P1-r1",
+    "T2P1-r2",
+    "T2P1-r3",
+    "T2P2-r1",
+    "T2P2-r2",
+    "T2P2-r3",
+    "T3P1-r1",
+    "T3P1-r2",
+    "T3P1-r3",
+    "T3P2-r1",
+    "T3P2-r2",
+    "T3P2-r3"
+   ],
+   "chars_min": 629,
+   "chars_max": 1124,
+   "chars_sum": 14994,
+   "first_write": "2026-11-28T12:42:16",
+   "last_write": "2026-11-28T12:53:13",
+   "files": [
+    {
+     "file": "T1P1-r1.md",
+     "chars": 1124,
+     "mtime": "2026-11-28T12:42:47"
+    },
+    {
+     "file": "T1P1-r2.md",
+     "chars": 952,
+     "mtime": "2026-11-28T12:43:51"
+    },
+    {
+     "file": "T1P1-r3.md",
+     "chars": 804,
+     "mtime": "2026-11-28T12:44:57"
+    },
+    {
+     "file": "T1P2-r1.md",
+     "chars": 944,
+     "mtime": "2026-11-28T12:45:04"
+    },
+    {
+     "file": "T1P2-r2.md",
+     "chars": 629,
+     "mtime": "2026-11-28T12:48:04"
+    },
+    {
+     "file": "T1P2-r3.md",
+     "chars": 640,
+     "mtime": "2026-11-28T12:48:12"
+    },
+    {
+     "file": "T2P1-r1.md",
+     "chars": 933,
+     "mtime": "2026-11-28T12:42:27"
+    },
+    {
+     "file": "T2P1-r2.md",
+     "chars": 780,
+     "mtime": "2026-11-28T12:44:05"
+    },
+    {
+     "file": "T2P1-r3.md",
+     "chars": 1077,
+     "mtime": "2026-11-28T12:45:08"
+    },
+    {
+     "file": "T2P2-r1.md",
+     "chars": 705,
+     "mtime": "2026-11-28T12:45:20"
+    },
+    {
+     "file": "T2P2-r2.md",
+     "chars": 855,
+     "mtime": "2026-11-28T12:46:29"
+    },
+    {
+     "file": "T2P2-r3.md",
+     "chars": 800,
+     "mtime": "2026-11-28T12:53:13"
+    },
+    {
+     "file": "T3P1-r1.md",
+     "chars": 828,
+     "mtime": "2026-11-28T12:42:16"
+    },
+    {
+     "file": "T3P1-r2.md",
+     "chars": 890,
+     "mtime": "2026-11-28T12:44:15"
+    },
+    {
+     "file": "T3P1-r3.md",
+     "chars": 874,
+     "mtime": "2026-11-28T12:43:48"
+    },
+    {
+     "file": "T3P2-r1.md",
+     "chars": 733,
+     "mtime": "2026-11-28T12:47:55"
+    },
+    {
+     "file": "T3P2-r2.md",
+     "chars": 636,
+     "mtime": "2026-11-28T12:48:40"
+    },
+    {
+     "file": "T3P2-r3.md",
+     "chars": 790,
+     "mtime": "2026-11-28T12:46:57"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_n1",
+   "prompts_n": 18,
+   "prompts_mtime": "2026-11-28T12:41:01",
+   "stats_script": "code\\stats_n1.py",
+   "results_json": "results\\results_n1.json",
+   "meta_json": null
+  },
+  {
+   "batch": "n2",
+   "dir": "results\\samples_n2",
+   "n": 18,
+   "arms": [
+    "a-combat-r1",
+    "a-combat-r2",
+    "a-combat-r3",
+    "a-dialogue-r1",
+    "a-dialogue-r2",
+    "a-dialogue-r3",
+    "b-combat-r1",
+    "b-combat-r2",
+    "b-combat-r3",
+    "b-dialogue-r1",
+    "b-dialogue-r2",
+    "b-dialogue-r3",
+    "c-combat-r1",
+    "c-combat-r2",
+    "c-combat-r3",
+    "c-dialogue-r1",
+    "c-dialogue-r2",
+    "c-dialogue-r3"
+   ],
+   "chars_min": 620,
+   "chars_max": 1163,
+   "chars_sum": 15198,
+   "first_write": "2026-11-28T12:58:07",
+   "last_write": "2026-11-28T13:06:40",
+   "files": [
+    {
+     "file": "a-combat-r1.md",
+     "chars": 766,
+     "mtime": "2026-11-28T12:58:27"
+    },
+    {
+     "file": "a-combat-r2.md",
+     "chars": 766,
+     "mtime": "2026-11-28T12:58:58"
+    },
+    {
+     "file": "a-combat-r3.md",
+     "chars": 684,
+     "mtime": "2026-11-28T13:00:18"
+    },
+    {
+     "file": "a-dialogue-r1.md",
+     "chars": 859,
+     "mtime": "2026-11-28T12:58:07"
+    },
+    {
+     "file": "a-dialogue-r2.md",
+     "chars": 625,
+     "mtime": "2026-11-28T13:00:23"
+    },
+    {
+     "file": "a-dialogue-r3.md",
+     "chars": 960,
+     "mtime": "2026-11-28T12:58:46"
+    },
+    {
+     "file": "b-combat-r1.md",
+     "chars": 871,
+     "mtime": "2026-11-28T13:03:36"
+    },
+    {
+     "file": "b-combat-r2.md",
+     "chars": 932,
+     "mtime": "2026-11-28T13:03:25"
+    },
+    {
+     "file": "b-combat-r3.md",
+     "chars": 933,
+     "mtime": "2026-11-28T13:03:52"
+    },
+    {
+     "file": "b-dialogue-r1.md",
+     "chars": 1163,
+     "mtime": "2026-11-28T13:04:03"
+    },
+    {
+     "file": "b-dialogue-r2.md",
+     "chars": 961,
+     "mtime": "2026-11-28T13:05:46"
+    },
+    {
+     "file": "b-dialogue-r3.md",
+     "chars": 1048,
+     "mtime": "2026-11-28T13:04:26"
+    },
+    {
+     "file": "c-combat-r1.md",
+     "chars": 761,
+     "mtime": "2026-11-28T13:05:03"
+    },
+    {
+     "file": "c-combat-r2.md",
+     "chars": 698,
+     "mtime": "2026-11-28T13:04:55"
+    },
+    {
+     "file": "c-combat-r3.md",
+     "chars": 945,
+     "mtime": "2026-11-28T13:04:56"
+    },
+    {
+     "file": "c-dialogue-r1.md",
+     "chars": 978,
+     "mtime": "2026-11-28T13:02:45"
+    },
+    {
+     "file": "c-dialogue-r2.md",
+     "chars": 628,
+     "mtime": "2026-11-28T13:04:52"
+    },
+    {
+     "file": "c-dialogue-r3.md",
+     "chars": 620,
+     "mtime": "2026-11-28T13:06:40"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_n2",
+   "prompts_n": 18,
+   "prompts_mtime": "2026-11-28T12:55:51",
+   "stats_script": "code\\stats_n2.py",
+   "results_json": "results\\results_n2.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r10",
+   "dir": "results\\samples_r10",
+   "n": 12,
+   "arms": [
+    "j-combat-r1",
+    "j-combat-r2",
+    "j-combat-r3",
+    "j-combat-r4",
+    "j-combat-r5",
+    "j-combat-r6",
+    "j-dialogue-r1",
+    "j-dialogue-r2",
+    "j-dialogue-r3",
+    "j-dialogue-r4",
+    "j-dialogue-r5",
+    "j-dialogue-r6"
+   ],
+   "chars_min": 917,
+   "chars_max": 1021,
+   "chars_sum": 11929,
+   "first_write": "2026-11-28T14:56:13",
+   "last_write": "2026-11-28T15:07:10",
+   "files": [
+    {
+     "file": "j-combat-r1.md",
+     "chars": 990,
+     "mtime": "2026-11-28T14:57:24"
+    },
+    {
+     "file": "j-combat-r2.md",
+     "chars": 1000,
+     "mtime": "2026-11-28T14:59:22"
+    },
+    {
+     "file": "j-combat-r3.md",
+     "chars": 997,
+     "mtime": "2026-11-28T15:00:08"
+    },
+    {
+     "file": "j-combat-r4.md",
+     "chars": 957,
+     "mtime": "2026-11-28T15:00:10"
+    },
+    {
+     "file": "j-combat-r5.md",
+     "chars": 970,
+     "mtime": "2026-11-28T15:00:48"
+    },
+    {
+     "file": "j-combat-r6.md",
+     "chars": 1013,
+     "mtime": "2026-11-28T15:03:10"
+    },
+    {
+     "file": "j-dialogue-r1.md",
+     "chars": 1016,
+     "mtime": "2026-11-28T15:00:51"
+    },
+    {
+     "file": "j-dialogue-r2.md",
+     "chars": 1015,
+     "mtime": "2026-11-28T14:58:52"
+    },
+    {
+     "file": "j-dialogue-r3.md",
+     "chars": 1013,
+     "mtime": "2026-11-28T15:07:10"
+    },
+    {
+     "file": "j-dialogue-r4.md",
+     "chars": 1020,
+     "mtime": "2026-11-28T14:59:44"
+    },
+    {
+     "file": "j-dialogue-r5.md",
+     "chars": 1021,
+     "mtime": "2026-11-28T15:02:36"
+    },
+    {
+     "file": "j-dialogue-r6.md",
+     "chars": 917,
+     "mtime": "2026-11-28T14:56:13"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r10",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-28T14:53:59",
+   "stats_script": "code\\stats_r10.py",
+   "results_json": "results\\results_r10.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r11",
+   "dir": "results\\samples_r11",
+   "n": 12,
+   "arms": [
+    "k-combat-r1",
+    "k-combat-r2",
+    "k-combat-r3",
+    "k-combat-r4",
+    "k-combat-r5",
+    "k-combat-r6",
+    "k-dialogue-r1",
+    "k-dialogue-r2",
+    "k-dialogue-r3",
+    "k-dialogue-r4",
+    "k-dialogue-r5",
+    "k-dialogue-r6"
+   ],
+   "chars_min": 837,
+   "chars_max": 1042,
+   "chars_sum": 11590,
+   "first_write": "2026-11-28T15:08:35",
+   "last_write": "2026-11-28T15:20:40",
+   "files": [
+    {
+     "file": "k-combat-r1.md",
+     "chars": 975,
+     "mtime": "2026-11-28T15:10:21"
+    },
+    {
+     "file": "k-combat-r2.md",
+     "chars": 837,
+     "mtime": "2026-11-28T15:11:43"
+    },
+    {
+     "file": "k-combat-r3.md",
+     "chars": 904,
+     "mtime": "2026-11-28T15:10:54"
+    },
+    {
+     "file": "k-combat-r4.md",
+     "chars": 951,
+     "mtime": "2026-11-28T15:16:43"
+    },
+    {
+     "file": "k-combat-r5.md",
+     "chars": 1042,
+     "mtime": "2026-11-28T15:14:25"
+    },
+    {
+     "file": "k-combat-r6.md",
+     "chars": 1030,
+     "mtime": "2026-11-28T15:14:08"
+    },
+    {
+     "file": "k-dialogue-r1.md",
+     "chars": 1002,
+     "mtime": "2026-11-28T15:13:12"
+    },
+    {
+     "file": "k-dialogue-r2.md",
+     "chars": 959,
+     "mtime": "2026-11-28T15:12:23"
+    },
+    {
+     "file": "k-dialogue-r3.md",
+     "chars": 935,
+     "mtime": "2026-11-28T15:11:15"
+    },
+    {
+     "file": "k-dialogue-r4.md",
+     "chars": 984,
+     "mtime": "2026-11-28T15:08:35"
+    },
+    {
+     "file": "k-dialogue-r5.md",
+     "chars": 997,
+     "mtime": "2026-11-28T15:20:40"
+    },
+    {
+     "file": "k-dialogue-r6.md",
+     "chars": 974,
+     "mtime": "2026-11-28T15:10:44"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r11",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-28T15:06:46",
+   "stats_script": "code\\stats_r11.py",
+   "results_json": "results\\results_r11.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r12",
+   "dir": "results\\samples_r12",
+   "n": 12,
+   "arms": [
+    "l-combat-r1",
+    "l-combat-r2",
+    "l-combat-r3",
+    "l-combat-r4",
+    "l-combat-r5",
+    "l-combat-r6",
+    "l-dialogue-r1",
+    "l-dialogue-r2",
+    "l-dialogue-r3",
+    "l-dialogue-r4",
+    "l-dialogue-r5",
+    "l-dialogue-r6"
+   ],
+   "chars_min": 781,
+   "chars_max": 1178,
+   "chars_sum": 11828,
+   "first_write": "2026-11-28T15:20:00",
+   "last_write": "2026-11-28T15:30:37",
+   "files": [
+    {
+     "file": "l-combat-r1.md",
+     "chars": 973,
+     "mtime": "2026-11-28T15:20:00"
+    },
+    {
+     "file": "l-combat-r2.md",
+     "chars": 970,
+     "mtime": "2026-11-28T15:27:33"
+    },
+    {
+     "file": "l-combat-r3.md",
+     "chars": 1040,
+     "mtime": "2026-11-28T15:27:12"
+    },
+    {
+     "file": "l-combat-r4.md",
+     "chars": 781,
+     "mtime": "2026-11-28T15:24:06"
+    },
+    {
+     "file": "l-combat-r5.md",
+     "chars": 1000,
+     "mtime": "2026-11-28T15:23:25"
+    },
+    {
+     "file": "l-combat-r6.md",
+     "chars": 992,
+     "mtime": "2026-11-28T15:28:01"
+    },
+    {
+     "file": "l-dialogue-r1.md",
+     "chars": 999,
+     "mtime": "2026-11-28T15:22:25"
+    },
+    {
+     "file": "l-dialogue-r2.md",
+     "chars": 1015,
+     "mtime": "2026-11-28T15:30:37"
+    },
+    {
+     "file": "l-dialogue-r3.md",
+     "chars": 1178,
+     "mtime": "2026-11-28T15:20:02"
+    },
+    {
+     "file": "l-dialogue-r4.md",
+     "chars": 988,
+     "mtime": "2026-11-28T15:20:44"
+    },
+    {
+     "file": "l-dialogue-r5.md",
+     "chars": 957,
+     "mtime": "2026-11-28T15:21:04"
+    },
+    {
+     "file": "l-dialogue-r6.md",
+     "chars": 935,
+     "mtime": "2026-11-28T15:20:38"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r12",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-28T15:15:12",
+   "stats_script": "code\\stats_r12.py",
+   "results_json": "results\\results_r12.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r2",
+   "dir": "results\\samples_r2",
+   "n": 6,
+   "arms": [
+    "a"
+   ],
+   "chars_min": 1054,
+   "chars_max": 1292,
+   "chars_sum": 7272,
+   "first_write": "2026-11-29T14:48:56",
+   "last_write": "2026-11-29T14:49:44",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1281,
+     "mtime": "2026-11-29T14:49:09"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 1292,
+     "mtime": "2026-11-29T14:49:08"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1054,
+     "mtime": "2026-11-29T14:48:56"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 1224,
+     "mtime": "2026-11-29T14:48:59"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 1236,
+     "mtime": "2026-11-29T14:49:44"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 1185,
+     "mtime": "2026-11-29T14:49:15"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "r3",
+   "dir": "results\\samples_r3",
+   "n": 6,
+   "arms": [
+    "a"
+   ],
+   "chars_min": 754,
+   "chars_max": 1240,
+   "chars_sum": 6344,
+   "first_write": "2026-11-29T14:50:04",
+   "last_write": "2026-11-29T14:51:18",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1187,
+     "mtime": "2026-11-29T14:50:09"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 754,
+     "mtime": "2026-11-29T14:50:49"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 1240,
+     "mtime": "2026-11-29T14:50:39"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 1160,
+     "mtime": "2026-11-29T14:50:26"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 1137,
+     "mtime": "2026-11-29T14:50:04"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 866,
+     "mtime": "2026-11-29T14:51:18"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "r5",
+   "dir": "results\\samples_r5",
+   "n": 6,
+   "arms": [
+    "a"
+   ],
+   "chars_min": 882,
+   "chars_max": 1208,
+   "chars_sum": 5884,
+   "first_write": "2026-11-29T14:50:42",
+   "last_write": "2026-11-29T14:51:40",
+   "files": [
+    {
+     "file": "a_v01.md",
+     "chars": 1208,
+     "mtime": "2026-11-29T14:50:54"
+    },
+    {
+     "file": "a_v02.md",
+     "chars": 956,
+     "mtime": "2026-11-29T14:50:42"
+    },
+    {
+     "file": "a_v03.md",
+     "chars": 948,
+     "mtime": "2026-11-29T14:51:02"
+    },
+    {
+     "file": "a_v04.md",
+     "chars": 892,
+     "mtime": "2026-11-29T14:51:02"
+    },
+    {
+     "file": "a_v05.md",
+     "chars": 882,
+     "mtime": "2026-11-29T14:51:40"
+    },
+    {
+     "file": "a_v06.md",
+     "chars": 998,
+     "mtime": "2026-11-29T14:51:06"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": null,
+   "prompts_n": 0,
+   "prompts_mtime": null,
+   "stats_script": null,
+   "results_json": null,
+   "meta_json": null
+  },
+  {
+   "batch": "r6",
+   "dir": "results\\samples_r6",
+   "n": 24,
+   "arms": [
+    "a-combat-r1",
+    "a-combat-r2",
+    "a-combat-r3",
+    "a-combat-r4",
+    "a-combat-r5",
+    "a-combat-r6",
+    "a-dialogue-r1",
+    "a-dialogue-r2",
+    "a-dialogue-r3",
+    "a-dialogue-r4",
+    "a-dialogue-r5",
+    "a-dialogue-r6",
+    "b-combat-r1",
+    "b-combat-r2",
+    "b-combat-r3",
+    "b-combat-r4",
+    "b-combat-r5",
+    "b-combat-r6",
+    "b-dialogue-r1",
+    "b-dialogue-r2",
+    "b-dialogue-r3",
+    "b-dialogue-r4",
+    "b-dialogue-r5",
+    "b-dialogue-r6"
+   ],
+   "chars_min": 730,
+   "chars_max": 1244,
+   "chars_sum": 22718,
+   "first_write": "2026-11-28T13:41:05",
+   "last_write": "2026-11-28T13:55:10",
+   "files": [
+    {
+     "file": "a-combat-r1.md",
+     "chars": 1021,
+     "mtime": "2026-11-28T13:44:14"
+    },
+    {
+     "file": "a-combat-r2.md",
+     "chars": 730,
+     "mtime": "2026-11-28T13:43:20"
+    },
+    {
+     "file": "a-combat-r3.md",
+     "chars": 813,
+     "mtime": "2026-11-28T13:43:13"
+    },
+    {
+     "file": "a-combat-r4.md",
+     "chars": 851,
+     "mtime": "2026-11-28T13:44:41"
+    },
+    {
+     "file": "a-combat-r5.md",
+     "chars": 853,
+     "mtime": "2026-11-28T13:50:17"
+    },
+    {
+     "file": "a-combat-r6.md",
+     "chars": 1017,
+     "mtime": "2026-11-28T13:44:49"
+    },
+    {
+     "file": "a-dialogue-r1.md",
+     "chars": 738,
+     "mtime": "2026-11-28T13:41:05"
+    },
+    {
+     "file": "a-dialogue-r2.md",
+     "chars": 1244,
+     "mtime": "2026-11-28T13:42:50"
+    },
+    {
+     "file": "a-dialogue-r3.md",
+     "chars": 1060,
+     "mtime": "2026-11-28T13:43:00"
+    },
+    {
+     "file": "a-dialogue-r4.md",
+     "chars": 953,
+     "mtime": "2026-11-28T13:43:16"
+    },
+    {
+     "file": "a-dialogue-r5.md",
+     "chars": 1079,
+     "mtime": "2026-11-28T13:42:56"
+    },
+    {
+     "file": "a-dialogue-r6.md",
+     "chars": 887,
+     "mtime": "2026-11-28T13:42:58"
+    },
+    {
+     "file": "b-combat-r1.md",
+     "chars": 771,
+     "mtime": "2026-11-28T13:48:18"
+    },
+    {
+     "file": "b-combat-r2.md",
+     "chars": 1054,
+     "mtime": "2026-11-28T13:49:27"
+    },
+    {
+     "file": "b-combat-r3.md",
+     "chars": 946,
+     "mtime": "2026-11-28T13:50:56"
+    },
+    {
+     "file": "b-combat-r4.md",
+     "chars": 982,
+     "mtime": "2026-11-28T13:52:03"
+    },
+    {
+     "file": "b-combat-r5.md",
+     "chars": 1015,
+     "mtime": "2026-11-28T13:55:10"
+    },
+    {
+     "file": "b-combat-r6.md",
+     "chars": 878,
+     "mtime": "2026-11-28T13:49:22"
+    },
+    {
+     "file": "b-dialogue-r1.md",
+     "chars": 967,
+     "mtime": "2026-11-28T13:46:05"
+    },
+    {
+     "file": "b-dialogue-r2.md",
+     "chars": 1025,
+     "mtime": "2026-11-28T13:47:42"
+    },
+    {
+     "file": "b-dialogue-r3.md",
+     "chars": 995,
+     "mtime": "2026-11-28T13:53:48"
+    },
+    {
+     "file": "b-dialogue-r4.md",
+     "chars": 1020,
+     "mtime": "2026-11-28T13:52:58"
+    },
+    {
+     "file": "b-dialogue-r5.md",
+     "chars": 909,
+     "mtime": "2026-11-28T13:47:10"
+    },
+    {
+     "file": "b-dialogue-r6.md",
+     "chars": 910,
+     "mtime": "2026-11-28T13:47:42"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r6",
+   "prompts_n": 24,
+   "prompts_mtime": "2026-11-28T13:40:16",
+   "stats_script": "code\\stats_r6.py",
+   "results_json": "results\\results_r6.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r6b",
+   "dir": "results\\samples_r6b",
+   "n": 12,
+   "arms": [
+    "a-combat-r1",
+    "a-combat-r2",
+    "a-combat-r3",
+    "a-combat-r4",
+    "a-combat-r5",
+    "a-combat-r6",
+    "b-combat-r1",
+    "b-combat-r2",
+    "b-combat-r3",
+    "b-combat-r4",
+    "b-combat-r5",
+    "b-combat-r6"
+   ],
+   "chars_min": 654,
+   "chars_max": 1021,
+   "chars_sum": 10414,
+   "first_write": "2026-11-28T14:03:48",
+   "last_write": "2026-11-28T14:06:57",
+   "files": [
+    {
+     "file": "a-combat-r1.md",
+     "chars": 654,
+     "mtime": "2026-11-28T14:03:48"
+    },
+    {
+     "file": "a-combat-r2.md",
+     "chars": 837,
+     "mtime": "2026-11-28T14:04:24"
+    },
+    {
+     "file": "a-combat-r3.md",
+     "chars": 950,
+     "mtime": "2026-11-28T14:03:49"
+    },
+    {
+     "file": "a-combat-r4.md",
+     "chars": 1021,
+     "mtime": "2026-11-28T14:05:34"
+    },
+    {
+     "file": "a-combat-r5.md",
+     "chars": 757,
+     "mtime": "2026-11-28T14:05:07"
+    },
+    {
+     "file": "a-combat-r6.md",
+     "chars": 964,
+     "mtime": "2026-11-28T14:04:54"
+    },
+    {
+     "file": "b-combat-r1.md",
+     "chars": 869,
+     "mtime": "2026-11-28T14:04:40"
+    },
+    {
+     "file": "b-combat-r2.md",
+     "chars": 846,
+     "mtime": "2026-11-28T14:04:34"
+    },
+    {
+     "file": "b-combat-r3.md",
+     "chars": 888,
+     "mtime": "2026-11-28T14:06:38"
+    },
+    {
+     "file": "b-combat-r4.md",
+     "chars": 918,
+     "mtime": "2026-11-28T14:06:49"
+    },
+    {
+     "file": "b-combat-r5.md",
+     "chars": 954,
+     "mtime": "2026-11-28T14:06:57"
+    },
+    {
+     "file": "b-combat-r6.md",
+     "chars": 756,
+     "mtime": "2026-11-28T14:06:46"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r6b",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-28T14:02:51",
+   "stats_script": null,
+   "results_json": "results\\results_r6b.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r7",
+   "dir": "results\\samples_r7",
+   "n": 12,
+   "arms": [
+    "f-combat-r1",
+    "f-combat-r2",
+    "f-combat-r3",
+    "f-combat-r4",
+    "f-combat-r5",
+    "f-combat-r6",
+    "f-dialogue-r1",
+    "f-dialogue-r2",
+    "f-dialogue-r3",
+    "f-dialogue-r4",
+    "f-dialogue-r5",
+    "f-dialogue-r6"
+   ],
+   "chars_min": 794,
+   "chars_max": 1016,
+   "chars_sum": 11216,
+   "first_write": "2026-11-28T14:08:37",
+   "last_write": "2026-11-28T14:18:56",
+   "files": [
+    {
+     "file": "f-combat-r1.md",
+     "chars": 1016,
+     "mtime": "2026-11-28T14:18:56"
+    },
+    {
+     "file": "f-combat-r2.md",
+     "chars": 916,
+     "mtime": "2026-11-28T14:09:40"
+    },
+    {
+     "file": "f-combat-r3.md",
+     "chars": 907,
+     "mtime": "2026-11-28T14:11:41"
+    },
+    {
+     "file": "f-combat-r4.md",
+     "chars": 1002,
+     "mtime": "2026-11-28T14:14:21"
+    },
+    {
+     "file": "f-combat-r5.md",
+     "chars": 960,
+     "mtime": "2026-11-28T14:13:26"
+    },
+    {
+     "file": "f-combat-r6.md",
+     "chars": 940,
+     "mtime": "2026-11-28T14:16:10"
+    },
+    {
+     "file": "f-dialogue-r1.md",
+     "chars": 906,
+     "mtime": "2026-11-28T14:12:05"
+    },
+    {
+     "file": "f-dialogue-r2.md",
+     "chars": 843,
+     "mtime": "2026-11-28T14:09:13"
+    },
+    {
+     "file": "f-dialogue-r3.md",
+     "chars": 1009,
+     "mtime": "2026-11-28T14:14:50"
+    },
+    {
+     "file": "f-dialogue-r4.md",
+     "chars": 968,
+     "mtime": "2026-11-28T14:10:12"
+    },
+    {
+     "file": "f-dialogue-r5.md",
+     "chars": 794,
+     "mtime": "2026-11-28T14:08:37"
+    },
+    {
+     "file": "f-dialogue-r6.md",
+     "chars": 955,
+     "mtime": "2026-11-28T14:13:36"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r7",
+   "prompts_n": 12,
+   "prompts_mtime": "2026-11-28T14:02:51",
+   "stats_script": null,
+   "results_json": "results\\results_r7.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r8",
+   "dir": "results\\samples_r8",
+   "n": 18,
+   "arms": [
+    "g-combat-r1",
+    "g-combat-r2",
+    "g-combat-r3",
+    "g-combat-r4",
+    "g-combat-r5",
+    "g-combat-r6",
+    "g-dialogue-r1",
+    "g-dialogue-r2",
+    "g-dialogue-r3",
+    "g-dialogue-r4",
+    "g-dialogue-r5",
+    "g-dialogue-r6",
+    "h-combat-r1",
+    "h-combat-r2",
+    "h-combat-r3",
+    "h-combat-r4",
+    "h-combat-r5",
+    "h-combat-r6"
+   ],
+   "chars_min": 653,
+   "chars_max": 1052,
+   "chars_sum": 17063,
+   "first_write": "2026-11-28T14:39:46",
+   "last_write": "2026-11-28T14:51:03",
+   "files": [
+    {
+     "file": "g-combat-r1.md",
+     "chars": 992,
+     "mtime": "2026-11-28T14:42:04"
+    },
+    {
+     "file": "g-combat-r2.md",
+     "chars": 1024,
+     "mtime": "2026-11-28T14:43:05"
+    },
+    {
+     "file": "g-combat-r3.md",
+     "chars": 999,
+     "mtime": "2026-11-28T14:42:32"
+    },
+    {
+     "file": "g-combat-r4.md",
+     "chars": 968,
+     "mtime": "2026-11-28T14:44:12"
+    },
+    {
+     "file": "g-combat-r5.md",
+     "chars": 1052,
+     "mtime": "2026-11-28T14:44:20"
+    },
+    {
+     "file": "g-combat-r6.md",
+     "chars": 1004,
+     "mtime": "2026-11-28T14:44:24"
+    },
+    {
+     "file": "g-dialogue-r1.md",
+     "chars": 869,
+     "mtime": "2026-11-28T14:40:21"
+    },
+    {
+     "file": "g-dialogue-r2.md",
+     "chars": 884,
+     "mtime": "2026-11-28T14:41:59"
+    },
+    {
+     "file": "g-dialogue-r3.md",
+     "chars": 941,
+     "mtime": "2026-11-28T14:39:46"
+    },
+    {
+     "file": "g-dialogue-r4.md",
+     "chars": 978,
+     "mtime": "2026-11-28T14:51:03"
+    },
+    {
+     "file": "g-dialogue-r5.md",
+     "chars": 998,
+     "mtime": "2026-11-28T14:43:01"
+    },
+    {
+     "file": "g-dialogue-r6.md",
+     "chars": 1008,
+     "mtime": "2026-11-28T14:45:52"
+    },
+    {
+     "file": "h-combat-r1.md",
+     "chars": 954,
+     "mtime": "2026-11-28T14:42:27"
+    },
+    {
+     "file": "h-combat-r2.md",
+     "chars": 1020,
+     "mtime": "2026-11-28T14:44:00"
+    },
+    {
+     "file": "h-combat-r3.md",
+     "chars": 961,
+     "mtime": "2026-11-28T14:43:01"
+    },
+    {
+     "file": "h-combat-r4.md",
+     "chars": 934,
+     "mtime": "2026-11-28T14:44:37"
+    },
+    {
+     "file": "h-combat-r5.md",
+     "chars": 824,
+     "mtime": "2026-11-28T14:43:39"
+    },
+    {
+     "file": "h-combat-r6.md",
+     "chars": 653,
+     "mtime": "2026-11-28T14:43:32"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r8",
+   "prompts_n": 18,
+   "prompts_mtime": "2026-11-28T14:37:21",
+   "stats_script": "code\\stats_r8.py",
+   "results_json": "results\\results_r8.json",
+   "meta_json": null
+  },
+  {
+   "batch": "r9",
+   "dir": "results\\samples_r9",
+   "n": 18,
+   "arms": [
+    "g-combat-r1",
+    "g-combat-r2",
+    "g-combat-r3",
+    "g-combat-r4",
+    "g-combat-r5",
+    "g-combat-r6",
+    "g-dialogue-r1",
+    "g-dialogue-r2",
+    "g-dialogue-r3",
+    "g-dialogue-r4",
+    "g-dialogue-r5",
+    "g-dialogue-r6",
+    "i-dialogue-r1",
+    "i-dialogue-r2",
+    "i-dialogue-r3",
+    "i-dialogue-r4",
+    "i-dialogue-r5",
+    "i-dialogue-r6"
+   ],
+   "chars_min": 836,
+   "chars_max": 1027,
+   "chars_sum": 17061,
+   "first_write": "2026-11-28T14:46:13",
+   "last_write": "2026-11-28T14:59:10",
+   "files": [
+    {
+     "file": "g-combat-r1.md",
+     "chars": 949,
+     "mtime": "2026-11-28T14:46:54"
+    },
+    {
+     "file": "g-combat-r2.md",
+     "chars": 843,
+     "mtime": "2026-11-28T14:46:53"
+    },
+    {
+     "file": "g-combat-r3.md",
+     "chars": 1027,
+     "mtime": "2026-11-28T14:47:56"
+    },
+    {
+     "file": "g-combat-r4.md",
+     "chars": 998,
+     "mtime": "2026-11-28T14:48:05"
+    },
+    {
+     "file": "g-combat-r5.md",
+     "chars": 889,
+     "mtime": "2026-11-28T14:48:46"
+    },
+    {
+     "file": "g-combat-r6.md",
+     "chars": 836,
+     "mtime": "2026-11-28T14:49:46"
+    },
+    {
+     "file": "g-dialogue-r1.md",
+     "chars": 1026,
+     "mtime": "2026-11-28T14:48:33"
+    },
+    {
+     "file": "g-dialogue-r2.md",
+     "chars": 876,
+     "mtime": "2026-11-28T14:47:57"
+    },
+    {
+     "file": "g-dialogue-r3.md",
+     "chars": 884,
+     "mtime": "2026-11-28T14:46:13"
+    },
+    {
+     "file": "g-dialogue-r4.md",
+     "chars": 855,
+     "mtime": "2026-11-28T14:48:28"
+    },
+    {
+     "file": "g-dialogue-r5.md",
+     "chars": 963,
+     "mtime": "2026-11-28T14:51:41"
+    },
+    {
+     "file": "g-dialogue-r6.md",
+     "chars": 1003,
+     "mtime": "2026-11-28T14:50:08"
+    },
+    {
+     "file": "i-dialogue-r1.md",
+     "chars": 1012,
+     "mtime": "2026-11-28T14:55:17"
+    },
+    {
+     "file": "i-dialogue-r2.md",
+     "chars": 978,
+     "mtime": "2026-11-28T14:53:03"
+    },
+    {
+     "file": "i-dialogue-r3.md",
+     "chars": 1022,
+     "mtime": "2026-11-28T14:59:10"
+    },
+    {
+     "file": "i-dialogue-r4.md",
+     "chars": 920,
+     "mtime": "2026-11-28T14:54:12"
+    },
+    {
+     "file": "i-dialogue-r5.md",
+     "chars": 993,
+     "mtime": "2026-11-28T14:52:50"
+    },
+    {
+     "file": "i-dialogue-r6.md",
+     "chars": 987,
+     "mtime": "2026-11-28T14:53:40"
+    }
+   ],
+   "ready": {
+    "has_ready": false,
+    "n_entries": 0,
+    "mismatch": [],
+    "missing": []
+   },
+   "prompts_dir": "results\\prompts_r9",
+   "prompts_n": 18,
+   "prompts_mtime": "2026-11-28T14:45:52",
+   "stats_script": "code\\stats_r9.py",
+   "results_json": "results\\results_r9.json",
+   "meta_json": null
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "ia_b1.md": {
+    "sha256": "68c17f1d6470f7ea1c0dc1f093fc962c20b7612928a56559aefe16b89cd0952f",
+    "chars": 1311
+  },
+  "ia_b2.md": {
+    "sha256": "d0fe8365069389f43c2c5f88669c4b653ac3fac7777e9911f2c20a1d0e5280e8",
+    "chars": 1063
+  },
+  "ia_b3.md": {
+    "sha256": "3ccf158b383e4dd5558c7a2536561defd6bb9c6d46aba81c3236cc5e6d5d3670",
+    "chars": 972
+  },
+  "ia_c1.md": {
+    "sha256": "583d4e5d2fa9e9c57539d93bae838a2735890286070e377c1e2fe613eedf12be",
+    "chars": 1018
+  },
+  "ia_c2.md": {
+    "sha256": "09aa130ea6e096e6df7d209b412381f07047d1296484fa14e0ded06bfaaa774f",
+    "chars": 1125
+  },
+  "ia_c3.md": {
+    "sha256": "8772cefb109f60869d664e018327b458103c8dc55395968108c64af63f4ff448",
+    "chars": 1161
+  },
+  "ib_b1.md": {
+    "sha256": "603660a4f6d75cb7e963a1b6e953352125e789005417f24473f068eab7f95101",
+    "chars": 1367
+  },
+  "ib_b2.md": {
+    "sha256": "0b8cbadad513907a908dc57658c8b7369622e8c11e07c387f2c8fb741d34e342",
+    "chars": 1356
+  },
+  "ib_b3.md": {
+    "sha256": "4d1125e80fc17ba147b0621d27cbc9b3ed767afeb6d769e6bab7ae10e9afa0c5",
+    "chars": 1270
+  },
+  "ib_c1.md": {
+    "sha256": "88b64ed20458cbe671bb4b92c7b151528351422368b0d372d3a836902c197578",
+    "chars": 1254
+  },
+  "ib_c2.md": {
+    "sha256": "c164e327aaacf7b95d306105cc011dcf3283bd3a86b6387e42a932e9e0ea328c",
+    "chars": 1259
+  },
+  "ib_c3.md": {
+    "sha256": "f6ba87a8b03f312c0c6b1d87cc9eb5915932dfaceac1cb1bc10e9401ca33c58c",
+    "chars": 1209
+  }
+}

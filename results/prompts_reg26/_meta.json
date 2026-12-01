@@ -1,0 +1,42 @@
+{
+  "la_b1": {
+    "arm": "LA",
+    "scene": "b",
+    "rep": 1
+  },
+  "la_b2": {
+    "arm": "LA",
+    "scene": "b",
+    "rep": 2
+  },
+  "la_c1": {
+    "arm": "LA",
+    "scene": "c",
+    "rep": 1
+  },
+  "la_c2": {
+    "arm": "LA",
+    "scene": "c",
+    "rep": 2
+  },
+  "lb_b1": {
+    "arm": "LB",
+    "scene": "b",
+    "rep": 1
+  },
+  "lb_b2": {
+    "arm": "LB",
+    "scene": "b",
+    "rep": 2
+  },
+  "lb_c1": {
+    "arm": "LB",
+    "scene": "c",
+    "rep": 1
+  },
+  "lb_c2": {
+    "arm": "LB",
+    "scene": "c",
+    "rep": 2
+  }
+}

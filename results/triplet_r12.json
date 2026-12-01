@@ -1,0 +1,34 @@
+{
+ "judges": 5,
+ "real_hits": 20,
+ "real_n": 20,
+ "rate": 1.0,
+ "p_vs_one_third": 0.0,
+ "per_question": {
+  "q01": {
+   "hit": 5,
+   "n": 5,
+   "pick": {}
+  },
+  "q02": {
+   "hit": 5,
+   "n": 5,
+   "pick": {}
+  },
+  "q03": {
+   "hit": 5,
+   "n": 5,
+   "pick": {}
+  },
+  "q04": {
+   "hit": 5,
+   "n": 5,
+   "pick": {}
+  }
+ },
+ "kappa_real": 1.0,
+ "control_agreement": [
+  1.0,
+  0.8
+ ]
+}

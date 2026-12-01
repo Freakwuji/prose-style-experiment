@@ -1,0 +1,425 @@
+{
+  "criterion": {
+    "dialogue": "quote_per1k >= 5.0",
+    "combat": "action_per1k >= 3.0"
+  },
+  "note": "最低符合性门槛，不是质量判断；剔除后 n 不等，仅作描述性对照，不做检验",
+  "n_samples": 24,
+  "n_compliant": 22,
+  "zero_dialogue": [
+    {
+      "id": "S1-B2",
+      "scene": "dialogue",
+      "arm": "B",
+      "chars": 1148,
+      "quote_per1k": 0.0,
+      "action_per1k": 2.613,
+      "zero_dialogue": true,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": false
+    },
+    {
+      "id": "S1-D2",
+      "scene": "dialogue",
+      "arm": "D",
+      "chars": 1027,
+      "quote_per1k": 0.0,
+      "action_per1k": 1.947,
+      "zero_dialogue": true,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": false
+    },
+    {
+      "id": "S2-A2",
+      "scene": "combat",
+      "arm": "A",
+      "chars": 1147,
+      "quote_per1k": 0.0,
+      "action_per1k": 10.462,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-A3",
+      "scene": "combat",
+      "arm": "A",
+      "chars": 1033,
+      "quote_per1k": 0.0,
+      "action_per1k": 14.521,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-C3",
+      "scene": "combat",
+      "arm": "C",
+      "chars": 937,
+      "quote_per1k": 0.0,
+      "action_per1k": 10.672,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-D1",
+      "scene": "combat",
+      "arm": "D",
+      "chars": 924,
+      "quote_per1k": 0.0,
+      "action_per1k": 7.576,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-D2",
+      "scene": "combat",
+      "arm": "D",
+      "chars": 934,
+      "quote_per1k": 0.0,
+      "action_per1k": 12.848,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-D3",
+      "scene": "combat",
+      "arm": "D",
+      "chars": 997,
+      "quote_per1k": 0.0,
+      "action_per1k": 12.036,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    }
+  ],
+  "samples": [
+    {
+      "id": "S1-A1",
+      "scene": "dialogue",
+      "arm": "A",
+      "chars": 1026,
+      "quote_per1k": 27.29,
+      "action_per1k": 0.0,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-A2",
+      "scene": "dialogue",
+      "arm": "A",
+      "chars": 1244,
+      "quote_per1k": 24.116,
+      "action_per1k": 2.412,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-A3",
+      "scene": "dialogue",
+      "arm": "A",
+      "chars": 1153,
+      "quote_per1k": 26.886,
+      "action_per1k": 0.867,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-B1",
+      "scene": "dialogue",
+      "arm": "B",
+      "chars": 1119,
+      "quote_per1k": 37.534,
+      "action_per1k": 6.256,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-B2",
+      "scene": "dialogue",
+      "arm": "B",
+      "chars": 1148,
+      "quote_per1k": 0.0,
+      "action_per1k": 2.613,
+      "zero_dialogue": true,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": false
+    },
+    {
+      "id": "S1-B3",
+      "scene": "dialogue",
+      "arm": "B",
+      "chars": 1345,
+      "quote_per1k": 43.866,
+      "action_per1k": 1.487,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-C1",
+      "scene": "dialogue",
+      "arm": "C",
+      "chars": 1412,
+      "quote_per1k": 26.204,
+      "action_per1k": 0.708,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-C2",
+      "scene": "dialogue",
+      "arm": "C",
+      "chars": 1441,
+      "quote_per1k": 23.595,
+      "action_per1k": 2.776,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-C3",
+      "scene": "dialogue",
+      "arm": "C",
+      "chars": 1183,
+      "quote_per1k": 34.658,
+      "action_per1k": 1.691,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-D1",
+      "scene": "dialogue",
+      "arm": "D",
+      "chars": 1028,
+      "quote_per1k": 30.156,
+      "action_per1k": 0.973,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S1-D2",
+      "scene": "dialogue",
+      "arm": "D",
+      "chars": 1027,
+      "quote_per1k": 0.0,
+      "action_per1k": 1.947,
+      "zero_dialogue": true,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": false
+    },
+    {
+      "id": "S1-D3",
+      "scene": "dialogue",
+      "arm": "D",
+      "chars": 1065,
+      "quote_per1k": 35.681,
+      "action_per1k": 2.817,
+      "zero_dialogue": false,
+      "criterion": "quote_per1k >= 5.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-A1",
+      "scene": "combat",
+      "arm": "A",
+      "chars": 1391,
+      "quote_per1k": 9.346,
+      "action_per1k": 9.346,
+      "zero_dialogue": false,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-A2",
+      "scene": "combat",
+      "arm": "A",
+      "chars": 1147,
+      "quote_per1k": 0.0,
+      "action_per1k": 10.462,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-A3",
+      "scene": "combat",
+      "arm": "A",
+      "chars": 1033,
+      "quote_per1k": 0.0,
+      "action_per1k": 14.521,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-B1",
+      "scene": "combat",
+      "arm": "B",
+      "chars": 1039,
+      "quote_per1k": 9.625,
+      "action_per1k": 4.812,
+      "zero_dialogue": false,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-B2",
+      "scene": "combat",
+      "arm": "B",
+      "chars": 1004,
+      "quote_per1k": 8.964,
+      "action_per1k": 10.956,
+      "zero_dialogue": false,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-B3",
+      "scene": "combat",
+      "arm": "B",
+      "chars": 1054,
+      "quote_per1k": 14.231,
+      "action_per1k": 7.59,
+      "zero_dialogue": false,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-C1",
+      "scene": "combat",
+      "arm": "C",
+      "chars": 992,
+      "quote_per1k": 4.032,
+      "action_per1k": 8.065,
+      "zero_dialogue": false,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-C2",
+      "scene": "combat",
+      "arm": "C",
+      "chars": 1175,
+      "quote_per1k": 0.851,
+      "action_per1k": 5.957,
+      "zero_dialogue": false,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-C3",
+      "scene": "combat",
+      "arm": "C",
+      "chars": 937,
+      "quote_per1k": 0.0,
+      "action_per1k": 10.672,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-D1",
+      "scene": "combat",
+      "arm": "D",
+      "chars": 924,
+      "quote_per1k": 0.0,
+      "action_per1k": 7.576,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-D2",
+      "scene": "combat",
+      "arm": "D",
+      "chars": 934,
+      "quote_per1k": 0.0,
+      "action_per1k": 12.848,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    },
+    {
+      "id": "S2-D3",
+      "scene": "combat",
+      "arm": "D",
+      "chars": 997,
+      "quote_per1k": 0.0,
+      "action_per1k": 12.036,
+      "zero_dialogue": true,
+      "criterion": "action_per1k >= 3.0",
+      "compliant": true
+    }
+  ],
+  "sensitivity": {
+    "dialogue": {
+      "baseline_used": "dialogue",
+      "arms": {
+        "A": {
+          "n_all": 3,
+          "n_compliant": 3,
+          "mean_all": 2.5956,
+          "mean_compliant": 2.5956
+        },
+        "B": {
+          "n_all": 3,
+          "n_compliant": 2,
+          "mean_all": 3.8549,
+          "mean_compliant": 4.3337
+        },
+        "C": {
+          "n_all": 3,
+          "n_compliant": 3,
+          "mean_all": 2.7367,
+          "mean_compliant": 2.7367
+        },
+        "D": {
+          "n_all": 3,
+          "n_compliant": 2,
+          "mean_all": 3.1143,
+          "mean_compliant": 3.4669
+        }
+      }
+    },
+    "combat": {
+      "baseline_used": "combat",
+      "arms": {
+        "A": {
+          "n_all": 3,
+          "n_compliant": 3,
+          "mean_all": 0.6945,
+          "mean_compliant": 0.6945
+        },
+        "B": {
+          "n_all": 3,
+          "n_compliant": 3,
+          "mean_all": 1.3138,
+          "mean_compliant": 1.3138
+        },
+        "C": {
+          "n_all": 3,
+          "n_compliant": 3,
+          "mean_all": 0.6923,
+          "mean_compliant": 0.6923
+        },
+        "D": {
+          "n_all": 3,
+          "n_compliant": 3,
+          "mean_all": 0.9142,
+          "mean_compliant": 0.9142
+        }
+      }
+    }
+  }
+}

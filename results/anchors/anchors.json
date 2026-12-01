@@ -1,0 +1,73 @@
+{
+  "target_len": [
+    400,
+    620
+  ],
+  "per_type": 2,
+  "anchors": [
+    {
+      "type": "A_比喻",
+      "work_num": 8,
+      "len": 556,
+      "simile_per1k": 3.6,
+      "num_expr_per1k": 1.8,
+      "de_per1k": 43.17
+    },
+    {
+      "type": "A_比喻",
+      "work_num": 9,
+      "len": 403,
+      "simile_per1k": 4.96,
+      "num_expr_per1k": 2.48,
+      "de_per1k": 49.63
+    },
+    {
+      "type": "B_说明",
+      "work_num": 21,
+      "len": 478,
+      "simile_per1k": 0.0,
+      "num_expr_per1k": 8.37,
+      "de_per1k": 50.21
+    },
+    {
+      "type": "B_说明",
+      "work_num": 24,
+      "len": 561,
+      "simile_per1k": 0.0,
+      "num_expr_per1k": 17.83,
+      "de_per1k": 49.91
+    },
+    {
+      "type": "C_场面",
+      "work_num": 18,
+      "len": 497,
+      "simile_per1k": 0.0,
+      "num_expr_per1k": 4.02,
+      "de_per1k": 60.36
+    },
+    {
+      "type": "C_场面",
+      "work_num": 31,
+      "len": 460,
+      "simile_per1k": 0.0,
+      "num_expr_per1k": 6.52,
+      "de_per1k": 41.3
+    },
+    {
+      "type": "D_对话",
+      "work_num": 30,
+      "len": 435,
+      "simile_per1k": 0.0,
+      "num_expr_per1k": 0.0,
+      "de_per1k": 39.08
+    },
+    {
+      "type": "D_对话",
+      "work_num": 43,
+      "len": 587,
+      "simile_per1k": 1.7,
+      "num_expr_per1k": 0.0,
+      "de_per1k": 44.29
+    }
+  ]
+}

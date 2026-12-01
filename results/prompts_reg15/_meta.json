@@ -1,0 +1,62 @@
+{
+  "ya_b1": {
+    "arm": "YA",
+    "scene": "b",
+    "rep": 1
+  },
+  "ya_b2": {
+    "arm": "YA",
+    "scene": "b",
+    "rep": 2
+  },
+  "ya_b3": {
+    "arm": "YA",
+    "scene": "b",
+    "rep": 3
+  },
+  "ya_c1": {
+    "arm": "YA",
+    "scene": "c",
+    "rep": 1
+  },
+  "ya_c2": {
+    "arm": "YA",
+    "scene": "c",
+    "rep": 2
+  },
+  "ya_c3": {
+    "arm": "YA",
+    "scene": "c",
+    "rep": 3
+  },
+  "yb_b1": {
+    "arm": "YB",
+    "scene": "b",
+    "rep": 1
+  },
+  "yb_b2": {
+    "arm": "YB",
+    "scene": "b",
+    "rep": 2
+  },
+  "yb_b3": {
+    "arm": "YB",
+    "scene": "b",
+    "rep": 3
+  },
+  "yb_c1": {
+    "arm": "YB",
+    "scene": "c",
+    "rep": 1
+  },
+  "yb_c2": {
+    "arm": "YB",
+    "scene": "c",
+    "rep": 2
+  },
+  "yb_c3": {
+    "arm": "YB",
+    "scene": "c",
+    "rep": 3
+  }
+}

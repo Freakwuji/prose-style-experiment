@@ -1,0 +1,154 @@
+{
+  "reference": {
+    "n": 20
+  },
+  "ai": {
+    "n": 231
+  },
+  "dims": {
+    "dialogue_line_share": {
+      "ref_mean": 41.562,
+      "ref_sd": 6.824,
+      "ai_mean": 22.398,
+      "ai_sd": 21.409,
+      "cohen_d": -2.808,
+      "ai_share_above": 0.238
+    },
+    "term_quote_share": {
+      "ref_mean": 22.826,
+      "ref_sd": 5.516,
+      "ai_mean": 9.809,
+      "ai_sd": 12.327,
+      "cohen_d": -2.36,
+      "ai_share_above": 0.139
+    },
+    "action_line_share": {
+      "ref_mean": 7.91,
+      "ref_sd": 3.064,
+      "ai_mean": 12.916,
+      "ai_sd": 12.807,
+      "cohen_d": 1.634,
+      "ai_share_above": 0.537
+    },
+    "pause_para_share": {
+      "ref_mean": 16.64,
+      "ref_sd": 5.58,
+      "ai_mean": 28.678,
+      "ai_sd": 16.98,
+      "cohen_d": 2.157,
+      "ai_share_above": 0.701
+    },
+    "exposition_para_share": {
+      "ref_mean": 2.307,
+      "ref_sd": 1.993,
+      "ai_mean": 2.905,
+      "ai_sd": 9.009,
+      "cohen_d": 0.3,
+      "ai_share_above": 0.208
+    },
+    "time_jump_per1k": {
+      "ref_mean": 0.536,
+      "ref_sd": 0.238,
+      "ai_mean": 0.234,
+      "ai_sd": 0.516,
+      "cohen_d": -1.272,
+      "ai_share_above": 0.208
+    },
+    "summary_sent_share": {
+      "ref_mean": 0.037,
+      "ref_sd": 0.066,
+      "ai_mean": 0.015,
+      "ai_sd": 0.227,
+      "cohen_d": -0.332,
+      "ai_share_above": 0.004
+    },
+    "num_unit_per1k": {
+      "ref_mean": 4.535,
+      "ref_sd": 2.1,
+      "ai_mean": 6.899,
+      "ai_sd": 9.048,
+      "cohen_d": 1.126,
+      "ai_share_above": 0.502
+    },
+    "simile_per1k": {
+      "ref_mean": 1.209,
+      "ref_sd": 0.488,
+      "ai_mean": 0.181,
+      "ai_sd": 0.46,
+      "cohen_d": -2.109,
+      "ai_share_above": 0.035
+    },
+    "de_per1k": {
+      "ref_mean": 44.716,
+      "ref_sd": 2.585,
+      "ai_mean": 26.805,
+      "ai_sd": 6.198,
+      "cohen_d": -6.929,
+      "ai_share_above": 0.004
+    },
+    "di_per1k": {
+      "ref_mean": 8.54,
+      "ref_sd": 3.074,
+      "ai_mean": 3.176,
+      "ai_sd": 3.005,
+      "cohen_d": -1.745,
+      "ai_share_above": 0.065
+    },
+    "grad_numeral": {
+      "ref_mean": 0.067,
+      "ref_sd": 0.551,
+      "ai_mean": 0.02,
+      "ai_sd": 0.948,
+      "cohen_d": -0.085,
+      "ai_share_above": 0.385
+    },
+    "head_numeral_gap": {
+      "ref_mean": 1.715,
+      "ref_sd": 4.525,
+      "ai_mean": 0.028,
+      "ai_sd": 0.255,
+      "cohen_d": -0.373,
+      "ai_share_above": 0.004
+    },
+    "fw_delta": {
+      "ref_mean": 0.767,
+      "ref_sd": 0.218,
+      "ai_mean": 2.973,
+      "ai_sd": 0.32,
+      "cohen_d": 10.132,
+      "ai_share_above": 1.0
+    }
+  },
+  "verdicts": [
+    {
+      "hypothesis": "A1 他的对白密度不高于一般小说（自述「减少对话」）",
+      "detail": "刘 41.6% vs AI 22.4%",
+      "verdict": "**不成立**（他比 AI 更爱用对白）"
+    },
+    {
+      "hypothesis": "C2 数字与尺度密度更高",
+      "detail": "刘 4.53 vs AI 6.90",
+      "verdict": "**不成立**"
+    },
+    {
+      "hypothesis": "C1/语体融合 说明段更多",
+      "detail": "刘 2.31 vs AI 2.91",
+      "verdict": "**不成立**"
+    },
+    {
+      "hypothesis": "D1 开篇比全篇更少数字（从现实起步）",
+      "detail": "均值 +1.715，12/20 篇为正",
+      "verdict": "**不成立**（开篇反而更多数字）"
+    },
+    {
+      "hypothesis": "B1 比喻标记更少（语言透明）",
+      "detail": "刘 1.21 vs AI 0.18",
+      "verdict": "**不成立**"
+    },
+    {
+      "hypothesis": "B 修饰（的）更少",
+      "detail": "刘 44.72 vs AI 26.80",
+      "verdict": "**不成立**"
+    }
+  ]
+}

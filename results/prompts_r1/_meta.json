@@ -1,0 +1,92 @@
+{
+ "a1": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 1
+ },
+ "a2": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 2
+ },
+ "a3": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 3
+ },
+ "a4": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 4
+ },
+ "a5": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 5
+ },
+ "a6": {
+  "arm": "A",
+  "scene": "s1",
+  "rep": 6
+ },
+ "b1": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 1
+ },
+ "b2": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 2
+ },
+ "b3": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 3
+ },
+ "b4": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 4
+ },
+ "b5": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 5
+ },
+ "b6": {
+  "arm": "B",
+  "scene": "s1",
+  "rep": 6
+ },
+ "c1": {
+  "arm": "C",
+  "scene": "s1",
+  "rep": 1
+ },
+ "c2": {
+  "arm": "C",
+  "scene": "s1",
+  "rep": 2
+ },
+ "c3": {
+  "arm": "C",
+  "scene": "s1",
+  "rep": 3
+ },
+ "c4": {
+  "arm": "C",
+  "scene": "s1",
+  "rep": 4
+ },
+ "c5": {
+  "arm": "C",
+  "scene": "s1",
+  "rep": 5
+ },
+ "c6": {
+  "arm": "C",
+  "scene": "s1",
+  "rep": 6
+ }
+}

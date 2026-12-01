@@ -1,0 +1,246 @@
+{
+  "note": "M3：对话场景锚段重抽（C2 代表性锚段）与契约增量（D2），A3 = 同提示词第三次生成",
+  "scene": "dialogue",
+  "arms": [
+    "A3",
+    "C2",
+    "D2"
+  ],
+  "prereg": {
+    "A3_vs_C2": true,
+    "C2_vs_D2": true,
+    "A3_vs_A2": false,
+    "A3_vs_A": false
+  },
+  "n": {
+    "A3": 5,
+    "C2": 5,
+    "D2": 5,
+    "A": 3,
+    "A2": 3
+  },
+  "per_baseline": {
+    "chapters": {
+      "mean_distance": {
+        "A3": 3.304793654217525,
+        "C2": 3.512683644000611,
+        "D2": 3.434384872224976,
+        "A": 3.6159504509731595,
+        "A2": 3.252618314141119
+      },
+      "sd_population": {
+        "A3": 0.5991120856884833,
+        "C2": 0.734902819338581,
+        "D2": 0.85380334380474,
+        "A": 0.22722683112589673,
+        "A2": 0.11270711641105
+      },
+      "metric_means": {
+        "A3": {
+          "mean_sent_len": 13.988,
+          "sent_len_cv": 0.917,
+          "share_le12": 55.364,
+          "share_gt35": 7.198,
+          "dash_per1k": 0.9592,
+          "quote_per1k": 23.897399999999998
+        },
+        "C2": {
+          "mean_sent_len": 12.202000000000002,
+          "sent_len_cv": 0.8942,
+          "share_le12": 60.965999999999994,
+          "share_gt35": 3.8280000000000003,
+          "dash_per1k": 1.9238,
+          "quote_per1k": 24.1218
+        },
+        "D2": {
+          "mean_sent_len": 13.018,
+          "sent_len_cv": 0.932,
+          "share_le12": 58.354,
+          "share_gt35": 4.862,
+          "dash_per1k": 0.0,
+          "quote_per1k": 16.9184
+        },
+        "A": {
+          "mean_sent_len": 13.203333333333333,
+          "sent_len_cv": 0.9796666666666667,
+          "share_le12": 61.446666666666665,
+          "share_gt35": 7.366666666666667,
+          "dash_per1k": 1.7283333333333333,
+          "quote_per1k": 26.097333333333335
+        },
+        "A2": {
+          "mean_sent_len": 13.89,
+          "sent_len_cv": 0.8993333333333333,
+          "share_le12": 56.64333333333334,
+          "share_gt35": 8.57,
+          "dash_per1k": 0.7840000000000001,
+          "quote_per1k": 23.282333333333337
+        }
+      },
+      "contrasts": {
+        "A3_vs_C2": {
+          "obs_second_minus_first": 0.20788998978308593,
+          "cohens_d": 0.277338083216334,
+          "p_directional": 0.6626984126984127,
+          "p_two_sided": 0.6825396825396826,
+          "p_min_possible": 0.003968253968253968,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": true,
+          "verdict": "—"
+        },
+        "C2_vs_D2": {
+          "obs_second_minus_first": -0.07829877177563516,
+          "cohens_d": -0.0879171232283887,
+          "p_directional": 0.44047619047619047,
+          "p_two_sided": 0.8809523809523809,
+          "p_min_possible": 0.003968253968253968,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": true,
+          "verdict": "—"
+        },
+        "A3_vs_A2": {
+          "obs_second_minus_first": -0.05217534007640623,
+          "cohens_d": -0.09440285665254901,
+          "p_directional": 0.4642857142857143,
+          "p_two_sided": 0.9642857142857143,
+          "p_min_possible": 0.017857142857142856,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": false,
+          "verdict": "—"
+        },
+        "A3_vs_A": {
+          "obs_second_minus_first": 0.31115679675563435,
+          "cohens_d": 0.5458649585693728,
+          "p_directional": 0.7321428571428571,
+          "p_two_sided": 0.48214285714285715,
+          "p_min_possible": 0.017857142857142856,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": false,
+          "verdict": "—"
+        }
+      },
+      "order": [
+        "A2",
+        "A3",
+        "D2",
+        "C2",
+        "A"
+      ]
+    },
+    "dialogue_dense": {
+      "mean_distance": {
+        "A3": 2.212814292597115,
+        "C2": 2.7986901779172926,
+        "D2": 2.679377529268174,
+        "A": 2.5956303480239207,
+        "A2": 2.170180029092105
+      },
+      "sd_population": {
+        "A3": 0.5884213857807202,
+        "C2": 0.5108718272519559,
+        "D2": 0.5912852065747659,
+        "A": 0.1991833508267367,
+        "A2": 0.022918316024813812
+      },
+      "metric_means": {
+        "A3": {
+          "mean_sent_len": 13.988,
+          "sent_len_cv": 0.917,
+          "share_le12": 55.364,
+          "share_gt35": 7.198,
+          "dash_per1k": 0.9592,
+          "quote_per1k": 23.897399999999998
+        },
+        "C2": {
+          "mean_sent_len": 12.202000000000002,
+          "sent_len_cv": 0.8942,
+          "share_le12": 60.965999999999994,
+          "share_gt35": 3.8280000000000003,
+          "dash_per1k": 1.9238,
+          "quote_per1k": 24.1218
+        },
+        "D2": {
+          "mean_sent_len": 13.018,
+          "sent_len_cv": 0.932,
+          "share_le12": 58.354,
+          "share_gt35": 4.862,
+          "dash_per1k": 0.0,
+          "quote_per1k": 16.9184
+        },
+        "A": {
+          "mean_sent_len": 13.203333333333333,
+          "sent_len_cv": 0.9796666666666667,
+          "share_le12": 61.446666666666665,
+          "share_gt35": 7.366666666666667,
+          "dash_per1k": 1.7283333333333333,
+          "quote_per1k": 26.097333333333335
+        },
+        "A2": {
+          "mean_sent_len": 13.89,
+          "sent_len_cv": 0.8993333333333333,
+          "share_le12": 56.64333333333334,
+          "share_gt35": 8.57,
+          "dash_per1k": 0.7840000000000001,
+          "quote_per1k": 23.282333333333337
+        }
+      },
+      "contrasts": {
+        "A3_vs_C2": {
+          "obs_second_minus_first": 0.5858758853201778,
+          "cohens_d": 0.9510187803979877,
+          "p_directional": 0.9087301587301587,
+          "p_two_sided": 0.19047619047619047,
+          "p_min_possible": 0.003968253968253968,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": true,
+          "verdict": "—"
+        },
+        "C2_vs_D2": {
+          "obs_second_minus_first": -0.11931264864911872,
+          "cohens_d": -0.19313685498172622,
+          "p_directional": 0.38492063492063494,
+          "p_two_sided": 0.7698412698412699,
+          "p_min_possible": 0.003968253968253968,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": true,
+          "verdict": "—"
+        },
+        "A3_vs_A2": {
+          "obs_second_minus_first": -0.04263426350500987,
+          "cohens_d": -0.07933473597527715,
+          "p_directional": 0.4107142857142857,
+          "p_two_sided": 0.8928571428571429,
+          "p_min_possible": 0.017857142857142856,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": false,
+          "verdict": "—"
+        },
+        "A3_vs_A": {
+          "obs_second_minus_first": 0.38281605542680586,
+          "cohens_d": 0.6893725817501409,
+          "p_directional": 0.7857142857142857,
+          "p_two_sided": 0.42857142857142855,
+          "p_min_possible": 0.017857142857142856,
+          "groups_separated": false,
+          "separation_direction": "不分离",
+          "preregistered": false,
+          "verdict": "—"
+        }
+      },
+      "order": [
+        "A2",
+        "A3",
+        "A",
+        "D2",
+        "C2"
+      ]
+    }
+  }
+}
