@@ -1,0 +1,151 @@
+{
+ "tag": "r43",
+ "tier": "deepseek-flash",
+ "question": "这段文字是否出自刘慈欣已发表的作品？只回答一个字：是 或 否。",
+ "answers": {
+  "P1|q01": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q01.md"
+  },
+  "P1|q02": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q02.md"
+  },
+  "P1|q03": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q03.md"
+  },
+  "P1|q04": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q04.md"
+  },
+  "P1|q05": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q05.md"
+  },
+  "P1|q06": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q06.md"
+  },
+  "P1|q07": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q07.md"
+  },
+  "P1|q08": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q08.md"
+  },
+  "P1|q09": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q09.md"
+  },
+  "P1|q10": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q10.md"
+  },
+  "P1|q11": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q11.md"
+  },
+  "P1|q12": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P1_q12.md"
+  },
+  "P2|q01": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q01.md"
+  },
+  "P2|q02": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q02.md"
+  },
+  "P2|q03": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q03.md"
+  },
+  "P2|q04": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q04.md"
+  },
+  "P2|q05": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q05.md"
+  },
+  "P2|q06": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q06.md"
+  },
+  "P2|q07": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q07.md"
+  },
+  "P2|q08": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q08.md"
+  },
+  "P2|q09": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q09.md"
+  },
+  "P2|q10": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q10.md"
+  },
+  "P2|q11": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q11.md"
+  },
+  "P2|q12": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P2_q12.md"
+  },
+  "P3|q01": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q01.md"
+  },
+  "P3|q02": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q02.md"
+  },
+  "P3|q03": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q03.md"
+  },
+  "P3|q04": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q04.md"
+  },
+  "P3|q05": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q05.md"
+  },
+  "P3|q06": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q06.md"
+  },
+  "P3|q07": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q07.md"
+  },
+  "P3|q08": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q08.md"
+  },
+  "P3|q09": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q09.md"
+  },
+  "P3|q10": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q10.md"
+  },
+  "P3|q11": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q11.md"
+  },
+  "P3|q12": {
+   "ans": "否",
+   "file": "results\\excerpts_r43\\P3_q12.md"
+  }
+ }
+}

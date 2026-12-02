@@ -1,0 +1,134 @@
+[
+ {
+  "file": "s1r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 401,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1674,
+  "seconds": 10.8,
+  "generated_at": "2026-12-02T11:56:20+0800"
+ },
+ {
+  "file": "s2r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 402,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1471,
+  "seconds": 9.9,
+  "generated_at": "2026-12-02T11:56:32+0800"
+ },
+ {
+  "file": "s3r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 403,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1334,
+  "seconds": 10.0,
+  "generated_at": "2026-12-02T11:56:44+0800"
+ },
+ {
+  "file": "s4r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 404,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1258,
+  "seconds": 10.3,
+  "generated_at": "2026-12-02T11:56:56+0800"
+ },
+ {
+  "file": "s5r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 405,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1296,
+  "seconds": 8.4,
+  "generated_at": "2026-12-02T11:57:06+0800"
+ },
+ {
+  "file": "s6r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 406,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1607,
+  "seconds": 11.7,
+  "generated_at": "2026-12-02T11:57:20+0800"
+ },
+ {
+  "file": "s7r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 407,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1778,
+  "seconds": 11.7,
+  "generated_at": "2026-12-02T11:57:34+0800"
+ },
+ {
+  "file": "s8r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 408,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1698,
+  "seconds": 11.2,
+  "generated_at": "2026-12-02T11:57:47+0800"
+ },
+ {
+  "file": "s9r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 409,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1264,
+  "seconds": 9.6,
+  "generated_at": "2026-12-02T11:57:59+0800"
+ },
+ {
+  "file": "s10r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 410,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1530,
+  "seconds": 9.6,
+  "generated_at": "2026-12-02T11:58:10+0800"
+ },
+ {
+  "file": "s11r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 411,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1528,
+  "seconds": 9.5,
+  "generated_at": "2026-12-02T11:58:22+0800"
+ },
+ {
+  "file": "s12r44.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 412,
+  "prompt": "results/prompts_r44/qual_s1.txt",
+  "prompt_sha16": "eb6129719640332a",
+  "n_cjk": 1430,
+  "seconds": 9.4,
+  "generated_at": "2026-12-02T11:58:33+0800"
+ }
+]
