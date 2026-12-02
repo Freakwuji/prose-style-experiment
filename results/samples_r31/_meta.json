@@ -1,0 +1,22 @@
+{
+ "s1n4l": {
+  "arm": "N4L",
+  "scene": 14,
+  "rep": 1
+ },
+ "s2n4l": {
+  "arm": "N4L",
+  "scene": 24,
+  "rep": 1
+ },
+ "s3n4l": {
+  "arm": "N4L",
+  "scene": 34,
+  "rep": 1
+ },
+ "s4n4l": {
+  "arm": "N4L",
+  "scene": 44,
+  "rep": 1
+ }
+}

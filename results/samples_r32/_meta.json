@@ -1,0 +1,17 @@
+{
+ "s1n4c": {
+  "arm": "N4c",
+  "scene": 14,
+  "rep": 1
+ },
+ "s2n4c": {
+  "arm": "N4c",
+  "scene": 24,
+  "rep": 1
+ },
+ "s3n4c": {
+  "arm": "N4c",
+  "scene": 34,
+  "rep": 1
+ }
+}

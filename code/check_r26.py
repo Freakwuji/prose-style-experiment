@@ -13,6 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SAMPLES = ROOT / "results" / "samples_r26"
+# 臂：默认 N4（每段收口）；R26_ARM=n4c 走「约三分之一段收口」的口径。
+import os as _os
+ARM = (_os.environ.get("R26_ARM") or "").strip().lower()
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
 BANNED = ["灯光", "光柱", "灯光", "影子", "灰尘", "嗡鸣", "风扇", "闪烁", "忽明忽暗",
@@ -92,7 +95,15 @@ def check(path: Path) -> list[str]:
     if not 25 <= len(sents) <= 30:
         bad.append(f"句数 {len(sents)}（要 25–30）")
 
-    finals = [sentences(p)[-1] for p in paras if sentences(p)]
+    pf = [sentences(p)[-1] for p in paras if sentences(p)]
+    if ARM == "n4c":
+        # N4c 臂：段末 ≤8 字的才算「收口句」，不占普通短句名额；
+        # 其余段落的末句是普通句，照常计入短句统计（这是该臂与 N4 的唯一差别）。
+        closings = [i + 1 for i, s in enumerate(pf) if n_cjk(s) <= 8]
+        finals = [s for s in pf if n_cjk(s) <= 8]
+    else:
+        closings = []
+        finals = pf
     body_sents = [s for s in sents if s not in finals]
     short6 = [s for s in body_sents if n_cjk(s) <= 6]
     short9 = [s for s in body_sents if n_cjk(s) <= 9]
@@ -144,12 +155,25 @@ def check(path: Path) -> list[str]:
         if not ps:
             continue
         last = ps[-1]
-        if n_cjk(last) > 8:
-            bad.append(f"第 {i} 段末句 {n_cjk(last)} 字（要 ≤8）：{last}")
-        if SCENE.search(last) and not last.endswith(("」", "”")):
-            bad.append(f"第 {i} 段末句像景物/判断：{last}")
+        if ARM == "n4c":
+            # N4c 臂：只有约三分之一的段落要求收口（≤8 字且是动作/对白），
+            # 其余段落随意收尾（可景物、可意象、可判断句）——这是该臂与 N4 的唯一差别。
+            if i in closings:
+                if SCENE.search(last) and not last.endswith(("」", "”")):
+                    bad.append(f"第 {i} 段是收口段，末句不许像景物/判断：{last}")
+        else:
+            if n_cjk(last) > 8:
+                bad.append(f"第 {i} 段末句 {n_cjk(last)} 字（要 ≤8）：{last}")
+            if SCENE.search(last) and not last.endswith(("」", "”")):
+                bad.append(f"第 {i} 段末句像景物/判断：{last}")
         if n_cjk(p) > 220:
             bad.append(f"第 {i} 段 {n_cjk(p)} 字（要 ≤220）")
+
+    if ARM == "n4c":
+        n = len([p for p in paras if sentences(p)])
+        lo, hi = max(2, round(n * 0.2)), max(3, round(n * 0.55))
+        if not lo <= len(closings) <= hi:
+            bad.append(f"收口段 {len(closings)} 个（{closings}，约三分之一，要 {lo}–{hi}）")
 
     # 顶针：上句末二字是否出现在下句前四字里
     for a, b in zip(sents, sents[1:]):
@@ -164,8 +188,12 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except Exception:                                    # noqa: BLE001
         pass
-    files = ([SAMPLES / sys.argv[1]] if len(sys.argv) > 1
-             else sorted(list(SAMPLES.glob("*.txt")) + list(SAMPLES.glob("*.md"))))
+    # 目录可用环境变量 R26_DIR 覆盖（r31 N4L 臂等独立臂各自一批）；
+    # 参数可以是文件名，也可以是相对该目录的路径。
+    import os
+    base = Path(os.environ["R26_DIR"]) if os.environ.get("R26_DIR") else SAMPLES
+    files = ([base / sys.argv[1]] if len(sys.argv) > 1
+             else sorted(list(base.glob("*.txt")) + list(base.glob("*.md"))))
     npass = 0
     for f in files:
         if not f.exists():
