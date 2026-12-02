@@ -33,6 +33,7 @@ ARMS = {
     "N6(r36+r38)": ["samples_r36", "samples_r38"],
     "N6-blind(r39)": ["samples_r39"],
     "N6-rule(r41)": ["samples_r41"],
+    "N7(r46)": ["samples_r46"],
     "N4L(r31)": ["samples_r31"],
     "N4c(r32+33+34)": ["samples_r32", "samples_r33", "samples_r34"],
 }

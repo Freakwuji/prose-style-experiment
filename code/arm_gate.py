@@ -45,6 +45,7 @@ ARMS: dict[str, list[str]] = {
     "r36+r38(N6词频)": ["samples_r36", "samples_r38"],
     "r39(N6盲写)": ["samples_r39"],
     "r41(N6规则盲写)": ["samples_r41"],
+    "r46(N7分散度)": ["samples_r46"],
 }
 
 
