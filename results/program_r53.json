@@ -11040,6 +11040,136 @@
 "pick": "B",
 "left_is_A": false
 }
+},
+"R103": {
+"s10r44-s1d-w0|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s10r44-s1d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s10r44-s1d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s10r44-s1d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s11r44-s2d-w0|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s11r44-s2d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s11r44-s2d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s11r44-s2d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s12r44-s3d-w0|S|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s12r44-s3d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s12r44-s3d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s12r44-s3d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s1r44-s4d-w0|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s1r44-s4d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s1r44-s4d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s1r44-s4d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2r44-s5d-w0|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s2r44-s5d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2r44-s5d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s2r44-s5d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s3r44-s6d-w0|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s3r44-s6d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s3r44-s6d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s3r44-s6d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s5r44-s1d-w0|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s5r44-s1d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s5r44-s1d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s5r44-s1d-w1|S|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s6r44-s2d-w0|S|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s6r44-s2d-w0|S|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s6r44-s2d-w1|S|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s6r44-s2d-w1|S|BA": {
+"pick": "A",
+"left_is_A": false
+}
 }
 }
 }
