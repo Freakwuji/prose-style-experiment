@@ -1,0 +1,517 @@
+{
+"tag": "r52",
+"data": {
+"R38": {
+"s1w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s1w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s1w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s1w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s1w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s1w2|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s1w3|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s1w3|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s2w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w2|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2w3|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w3|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s3w0|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s3w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s3w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s3w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w2|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s3w3|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w3|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s4w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s4w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s4w2|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s4w2|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w3|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s4w3|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"summary": {
+"left_name": "c",
+"A位": [
+4,
+16
+],
+"B位": [
+8,
+16
+],
+"n": 32,
+"校正胜率": 0.375,
+"p_one_sided": 0.9449079174082726
+}
+},
+"R39": {
+"s1w0|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"s1w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s1w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s1w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s1w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s1w2|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s1w3|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s1w3|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s2w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"s2w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w2|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s2w3|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s2w3|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s3w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s3w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s3w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w2|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s3w3|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s3w3|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s4w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s4w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w2|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s4w2|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"s4w3|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"s4w3|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"summary": {
+"left_name": "c",
+"A位": [
+1,
+16
+],
+"B位": [
+14,
+16
+],
+"n": 32,
+"校正胜率": 0.46875,
+"p_one_sided": 0.7016925520729274
+}
+},
+"R41": {
+"tvr44|s0w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s0w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44|s0w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s0w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44|s1w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s1w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44|s1w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s1w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44|s2w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s2w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44|s2w1|AB": {
+"pick": "A",
+"left_is_A": true
+},
+"tvr44|s2w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44|s3w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s3w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"tvr44|s3w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44|s3w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"summary": {
+"left_name": "cvr44 的左臂",
+"A位": [
+1,
+16
+],
+"B位": [
+1,
+16
+],
+"n": 32,
+"校正胜率": 0.0625,
+"p_one_sided": 0.9999999923165888
+},
+"cvr44|s0w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s0w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s0w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s0w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s1w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s1w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s1w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s1w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s2w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s2w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s2w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s2w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s3w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s3w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"cvr44|s3w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"cvr44|s3w1|BA": {
+"pick": "A",
+"left_is_A": false
+}
+},
+"R41B": {
+"tvr44b|s0w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s0w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44b|s0w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s0w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"tvr44b|s1w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s1w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"tvr44b|s1w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s1w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"tvr44b|s2w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s2w0|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"tvr44b|s2w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s2w1|BA": {
+"pick": "B",
+"left_is_A": false
+},
+"tvr44b|s3w0|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s3w0|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"tvr44b|s3w1|AB": {
+"pick": "B",
+"left_is_A": true
+},
+"tvr44b|s3w1|BA": {
+"pick": "A",
+"left_is_A": false
+},
+"summary": {
+"left_name": "t",
+"A位": [
+0,
+8
+],
+"B位": [
+5,
+8
+],
+"n": 16,
+"校正胜率": 0.3125,
+"p_one_sided": 0.9615936279296875
+}
+}
+}
+}
