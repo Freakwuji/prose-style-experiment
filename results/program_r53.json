@@ -10042,6 +10042,584 @@
 "pick": "B",
 "left_is_A": false
 }
+},
+"R100": {
+"k0|du-r44-t-": {
+"pick": null,
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k0|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k0|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k0|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k0|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k0|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k1|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k1|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k1|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k1|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k1|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k1|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k2|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k2|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k2|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k2|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k2|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k2|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k3|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k3|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k3|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k3|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k3|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k3|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k4|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k4|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k4|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k4|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k4|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k4|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k5|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k5|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k5|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k5|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k5|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k5|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k6|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k6|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k6|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k6|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k6|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k6|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k7|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k7|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k7|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k7|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k7|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k7|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k8|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k8|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k8|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k8|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k8|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k8|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k9|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k9|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k9|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k9|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k9|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k9|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k10|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k10|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k10|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k10|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k10|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k10|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+},
+"k11|du-r44-t-": {
+"pick": "A",
+"order": [
+"du",
+"r44",
+"t"
+]
+},
+"k11|du-t-r44-": {
+"pick": "A",
+"order": [
+"du",
+"t",
+"r44"
+]
+},
+"k11|r44-du-t-": {
+"pick": "A",
+"order": [
+"r44",
+"du",
+"t"
+]
+},
+"k11|r44-t-du-": {
+"pick": "A",
+"order": [
+"r44",
+"t",
+"du"
+]
+},
+"k11|t-du-r44-": {
+"pick": "A",
+"order": [
+"t",
+"du",
+"r44"
+]
+},
+"k11|t-r44-du-": {
+"pick": "A",
+"order": [
+"t",
+"r44",
+"du"
+]
+}
 }
 }
 }
