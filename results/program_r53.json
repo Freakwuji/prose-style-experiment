@@ -15026,6 +15026,80 @@
 "score": 7,
 "raw": "7"
 }
+},
+"R124": {
+"real_刘|0": {
+"score": 7
+},
+"real_刘|1": {
+"score": 7
+},
+"real_刘|2": {
+"score": 7
+},
+"real_刘|3": {
+"score": 10
+},
+"real_刘|4": {
+"score": 9
+},
+"real_刘|5": {
+"score": 7
+},
+"real_刘|6": {
+"score": 9
+},
+"real_刘|7": {
+"score": 7
+},
+"real_刘|8": {
+"score": 7
+},
+"real_刘|9": {
+"score": 8
+},
+"real_刘|10": {
+"score": 7
+},
+"real_刘|11": {
+"score": 7
+},
+"real_刘|12": {
+"score": 7
+},
+"real_刘|13": {
+"score": 7
+},
+"d_uneven|0": {
+"score": 7
+},
+"d_uneven|1": {
+"score": 7
+},
+"d_uneven|2": {
+"score": 5
+},
+"d_uneven|3": {
+"score": 6
+},
+"d_uneven|4": {
+"score": 7
+},
+"d_uneven|5": {
+"score": 7
+},
+"d_uneven|6": {
+"score": 6
+},
+"d_uneven|7": {
+"score": 6
+},
+"d_uneven|8": {
+"score": 7
+},
+"d_uneven|9": {
+"score": 7
+}
 }
 }
 }
