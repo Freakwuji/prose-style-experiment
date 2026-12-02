@@ -1,0 +1,12 @@
+{
+ "s1n6": {
+  "arm": "N6-rule",
+  "scene": 16,
+  "rep": 1
+ },
+ "s2n6": {
+  "arm": "N6-rule",
+  "scene": 26,
+  "rep": 1
+ }
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "q01",
+  "author": 0,
+  "answer_index": 0,
+  "arm": "N6",
+  "src": "s1n6.md"
+ },
+ {
+  "id": "q02",
+  "author": 0,
+  "answer_index": 1,
+  "arm": "N6",
+  "src": "s2n6.md"
+ },
+ {
+  "id": "q03",
+  "author": 0,
+  "answer_index": 2,
+  "arm": "N6",
+  "src": "s3n6.md"
+ },
+ {
+  "id": "q04",
+  "author": 0,
+  "answer_index": 2,
+  "arm": "N6",
+  "src": "s1n6.md"
+ },
+ {
+  "id": "q05",
+  "author": 0,
+  "answer_index": 0,
+  "arm": "N6",
+  "src": "s2n6.md"
+ },
+ {
+  "id": "q06",
+  "author": 0,
+  "answer_index": 0,
+  "arm": "N6",
+  "src": "s3n6.md"
+ },
+ {
+  "id": "q07",
+  "author": 0,
+  "answer_index": 0,
+  "arm": "N6-rule",
+  "src": "s1n6.md"
+ },
+ {
+  "id": "q08",
+  "author": 0,
+  "answer_index": 2,
+  "arm": "N6-rule",
+  "src": "s2n6.md"
+ }
+]

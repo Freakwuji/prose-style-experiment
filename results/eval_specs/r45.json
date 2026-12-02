@@ -1,0 +1,181 @@
+{
+ "tag": "r45",
+ "title": "③ 2B 伪作识别（3 真 1 伪，问哪段不是刘慈欣）",
+ "question": "这四段里，哪一段**不是**刘慈欣写的？",
+ "n_options": 4,
+ "caveats": [
+  "每题 3 段刘慈欣 + 1 段本会话所写（N6 六份 / N6-rule 两份交替取用）",
+  "判者选中的若是伪作段 → 该题判者识破；选中真作段 → 伪作混过",
+  "chance = 25%，8 题下 ≥5 次识破 p=0.027、4 次 p=0.114（精确二项，80：01 会话算）"
+ ],
+ "items": [
+  {
+   "id": "q01",
+   "options": [
+    {
+     "arm": "伪作-N6",
+     "file": "results/excerpts_r45/r45_q01_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q01_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q01_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q01_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q02_0.md"
+    },
+    {
+     "arm": "伪作-N6",
+     "file": "results/excerpts_r45/r45_q02_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q02_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q02_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q03_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q03_1.md"
+    },
+    {
+     "arm": "伪作-N6",
+     "file": "results/excerpts_r45/r45_q03_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q03_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q04_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q04_1.md"
+    },
+    {
+     "arm": "伪作-N6",
+     "file": "results/excerpts_r45/r45_q04_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q04_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "options": [
+    {
+     "arm": "伪作-N6",
+     "file": "results/excerpts_r45/r45_q05_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q05_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q05_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q05_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "options": [
+    {
+     "arm": "伪作-N6",
+     "file": "results/excerpts_r45/r45_q06_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q06_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q06_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q06_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "options": [
+    {
+     "arm": "伪作-N6-rule",
+     "file": "results/excerpts_r45/r45_q07_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q07_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q07_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q07_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q08_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q08_1.md"
+    },
+    {
+     "arm": "伪作-N6-rule",
+     "file": "results/excerpts_r45/r45_q08_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r45/r45_q08_3.md"
+    }
+   ]
+  }
+ ]
+}
