@@ -26,6 +26,7 @@ ANNO_CSS = r"""
 .an-s{cursor:pointer;border-radius:3px;transition:background .12s}
 .an-s:hover{background:#f2f4f7}
 .an-s.an-on{background:#fff2a8;box-shadow:inset 0 -2px 0 #e8c547}
+.an-s.an-sel{background:#fff7cc;box-shadow:inset 0 -2px 0 #e8c547;outline:1px dashed #e8c547;outline-offset:1px}
 .an-s.an-on[data-n]:after{content:attr(data-n);font-size:10px;line-height:1;color:#fff;background:#e8a33d;
  border-radius:999px;padding:2px 4px;margin-left:2px;vertical-align:super;font-family:-apple-system,sans-serif}
 .an-root{position:fixed;inset:0;z-index:9000;display:none}
@@ -81,7 +82,7 @@ body.an-lock{overflow:hidden}
 ANNO_JS = r"""
 (function(){
   'use strict';
-  var ST=null, SAVE=function(){}, TAG='', BOX={}, LAB={}, cur=null, sheet=null, fab=null, panel=null, toastEl=null;
+  var ST=null, SAVE=function(){}, TAG='', BOX={}, LAB={}, cur=null, curSp=null, sheet=null, fab=null, panel=null, toastEl=null;
 
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -120,6 +121,10 @@ ANNO_JS = r"""
     }
     if(pos<t.length) out+=esc(t.slice(pos));
     box.innerHTML=out;
+    if(cur && cur.key===key){
+      curSp=box.querySelector('.an-s[data-i="'+cur.i+'"]');
+      if(curSp && curSp.classList) curSp.classList.add('an-sel');
+    }
   }
 
   function paintFab(){
@@ -161,6 +166,8 @@ ANNO_JS = r"""
     cur={key:key,i:i};
     ensureSheet();
     var t=BOX[key].getAttribute('data-raw')||'', ss=sents(t);
+    curSp=BOX[key].querySelector('.an-s[data-i="'+i+'"]');
+    if(curSp) curSp.classList.add('an-sel');
     sheet.querySelector('.an-q').textContent=t.slice(ss[i][0],ss[i][1]);
     sheet.querySelector('.an-which').textContent=(LAB[key]||'')+' · 第'+(i+1)+'句';
     paintList();
@@ -171,6 +178,8 @@ ANNO_JS = r"""
   }
   function closeSheet(){
     if(sheet) sheet.classList.remove('an-open');
+    if(curSp && curSp.classList){ curSp.classList.remove('an-sel'); }
+    curSp=null;
     document.body.classList.remove('an-lock');
     cur=null;
   }
