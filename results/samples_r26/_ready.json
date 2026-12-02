@@ -6,5 +6,9 @@
   "s2n4.md": {
     "sha256": "9242afdf1e599d8d9eaf9d78bb8f74c3454de7b3c46572c6a6316acc6f82d0af",
     "chars": 924
+  },
+  "s3n4.md": {
+    "sha256": "98136bf0e9271aa59cb16b51e9f3daeece7eca01a5e19707d1d70a6c71c48d58",
+    "chars": 929
   }
 }
