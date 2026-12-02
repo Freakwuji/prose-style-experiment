@@ -30,24 +30,50 @@ def n_cjk(t: str) -> int:
 
 
 def sentences(t: str) -> list[str]:
-    # 断句口径：引号内的句号不算断句（一句引语算一句）；引号后的叙述仍属同一句
-    # （「“四篇。”曹工摇头。」是一句——所以段末要收口就得用纯引号或一句短动作）。
+    """断句口径（2026-12-02 修订）：
+    1. 一句引语的内部标点不断句（“两句话。第二句。”算一句）；
+    2. 引语以句末标点收尾时，收尾引号之后**是**句界——「“四篇。”曹工摇头。」是两句，
+       不是一句。这条很关键：不这么切，段末的引号会把下一句叙述吞进来，段末必然超 8 字。
+    """
     spans: list[str] = []
 
     def _hide(m: re.Match) -> str:
-        spans.append(m.group(0).replace("。", "\x01").replace("！", "\x02").replace("？", "\x03"))
-        return f"\x00{len(spans) - 1}\x00"
+        raw = m.group(0)
+        inner_punct = (raw[:-1].replace("。", "\x01").replace("！", "\x02")
+                                 .replace("？", "\x03").replace("…", "\x04"))
+        spans.append(inner_punct + raw[-1])
+        ends = raw[-2] in "。！？…" if len(raw) > 1 else False
+        return f"\x00{len(spans) - 1}\x00" + ("\x05" if ends else "")
 
-    masked = re.sub(r"[“「][^”」]*[”」]", _hide, t)
-    parts = re.split(r"(?<=[。！？…])(?![」”])", masked.replace("\n", ""))
-    out = []
-    for p in parts:
+    masked = re.sub(r"[“「][^”」]*[”」]", _hide, t).replace("\n", "")
+    out: list[str] = []
+    for chunk in masked.split("\x05"):
+        buf = ""
+        i = 0
+        while i < len(chunk):
+            ch = chunk[i]
+            buf += ch
+            if ch in "。！？…":
+                j = i + 1
+                while j < len(chunk) and chunk[j] in "”」":
+                    buf += chunk[j]
+                    j += 1
+                out.append(buf)
+                buf = ""
+                i = j
+                continue
+            i += 1
+        if buf:
+            out.append(buf)
+    res = []
+    for s in out:
         for i, sp in enumerate(spans):
-            p = p.replace(f"\x00{i}\x00", sp)
-        p = (p.replace("\x01", "。").replace("\x02", "！").replace("\x03", "？")).strip()
-        if p:
-            out.append(p)
-    return out
+            s = s.replace(f"\x00{i}\x00", sp)
+        s = (s.replace("\x01", "。").replace("\x02", "！")
+              .replace("\x03", "？").replace("\x04", "…")).strip()
+        if s:
+            res.append(s)
+    return res
 
 
 def check(path: Path) -> list[str]:
@@ -139,7 +165,7 @@ def main() -> int:
     except Exception:                                    # noqa: BLE001
         pass
     files = ([SAMPLES / sys.argv[1]] if len(sys.argv) > 1
-             else sorted(SAMPLES.glob("*.txt")))
+             else sorted(list(SAMPLES.glob("*.txt")) + list(SAMPLES.glob("*.md"))))
     npass = 0
     for f in files:
         if not f.exists():
