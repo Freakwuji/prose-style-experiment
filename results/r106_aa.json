@@ -1,0 +1,17 @@
+{
+ "tag": "r106",
+ "data": {
+  "s1k|AB|0": "A",
+  "s1k|AB|1": "A",
+  "s1k|BA|0": "A",
+  "s1k|BA|1": "A",
+  "s2k|AB|0": "A",
+  "s2k|AB|1": "A",
+  "s2k|BA|0": "A",
+  "s2k|BA|1": "A",
+  "ds_len_1|AB|0": "A",
+  "ds_len_1|AB|1": "A",
+  "ds_len_1|BA|0": "A",
+  "ds_len_1|BA|1": "A"
+ }
+}
