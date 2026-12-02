@@ -21,7 +21,7 @@ CLI：`@cloudbase/cli` 3.9.5（PowerShell 里 `.ps1` 被策略拦，一律走 `c
 ## 二、在跑的链路
 
 ```
-人评页点句子 → 写想法
+人评页选中字句 → 写想法
    ├─ ① localStorage（断网也不丢，刷新可回看）
    ├─ ② 结果码 anno[]（复制给人，权威通道）
    └─ ③ dbsync.js → 懒加载 sdk/cloudbase3.js（~970KB）
@@ -38,7 +38,7 @@ CLI：`@cloudbase/cli` 3.9.5（PowerShell 里 `.ps1` 被策略拦，一律走 `c
 ```powershell
 cd D:\My World\Study\项目\文风\cloudbase
 cmd /c "tcb db execute --sql ""select tag, count(*) from public.eval_annotations group by 1"" --json"
-cmd /c "tcb db execute --sql ""select uid,item,side,sent_idx,left(sent_text,20),comment from public.eval_annotations where tag='h3c' order by created_at limit 20"" --json"
+cmd /c "tcb db execute --sql ""select uid,item,side,start_off,end_off,left(sent_text,20),comment from public.eval_annotations where tag='h3c' order by created_at limit 20"" --json"
 ```
 
 ## 三、权限怎么设的（为什么敢让浏览器直写）
@@ -46,7 +46,7 @@ cmd /c "tcb db execute --sql ""select uid,item,side,sent_idx,left(sent_text,20),
 - 匿名登录是环境已开的（`auth.config.anonymous_login = 1`），不是我们打开的；
 - 对 `anon` **只给 INSERT**：`select` 一行都读不回来（实测 `rows=0`）；
 - RLS 策略 `anon_insert` 只允许 insert，无 update/delete；
-- 写入行只含：页面 tag、匿名 uid、题号、侧、句号、原句、想法、时间——**没有 IP、没有姓名**。
+- 写入行只含：页面 tag、匿名 uid、题号、侧、字符偏移（start/end）、选中原文、想法、时间——**没有 IP、没有姓名**。
 
 风险说明：匿名用户理论上可以往这张表灌垃圾（校园网/公开链接场景下影响有限，表也只是点评收集）。
 如果以后要防滥用，加一层「同 uid 限频」的 RPC 或改走云函数即可，页面侧不用动。

@@ -74,15 +74,18 @@ def main() -> int:
             # order=0 → 甲=a 臂；order=1 → 甲=b 臂
             a_won = (order == 0 and pick == "甲") or (order == 1 and pick == "乙")
             mk = a.get("marks") or {}
-            # 新版页面（v2）把划线点评放在顶层 anno 里，key = `pid|侧`
+            # 新版页面（v2/v3）把划线点评放在顶层 anno 里，key = `pid|侧`，
+            # 坐标是**字符偏移** s/e（v2 之前的旧码用的是句序号 i，这里兼容读）
             my_anno = []
             for e in (c.get("anno") or []):
                 k = str(e.get("k") or "")
                 if k.split("|")[0] != pid or "|" not in k:
                     continue
+                s = int(e.get("s", e.get("i", 0)) or 0)
+                end = int(e.get("e", s + 1) or (s + 1))
                 my_anno.append((
                     side_label(k.split("|", 1)[1]),
-                    int(e.get("i") or 0),
+                    s, end,
                     (e.get("t") or "").strip(),
                     [str(x).strip() for x in (e.get("c") or []) if str(x).strip()],
                 ))
@@ -123,8 +126,8 @@ def main() -> int:
     annos = [(r, a) for r in rows for a in r["anno"]]
     if annos:
         print(f"\n划线点评（共 {len(annos)} 处）：")
-        for r, (side, idx, text, cs) in annos:
-            print(f"  {r['pair']} · {side} 第{idx+1}句  {text}")
+        for r, (side, s, e, text, cs) in annos:
+            print(f"  {r['pair']} · {side} 第{s+1}–{e}字  {text}")
             for c in cs:
                 print(f"      · {c}")
     return 0

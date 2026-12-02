@@ -14,12 +14,18 @@ create table if not exists public.eval_annotations (
   uid         text not null,          -- 评者匿名 uid（页面生成，不含个人信息）
   item        text,                   -- 题号：p1 / q1
   side        text,                   -- 甲 / 乙 / 0..3（四选一的位次）
-  sent_idx    int,                    -- 句序号（从 0 起，页面断句规则决定）
-  sent_text   text,                   -- 原句（页面截断 300 字）
+  start_off   int,                    -- 选中片段的起始字符偏移（从 0 起）
+  end_off     int,                    -- 结束偏移（半开区间）
+  sent_idx    int,                    -- 旧字段（v2 整句版句序号）；v3 起写 null
+  sent_text   text,                   -- 选中的原文（页面截断 300 字）
   comment     text,                   -- 想法；仅划线时为 null
   kind        text default 'comment', -- comment / mark
   created_at  timestamptz default now()
 );
+
+-- v3（选中字句版）补列；老环境按需执行
+-- alter table public.eval_annotations add column if not exists start_off int;
+-- alter table public.eval_annotations add column if not exists end_off int;
 
 alter table public.eval_annotations enable row level security;
 
@@ -33,5 +39,5 @@ grant usage, select on sequence public.eval_annotations_id_seq to anon;
 
 -- 取数（开发机 / 分析脚本用）：
 --   select tag, count(*) from public.eval_annotations group by 1 order by 1;
---   select uid, item, side, sent_idx, sent_text, comment
+--   select uid, item, side, start_off, end_off, sent_text, comment
 --     from public.eval_annotations where tag = 'h3c' order by created_at;

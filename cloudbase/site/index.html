@@ -17,7 +17,7 @@
   .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin:12px 0}
   .q{font-size:16px;font-weight:600;margin:0 0 10px}
   .txt{white-space:pre-wrap;word-break:break-word;font-size:16px;line-height:1.9;
-    -webkit-user-select:none;user-select:none;max-height:52vh;overflow:auto;
+    -webkit-user-select:text;user-select:text;max-height:52vh;overflow:auto;
     padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fcfcfd}
   .lbl{font-size:13px;color:var(--muted);margin:14px 0 6px;letter-spacing:.04em}
   details.ref summary{cursor:pointer;font-size:14px;color:var(--accent);padding:6px 0}
@@ -92,7 +92,7 @@ function screenIntro(){
       <p>你会看到 <b>5 组</b>材料，每组两段文字，各约 1000 字。<b>请把两段都读完再选</b>。</p>
       <p>其中<b>最后一组会和前面某组重复</b>，这是有意的，请照常作答、不用回看。</p>
       <p>没有标准答案，也不需要专业背景，按你的直觉选即可。</p>
-      <p>想吐槽某一句？<b>点它就能划线、写想法</b>（像微信读书那样），右下角「我的划线」能回看。</p>
+      <p>想吐槽某一句？<b>选中那一段字，点浮出的「划线并点评」</b>（像微信读书那样），右下角「我的划线」能回看。</p>
       <p class="muted">本页不收集你的姓名、手机号、微信号，也不会记录位置；只保存你选了哪一段和用时。可随时关闭退出。</p>
     </div>
     <div class="btns"><button class="btn primary" id="go">开始</button></div>`;
@@ -119,7 +119,7 @@ function screenItem(){
       <button class="btn primary" data-p="甲">选 甲</button>
       <button class="btn" data-p="乙">选 乙</button>
     </div>`;
-  // 划线点评：参照段与两段正文各挂一份（点句子→想法）
+  // 划线点评：参照段与两段正文各挂一份（选中字句→想法）
   const k0 = it.kind + ':' + st.idx;
   const refBox = app.querySelector('.ref .txt');
   if (refBox && it.ref) ANNO.mount(refBox, k0 + '|ref', '第'+(st.idx+1)+'组 · 参照', it.ref);

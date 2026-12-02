@@ -11,8 +11,8 @@
   4) 把 https://<域名>/eval/<tag>/ 发给评者
 
 页面能力（v2，参考微信读书）：
-  · **点句子即划线**（黄色高亮），有想法的句子带数字角标；
-  · 点已划线句子弹出底部面板：原句 + 已有想法 + 写想法 / 仅划线 / 删除；
+  · **选中字句即划线**（黄色高亮），有想法的片段带数字角标；
+  · 选中字句后浮出「划线并点评」→ 底部面板：原句 + 已有想法 + 写想法 / 仅划线 / 取消划线；
   · 右下角「我的划线」抽屉：按组汇总、点条目跳回原句、一键复制全部点评；
   · 每题另有一句整体印象（选填，兼容旧结果码字段 note）；
   · 每人随机 uid 决定题序与甲乙侧（确定性、可复现）；key 单独存放，页面不暴露臂名；
@@ -98,8 +98,8 @@ function intro(){
   app.innerHTML = `<h1>__TITLE__</h1><div class="card">
   <p>共 <b>${ITEMS.length}</b> 组，每组两段文字。请两段都读完再选。</p>
   <p>问题：<b>${esc(D.question)}</b></p>
-  <div class="hint"><b>可以划线点评：</b>点一下任意句子就划上，再点一次能写「想法」——
-  像微信读书那样，哪句别扭、哪句不像人写的，直接标在那句上。<br>
+  <div class="hint"><b>可以划线点评：</b>用鼠标拖动（手机长按拖动）选中任意一段字，浮出的「划线并点评」一点就能写「想法」——
+  像微信读书那样，哪句别扭、哪句不像人写的，直接标在那几个字上。<br>
   右下角「我的划线」里能回看、修改、一次复制全部点评。</div>
   <p class="muted">不收集任何个人信息；只保存你的选择、划线点评、用时。点评会随结果码一起回传。</p></div>
   <div class="btns"><button class="btn primary" id="go">开始</button></div>`;
@@ -113,7 +113,7 @@ function item(){
   app.innerHTML = `<div class="muted">第 ${st.idx+1} / ${ITEMS.length} 组</div>
   <div class="bar"><i style="width:${Math.round(st.idx/ITEMS.length*100)}%"></i></div>
   <div class="q">${esc(D.question)}</div>
-  <div class="hint">点句子＝划线；再点一下就能写想法。</div>
+  <div class="hint">选中一段字 → 点浮出的「划线并点评」。</div>
   <div class="lbl">甲</div><div class="box" data-side="甲"></div>
   <div class="lbl">乙</div><div class="box" data-side="乙"></div>
   <textarea id="note" placeholder="整段一句话印象（选填）"></textarea>

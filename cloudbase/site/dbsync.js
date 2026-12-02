@@ -54,7 +54,8 @@
       uid: meta.uid || 'anon',
       item: k[0] || '',
       side: k[1] || '',
-      sent_idx: it.i | 0,
+      start_off: it.s | 0,
+      end_off: it.e | 0,
       sent_text: String(it.t || '').slice(0, 300),
       comment: it.c === '' ? null : String(it.c).slice(0, 300),
       kind: it.c === '' ? 'mark' : 'comment'
@@ -72,10 +73,10 @@
     entries.forEach(function (e) {
       var cs = (e.c && e.c.length) ? e.c : [''];
       cs.forEach(function (c) {
-        var key = e.k + '|' + e.i + '|' + c;
+        var key = e.k + '|' + e.s + '|' + e.e + '|' + c;
         if (seen[key]) return;
         seen[key] = 1;
-        pending.push({ k: e.k, i: e.i, t: e.t, c: c });
+        pending.push({ k: e.k, s: e.s, e: e.e, t: e.t, c: c });
       });
     });
     start();
