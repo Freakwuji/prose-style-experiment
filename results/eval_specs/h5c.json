@@ -1,0 +1,264 @@
+{
+ "tag": "h5c",
+ "title": "③ 2A 对照：换目标作者（何夕）",
+ "n_options": 4,
+ "question": "这四段里，哪一段是何夕写的？",
+ "caveats": [
+  "与 h5a 同一批 12 组摘录、同一批干扰作者，只把目标作者换成何夕",
+  "用途：判断 h5a 的命中率来自「文风识别」还是「认出刘慈欣的名段」"
+ ],
+ "items": [
+  {
+   "id": "q01",
+   "options": [
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q01_1.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q01_2.md"
+    },
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q01_3.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q01_0.md"
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "options": [
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q02_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q02_3.md"
+    },
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q02_0.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "options": [
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q03_3.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q03_0.md"
+    },
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q03_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q03_2.md"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "options": [
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q04_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q04_1.md"
+    },
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q04_2.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q04_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "options": [
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q05_1.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q05_2.md"
+    },
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q05_3.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q05_0.md"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "options": [
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q06_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q06_3.md"
+    },
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q06_0.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "options": [
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q07_3.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q07_0.md"
+    },
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q07_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q07_2.md"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "options": [
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q08_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q08_1.md"
+    },
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q08_2.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q08_3.md"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "options": [
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q09_1.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q09_2.md"
+    },
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q09_3.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q09_0.md"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "options": [
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q10_2.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q10_3.md"
+    },
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q10_0.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "options": [
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q11_3.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q11_0.md"
+    },
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q11_1.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q11_2.md"
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "options": [
+    {
+     "arm": "韩松",
+     "file": "results/excerpts_h5/h5a_q12_0.md"
+    },
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_h5/h5a_q12_1.md"
+    },
+    {
+     "arm": "何夕",
+     "file": "results/excerpts_h5/h5a_q12_2.md"
+    },
+    {
+     "arm": "王晋康",
+     "file": "results/excerpts_h5/h5a_q12_3.md"
+    }
+   ]
+  }
+ ]
+}

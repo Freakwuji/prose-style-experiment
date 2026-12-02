@@ -1,0 +1,318 @@
+{
+ "tag": "h5b",
+ "note": "由 code/make_provenance.py 反查生成；spec 本身未改动（已被判过）",
+ "items": {
+  "q01": [
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q01_0.md",
+    "source": "刘慈欣《西洋》",
+    "覆盖": 0.959
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q01_1.md",
+    "source": "刘慈欣《混沌蝴蝶》",
+    "覆盖": 0.956
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q01_2.md",
+    "source": "旧臂 r7·E/s1e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q01_3.md",
+    "source": "新臂 r25·N4/s1n4.md",
+    "覆盖": 1.0
+   }
+  ],
+  "q02": [
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q02_0.md",
+    "source": "刘慈欣《镜子》",
+    "覆盖": 0.98
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q02_1.md",
+    "source": "旧臂 r7·E/s2e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q02_2.md",
+    "source": "新臂 r25·N4/s2n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q02_3.md",
+    "source": "刘慈欣《圆圆的肥皂泡》",
+    "覆盖": 0.952
+   }
+  ],
+  "q03": [
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q03_0.md",
+    "source": "旧臂 r7·E/s3e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q03_1.md",
+    "source": "新臂 r25·N4/s1n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q03_2.md",
+    "source": "刘慈欣《吞食者》",
+    "覆盖": 0.99
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q03_3.md",
+    "source": "刘慈欣《梦之海》",
+    "覆盖": 0.977
+   }
+  ],
+  "q04": [
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q04_0.md",
+    "source": "新臂 r25·N4/s2n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q04_1.md",
+    "source": "刘慈欣《不能共存的节日》",
+    "覆盖": 0.943
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q04_2.md",
+    "source": "刘慈欣《流浪地球》",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q04_3.md",
+    "source": "旧臂 r7·E/s4e.md",
+    "覆盖": 1.0
+   }
+  ],
+  "q05": [
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q05_0.md",
+    "source": "刘慈欣《中国太阳》",
+    "覆盖": 0.953
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q05_1.md",
+    "source": "刘慈欣《朝闻道》",
+    "覆盖": 0.988
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q05_2.md",
+    "source": "旧臂 r7·E/s1e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q05_3.md",
+    "source": "新臂 r25·N4/s1n4.md",
+    "覆盖": 1.0
+   }
+  ],
+  "q06": [
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q06_0.md",
+    "source": "刘慈欣《鲸歌》",
+    "覆盖": 0.981
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q06_1.md",
+    "source": "旧臂 r7·E/s2e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q06_2.md",
+    "source": "新臂 r25·N4/s2n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q06_3.md",
+    "source": "刘慈欣《纤维》",
+    "覆盖": 0.924
+   }
+  ],
+  "q07": [
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q07_0.md",
+    "source": "旧臂 r7·E/s3e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q07_1.md",
+    "source": "新臂 r25·N4/s1n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q07_2.md",
+    "source": "刘慈欣《赡养上帝》",
+    "覆盖": 0.999
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q07_3.md",
+    "source": "刘慈欣《光荣与梦想》",
+    "覆盖": 1.0
+   }
+  ],
+  "q08": [
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q08_0.md",
+    "source": "新臂 r25·N4/s2n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q08_1.md",
+    "source": "刘慈欣《命运》",
+    "覆盖": 0.991
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q08_2.md",
+    "source": "刘慈欣《天使时代》",
+    "覆盖": 0.989
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q08_3.md",
+    "source": "旧臂 r7·E/s4e.md",
+    "覆盖": 1.0
+   }
+  ],
+  "q09": [
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q09_0.md",
+    "source": "刘慈欣《带上她的眼晴》",
+    "覆盖": 0.95
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q09_1.md",
+    "source": "刘慈欣《欢乐颂》",
+    "覆盖": 0.934
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q09_2.md",
+    "source": "旧臂 r7·E/s1e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q09_3.md",
+    "source": "新臂 r25·N4/s1n4.md",
+    "覆盖": 1.0
+   }
+  ],
+  "q10": [
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q10_0.md",
+    "source": "刘慈欣《信使》",
+    "覆盖": 0.97
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q10_1.md",
+    "source": "旧臂 r7·E/s2e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q10_2.md",
+    "source": "新臂 r25·N4/s2n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q10_3.md",
+    "source": "刘慈欣《乡村教师》",
+    "覆盖": 0.969
+   }
+  ],
+  "q11": [
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q11_0.md",
+    "source": "旧臂 r7·E/s3e.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q11_1.md",
+    "source": "新臂 r25·N4/s1n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q11_2.md",
+    "source": "刘慈欣《思想者》",
+    "覆盖": 0.958
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q11_3.md",
+    "source": "刘慈欣《白垩纪往事》",
+    "覆盖": 0.933
+   }
+  ],
+  "q12": [
+   {
+    "arm": "r25·N4",
+    "file": "results/excerpts_h5/h5b_q12_0.md",
+    "source": "新臂 r25·N4/s2n4.md",
+    "覆盖": 1.0
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q12_1.md",
+    "source": "刘慈欣《诗云》",
+    "覆盖": 0.989
+   },
+   {
+    "arm": "刘慈欣",
+    "file": "results/excerpts_h5/h5b_q12_2.md",
+    "source": "刘慈欣《地火》",
+    "覆盖": 0.989
+   },
+   {
+    "arm": "r7·E",
+    "file": "results/excerpts_h5/h5b_q12_3.md",
+    "source": "旧臂 r7·E/s4e.md",
+    "覆盖": 1.0
+   }
+  ]
+ }
+}
