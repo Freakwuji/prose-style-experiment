@@ -15,7 +15,7 @@
 ## 两条带的读法（§V3.1(2)，不得混用）
 - **L 带**（刘慈欣 200 窗口）回答「像不像他」。用 H 带评「像不像刘慈欣」会惩罚作者本人的
   离散度——实测刘慈欣窗口落 H 带 P10–P90 只有 **16%（七轴）/ 9%（十三轴）**。
-- **H 带**（何夕 + 王晋康，共 200 窗口）回答「像不像人写的」。用 L 带评「像不像人」
+- **H 带**（何夕 + 王晋康 + 韩松，共 360 窗口）回答「像不像人写的」。用 L 带评「像不像人」
   等于把一个人的用词习惯当人类共性。
 
 ## 已知功效限制（必须随结论一起报）
@@ -93,16 +93,19 @@ def main() -> int:
         return 1
 
     print(f"gate.json：schema {g['schema_version']}，建于 {g['built_at']}")
-    print(f"窗口：L={g['n_windows']['L']}，H={g['n_windows']['H']}"
-          f"（何夕 {g['n_windows'].get('H_何夕', '?')} + 王晋康 {g['n_windows'].get('H_王晋康', '?')}）")
+    _h = g["n_windows"]
+    _parts = " + ".join(f"{a} {_h[f'H_{a}']}" for a in
+                        (m for m in g["provenance"]["H"]["per_author"]
+                         if g["provenance"]["H"]["per_author"][m].get("used")))
+    print(f"窗口：L={_h['L']}，H={_h['H']}（{_parts}）")
 
     for key, label in (("L", "L 带（目标作者：刘慈欣）→「像不像他」"),
-                       ("H", "H 带（何夕+王晋康）→「像不像人写的」")):
+                       ("H", "H 带（何夕+王晋康+韩松，逐作者比）→「像不像人写的」")):
         _print_band_table(label, g["bands"][key]["stats"],
                           ALL_AXES if key == band_key else DISPERSION_AXES)
 
     print("\n=== 1c 自检状态（带内拆半 ×20，上限 10%）===")
-    for key in ("L", "H", "H_何夕", "H_王晋康"):
+    for key in ["L", "H"] + [f"H_{a}" for a in g["provenance"]["H"]["per_author"] if g["provenance"]["H"]["per_author"][a].get("used")]:
         if key not in g["self_check_1c"]:
             continue
         sc = g["self_check_1c"][key]

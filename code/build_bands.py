@@ -38,7 +38,7 @@ OUT = RESULTS / "gate.json"
 LIU = ROOT / "作品" / "刘慈欣小说全合集-50篇短中长.txt"
 
 N_L = 200          # L 带窗口数（与旧版一致，保持可比）
-N_H_PER = 100      # H 带每作者窗口数 → H 带总数 200，与 L 带对称
+N_H_PER = 120      # H 带每作者窗口数（3 作者 → 360 窗口）。用户 2026-12-02 裁决采用 3 作者版，与 code/h_band_lead.py 对齐
 
 
 # ---------------------------------------------------------------- 语料装载
@@ -140,7 +140,8 @@ def main() -> int:
                             "windows": per_auth[nm]}
 
     payload = {
-        "schema_version": "gate-1.0",
+        # v2：H 带由 2 作者 200 窗 → 3 作者 360 窗（用户 2026-12-02 裁决）
+        "schema_version": "gate-2.0",
         "built_at": None,   # 下面填
         "script": "code/build_bands.py",
         "axes_module": "code/gate_axes.py",
@@ -183,6 +184,37 @@ def main() -> int:
             "ks_D": d, "p_perm": p, "differs": p <= 0.05,
             # 目标作者窗口落在 H 带 P25–P75 的比例：低 = 该轴是作者习惯而非人类共性
             "L_in_H_mid_pct": in_h,
+        }
+
+    # ---- 作品级精度交叉核对（读 code/cluster_boot.py 的产物，不另造一套实现）
+    # 窗口级置换 p 会系统性偏乐观：360 个窗口只来自 169 部作品（单篇最多 6 窗）。
+    # 没有簇重采样拒绝率的轴**不得**以窗口级 p 声称「稳健」，这里显式标出来。
+    cb_path = ROOT / "results" / "cluster_boot.json"
+    cb = json.loads(cb_path.read_text(encoding="utf-8")) if cb_path.exists() else None
+    if cb:
+        for k, row in payload["compare"].items():
+            rej = cb["L_vs_H"].get(k, {}).get("拒绝率")
+            row["cluster_reject_rate"] = rej
+            if rej is None:
+                row["robust"] = "未做簇重采样（不得以窗口级 p 声称稳健）"
+            elif row["differs"] and rej >= 0.95:
+                row["robust"] = "稳健分开"
+            elif row["differs"] and rej < 0.95:
+                row["robust"] = f"窗口级显著但簇重采样仅 {rej:.1%} → 边缘，不宜作判据"
+            elif rej >= 0.95:
+                row["robust"] = f"⚠ 与簇重采样矛盾（窗口级 p={row['p_perm']:.3f} 未检出，簇拒绝率 {rej:.1%}）"
+            else:
+                row["robust"] = "未检出"
+        payload["cluster_crosscheck"] = {
+            "source": "results/cluster_boot.json",
+            "note": "cluster_boot 与本波段同语料（何夕/王晋康/韩松，169 部作品）；"
+                    "设计效应 1.11–1.53 已计入其簇重采样。窗口级 compare 仅供诊断。",
+            "n_robust_separating": sum(1 for r in payload["compare"].values()
+                                       if r.get("robust") == "稳健分开"),
+            "n_marginal": sum(1 for r in payload["compare"].values()
+                              if "边缘" in str(r.get("robust"))),
+            "n_no_cluster_check": sum(1 for r in payload["compare"].values()
+                                      if "未做簇重采样" in str(r.get("robust"))),
         }
 
     # ---- 作者过带比例（旧式诊断，不得作通过线）

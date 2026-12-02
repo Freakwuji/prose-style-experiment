@@ -58,13 +58,14 @@ HEXI_DIR = ROOT / "作品" / "何夕科幻小说合集（TXT）"
 # 取第一个产出 ≥3 篇的候选，避免两套语料被同时计入而重复计数。
 WJK_DIR = ROOT / "作品" / "王晋康"
 WJK_ALT = ROOT / "作品" / "_H带外部" / "王晋康"
-HS_DIR = ROOT / "作品" / "_H带外部" / "韩松"
+HS_DIR = ROOT / "作品" / "韩松"                 # 用户 2026-12-02 09:2x 裁决：H 带用 3 作者，纳入韩松
+HS_ALT = ROOT / "作品" / "_H带外部" / "韩松"
 
 # 作者 → 候选来源列表 [(装载方式, 路径), ...]（按优先级）
 PEERS: dict[str, list[tuple[str, Path]]] = {
     "何夕": [("files", HEXI_DIR)],
     "王晋康": [("sections", WJK_DIR), ("files", WJK_ALT)],
-    "韩松": [("sections", HS_DIR)],
+    "韩松": [("sections", HS_DIR), ("sections", HS_ALT)],
 }
 
 CAP_PER_WORK = 6          # 单部作品最多贡献多少窗口（防止一部长篇吞掉一条带）
