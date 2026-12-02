@@ -14124,6 +14124,664 @@
 "baseVfs|5|BA|1": {
 "pick": "A"
 }
+},
+"R118L": {
+"rr0|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "713419088572",
+"plen": 1010
+},
+"rr0|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "af42d92a16e8",
+"plen": 1010
+},
+"rr1|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "38315e4bf3a6",
+"plen": 1010
+},
+"rr1|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "40286119a740",
+"plen": 1010
+},
+"rr2|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "867ae7062c9e",
+"plen": 1010
+},
+"rr2|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8a14de4f8899",
+"plen": 1010
+},
+"rr3|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "24c957a703f8",
+"plen": 1010
+},
+"rr3|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "267d1b3846b8",
+"plen": 1010
+},
+"rr4|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "d2f7e728fa46",
+"plen": 1010
+},
+"rr4|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "5b12527d1ea4",
+"plen": 1010
+},
+"rr5|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "f3852e41b85e",
+"plen": 1010
+},
+"rr5|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "fad136af6acf",
+"plen": 1010
+},
+"rr6|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "3e7e70467df9",
+"plen": 1010
+},
+"rr6|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "5afb98ec7e70",
+"plen": 1010
+},
+"rr7|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "33b576bbaf91",
+"plen": 1010
+},
+"rr7|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8a22282e12f7",
+"plen": 1010
+},
+"rr8|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "ad13e54c4e9a",
+"plen": 1010
+},
+"rr8|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "0e43b03cde4b",
+"plen": 1010
+},
+"rr9|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "b708ebda599a",
+"plen": 1010
+},
+"rr9|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "e8f3bdc34aab",
+"plen": 1010
+},
+"rr10|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "dbca4d188572",
+"plen": 1010
+},
+"rr10|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "7796c9d9a6c0",
+"plen": 1010
+},
+"rr11|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "6b8c9bf9e071",
+"plen": 1010
+},
+"rr11|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "d803e177ee68",
+"plen": 1010
+}
+},
+"R118H": {
+"rr0|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "818423c5161d",
+"plen": 1007
+},
+"rr0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "1e384298ac8a",
+"plen": 1007
+},
+"rr1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "837ab1a050be",
+"plen": 1007
+},
+"rr1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "4c328d31f414",
+"plen": 1007
+},
+"rr2|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "9673c3419a9a",
+"plen": 1007
+},
+"rr2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "d2e9a364a055",
+"plen": 1007
+},
+"rr3|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "f8c45352b6a6",
+"plen": 1007
+},
+"rr3|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "f42482350584",
+"plen": 1007
+},
+"rr4|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "0adad27dd330",
+"plen": 1007
+},
+"rr4|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "d085d2121d8f",
+"plen": 1007
+},
+"rr5|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "04b3e5b8cc1a",
+"plen": 1007
+},
+"rr5|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "a7459b07bba8",
+"plen": 1007
+},
+"rr6|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "9ed6ade25be4",
+"plen": 1007
+},
+"rr6|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8b900431062b",
+"plen": 1007
+},
+"rr7|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "ff55fa36fab7",
+"plen": 1007
+},
+"rr7|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "2421ea916b7a",
+"plen": 1007
+},
+"rr8|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "fe362636d6f1",
+"plen": 1007
+},
+"rr8|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "0bab6eb9a46c",
+"plen": 1007
+},
+"rr9|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "e9d42e30c240",
+"plen": 1007
+},
+"rr9|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "d31f68174139",
+"plen": 1007
+},
+"rr10|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "78c94ebe2e5c",
+"plen": 1007
+},
+"rr10|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "21825fd13552",
+"plen": 1007
+},
+"rr11|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "f5aab0253f0f",
+"plen": 1007
+},
+"rr11|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "3e49ada5da54",
+"plen": 1007
+}
+},
+"R119L": {
+"doc0|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "723bbf2e2c07",
+"plen": 2512
+},
+"doc0|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "b903605c03a7",
+"plen": 2512
+},
+"doc1|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "ab01aa1ecb0d",
+"plen": 2471
+},
+"doc1|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "f02aee81c5a9",
+"plen": 2471
+},
+"doc2|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "0018a3bba580",
+"plen": 2505
+},
+"doc2|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "8b273ef6803d",
+"plen": 2505
+},
+"doc3|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "9456870e7a8e",
+"plen": 2524
+},
+"doc3|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "9a955b412b1e",
+"plen": 2524
+},
+"doc4|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "d20401967d5a",
+"plen": 2489
+},
+"doc4|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "af9ada778a9f",
+"plen": 2489
+},
+"doc5|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "8a32b2831a77",
+"plen": 2538
+},
+"doc5|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7249a8ce071e",
+"plen": 2538
+},
+"doc6|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "ac365b671f3a",
+"plen": 2480
+},
+"doc6|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "1ddfc4aee73c",
+"plen": 2480
+},
+"doc7|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "85e2cd386f32",
+"plen": 2521
+},
+"doc7|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "1def1c9948bc",
+"plen": 2521
+},
+"doc8|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "b10c38314091",
+"plen": 2500
+},
+"doc8|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "835362774fa9",
+"plen": 2500
+},
+"doc9|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "8b6c11a6f563",
+"plen": 2525
+},
+"doc9|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "850015dac219",
+"plen": 2525
+}
+},
+"R119H": {
+"doc0|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "5075befd24f5",
+"plen": 2509
+},
+"doc0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "e7c4d8faa653",
+"plen": 2509
+},
+"doc1|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "8619624c084e",
+"plen": 2468
+},
+"doc1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "d53781261806",
+"plen": 2468
+},
+"doc2|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "5c9508128661",
+"plen": 2502
+},
+"doc2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "9245c6af0013",
+"plen": 2502
+},
+"doc3|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "cc102c31f939",
+"plen": 2521
+},
+"doc3|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "7e379da27329",
+"plen": 2521
+},
+"doc4|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "f95a4242cbbd",
+"plen": 2486
+},
+"doc4|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "01c0aa148030",
+"plen": 2486
+},
+"doc5|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "da5a23b1f956",
+"plen": 2535
+},
+"doc5|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "f01ae3abd689",
+"plen": 2535
+},
+"doc6|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "1321cc0fa42e",
+"plen": 2477
+},
+"doc6|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "598923c8f28a",
+"plen": 2477
+},
+"doc7|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "474facbe111b",
+"plen": 2518
+},
+"doc7|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "db961814f140",
+"plen": 2518
+},
+"doc8|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "35d780c351ab",
+"plen": 2497
+},
+"doc8|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "969903aaca8a",
+"plen": 2497
+},
+"doc9|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "069d4399a64d",
+"plen": 2522
+},
+"doc9|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "f2c8b2e4eb3d",
+"plen": 2522
+}
+},
+"R120": {
+"ab0|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "2434ad97ebb5",
+"plen": 2650
+},
+"ab0|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "06ca10800683",
+"plen": 2650
+},
+"ab1|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a2d7a803889f",
+"plen": 2650
+},
+"ab1|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "237308e30ccf",
+"plen": 2650
+},
+"ab2|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "cdb7fbd74bba",
+"plen": 2650
+},
+"ab2|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "35ac0bba4b7c",
+"plen": 2650
+},
+"ab3|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "7bbe7f812411",
+"plen": 2650
+},
+"ab3|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "51ad6600ef4b",
+"plen": 2650
+},
+"ab4|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "1c3c6a9c4146",
+"plen": 2650
+},
+"ab4|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "22d51b5efd1e",
+"plen": 2650
+},
+"ab5|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "4e308504d123",
+"plen": 2650
+},
+"ab5|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8406fee14c5a",
+"plen": 2650
+},
+"ab6|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "85e8df0d425d",
+"plen": 2650
+},
+"ab6|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "af13f878021d",
+"plen": 2650
+},
+"ab7|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "853b98a64b88",
+"plen": 2650
+},
+"ab7|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8af00d748d1d",
+"plen": 2650
+},
+"ab8|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "9d5b33db1630",
+"plen": 2650
+},
+"ab8|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "3367fcdc26e9",
+"plen": 2650
+},
+"ab9|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "ae30b2238af5",
+"plen": 2650
+},
+"ab9|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "3bed9ed7ee2d",
+"plen": 2650
+}
 }
 }
 }
