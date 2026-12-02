@@ -7,7 +7,7 @@
     python code/make_board.py --out board.html
 
 数据来源：CloudBase PostgreSQL（`tcb db execute`，本机 CLI 已登录）
-    public.eval_answers      tag, uid, item, pick, ord, ms, note
+    public.eval_answers      tag, uid, item, pick, ord, ms, note, note_a, note_b
     public.eval_annotations  tag, uid, item, side, start_off, end_off, sent_text, comment, kind
 
 臂名映射读 `results/eval_keys/<tag>.json`（两段页 {pid:{a,b}}；四选一页 {keys:{pid:[arm…]}}）。
@@ -203,13 +203,18 @@ def build(answers: list[dict], annos: list[dict], only_tag: str | None) -> str:
                          f"<span class=\"meta\">{len(v['ans'])} 判断 · {len(v['ann'])} 点评 · "
                          f"总用时 {fmt_ms(total)}</span></summary>")
             if v["ans"]:
-                parts.append("<table><tr><th>题</th><th>选了</th><th>对应臂</th><th>用时</th><th>备注</th></tr>")
+                parts.append("<table><tr><th>题</th><th>选了</th><th>对应臂</th><th>用时</th><th>段评（甲 / 乙）</th></tr>")
                 for a in sorted(v["ans"], key=lambda x: str(x.get("item"))):
                     arm = arm_of(tag, a.get("item") or "", a.get("pick") or "", a.get("ord"))
+                    na = (a.get("note_a") or "").strip()
+                    nb = (a.get("note_b") or "").strip()
+                    side_notes = "；".join(
+                        [f"甲：{na}" if na else "", f"乙：{nb}" if nb else ""]
+                    ).strip("；") or (a.get("note") or "—")
                     parts.append("<tr><td><code>" + esc(a.get("item")) + "</code></td><td>" +
                                  esc(a.get("pick")) + "</td><td>" + esc(arm) + "</td><td>" +
                                  fmt_ms(a.get("ms")) + "</td><td>" +
-                                 esc(a.get("note") or "—") + "</td></tr>")
+                                 esc(side_notes) + "</td></tr>")
                 parts.append("</table>")
             if v["ann"]:
                 grouped: dict[str, list] = defaultdict(list)
@@ -249,7 +254,7 @@ def main() -> int:
             print(f"未知参数：{args[i]}"); return 2
     print("查询 eval_answers / eval_annotations …")
     answers = rows_of(
-        "select tag, uid, item, pick, ord, ms, note from public.eval_answers "
+        "select tag, uid, item, pick, ord, ms, note, note_a, note_b from public.eval_answers "
         "order by created_at desc limit 1000")
     annos = rows_of(
         "select tag, uid, item, side, start_off, end_off, sent_text, comment, kind "

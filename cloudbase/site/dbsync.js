@@ -136,7 +136,9 @@
         tag: tag, uid: uid, item: String(a.item || ''), pick: String(a.pick || ''),
         ord: (a.ord === 0 || a.ord) ? (a.ord | 0) : null,
         ms: (a.ms === 0 || a.ms) ? Math.round(a.ms) : null,
-        note: String(a.note || '').slice(0, 200)
+        note: String(a.note || '').slice(0, 200),
+        note_a: String(a.note_a || '').slice(0, 300),
+        note_b: String(a.note_b || '').slice(0, 300)
       })) added++;
     });
     if (!added) return;

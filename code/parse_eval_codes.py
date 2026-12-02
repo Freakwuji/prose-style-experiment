@@ -93,6 +93,7 @@ def main() -> int:
                 "judge": c["uid"][:8], "tag": tag, "pid": pid,
                 "pair": f"{sa} vs {sb}", "winner": sa if a_won else sb,
                 "ms": a.get("ms"), "note": (a.get("note") or "").strip(),
+                "notes": {k: (v or "").strip() for k, v in (a.get("notes") or {}).items()},
                 "marks甲": [m.get("text", "") for m in (mk.get("甲") or [])],
                 "marks乙": [m.get("text", "") for m in (mk.get("乙") or [])],
                 "anno": my_anno,
@@ -123,6 +124,11 @@ def main() -> int:
         print(f"\n备注 {len(notes)} 条：")
         for n in notes:
             print(f"  · {n}")
+    sidenotes = [(r, side, txt) for r in rows for side, txt in (r.get("notes") or {}).items() if txt]
+    if sidenotes:
+        print(f"\n段评 {len(sidenotes)} 条：")
+        for r, side, txt in sidenotes:
+            print(f"  {r['pair']} · {side}：{txt}")
     annos = [(r, a) for r in rows for a in r["anno"]]
     if annos:
         print(f"\n划线点评（共 {len(annos)} 处）：")

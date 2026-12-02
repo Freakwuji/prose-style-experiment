@@ -24,6 +24,8 @@ padding:14px 10px;font-size:16px;font-weight:600;cursor:pointer}
 font-size:13px;color:#6b5a00;margin:10px 0}
 textarea{width:100%;height:60px;border:1px solid var(--line);border-radius:8px;padding:8px;
 font:14px/1.5 inherit;margin-top:10px}
+textarea.sidenote{height:54px;margin:6px 0 4px;background:#fff;font-size:13.5px}
+textarea.sidenote::placeholder{color:#a0a0a8}
 .ok{color:#0a7d33;font-weight:600}
 
 .an-hi{background:#fff2a8;box-shadow:inset 0 -2px 0 #e8c547;border-radius:2px;cursor:pointer;position:relative}
@@ -503,18 +505,29 @@ function item(){
   <div class="q">${esc(D.question)}</div>
   <div class="hint">选中一段字 → 点浮出的「划线并点评」。</div>
   <div class="lbl">甲</div><div class="box" data-side="甲"></div>
+  <textarea class="sidenote" data-side="甲" placeholder="甲段：整体印象或哪里不像人写的（选填）"></textarea>
   <div class="lbl">乙</div><div class="box" data-side="乙"></div>
-  <textarea id="note" placeholder="整段一句话印象（选填）"></textarea>
+  <textarea class="sidenote" data-side="乙" placeholder="乙段：整体印象或哪里不像人写的（选填）"></textarea>
   <div class="btns"><button class="btn primary" data-p="甲">选 甲</button>
   <button class="btn" data-p="乙">选 乙</button></div>`;
   ANNO.mount(app.querySelector('.box[data-side="甲"]'), it.id+'|甲', '第'+(st.idx+1)+'组 · 甲', left.text);
   ANNO.mount(app.querySelector('.box[data-side="乙"]'), it.id+'|乙', '第'+(st.idx+1)+'组 · 乙', right.text);
+  // 每段一个段评框：输入即存草稿（换题/刷新都不丢）
+  st.notes = st.notes || {};
+  app.querySelectorAll('.sidenote').forEach(ta=>{
+    const key = it.id+'|'+ta.dataset.side;
+    ta.value = (st.notes[key]||'');
+    ta.addEventListener('input', ()=>{ st.notes[key]=ta.value.slice(0,300); save(st); });
+  });
   tick = Date.now();
   app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{
-    const note=(document.getElementById('note')||{}).value||'';
+    const noteOf = side => ((st.notes||{})[it.id+'|'+side]||'').trim();
     const ms = Date.now()-tick;
-    st.ans.push({pid:it.id,pick:b.dataset.p,order:f,ms:ms,note:note.slice(0,160)});
-    if (window.WFDB) WFDB.pushAnswers([{item:it.id,pick:b.dataset.p,ord:f,ms:ms,note:note.slice(0,160)}]);
+    const ans = {pid:it.id, pick:b.dataset.p, order:f, ms:ms,
+                 notes:{甲:noteOf('甲').slice(0,300), 乙:noteOf('乙').slice(0,300)}};
+    st.ans.push(ans);
+    if (window.WFDB) WFDB.pushAnswers([{item:it.id, pick:b.dataset.p, ord:f, ms:ms,
+                                        note_a:ans.notes['甲'], note_b:ans.notes['乙']}]);
     st.idx++;save(st);
     app.querySelectorAll('[data-p]').forEach(x=>x.disabled=true);
     setTimeout(item,160);

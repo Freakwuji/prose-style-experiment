@@ -52,9 +52,15 @@ create table if not exists public.eval_answers (
   pick        text,                   -- 甲 / 乙 / 规范序号
   ord         int,                    -- 展示顺序（甲乙是否翻面）
   ms          int,                    -- 答题用时（毫秒）
-  note        text,
+  note        text,                   -- 旧字段：整题一句备注（v2 前）
+  note_a      text,                   -- 甲段段评
+  note_b      text,                   -- 乙段段评
   created_at  timestamptz default now()
 );
+
+-- v3.1 起每段一个段评框；老环境补列：
+-- alter table public.eval_answers add column if not exists note_a text;
+-- alter table public.eval_answers add column if not exists note_b text;
 
 alter table public.eval_answers enable row level security;
 create policy anon_insert_ans on public.eval_answers for insert to anon with check (true);
