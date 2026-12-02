@@ -1,0 +1,88 @@
+[
+ {
+  "file": "s1c.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 101,
+  "prompt": "results/prompts_r27/old_s1n4.txt",
+  "prompt_sha16": "f3ad622be07de025",
+  "note": "补录：首跑在写戳前崩了，文件本身同参数生成，内容完整"
+ },
+ {
+  "file": "s2c.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 102,
+  "prompt": "results/prompts_r27/old_s1n4.txt",
+  "prompt_sha16": "f3ad622be07de025",
+  "n_cjk": 1037,
+  "seconds": 8.6,
+  "generated_at": "2026-12-02T09:42:20+0800"
+ },
+ {
+  "file": "s3c.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 103,
+  "prompt": "results/prompts_r27/old_s1n4.txt",
+  "prompt_sha16": "f3ad622be07de025",
+  "n_cjk": 940,
+  "seconds": 6.5,
+  "generated_at": "2026-12-02T09:42:29+0800"
+ },
+ {
+  "file": "s4c.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 104,
+  "prompt": "results/prompts_r27/old_s1n4.txt",
+  "prompt_sha16": "f3ad622be07de025",
+  "n_cjk": 827,
+  "seconds": 7.2,
+  "generated_at": "2026-12-02T09:42:38+0800"
+ },
+ {
+  "file": "s1t.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 101,
+  "prompt": "results/prompts_r27/new_s1n4.txt",
+  "prompt_sha16": "7b3ad5b0981d3dda",
+  "n_cjk": 1075,
+  "seconds": 9.6,
+  "generated_at": "2026-12-02T09:42:50+0800"
+ },
+ {
+  "file": "s2t.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 102,
+  "prompt": "results/prompts_r27/new_s1n4.txt",
+  "prompt_sha16": "7b3ad5b0981d3dda",
+  "n_cjk": 1311,
+  "seconds": 8.2,
+  "generated_at": "2026-12-02T09:43:00+0800"
+ },
+ {
+  "file": "s3t.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 103,
+  "prompt": "results/prompts_r27/new_s1n4.txt",
+  "prompt_sha16": "7b3ad5b0981d3dda",
+  "n_cjk": 781,
+  "seconds": 7.1,
+  "generated_at": "2026-12-02T09:43:09+0800"
+ },
+ {
+  "file": "s4t.md",
+  "model": "qwen-flash",
+  "temperature": 0.85,
+  "seed": 104,
+  "prompt": "results/prompts_r27/new_s1n4.txt",
+  "prompt_sha16": "7b3ad5b0981d3dda",
+  "n_cjk": 951,
+  "seconds": 7.7,
+  "generated_at": "2026-12-02T09:43:19+0800"
+ }
+]

@@ -1,0 +1,61 @@
+{
+ "tag": "r27b",
+ "model": "deepseek-flash",
+ "effort": "none",
+ "rounds": 1,
+ "runs": [
+  {
+   "round": 0,
+   "answers": {
+    "q01": {
+     "letter": "D",
+     "picked_arm": "刘慈欣"
+    },
+    "q02": {
+     "letter": "A",
+     "picked_arm": "刘慈欣"
+    },
+    "q03": {
+     "letter": "D",
+     "picked_arm": "刘慈欣"
+    },
+    "q04": {
+     "letter": "B",
+     "picked_arm": "刘慈欣"
+    },
+    "q05": {
+     "letter": "D",
+     "picked_arm": "刘慈欣"
+    },
+    "q06": {
+     "letter": "C",
+     "picked_arm": "刘慈欣"
+    },
+    "q07": {
+     "letter": "C",
+     "picked_arm": "刘慈欣"
+    },
+    "q08": {
+     "letter": "D",
+     "picked_arm": "刘慈欣"
+    },
+    "q09": {
+     "letter": "D",
+     "picked_arm": "刘慈欣"
+    },
+    "q10": {
+     "letter": "C",
+     "picked_arm": "刘慈欣"
+    },
+    "q11": {
+     "letter": "A",
+     "picked_arm": "刘慈欣"
+    },
+    "q12": {
+     "letter": "C",
+     "picked_arm": "刘慈欣"
+    }
+   }
+  }
+ ]
+}

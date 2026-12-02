@@ -1,0 +1,230 @@
+{
+ "tag": "r4a-2afc",
+ "model": "deepseek-flash",
+ "effort": "none",
+ "note": "2AFC 量程标定；同一段刘慈欣在 3 个配对里各出现一次，是配对设计必然，不是泄漏。",
+ "rounds": 1,
+ "runs": [
+  {
+   "round": 0,
+   "answers": {
+    "q01|何夕": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": true,
+     "picked_target": false
+    },
+    "q01|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": false,
+     "picked_target": false
+    },
+    "q01|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": false,
+     "picked_target": false
+    },
+    "q02|何夕": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q02|王晋康": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q02|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q03|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q03|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q03|何夕": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q04|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q04|何夕": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q04|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q05|何夕": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q05|王晋康": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q05|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q06|何夕": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q06|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q06|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q07|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q07|韩松": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q07|何夕": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q08|韩松": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q08|何夕": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q08|王晋康": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q09|何夕": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q09|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q09|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q10|何夕": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q10|王晋康": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q10|韩松": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q11|王晋康": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q11|韩松": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": false,
+     "picked_target": false
+    },
+    "q11|何夕": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": false,
+     "picked_target": false
+    },
+    "q12|韩松": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    },
+    "q12|何夕": {
+     "letter": "B",
+     "raw": "B",
+     "flipped": true,
+     "picked_target": true
+    },
+    "q12|王晋康": {
+     "letter": "A",
+     "raw": "A",
+     "flipped": false,
+     "picked_target": true
+    }
+   }
+  }
+ ]
+}
