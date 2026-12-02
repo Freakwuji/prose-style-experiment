@@ -1,0 +1,87 @@
+{
+ "tag": "c",
+ "model": "deepseek-flash",
+ "temperature": 0,
+ "effort": "none",
+ "rounds": 1,
+ "note": "判者为 LLM，非人类判者；同一模型多次运行，互不独立。reasoning_effort=none（关思维链），单趟分类。",
+ "runs": [
+  {
+   "round": 0,
+   "answers": {
+    "q01": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 0,
+     "picked_arm": "何夕"
+    },
+    "q02": {
+     "raw": "A",
+     "letter": "A",
+     "picked_idx": 2,
+     "picked_arm": "何夕"
+    },
+    "q03": {
+     "raw": "C",
+     "letter": "C",
+     "picked_idx": 0,
+     "picked_arm": "何夕"
+    },
+    "q04": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 2,
+     "picked_arm": "何夕"
+    },
+    "q05": {
+     "raw": "D",
+     "letter": "D",
+     "picked_idx": 2,
+     "picked_arm": "韩松"
+    },
+    "q06": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 3,
+     "picked_arm": "王晋康"
+    },
+    "q07": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 0,
+     "picked_arm": "何夕"
+    },
+    "q08": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 1,
+     "picked_arm": "刘慈欣"
+    },
+    "q09": {
+     "raw": "A",
+     "letter": "A",
+     "picked_idx": 0,
+     "picked_arm": "何夕"
+    },
+    "q10": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 3,
+     "picked_arm": "王晋康"
+    },
+    "q11": {
+     "raw": "B",
+     "letter": "B",
+     "picked_idx": 0,
+     "picked_arm": "何夕"
+    },
+    "q12": {
+     "raw": "D",
+     "letter": "D",
+     "picked_idx": 0,
+     "picked_arm": "韩松"
+    }
+   }
+  }
+ ]
+}
