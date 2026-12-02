@@ -14,5 +14,9 @@
   "s4n4.md": {
     "sha256": "1e642faf0609947ec9d07a7170c8eb34c4604f15d4647a421d6c454693cd1e08",
     "chars": 950
+  },
+  "s5n4.md": {
+    "sha256": "d1dc252dc6c3bf3d598ec27fcb7074c6c1da963f632ce9277b1c5aa04b57a77d",
+    "chars": 920
   }
 }
