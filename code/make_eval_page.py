@@ -69,6 +69,7 @@ font:14px/1.5 inherit;margin-top:10px}
 .ok{color:#0a7d33;font-weight:600}
 __ANNO_CSS__
 </style></head><body><div class="wrap" id="app"></div>
+<script src="/dbsync.js"></script>
 <script>__ANNO_JS__</script>
 <script>
 const D = __DATA__;
@@ -89,6 +90,9 @@ let tick = Date.now();
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
 ANNO.init({st: st, tag: D.tag, save: function(){ save(st); }});
+// 点评顺手存一份到云库（失败静默，结果码仍是权威通道）
+if (window.WFDB) WFDB.bind({tag: D.tag, uid: st.uid});
+ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
 
 function intro(){
   app.innerHTML = `<h1>__TITLE__</h1><div class="card">

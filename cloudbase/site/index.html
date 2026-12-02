@@ -37,11 +37,14 @@
   .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);
     border-radius:999px;padding:2px 8px;margin-left:6px}
 </style>
+<link rel="stylesheet" href="anno.css">
 </head>
 <body>
 <div class="wrap" id="app"></div>
 
 <script src="data.js"></script>
+<script src="dbsync.js"></script>
+<script src="anno.js"></script>
 <script type="module" src="sdk/cloudbase.esm.js"></script>
 <script type="module">
 const D = window.EXP_DATA;
@@ -61,9 +64,13 @@ let st = load();
 if (!st || !D.kits[st.kit]) {
   const kits = Object.keys(D.kits);
   st = { uid: rid(), kit: kits[Math.floor(Math.random()*kits.length)],
-         idx: 0, answers: [], t0: Date.now(), done: false };
+         idx: 0, answers: [], anno: {}, t0: Date.now(), done: false };
   save();
 }
+if (!st.anno) st.anno = {};
+ANNO.init({ st: st, tag: 'pilot', save: function(){ save(); } });
+if (window.WFDB) WFDB.bind({ tag: 'pilot', uid: st.uid });
+ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
 const items = D.kits[st.kit];
 // 预试模式：?pilot=1 只走 3 屏（前两题 + 控制题），用于验证链路，数据标 kit 后缀 P
 const PILOT = /[?&]pilot=1/.test(location.search);
@@ -85,6 +92,7 @@ function screenIntro(){
       <p>你会看到 <b>5 组</b>材料，每组两段文字，各约 1000 字。<b>请把两段都读完再选</b>。</p>
       <p>其中<b>最后一组会和前面某组重复</b>，这是有意的，请照常作答、不用回看。</p>
       <p>没有标准答案，也不需要专业背景，按你的直觉选即可。</p>
+      <p>想吐槽某一句？<b>点它就能划线、写想法</b>（像微信读书那样），右下角「我的划线」能回看。</p>
       <p class="muted">本页不收集你的姓名、手机号、微信号，也不会记录位置；只保存你选了哪一段和用时。可随时关闭退出。</p>
     </div>
     <div class="btns"><button class="btn primary" id="go">开始</button></div>`;
@@ -105,12 +113,20 @@ function screenItem(){
     <div class="bar"><i style="width:${pct}%"></i></div>
     <div class="q">${esc(it.q)}</div>
     ${refHtml}
-    <div class="lbl">甲</div><div class="txt">${esc(it.opt['甲'])}</div>
-    <div class="lbl">乙</div><div class="txt">${esc(it.opt['乙'])}</div>
+    <div class="lbl">甲</div><div class="txt" data-side="甲">${esc(it.opt['甲'])}</div>
+    <div class="lbl">乙</div><div class="txt" data-side="乙">${esc(it.opt['乙'])}</div>
     <div class="btns">
       <button class="btn primary" data-p="甲">选 甲</button>
       <button class="btn" data-p="乙">选 乙</button>
     </div>`;
+  // 划线点评：参照段与两段正文各挂一份（点句子→想法）
+  const k0 = it.kind + ':' + st.idx;
+  const refBox = app.querySelector('.ref .txt');
+  if (refBox && it.ref) ANNO.mount(refBox, k0 + '|ref', '第'+(st.idx+1)+'组 · 参照', it.ref);
+  ['甲','乙'].forEach(side => {
+    const box = app.querySelector('.txt[data-side="'+side+'"]');
+    if (box) ANNO.mount(box, k0 + '|' + side, '第'+(st.idx+1)+'组 · ' + side, it.opt[side]);
+  });
   tick = Date.now();
   app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
     const pick = b.dataset.p;
@@ -172,6 +188,7 @@ async function finish(){
     uid: st.uid, kit: st.kit + (PILOT ? 'P' : ''), version: '1',
     answers: st.answers.map(a => ({ q: a.q, pick: a.pick, ms: a.ms })),
     flags: flagsOf(st.answers),
+    anno: ANNO.dump(),
     totalMs: Date.now() - st.t0,
     ua: navigator.userAgent.slice(0, 160)
   };
@@ -185,11 +202,13 @@ async function finish(){
     return;
   }
   const code = makeCode(payload);
+  const rep = payload.anno.length ? ANNO.report() : '';
   app.innerHTML = `<h1>已完成，还差最后一步</h1>
     <div class="card">
       <p>你的作答已经生成好了。<b>请点下面按钮复制这段代码，发回给邀请你的人</b>（微信直接粘贴发送即可），这样才算提交成功。</p>
       <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
       <textarea id="ta" readonly>${esc(code)}</textarea>
+      ${rep ? '<div class="btns"><button class="btn" id="cpr">复制点评清单（'+payload.anno.length+' 处）</button></div>' : ''}
       <p class="muted">如果按钮没反应，就长按上面方框里的文字，全选 → 复制。</p>
     </div>`;
   const ta = document.getElementById('ta');
@@ -198,6 +217,15 @@ async function finish(){
     try { await navigator.clipboard.writeText(code); }
     catch (e) { document.execCommand('copy'); }
     document.getElementById('cp').textContent = '已复制 ✓';
+  };
+  const cpr = document.getElementById('cpr');
+  if (cpr) cpr.onclick = async () => {
+    try { await navigator.clipboard.writeText(rep); }
+    catch (e) {
+      const t = document.createElement('textarea'); t.value = rep; document.body.appendChild(t);
+      t.select(); try { document.execCommand('copy'); } catch (e2) {} t.remove();
+    }
+    cpr.textContent = '已复制 ✓';
   };
 }
 

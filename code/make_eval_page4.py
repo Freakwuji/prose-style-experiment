@@ -68,6 +68,7 @@ font:14px/1.5 inherit;margin-top:12px}
 .pick{border-color:var(--accent);box-shadow:0 0 0 2px rgba(15,98,254,.15)}
 __ANNO_CSS__
 </style></head><body><div class="wrap" id="app"></div>
+<script src="/dbsync.js"></script>
 <script>__ANNO_JS__</script>
 <script>
 const D = __DATA__;
@@ -86,6 +87,8 @@ if(!st.anno) st.anno={};
 let tick = Date.now();
 
 ANNO.init({st: st, tag: D.tag, save: function(){ save(st); }});
+if (window.WFDB) WFDB.bind({tag: D.tag, uid: st.uid});
+ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
 
 // 每人对每题一套展示顺序：规范序号数组的确定性打乱
 function order(uid, id, n){

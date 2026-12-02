@@ -4,7 +4,7 @@
 设计参考微信读书：
   · 点一下任意句子 = 划线（黄色高亮），再点可写「想法」；
   · 有想法的句子右上角带数字角标；
-  · 底部弹出面板：原句 + 已有想法 + 输入框（仅划线 / 发送想法 / 删除）；
+  · 底部弹出面板：原句 + 已有想法 + 输入框（仅划线 / 写下想法 / 取消划线）；
   · 右下角悬浮「我的划线」抽屉：按组汇总，可一键复制全部点评。
 
 约束：
@@ -33,7 +33,7 @@ ANNO_CSS = r"""
 .an-root.an-open{display:block}
 .an-mask{position:absolute;inset:0;background:rgba(15,18,25,.38)}
 .an-sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;
- padding:12px 16px calc(14px + env(safe-area-inset-bottom));max-height:78vh;overflow:auto;
+ padding:12px 16px calc(14px + env(safe-area-inset-bottom));max-height:66vh;overflow:auto;
  box-shadow:0 -8px 34px rgba(0,0,0,.16);animation:anUp .2s ease}
 @keyframes anUp{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
 @media (min-width:760px){
@@ -82,14 +82,21 @@ body.an-lock{overflow:hidden}
 ANNO_JS = r"""
 (function(){
   'use strict';
-  var ST=null, SAVE=function(){}, TAG='', BOX={}, LAB={}, cur=null, curSp=null, sheet=null, fab=null, panel=null, toastEl=null;
+  var ST=null, SAVE=function(){}, TAG='', BOX={}, LAB={}, cur=null, curSp=null, sheet=null, fab=null, panel=null, toastEl=null, SYNC=null;
 
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function all(){ if(!ST.anno) ST.anno={}; return ST.anno; }
   function peek(key){ return all()[key]||{}; }
   function bk(key){ var a=all(); if(!a[key]) a[key]={}; return a[key]; }
-  function persist(){ try{ SAVE(); }catch(e){} }
+  // 本地先存，再尽力同步给服务端（没有窗口/离线时静默失败）
+  function persist(key,i){
+    try{ SAVE(); }catch(e){}
+    if(SYNC){
+      var e = key && i!=null ? peek(key)[i] : null;
+      try{ SYNC(key && i!=null ? [{k:key,i:i,t:(e&&e.t)||'',c:((e&&e.c)||[]).map(function(x){return x.t;})}] : []); }catch(e2){}
+    }
+  }
 
   // 断句：以 。！？…!? 与换行为界，收尾的引号/括号跟着前一句走
   function sents(t){
@@ -153,7 +160,7 @@ ANNO_JS = r"""
       +'<textarea class="an-ta" rows="3" placeholder="写想法：这句好在哪、哪里别扭、像不像人写的"></textarea>'
       +'<div class="an-acts"><button class="an-btn an-line">仅划线</button>'
       +'<button class="an-btn an-primary an-send">写下想法</button>'
-      +'<button class="an-btn an-danger an-del">删除</button></div></div>';
+      +'<button class="an-btn an-danger an-del">取消划线</button></div></div>';
     document.body.appendChild(sheet);
     sheet.addEventListener('click',function(e){ if(e.target.getAttribute('data-close')) closeSheet(); });
     sheet.querySelector('.an-send').addEventListener('click',send);
@@ -206,7 +213,7 @@ ANNO_JS = r"""
     var b=bk(cur.key), t=BOX[cur.key].getAttribute('data-raw'), ss=sents(t);
     if(!b[cur.i]) b[cur.i]={t:t.slice(ss[cur.i][0],ss[cur.i][1]).slice(0,80),c:[]};
     b[cur.i].c.push({t:v.slice(0,300),ts:Date.now()});
-    persist(); render(cur.key); paintFab(); paintList(); ta.value='';
+    persist(cur.key, cur.i); render(cur.key); paintFab(); paintList(); ta.value='';
     sheet.querySelector('.an-del').style.display='inline-block';
     toast('想法已记下');
   }
@@ -215,7 +222,7 @@ ANNO_JS = r"""
     var b=bk(cur.key), t=BOX[cur.key].getAttribute('data-raw'), ss=sents(t);
     if(!b[cur.i]){
       b[cur.i]={t:t.slice(ss[cur.i][0],ss[cur.i][1]).slice(0,80),c:[]};
-      persist(); render(cur.key); paintFab();
+      persist(cur.key, cur.i); render(cur.key); paintFab();
       sheet.querySelector('.an-del').style.display='inline-block';
       toast('已划线');
     } else { toast('这一句已经划过了'); }
@@ -223,7 +230,7 @@ ANNO_JS = r"""
   function rmComment(k){
     if(!cur) return;
     var a=bk(cur.key)[cur.i]; if(!a||!a.c[k]) return;
-    a.c.splice(k,1); persist(); render(cur.key); paintFab(); paintList(); toast('已删除这条想法');
+    a.c.splice(k,1); persist(cur.key, cur.i); render(cur.key); paintFab(); paintList(); toast('已删除这条想法');
   }
   function delEntry(){
     if(!cur) return;
@@ -341,6 +348,7 @@ ANNO_JS = r"""
 
   window.ANNO={
     init:function(o){ ST=o.st; SAVE=o.save||function(){}; TAG=o.tag||''; },
+    setSync:function(fn){ SYNC=fn||null; },
     mount:mount, dump:dump, report:report, open:open,
     _sents:sents,
     count:function(){ return dump().length; }
