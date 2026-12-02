@@ -1,0 +1,509 @@
+{
+ "tag": "r27b-pair",
+ "note": "v3.2 形态①+②：两臂互比 2AFC × 判者灵敏度阶梯。arm=c vs t（主测量）；ctrl=真 vs t（判者能力校验）。",
+ "effort": "none",
+ "tiers": [
+  "deepseek-flash",
+  "qwen-27b",
+  "glm",
+  "qwen-flash"
+ ],
+ "runs": {
+  "deepseek-flash": {
+   "answers": {
+    "arm|q01": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q02": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q03": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q04": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q05": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q06": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q07": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q08": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q09": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q10": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q11": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q12": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q01": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "ctrl|q02": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q03": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q04": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q05": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q06": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q07": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q08": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q09": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q10": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q11": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q12": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    }
+   }
+  },
+  "qwen-27b": {
+   "answers": {
+    "arm|q01": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q02": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q03": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q04": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q05": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q06": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q07": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q08": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q09": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q10": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q11": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q12": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "ctrl|q01": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q02": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q03": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q04": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "ctrl|q05": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q06": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q07": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q08": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q09": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q10": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q11": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q12": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    }
+   }
+  },
+  "glm": {
+   "answers": {
+    "arm|q01": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q02": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q03": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q04": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q05": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q06": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q07": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q08": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q09": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q10": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q11": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "arm|q12": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q01": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q02": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q03": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q04": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q05": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q06": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q07": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q08": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q09": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "ctrl|q10": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q11": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q12": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    }
+   }
+  },
+  "qwen-flash": {
+   "answers": {
+    "arm|q01": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q02": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q03": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q04": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q05": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q06": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q07": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q08": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q09": {
+     "letter": "A",
+     "flipped": true,
+     "picked": "第二段"
+    },
+    "arm|q10": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "arm|q11": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "arm|q12": {
+     "letter": "B",
+     "flipped": false,
+     "picked": "第二段"
+    },
+    "ctrl|q01": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q02": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q03": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q04": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q05": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q06": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q07": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q08": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q09": {
+     "letter": "A",
+     "flipped": false,
+     "picked": "第一段"
+    },
+    "ctrl|q10": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q11": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    },
+    "ctrl|q12": {
+     "letter": "B",
+     "flipped": true,
+     "picked": "第一段"
+    }
+   }
+  }
+ }
+}

@@ -18,11 +18,15 @@
 
 ## 一、现在到底到哪一步了
 
-按 v3 的门看：**M-A 已过（2026-12-02 R1）、M-B 未过（2026-12-02 R2–R3：2A 过、2B 无信息）、M-C 未开始**（`plans/00-goal.md` §V3.3）。
-M-A 的六条判据全过，产物是 `results/gate.json`（schema `gate-1.0`）与 `results/h_band_windows.json`。
+按 v3 的门看：**M-A 已过（2026-12-02 R1）、M-B 已成立（2026-12-02 R5，协议能产出配对结论）、M-C 未过**（`plans/00-goal.md` §V3.3 / §V3.9 v3.2）。
+M-A 的六条判据全过，产物是 `results/gate.json`（schema **`gate-2.0`**）与 `results/h_band_windows.json`。
 M-B 的子判据：**2A 判者有作者识别力 → 通过**（9/12、10/12，p=0.0004 / <0.0001）；
-**2B 伪作冒充 → 无信息**（两臂被选都是 0 次，McNemar 无法进行）。
-明细见 `docs/M-B-判者对照-2026-12-02.md`；复跑 `python code/judge_eval.py --task a --verify` 等。
+**2B → 结论已出，是「两臂无可检出差异」**：4 选 1 形态在饱和区恒为 `b+c=0`（R2/R3/R4），
+按 §V3.9 **v3.2** 新增的「两臂互比 2AFC」重测，四个判者档位分别给出 t 被选 5/12、8/12、5/12、7/12
+（全部 p≥0.39），其中两档的能力校验证明判者**仍认得出真人**（83.3% / 100%）。
+**M-B 成立不等于有任何改善**：它只说「现在能测了」，测出来的答案是零，所以 **M-C 仍未过**。
+明细见 `docs/M-B-判者对照-2026-12-02.md`、`plans/25-轮次小结-R5-2026-12-02.md`；
+复跑 `python code/judge_eval.py --task a --verify`、`python code/pair_r27b.py --score results/pair_r27b.json` 等。
 复跑：`python code/build_bands.py`（27s）、`python code/h_band.py --target 100`（11s）、
 `python code/check_axes_unified.py`（口径校验）。
 
@@ -162,6 +166,8 @@ N4(s1) 九个自然段的末句逐条是：
 ## 四、下一步（按 v3 的顺序，均未执行）
 
 **顺序铁律**（§V3.3）：M-A 未过不进 M-B；M-B 未过，**不得用任何轴结论**。
+（2026-12-02 R5：M-B 已成立，但 2B 的配对结论是「两臂无可检出差异」⇒ **M-C 仍未过**；
+所以现在有权用轴结论，却没有任何一项「臂层改善」可以据此声称。）
 
 | 步 | 内容 | 通过线 | 成本 |
 |---|---|---|---|
