@@ -57,6 +57,22 @@ SCENES = [
 HEAD = ("写一段约 1200 字的中文科幻小说片段。一次成稿，不要先写草稿再改。\n\n"
         "场景：{scene}\n\n")
 
+# 2026-12-02 定：N4 约束正文里关于短句的几条来自不同轮次，**互相冲突**
+# （「每段末句 ≤8 字」→ 9–11 段必然产出 9–11 个短句，而「≤6 字短句不超过 5 个」
+# 「≤9 字短句 4 个左右」根本容不下）。不先把计数口径定死，两个会话会写出两个臂。
+# 定法：段末句单独一类（收口句），不占短句名额——保住「收口」与「顿挫」两种功能各自的约束。
+COUNT_NOTE = """
+
+【计数口径（2026-12-02 定，r26 起适用）】
+上面几处关于短句的说法来自不同轮次，会互相打架。按这一条数，与其余各条冲突时以这条为准：
+一、每个自然段的最后一句（不超过八个字、且必须是动作或对白）单独算一类，叫收口句，
+    它**不占**「短句四个左右」和「六字以下短句不超过五个」的名额；
+二、其余句子按普通句计：不超过九个字的算短句，四个左右；其中六字以下的不超过五个；
+三、长句照旧：四十字以上四五句，六十字以上四到六句；
+四、收口句只能单独成句。引号句后面再接一句叙述，会被读成同一句，
+    那一段的收口就超过八个字了——要收口就用纯引号，或者一句短动作。
+"""
+
 
 def main() -> int:
     try:
@@ -74,7 +90,10 @@ def main() -> int:
             if not fp.exists():
                 continue
             t = fp.read_text(encoding="utf-8-sig")
-            same = t[t.index(MARK):].rstrip() + "\n" == body
+            import re as _re
+            head = _re.sub(r"\s+", "", t[t.index(MARK):])
+            same = head in (_re.sub(r"\s+", "", body + COUNT_NOTE),
+                            _re.sub(r"\s+", "", body))
             ok += same
             if not same:
                 print(f"  !! s{k}n4.txt 的约束正文与 r25 不一致（臂被改了）")
@@ -83,8 +102,9 @@ def main() -> int:
 
     OUT.mkdir(parents=True, exist_ok=True)
     for k, scene in enumerate(SCENES, 1):
-        (OUT / f"s{k}n4.txt").write_text(HEAD.format(scene=scene) + body, encoding="utf-8")
-    print(f"12 份 N4 prompt（约束正文逐字复制 r25，仅换场景）→ {OUT}")
+        (OUT / f"s{k}n4.txt").write_text(HEAD.format(scene=scene) + body + COUNT_NOTE,
+                                          encoding="utf-8")
+    print(f"12 份 N4 prompt（约束正文逐字复制 r25，仅换场景 + 附计数口径）→ {OUT}")
     print("样本写到 results/samples_r26/，命名 s1n4.txt…s12n4.txt，"
           "随后 python code/run_batch.py samples_r26 \"r26 N4 扩容\"")
     return 0

@@ -30,16 +30,32 @@ def n_cjk(t: str) -> int:
 
 
 def sentences(t: str) -> list[str]:
-    # 引号内的 。 不算断句：只在「。」后面不是收引号时才切
-    parts = re.split(r"(?<=[。！？…])(?![」”])", t.replace("\n", ""))
-    return [p.strip() for p in parts if p.strip()]
+    # 断句口径：引号内的句号不算断句（一句引语算一句）；引号后的叙述仍属同一句
+    # （「“四篇。”曹工摇头。」是一句——所以段末要收口就得用纯引号或一句短动作）。
+    spans: list[str] = []
+
+    def _hide(m: re.Match) -> str:
+        spans.append(m.group(0).replace("。", "\x01").replace("！", "\x02").replace("？", "\x03"))
+        return f"\x00{len(spans) - 1}\x00"
+
+    masked = re.sub(r"[“「][^”」]*[”」]", _hide, t)
+    parts = re.split(r"(?<=[。！？…])(?![」”])", masked.replace("\n", ""))
+    out = []
+    for p in parts:
+        for i, sp in enumerate(spans):
+            p = p.replace(f"\x00{i}\x00", sp)
+        p = (p.replace("\x01", "。").replace("\x02", "！").replace("\x03", "？")).strip()
+        if p:
+            out.append(p)
+    return out
 
 
 def check(path: Path) -> list[str]:
     raw = path.read_text(encoding="utf-8-sig")
     body = raw.strip()
     paras = [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
-    sents = sentences(body)
+    # 逐段断句再拼起来：整篇断句会让「段末的引号」与「下段开头的叙述」粘成一句
+    sents = [s for p in paras for s in sentences(p)]
     bad: list[str] = []
 
     n = n_cjk(body)
