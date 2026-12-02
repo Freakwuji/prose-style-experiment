@@ -1,0 +1,110 @@
+{
+ "base_1": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "a896c84c41a5d324",
+  "chars": 1674,
+  "date": "2026-12-02 17:19"
+ },
+ "base_2": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "a896c84c41a5d324",
+  "chars": 1602,
+  "date": "2026-12-02 17:19"
+ },
+ "base_3": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "a896c84c41a5d324",
+  "chars": 1728,
+  "date": "2026-12-02 17:20"
+ },
+ "base_4": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "a896c84c41a5d324",
+  "chars": 2037,
+  "date": "2026-12-02 17:20"
+ },
+ "base_5": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "a896c84c41a5d324",
+  "chars": 1431,
+  "date": "2026-12-02 17:20"
+ },
+ "base_6": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "a896c84c41a5d324",
+  "chars": 1756,
+  "date": "2026-12-02 17:21"
+ },
+ "une_1": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "42c96d8b1b1fbc25",
+  "chars": 1307,
+  "date": "2026-12-02 17:21"
+ },
+ "une_2": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "42c96d8b1b1fbc25",
+  "chars": 1749,
+  "date": "2026-12-02 17:21"
+ },
+ "une_3": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "42c96d8b1b1fbc25",
+  "chars": 1210,
+  "date": "2026-12-02 17:22"
+ },
+ "une_4": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "42c96d8b1b1fbc25",
+  "chars": 1139,
+  "date": "2026-12-02 17:22"
+ },
+ "une_5": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "42c96d8b1b1fbc25",
+  "chars": 1404,
+  "date": "2026-12-02 17:22"
+ },
+ "une_6": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "42c96d8b1b1fbc25",
+  "chars": 1032,
+  "date": "2026-12-02 17:22"
+ },
+ "quota_1": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "6d068a715fc7d309",
+  "chars": 1509,
+  "date": "2026-12-02 17:23"
+ },
+ "quota_2": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "6d068a715fc7d309",
+  "chars": 1348,
+  "date": "2026-12-02 17:23"
+ },
+ "quota_3": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "6d068a715fc7d309",
+  "chars": 1294,
+  "date": "2026-12-02 17:23"
+ },
+ "quota_4": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "6d068a715fc7d309",
+  "chars": 1118,
+  "date": "2026-12-02 17:23"
+ },
+ "quota_5": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "6d068a715fc7d309",
+  "chars": 1233,
+  "date": "2026-12-02 17:24"
+ },
+ "quota_6": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "6d068a715fc7d309",
+  "chars": 1226,
+  "date": "2026-12-02 17:24"
+ }
+}
