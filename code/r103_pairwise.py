@@ -203,8 +203,9 @@ def tally() -> int:
         print(f"度量臂序：{' > '.join(METRIC_ORDER)}")
         rank = {a: i for i, a in enumerate(order)}
         metric = {a: i for i, a in enumerate(METRIC_ORDER)}
-        print(f"Kendall τ = {tau([rank[a] for a in METRIC_ORDER], "
-                              f"[metric[a] for a in METRIC_ORDER]):+.2f}")
+        a1 = [rank[a] for a in METRIC_ORDER]
+        b1 = [metric[a] for a in METRIC_ORDER]
+        print(f"Kendall τ = {tau(a1, b1):+.2f}")
     else:
         print("三种臂无法排出全序（存在位置主导或缺比较）→ 不报 τ")
     return 0
