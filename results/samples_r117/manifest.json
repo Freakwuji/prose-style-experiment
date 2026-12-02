@@ -1,0 +1,38 @@
+{
+ "fs_1": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "ce3c3e633c90d7a5",
+  "chars": 2024,
+  "date": "2026-12-02 17:53"
+ },
+ "fs_2": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "ce3c3e633c90d7a5",
+  "chars": 1751,
+  "date": "2026-12-02 17:53"
+ },
+ "fs_3": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "ce3c3e633c90d7a5",
+  "chars": 1780,
+  "date": "2026-12-02 17:54"
+ },
+ "fs_4": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "ce3c3e633c90d7a5",
+  "chars": 1528,
+  "date": "2026-12-02 17:54"
+ },
+ "fs_5": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "ce3c3e633c90d7a5",
+  "chars": 1761,
+  "date": "2026-12-02 17:54"
+ },
+ "fs_6": {
+  "model": "deepseek-flash",
+  "prompt_sha256": "ce3c3e633c90d7a5",
+  "chars": 1624,
+  "date": "2026-12-02 17:54"
+ }
+}

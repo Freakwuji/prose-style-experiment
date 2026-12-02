@@ -11,6 +11,8 @@ R47 r44 vs t   × L × 双向，第二判者 qwen  → 32 次
 """
 from __future__ import annotations
 
+import hashlib
+
 import json
 import re
 import sys
@@ -134,8 +136,11 @@ def run(doc, rnd: str, pairs, frames: dict, model: str, left_label: str, pace: f
                 if get(doc, rnd, k) is not None:
                     continue
                 a, b = (left, right) if order == "AB" else (right, left)
-                put(doc, rnd, k, {"pick": letter(ask(f"{frames[f]}\n\n【A】\n{a}\n\n【B】\n{b}", model)),
-                                  "left_is_A": order == "AB"})
+                prompt = f"{frames[f]}\n\n【A】\n{a}\n\n【B】\n{b}"
+                put(doc, rnd, k, {"pick": letter(ask(prompt, model)),
+                                  "left_is_A": order == "AB",
+                                  "sha": hashlib.sha256(prompt.encode("utf-8")).hexdigest()[:12],
+                                  "plen": len(prompt)})
                 time.sleep(pace)
     print(f"\n=== {rnd}（判者 {model}，左臂={left_label}）===")
     for f in frames:
@@ -203,3 +208,33 @@ if __name__ == "__main__":
         fn = {"R43": r43, "R44": r44, "R45": r45, "R46": r46, "R47": r47}.get(r)
         if fn:
             fn(doc)
+
+
+def check_gates(doc, rnd: str) -> list[str]:
+    """分侧门限：只有两侧方向相反且差距大才判"位置主导"；两侧同向属一致信号。"""
+    warns = []
+    recs = {k: v for k, v in doc["data"].get(rnd, {}).items()
+            if isinstance(v, dict) and v.get("pick") in ("A", "B")}
+    for f in sorted({k.split("|")[1] for k in recs if k.count("|") >= 2}):
+        aw = an = bw = bn = 0
+        for k, v in recs.items():
+            if f"|{f}|" not in k:
+                continue
+            la = v.get("left_is_A", True)
+            won = (v["pick"] == "A") if la else (v["pick"] == "B")
+            if la:
+                an += 1; aw += won
+            else:
+                bn += 1; bw += won
+        if not an or not bn:
+            warns.append(f"{rnd}/{f}: 单侧数据（A {an}, B {bn}），不可判")
+            continue
+        ra, rb = aw / an, bw / bn
+        n = an + bn
+        rate = (ra + rb) / 2
+        disagree = (ra - 0.5) * (rb - 0.5) < 0 and abs(ra - rb) >= 0.5
+        if disagree:
+            warns.append(f"{rnd}/{f}: 位置主导（A {ra:.0%} vs B {rb:.0%}）→ 不可判")
+        if n < 24 and rate in (0.0, 1.0):
+            warns.append(f"{rnd}/{f}: 极端一致 {rate:.0%}（n={n}）→ 先查输入是否完整")
+    return warns
