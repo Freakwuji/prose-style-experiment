@@ -5,7 +5,10 @@ v1 的错：只给上限。结果写手把「的」压到 0.97/千（作者 43.1
 Δ 反而更远 —— 因为 Δ = mean|z|，少用和高频一样远。
 所以这里给的是**目标值 ± 容差**，两头都要落在带内。
 
-用法：python code/wordcount.py <你的文件>
+用法：
+    python code/wordcount.py <你的文件>            # 全部 21 项
+    python code/wordcount.py <你的文件> 5          # 只查 5 项（的 。 是 不 了）
+    python code/wordcount.py <你的文件> 10         # 只查 10 项
 """
 from __future__ import annotations
 
@@ -16,6 +19,9 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
+
+SET5 = ["的", "。", "是", "不", "了"]
+SET10 = SET5 + ["这", "那", "中", "就", "，"]
 
 # (目标率, 容差比例)：落在 目标×(1±tol) 内即 OK
 TARGET = {
@@ -43,9 +49,20 @@ def main() -> int:
         return 1
 
     print(f"{p.name}  汉字 {n}")
+    only = None
+    if len(sys.argv) > 2:
+        arg = sys.argv[2].strip()
+        if arg in ("5", "10"):
+            only = SET5 if arg == "5" else SET10
+        elif arg == "all":
+            only = None
+    if only:
+        print(f"（本卡只给 {len(only)} 项：{' '.join(only)}）")
     print(f"{'项':3s}{'你的率':>8s}{'目标':>7s}{'允许':>13s}{'状态':>6s}")
     bad = []
     for w, (tgt, tol) in TARGET.items():
+        if only is not None and w not in only:
+            continue
         r = t.count(w) * 1000.0 / n
         lo, hi = tgt * (1 - tol), tgt * (1 + tol)
         if r > hi:
