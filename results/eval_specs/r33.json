@@ -1,0 +1,349 @@
+{
+ "tag": "r33",
+ "title": "R10 标点停顿操纵：句号→逗号，使逗号/句号对齐真人",
+ "question": "这两段里，哪一段更接近刘慈欣的文风？只输出一个字母（A/B）：",
+ "n_options": 2,
+ "caveats": [
+  "只改标点，未改一个字",
+  "A=真人 vs t-punct（识别力）；B=t vs t-punct（可察觉性）",
+  "基线 A 对应 R5 ctrl：真① vs t 原版 = 10/12"
+ ],
+ "items": [
+  {
+   "id": "A|q01",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q01_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q01",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q01_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q02",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q02_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q02",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q02_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q03",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q03_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q03",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q03_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q04",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q04_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q04",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q04_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q05",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q05_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q05",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q05_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q06",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q06_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q06",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q06_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q07",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q07_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q07",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q07_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q08",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q08_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q08",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q08_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q09",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q09_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q09",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q09_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q10",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q10_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q10",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q10_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q11",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q11_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q11",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q11_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "A|q12",
+   "cond": "A",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r33/A_q12_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/A_q12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B|q12",
+   "cond": "B",
+   "options": [
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r33/B_q12_0.md"
+    },
+    {
+     "arm": "r27·t-punct",
+     "file": "results/excerpts_r33/B_q12_1.md"
+    }
+   ]
+  }
+ ]
+}

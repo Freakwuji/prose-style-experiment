@@ -1,0 +1,126 @@
+{
+ "tag": "r33",
+ "tier": "deepseek-flash",
+ "answers": {
+  "A|q01": {
+   "letter": "A",
+   "flipped": true,
+   "first_chosen": false
+  },
+  "B|q01": {
+   "letter": "A",
+   "flipped": true,
+   "first_chosen": false
+  },
+  "A|q02": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q02": {
+   "letter": "A",
+   "flipped": true,
+   "first_chosen": false
+  },
+  "A|q03": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "B|q03": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "A|q04": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q04": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "A|q05": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q05": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "A|q06": {
+   "letter": "A",
+   "flipped": true,
+   "first_chosen": false
+  },
+  "B|q06": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "A|q07": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q07": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "A|q08": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "B|q08": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "A|q09": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q09": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "A|q10": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "B|q10": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "A|q11": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q11": {
+   "letter": "A",
+   "flipped": false,
+   "first_chosen": true
+  },
+  "A|q12": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  },
+  "B|q12": {
+   "letter": "B",
+   "flipped": true,
+   "first_chosen": true
+  }
+ }
+}

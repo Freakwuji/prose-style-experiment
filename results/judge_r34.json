@@ -1,0 +1,130 @@
+{
+ "tag": "r34",
+ "tier": "deepseek-flash",
+ "frames": {
+  "F1": "这两段里，哪一段的文风更接近韩松？只输出一个字母（A/B）：",
+  "F2": "这两段里，哪一段更可能出自已发表的出版物（而非 AI 生成）？只输出一个字母（A/B）："
+ },
+ "answers": {
+  "F1|q01": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F1|q02": {
+   "letter": "A",
+   "flipped": true,
+   "real_picked": false
+  },
+  "F1|q03": {
+   "letter": "A",
+   "flipped": true,
+   "real_picked": false
+  },
+  "F1|q04": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F1|q05": {
+   "letter": "B",
+   "flipped": false,
+   "real_picked": false
+  },
+  "F1|q06": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F1|q07": {
+   "letter": "A",
+   "flipped": true,
+   "real_picked": false
+  },
+  "F1|q08": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F1|q09": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F1|q10": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F1|q11": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F1|q12": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q01": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F2|q02": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q03": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q04": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F2|q05": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q06": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q07": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q08": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F2|q09": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  },
+  "F2|q10": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q11": {
+   "letter": "B",
+   "flipped": true,
+   "real_picked": true
+  },
+  "F2|q12": {
+   "letter": "A",
+   "flipped": false,
+   "real_picked": true
+  }
+ }
+}
