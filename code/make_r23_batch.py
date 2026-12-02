@@ -16,6 +16,13 @@
 
 Tier-1 目标：模板段% ≤ 6、段末<10字% ≥ 45、句长CV ≥ 0.60。
 
+【2026-12-02 作废声明（M-A R1）】上面两处引用的「人类段末<10字 = 58.6%」**已作废**：
+它来自 24 窗口基准；200 窗口非重叠重算后的真值是 **L 带中位 33.33（P10 0 / P90 66.92）、
+H 带中位 34.89**（`results/gate.json`、`results/h_band_windows.json`）。
+因此本文件里「段末<10字% ≥ 45」这个 prompt 目标**严于真实人类中位**（45 在 L 带是 P71）。
+本文件是 R23 那一批的历史产物，**为保持可复现而冻结、不重发 prompt**；新臂不得再引用
+58.6% 或 ≥45，改用 `code/gate_axes.py` + `results/gate.json` 的口径。
+
 用法：python code/make_r23_batch.py → results/prompts_r23/{s1..s4}{n1,n2}.txt
 """
 from __future__ import annotations
