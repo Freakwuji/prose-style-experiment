@@ -22,5 +22,13 @@
   "s6n4.md": {
     "sha256": "82f43242432c0e86c1e2034b45dbeea1a0cf7b027ccf77b4665e456d968f42ad",
     "chars": 934
+  },
+  "s7n4.md": {
+    "sha256": "5374a8fedf02118e88103a31c210a78ff17c93c20b8410506e6fe8ad0e0c95f9",
+    "chars": 933
+  },
+  "s8n4.md": {
+    "sha256": "7d0c97c7cca7d4779dfc772a9b469abad378270d69549d886df7f50cce5ff7cf",
+    "chars": 926
   }
 }
