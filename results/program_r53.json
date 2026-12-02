@@ -12230,6 +12230,224 @@
 "pick": "B",
 "left_is_A": false
 }
+},
+"R108": {
+"s10r44-s1t-w0|AB|0": {
+"pick": "A"
+},
+"s10r44-s1t-w0|AB|1": {
+"pick": "A"
+},
+"s10r44-s1t-w0|AB|2": {
+"pick": "A"
+},
+"s10r44-s1t-w0|BA|0": {
+"pick": "B"
+},
+"s10r44-s1t-w0|BA|1": {
+"pick": "B"
+},
+"s10r44-s1t-w0|BA|2": {
+"pick": "B"
+},
+"s10r44-s1t-w1|AB|0": {
+"pick": "B"
+},
+"s10r44-s1t-w1|AB|1": {
+"pick": "B"
+},
+"s10r44-s1t-w1|AB|2": {
+"pick": "A"
+},
+"s10r44-s1t-w1|BA|0": {
+"pick": "B"
+},
+"s10r44-s1t-w1|BA|1": {
+"pick": "B"
+},
+"s10r44-s1t-w1|BA|2": {
+"pick": "B"
+},
+"s11r44-s2t-w0|AB|0": {
+"pick": "A"
+},
+"s11r44-s2t-w0|AB|1": {
+"pick": "A"
+},
+"s11r44-s2t-w0|AB|2": {
+"pick": "A"
+},
+"s11r44-s2t-w0|BA|0": {
+"pick": "B"
+},
+"s11r44-s2t-w0|BA|1": {
+"pick": "B"
+},
+"s11r44-s2t-w0|BA|2": {
+"pick": "B"
+},
+"s11r44-s2t-w1|AB|0": {
+"pick": "A"
+},
+"s11r44-s2t-w1|AB|1": {
+"pick": "A"
+},
+"s11r44-s2t-w1|AB|2": {
+"pick": "A"
+},
+"s11r44-s2t-w1|BA|0": {
+"pick": "B"
+},
+"s11r44-s2t-w1|BA|1": {
+"pick": "B"
+},
+"s11r44-s2t-w1|BA|2": {
+"pick": "A"
+},
+"s12r44-s3t-w0|AB|0": {
+"pick": "A"
+},
+"s12r44-s3t-w0|AB|1": {
+"pick": "A"
+},
+"s12r44-s3t-w0|AB|2": {
+"pick": "A"
+},
+"s12r44-s3t-w0|BA|0": {
+"pick": "B"
+},
+"s12r44-s3t-w0|BA|1": {
+"pick": "B"
+},
+"s12r44-s3t-w0|BA|2": {
+"pick": "B"
+},
+"s12r44-s3t-w1|AB|0": {
+"pick": "A"
+},
+"s12r44-s3t-w1|AB|1": {
+"pick": "A"
+},
+"s12r44-s3t-w1|AB|2": {
+"pick": "A"
+},
+"s12r44-s3t-w1|BA|0": {
+"pick": "B"
+},
+"s12r44-s3t-w1|BA|1": {
+"pick": "A"
+},
+"s12r44-s3t-w1|BA|2": {
+"pick": "A"
+},
+"s1r44-s4t-w0|AB|0": {
+"pick": "B"
+},
+"s1r44-s4t-w0|AB|1": {
+"pick": "B"
+},
+"s1r44-s4t-w0|AB|2": {
+"pick": "B"
+},
+"s1r44-s4t-w0|BA|0": {
+"pick": "B"
+},
+"s1r44-s4t-w0|BA|1": {
+"pick": "B"
+},
+"s1r44-s4t-w0|BA|2": {
+"pick": "B"
+},
+"s1r44-s4t-w1|AB|0": {
+"pick": "A"
+},
+"s1r44-s4t-w1|AB|1": {
+"pick": "A"
+},
+"s1r44-s4t-w1|AB|2": {
+"pick": "A"
+},
+"s1r44-s4t-w1|BA|0": {
+"pick": "B"
+},
+"s1r44-s4t-w1|BA|1": {
+"pick": "B"
+},
+"s1r44-s4t-w1|BA|2": {
+"pick": "B"
+},
+"s2r44-s1t-w0|AB|0": {
+"pick": "B"
+},
+"s2r44-s1t-w0|AB|1": {
+"pick": "B"
+},
+"s2r44-s1t-w0|AB|2": {
+"pick": "B"
+},
+"s2r44-s1t-w0|BA|0": {
+"pick": "B"
+},
+"s2r44-s1t-w0|BA|1": {
+"pick": "B"
+},
+"s2r44-s1t-w0|BA|2": {
+"pick": "B"
+},
+"s2r44-s1t-w1|AB|0": {
+"pick": "B"
+},
+"s2r44-s1t-w1|AB|1": {
+"pick": "A"
+},
+"s2r44-s1t-w1|AB|2": {
+"pick": "B"
+},
+"s2r44-s1t-w1|BA|0": {
+"pick": "B"
+},
+"s2r44-s1t-w1|BA|1": {
+"pick": "B"
+},
+"s2r44-s1t-w1|BA|2": {
+"pick": "B"
+},
+"s3r44-s2t-w0|AB|0": {
+"pick": "A"
+},
+"s3r44-s2t-w0|AB|1": {
+"pick": "A"
+},
+"s3r44-s2t-w0|AB|2": {
+"pick": "A"
+},
+"s3r44-s2t-w0|BA|0": {
+"pick": "A"
+},
+"s3r44-s2t-w0|BA|1": {
+"pick": "A"
+},
+"s3r44-s2t-w0|BA|2": {
+"pick": "A"
+},
+"s3r44-s2t-w1|AB|0": {
+"pick": "B"
+},
+"s3r44-s2t-w1|AB|1": {
+"pick": "B"
+},
+"s3r44-s2t-w1|AB|2": {
+"pick": "B"
+},
+"s3r44-s2t-w1|BA|0": {
+"pick": "B"
+},
+"s3r44-s2t-w1|BA|1": {
+"pick": "B"
+},
+"s3r44-s2t-w1|BA|2": {
+"pick": "B"
+}
 }
 }
 }
