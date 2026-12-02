@@ -279,9 +279,9 @@ python code/make_board.py --tag h3c  # 只看一轮
 ```
 
 人评页在线位置：`/eval/<tag>/`，当前最新一版
-<https://uniform-porpoise-d3eeynv71aaeb6f-1547367092.tcloudbaseapp.com/eval/h4/>
-（E vs N4 + 两个人类锚点）。臂名与甲乙的对应关系只存在
-`results/eval_keys/<tag>.json`，页面本身不暴露。
+<https://uniform-porpoise-d3eeynv71aaeb6f-1547367092.tcloudbaseapp.com/eval/h6/>
+（**第 4 轮**：R101 新臂 vs 人类 / vs N4，4 组，六篇素材已等长化到 665–694 汉字）。
+臂名与甲乙的对应关系只存在 `results/eval_keys/<tag>.json`，页面本身不暴露。
 
 **2026-12-03 起页面支持划线点评**：选中任意一段字（鼠标拖动/手机长按拖动）→ 浮出「划线并点评」→ 写「想法」，
 有想法的片段带数字角标，点它可以回看/追加；右下角「我的划线」抽屉可按组回看、跳回原文、一次复制全部点评。

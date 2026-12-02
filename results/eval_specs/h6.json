@@ -1,0 +1,27 @@
+{
+ "tag": "h6",
+ "title": "文字评读 · 第 4 轮",
+ "question": "这两段里，哪一段更像是真人作家写的？",
+ "pairs": [
+  {
+   "id": "p1",
+   "a": {"arm": "R101", "file": "results/eval_texts_h6/r101_s1.md"},
+   "b": {"arm": "人类", "file": "results/eval_texts_h6/human_s1.md"}
+  },
+  {
+   "id": "p2",
+   "a": {"arm": "R101", "file": "results/eval_texts_h6/r101_s2.md"},
+   "b": {"arm": "人类", "file": "results/eval_texts_h6/human_s2.md"}
+  },
+  {
+   "id": "p3",
+   "a": {"arm": "R101", "file": "results/eval_texts_h6/r101_s1.md"},
+   "b": {"arm": "N4", "file": "results/eval_texts_h6/n4_s1.md"}
+  },
+  {
+   "id": "p4",
+   "a": {"arm": "R101", "file": "results/eval_texts_h6/r101_s2.md"},
+   "b": {"arm": "N4", "file": "results/eval_texts_h6/n4_s2.md"}
+  }
+ ]
+}
