@@ -80,9 +80,15 @@ const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 function save(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
 function load(){try{return JSON.parse(localStorage.getItem(LS)||'null')}catch(e){return null}}
-let st = load();
-if(!st) st = {uid:'f'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),
-              idx:0, ans:[], anno:{}, done:false, t0:Date.now(), pick:null};
+function fresh(){
+  return {uid:'f'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),
+          idx:0, ans:[], anno:{}, done:false, t0:Date.now(), pick:null};
+}
+// ?again=1 强制开新会话（同一个浏览器重测用）
+const AGAIN = /[?&]again=1/.test(location.search);
+let st = AGAIN ? fresh() : load();
+if(!st) st = fresh();
+save(st);
 if(!st.anno) st.anno={};
 let tick = Date.now();
 
@@ -158,12 +164,7 @@ function done(){
     WFDB.push(anno);
     WFDB.pushAnswers(st.ans.map(a => ({item:a.id, pick:String(a.canon), ord:a.shown, ms:a.ms, note:a.note})));
   }
-  const payload = {tag: D.tag, uid: st.uid, n: ITEMS.length,
-                   answers: st.ans,
-                   anno: anno,
-                   totalMs: Date.now() - st.t0,
-                   ua: navigator.userAgent.slice(0, 160)};
-  const code = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+  const code = codeOf();
   st.done = true; save(st);
   const rep = ANNO.report();
   app.innerHTML = `<h1>已完成</h1><div class="card">
@@ -187,7 +188,49 @@ function done(){
     cpr.textContent = '已复制 ✓';
   };
 }
-if(st.done) app.innerHTML = '<h1 class="ok">你已经完成了</h1><div class="card"><p>谢谢。</p></div>';
+function payloadOf(){
+  return {tag: D.tag, uid: st.uid, n: ITEMS.length,
+          answers: st.ans, anno: ANNO.dump(),
+          totalMs: Date.now() - st.t0,
+          ua: navigator.userAgent.slice(0, 160)};
+}
+function codeOf(){
+  return btoa(unescape(encodeURIComponent(JSON.stringify(payloadOf()))));
+}
+async function copyText(t){
+  try{ await navigator.clipboard.writeText(t); }
+  catch(e){
+    const a = document.createElement('textarea'); a.value = t; a.style.position = 'fixed'; a.style.opacity = '0';
+    document.body.appendChild(a); a.select(); try{ document.execCommand('copy'); }catch(e2){} a.remove();
+  }
+}
+function showCode(){
+  const box = document.getElementById('codebox');
+  const code = codeOf(), rep = ANNO.report(), n = ANNO.dump().length;
+  box.innerHTML = `<textarea id="ta" readonly>${esc(code)}</textarea>
+    <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
+    ${rep?'<div class="btns"><button class="btn" id="cpr">复制点评清单（'+n+' 处）</button></div>':''}`;
+  document.getElementById('cp').onclick = async () => {
+    document.getElementById('ta').select(); await copyText(code);
+    document.getElementById('cp').textContent = '已复制 ✓';
+  };
+  const cpr = document.getElementById('cpr');
+  if(cpr) cpr.onclick = async () => { await copyText(rep); cpr.textContent = '已复制 ✓'; };
+}
+function redo(){
+  st = fresh(); save(st);
+  location.replace(location.pathname);
+}
+if(st.done){
+  app.innerHTML = '<h1 class="ok">你已经完成了</h1><div class="card">'+
+    '<p>谢谢。</p>'+
+    '<div class="btns"><button class="btn" id="show">查看我的结果码</button></div>'+
+    '<div class="btns"><button class="btn" id="again">重新测评</button></div>'+
+    '<p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p>'+
+    '<div id="codebox"></div></div>';
+  document.getElementById('show').onclick = showCode;
+  document.getElementById('again').onclick = redo;
+}
 else if(st.idx > 0 && st.idx < ITEMS.length) item(); else intro();
 </script></body></html>"""
 
