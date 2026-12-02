@@ -48,6 +48,7 @@ ARMS: dict[str, list[str]] = {
     "r46+r51(N7分散度)": ["samples_r46", "samples_r51"],
     "r58(N8保形先行)": ["samples_r58"],
     "r71(N9语气补位)": ["samples_r71"],
+    "r76(N10长句补位)": ["samples_r76"],
 }
 
 

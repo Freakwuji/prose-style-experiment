@@ -41,6 +41,7 @@ ARMS = {
     "N7(r46+r51)": ["samples_r46", "samples_r51"],
     "N8(r58)": ["samples_r58"],
     "N9(r71)": ["samples_r71"],
+    "N10(r76)": ["samples_r76"],
 }
 
 

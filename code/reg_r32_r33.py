@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """登记 r32 / r33 两个臂：_meta.json + _ready.json。只写这两处。"""
 import json
 import sys
@@ -14,7 +14,7 @@ ARMS = {"samples_r32": "N4c", "samples_r33": "N4c", "samples_r34": "N4c",
         "samples_r36": "N6", "samples_r38": "N6", "samples_r39": "N6-blind",
         "samples_r41": "N6-rule", "samples_r46": "N7",
         "samples_r51": "N7", "samples_r58": "N8",
-        "samples_r71": "N9"}
+        "samples_r71": "N9", "samples_r76": "N10"}
 
 for name, arm in ARMS.items():
     P = ROOT / "results" / name
