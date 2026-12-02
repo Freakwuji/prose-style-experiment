@@ -1,0 +1,86 @@
+{
+ "t06_1": {
+  "model": "deepseek-flash",
+  "temperature": 0.6,
+  "chars": 1551,
+  "date": "2026-12-02 18:12",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t06_2": {
+  "model": "deepseek-flash",
+  "temperature": 0.6,
+  "chars": 1622,
+  "date": "2026-12-02 18:12",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t06_3": {
+  "model": "deepseek-flash",
+  "temperature": 0.6,
+  "chars": 1832,
+  "date": "2026-12-02 18:12",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t06_4": {
+  "model": "deepseek-flash",
+  "temperature": 0.6,
+  "chars": 1834,
+  "date": "2026-12-02 18:13",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t06_5": {
+  "model": "deepseek-flash",
+  "temperature": 0.6,
+  "chars": 1474,
+  "date": "2026-12-02 18:13",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t06_6": {
+  "model": "deepseek-flash",
+  "temperature": 0.6,
+  "chars": 1428,
+  "date": "2026-12-02 18:13",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t10_1": {
+  "model": "deepseek-flash",
+  "temperature": 1.0,
+  "chars": 1523,
+  "date": "2026-12-02 18:13",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t10_2": {
+  "model": "deepseek-flash",
+  "temperature": 1.0,
+  "chars": 1497,
+  "date": "2026-12-02 18:14",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t10_3": {
+  "model": "deepseek-flash",
+  "temperature": 1.0,
+  "chars": 1276,
+  "date": "2026-12-02 18:14",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t10_4": {
+  "model": "deepseek-flash",
+  "temperature": 1.0,
+  "chars": 1513,
+  "date": "2026-12-02 18:14",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t10_5": {
+  "model": "deepseek-flash",
+  "temperature": 1.0,
+  "chars": 1556,
+  "date": "2026-12-02 18:14",
+  "brief_sha": "a896c84c41a5"
+ },
+ "t10_6": {
+  "model": "deepseek-flash",
+  "temperature": 1.0,
+  "chars": 1586,
+  "date": "2026-12-02 18:14",
+  "brief_sha": "a896c84c41a5"
+ }
+}
