@@ -15,6 +15,9 @@
 环境：`uniform-porpoise-d3eeynv71aaeb6f`，个人版（`baas_personal`），ap-shanghai，Active，到期 2027-01-01。
 CLI：`@cloudbase/cli` 3.9.5（PowerShell 里 `.ps1` 被策略拦，一律走 `cmd /c "tcb …"`）。
 
+两张表都在用：`eval_annotations`（划线点评）与 `eval_answers`（每题选了哪边、用时、备注）。
+**评者不需要贴结果码**——浏览器匿名直写，进后台直接看；结果码只是断网时的备份。
+
 **一句话**：旧结论「数据库不能用」只对**文档型**成立。这个环境是 PostgreSQL 底座
 （`auth.*`、`storage.*` schema 齐全，`anonymous_login=1`），人评页现在已经把点评写进去了。
 

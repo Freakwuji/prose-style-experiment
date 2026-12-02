@@ -41,3 +41,26 @@ grant usage, select on sequence public.eval_annotations_id_seq to anon;
 --   select tag, count(*) from public.eval_annotations group by 1 order by 1;
 --   select uid, item, side, start_off, end_off, sent_text, comment
 --     from public.eval_annotations where tag = 'h3c' order by created_at;
+
+-- ===== 判断（2026-12-03 追加，与点评分开一张表）=====
+
+create table if not exists public.eval_answers (
+  id          bigserial primary key,
+  tag         text not null,
+  uid         text not null,
+  item        text,                   -- 题号：p1 / q1
+  pick        text,                   -- 甲 / 乙 / 规范序号
+  ord         int,                    -- 展示顺序（甲乙是否翻面）
+  ms          int,                    -- 答题用时（毫秒）
+  note        text,
+  created_at  timestamptz default now()
+);
+
+alter table public.eval_answers enable row level security;
+create policy anon_insert_ans on public.eval_answers for insert to anon with check (true);
+grant usage on schema public to anon;
+grant insert on public.eval_answers to anon;
+grant usage, select on sequence public.eval_answers_id_seq to anon;
+
+-- 取数：
+--   select tag, uid, item, pick, ord, ms from public.eval_answers order by created_at;

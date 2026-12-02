@@ -133,6 +133,7 @@ function screenItem(){
     const pick = b.dataset.p;
     const ms = Date.now() - tick;
     st.answers.push({ q: it.kind + ':' + (it.scene||''), pick, ms });
+    if (window.WFDB) WFDB.pushAnswers([{ item: it.kind + ':' + (it.scene||''), pick: pick, ord: null, ms: ms }]);
     st.idx += 1; save();
     app.querySelectorAll('[data-p]').forEach(x => x.disabled = true);
     setTimeout(screenItem, 180);
@@ -193,7 +194,7 @@ async function finish(){
     totalMs: Date.now() - st.t0,
     ua: navigator.userAgent.slice(0, 160)
   };
-  if (window.WFDB) { WFDB.bind({ tag: 'pilot', uid: st.uid }); WFDB.push(payload.anno); }
+  if (window.WFDB) { WFDB.bind({ tag: 'pilot', uid: st.uid }); WFDB.push(payload.anno); WFDB.pushAnswers(payload.answers.map(a => ({item: a.q, pick: a.pick, ord: null, ms: a.ms}))); }
   app.innerHTML = `<h1>提交中…</h1><p class="muted">正在上传你的作答，请稍候。</p>`;
   const r = await pushToCloud(payload);
   st.done = true; save();
