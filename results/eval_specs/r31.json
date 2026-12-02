@@ -1,0 +1,733 @@
+{
+ "tag": "r31",
+ "title": "R8 B2 功效扩展：nat vs B2，同题配对（真人①+真人②）",
+ "question": "这两段里，哪一段更接近刘慈欣的文风？只输出一个字母（A/B）：",
+ "n_options": 2,
+ "caveats": [
+  "nat=自然结构；B2=两边都压成恰好 4 段",
+  "n01-n12 真人①，m01-m12 真人②（r27b 的 _1，此前未判）",
+  "只改换行位置，未改一个字"
+ ],
+ "items": [
+  {
+   "id": "nat|n01",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n01",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n02",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n02",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n03",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n03",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n04",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n04",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n05",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n05",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n06",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n06",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n07",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n07",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n08",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n08",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n09",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n09",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n10",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n10",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n11",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n11",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|n12",
+   "cond": "nat",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_n12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_n12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|n12",
+   "cond": "B2",
+   "real_set": "n",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_n12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_n12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m01",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m01",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m02",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m02",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m03",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m03",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m04",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m04",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m05",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m05",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m06",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m06",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m07",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m07",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m08",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m08",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m09",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m09",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m10",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m10",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m11",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m11",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "nat|m12",
+   "cond": "nat",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_nat_m12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_nat_m12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|m12",
+   "cond": "B2",
+   "real_set": "m",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r31/r31_B2_m12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r31/r31_B2_m12_1.md"
+    }
+   ]
+  }
+ ]
+}
