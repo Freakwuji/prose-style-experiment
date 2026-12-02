@@ -1,0 +1,38 @@
+{
+ "ds_len_1": {
+  "route": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "chars": 1034,
+  "brief_sha": "908f60ba9c6f"
+ },
+ "ds_len_2": {
+  "route": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "chars": 1039,
+  "brief_sha": "908f60ba9c6f"
+ },
+ "ds_len_3": {
+  "route": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "chars": 1049,
+  "brief_sha": "908f60ba9c6f"
+ },
+ "ds_len_4": {
+  "route": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "chars": 969,
+  "brief_sha": "908f60ba9c6f"
+ },
+ "ds_len_5": {
+  "route": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "chars": 676,
+  "brief_sha": "908f60ba9c6f"
+ },
+ "ds_len_6": {
+  "route": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "chars": 1337,
+  "brief_sha": "908f60ba9c6f"
+ }
+}

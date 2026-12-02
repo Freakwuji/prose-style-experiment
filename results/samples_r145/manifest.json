@@ -1,0 +1,44 @@
+{
+ "qwen38flash_1": {
+  "route": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "chars": 1036,
+  "brief_sha": "908f60ba9c6f",
+  "date": "2026-12-02 19:45"
+ },
+ "qwen38flash_2": {
+  "route": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "chars": 1124,
+  "brief_sha": "908f60ba9c6f",
+  "date": "2026-12-02 19:48"
+ },
+ "qwen38flash_3": {
+  "route": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "chars": 1069,
+  "brief_sha": "908f60ba9c6f",
+  "date": "2026-12-02 19:50"
+ },
+ "qwen38flash_4": {
+  "route": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "chars": 989,
+  "brief_sha": "908f60ba9c6f",
+  "date": "2026-12-02 19:52"
+ },
+ "qwen38flash_5": {
+  "route": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "chars": 911,
+  "brief_sha": "908f60ba9c6f",
+  "date": "2026-12-02 19:54"
+ },
+ "qwen38flash_6": {
+  "route": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3.8-flash",
+  "chars": 974,
+  "brief_sha": "908f60ba9c6f",
+  "date": "2026-12-02 19:57"
+ }
+}

@@ -31,9 +31,31 @@ STORE = ROOT / "results" / "program_r53.json"
 S27 = ROOT / "results" / "samples_r27"
 S44 = ROOT / "results" / "samples_r44"
 EX27 = ROOT / "results" / "excerpts_r27b"
-KEY = next(l.strip() for l in Path(
-    r"D:\My World\Study\Program Practise\marathon\whu-grabber\whu_key.txt"
-).read_text(encoding="utf-8-sig").splitlines() if l.strip() and not l.startswith("#"))
+CRED = Path.home() / ".dsh" / ".credentials.yaml"
+
+
+def _cred(name: str) -> str:
+    """从 DSH 凭据文件读 key（只读，不打印、不落盘）。"""
+    if CRED.exists():
+        for line in CRED.read_text(encoding="utf-8").splitlines():
+            k, _, v = line.strip().partition(":")
+            if k.strip() == name and v.strip():
+                return v.strip()
+    return ""
+
+
+# 路线表：(base, key, 默认判者模型)
+ROUTES = {
+    "official": ("https://api.deepseek.com/v1", _cred("DEEPSEEK_API_KEY"), "deepseek-flash"),
+    "bailian": ("https://dashscope.aliyuncs.com/compatible-mode/v1",
+                _cred("DSH_VISION_BAILIAN_API_KEY"), "qwen3.8-flash"),
+    "activity": ("https://maas.whu.edu.cn/v1", _cred("WHU_ACTIVITY_API_KEY"), "deepseek-flash"),
+}
+ROUTE = __import__("os").environ.get("DSH_JUDGE_ROUTE", "official")
+BASE, KEY, DEFAULT_MODEL = ROUTES.get(ROUTE, ROUTES["official"])
+API = BASE.rstrip("/") + "/chat/completions"
+# 旧代码里写死的模型名在新路线下可能需要映射
+MODEL_MAP = {"deepseek-flash": DEFAULT_MODEL}
 
 FRAMES = {
     "H": "下面两段中文小说片段，哪一段更像一位人类作家写的？只回答 A 或 B。",
@@ -41,12 +63,14 @@ FRAMES = {
 }
 
 
-def ask(prompt: str, model: str = "deepseek-flash", cap: int = 64, effort: str | None = "none") -> str:
+def ask(prompt: str, model: str | None = None, cap: int = 256, effort: str | None = "none") -> str:
+    model = MODEL_MAP.get(model or DEFAULT_MODEL, model or DEFAULT_MODEL)
     payload = {"model": model, "temperature": 0, "max_tokens": cap,
                "messages": [{"role": "user", "content": prompt}]}
     if effort:
         payload["reasoning_effort"] = effort
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    last = ""
     for att in range(7):
         try:
             req = urllib.request.Request(API, data=body,
@@ -55,7 +79,10 @@ def ask(prompt: str, model: str = "deepseek-flash", cap: int = 64, effort: str |
             with urllib.request.urlopen(req, timeout=300) as r:
                 return (json.loads(r.read().decode("utf-8"))["choices"][0]["message"]["content"] or "").strip()
         except Exception as e:                                 # noqa: BLE001
+            last = f"{type(e).__name__}: {e}"
             time.sleep(65.0 if "429" in str(e) else 4.0 * (att + 1))
+    if last:
+        print(f"    [ask-fail] {model} @ {API} :: {last[:180]}")
     return ""
 
 
