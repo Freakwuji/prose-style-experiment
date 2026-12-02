@@ -54,7 +54,7 @@ def load_h_peers(n_per: int) -> tuple[dict[str, list[dict]], dict]:
 
     per_auth, meta = {}, {}
     for nm, cands in HB.PEERS.items():
-        works, drop, raw_n = [], [], 0
+        works, drop, raw_n, picked = [], [], 0, None
         for mode, d in cands:
             raw = HB.load_files(d) if mode == "files" else HB.load_sections(d)
             raw_n = len(raw)
@@ -62,6 +62,7 @@ def load_h_peers(n_per: int) -> tuple[dict[str, list[dict]], dict]:
                 continue
             works, drop = HB.dedupe(raw)
             if len(works) >= 3:
+                picked = (mode, d)
                 break
         if len(works) < 3:
             meta[nm] = {"used": False, "raw_files": raw_n, "works": len(works)}
@@ -70,6 +71,10 @@ def load_h_peers(n_per: int) -> tuple[dict[str, list[dict]], dict]:
         per_auth[nm] = [r["a"] for r in rows]
         meta[nm] = {"used": True, "raw_files": raw_n, "works": len(works),
                     "windows": len(rows), "dropped_dupes": len(drop),
+                    # 出处必须写死：王晋康盘上有两套语料（155 节 / 27 篇），
+                    # 选哪一套会让 para_end_ratio、para_end_cv 的判定翻转（见 docs/H带-*§7）。
+                    "source": str(picked[1].relative_to(ROOT)),
+                    "loader": picked[0],
                     "cap_per_work": HB.CAP_PER_WORK,
                     "dropped_examples": drop[:6]}
     return per_auth, meta

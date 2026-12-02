@@ -1,6 +1,6 @@
 {
  "schema_version": "gate-1.0",
- "built_at": "2026-12-02T08:18:04+08:00",
+ "built_at": "2026-12-02T09:20:52+08:00",
  "script": "code/build_bands.py",
  "axes_module": "code/gate_axes.py",
  "criteria": "plans/00-goal.md §V3.1/§V3.2",
@@ -27,6 +27,8 @@
      "works": 30,
      "windows": 100,
      "dropped_dupes": 4,
+     "source": "作品\\何夕科幻小说合集（TXT）",
+     "loader": "files",
      "cap_per_work": 6,
      "dropped_examples": [
       "1993年：电脑魔王  ≈ 2",
@@ -41,6 +43,8 @@
      "works": 155,
      "windows": 100,
      "dropped_dupes": 0,
+     "source": "作品\\王晋康",
+     "loader": "sections",
      "cap_per_work": 6,
      "dropped_examples": []
     },
