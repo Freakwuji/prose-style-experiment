@@ -1,0 +1,845 @@
+{
+ "tag": "r104",
+ "data": {
+  "R101-s1n12__DS-ds_len_1|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1655,
+   "sha": "316ee2234d95"
+  },
+  "R101-s1n12__DS-ds_len_1|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1655,
+   "sha": "0f8f62a568b4"
+  },
+  "R101-s1n12__DS-ds_len_1|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1655,
+   "sha": "316ee2234d95"
+  },
+  "R101-s1n12__DS-ds_len_1|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1655,
+   "sha": "0f8f62a568b4"
+  },
+  "R101-s1n12__DS-ds_len_3|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1638,
+   "sha": "253137937550"
+  },
+  "R101-s1n12__DS-ds_len_3|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1638,
+   "sha": "0dc973a31c42"
+  },
+  "R101-s1n12__DS-ds_len_3|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1638,
+   "sha": "253137937550"
+  },
+  "R101-s1n12__DS-ds_len_3|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1638,
+   "sha": "0dc973a31c42"
+  },
+  "R101-s1n12__DS-ds_len_5|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1526,
+   "sha": "0b0a92062549"
+  },
+  "R101-s1n12__DS-ds_len_5|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1526,
+   "sha": "bde05bfc665e"
+  },
+  "R101-s1n12__DS-ds_len_5|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1526,
+   "sha": "0b0a92062549"
+  },
+  "R101-s1n12__DS-ds_len_5|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s1n12__DS-ds_len_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1526,
+   "sha": "bde05bfc665e"
+  },
+  "R101-s2n12__DS-ds_len_1|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1658,
+   "sha": "535c912b6a27"
+  },
+  "R101-s2n12__DS-ds_len_1|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1658,
+   "sha": "06205947e146"
+  },
+  "R101-s2n12__DS-ds_len_1|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1658,
+   "sha": "535c912b6a27"
+  },
+  "R101-s2n12__DS-ds_len_1|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1658,
+   "sha": "06205947e146"
+  },
+  "R101-s2n12__DS-ds_len_3|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1641,
+   "sha": "9f7aa6fb5bc4"
+  },
+  "R101-s2n12__DS-ds_len_3|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1641,
+   "sha": "d157ceda89d8"
+  },
+  "R101-s2n12__DS-ds_len_3|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1641,
+   "sha": "9f7aa6fb5bc4"
+  },
+  "R101-s2n12__DS-ds_len_3|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1641,
+   "sha": "d157ceda89d8"
+  },
+  "R101-s2n12__DS-ds_len_5|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1529,
+   "sha": "93a05d1f7585"
+  },
+  "R101-s2n12__DS-ds_len_5|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1529,
+   "sha": "c18d2a4ecd1b"
+  },
+  "R101-s2n12__DS-ds_len_5|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1529,
+   "sha": "93a05d1f7585"
+  },
+  "R101-s2n12__DS-ds_len_5|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "DS",
+   "pair": "R101-s2n12__DS-ds_len_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1529,
+   "sha": "c18d2a4ecd1b"
+  },
+  "R101-s1n12__QW-qwen38flash_1|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1650,
+   "sha": "0307592f63d8"
+  },
+  "R101-s1n12__QW-qwen38flash_1|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1650,
+   "sha": "8266d8578e59"
+  },
+  "R101-s1n12__QW-qwen38flash_1|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1650,
+   "sha": "0307592f63d8"
+  },
+  "R101-s1n12__QW-qwen38flash_1|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1650,
+   "sha": "8266d8578e59"
+  },
+  "R101-s1n12__QW-qwen38flash_3|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1640,
+   "sha": "84e61839cfa5"
+  },
+  "R101-s1n12__QW-qwen38flash_3|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1640,
+   "sha": "cb081336c709"
+  },
+  "R101-s1n12__QW-qwen38flash_3|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1640,
+   "sha": "84e61839cfa5"
+  },
+  "R101-s1n12__QW-qwen38flash_3|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1640,
+   "sha": "cb081336c709"
+  },
+  "R101-s1n12__QW-qwen38flash_5|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1649,
+   "sha": "7bb55ee77897"
+  },
+  "R101-s1n12__QW-qwen38flash_5|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1649,
+   "sha": "6134fd3e9f0a"
+  },
+  "R101-s1n12__QW-qwen38flash_5|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1649,
+   "sha": "7bb55ee77897"
+  },
+  "R101-s1n12__QW-qwen38flash_5|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s1n12__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1649,
+   "sha": "6134fd3e9f0a"
+  },
+  "R101-s2n12__QW-qwen38flash_1|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1653,
+   "sha": "99886e67bf55"
+  },
+  "R101-s2n12__QW-qwen38flash_1|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1653,
+   "sha": "d8f615017fc9"
+  },
+  "R101-s2n12__QW-qwen38flash_1|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1653,
+   "sha": "99886e67bf55"
+  },
+  "R101-s2n12__QW-qwen38flash_1|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1653,
+   "sha": "d8f615017fc9"
+  },
+  "R101-s2n12__QW-qwen38flash_3|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1643,
+   "sha": "1dda132e272a"
+  },
+  "R101-s2n12__QW-qwen38flash_3|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1643,
+   "sha": "f7174d0d9bde"
+  },
+  "R101-s2n12__QW-qwen38flash_3|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1643,
+   "sha": "1dda132e272a"
+  },
+  "R101-s2n12__QW-qwen38flash_3|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1643,
+   "sha": "f7174d0d9bde"
+  },
+  "R101-s2n12__QW-qwen38flash_5|rep0|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1652,
+   "sha": "34a9632d29fe"
+  },
+  "R101-s2n12__QW-qwen38flash_5|rep0|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1652,
+   "sha": "c08d5ff28865"
+  },
+  "R101-s2n12__QW-qwen38flash_5|rep1|AB": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1652,
+   "sha": "34a9632d29fe"
+  },
+  "R101-s2n12__QW-qwen38flash_5|rep1|BA": {
+   "arm1": "R101",
+   "arm2": "QW",
+   "pair": "R101-s2n12__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1652,
+   "sha": "c08d5ff28865"
+  },
+  "DS-ds_len_1__QW-qwen38flash_1|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1655,
+   "sha": "03ede46648bc"
+  },
+  "DS-ds_len_1__QW-qwen38flash_1|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1655,
+   "sha": "8e1189ce54e9"
+  },
+  "DS-ds_len_1__QW-qwen38flash_1|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1655,
+   "sha": "03ede46648bc"
+  },
+  "DS-ds_len_1__QW-qwen38flash_1|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1655,
+   "sha": "8e1189ce54e9"
+  },
+  "DS-ds_len_1__QW-qwen38flash_3|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1645,
+   "sha": "22aba040106a"
+  },
+  "DS-ds_len_1__QW-qwen38flash_3|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1645,
+   "sha": "3adbddf20b59"
+  },
+  "DS-ds_len_1__QW-qwen38flash_3|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1645,
+   "sha": "22aba040106a"
+  },
+  "DS-ds_len_1__QW-qwen38flash_3|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1645,
+   "sha": "3adbddf20b59"
+  },
+  "DS-ds_len_1__QW-qwen38flash_5|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1654,
+   "sha": "705ecced8a95"
+  },
+  "DS-ds_len_1__QW-qwen38flash_5|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1654,
+   "sha": "f3ea87e6eb5f"
+  },
+  "DS-ds_len_1__QW-qwen38flash_5|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1654,
+   "sha": "705ecced8a95"
+  },
+  "DS-ds_len_1__QW-qwen38flash_5|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_1__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1654,
+   "sha": "f3ea87e6eb5f"
+  },
+  "DS-ds_len_3__QW-qwen38flash_1|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1638,
+   "sha": "eb4994ed95ae"
+  },
+  "DS-ds_len_3__QW-qwen38flash_1|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1638,
+   "sha": "fe197b89e8ee"
+  },
+  "DS-ds_len_3__QW-qwen38flash_1|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1638,
+   "sha": "eb4994ed95ae"
+  },
+  "DS-ds_len_3__QW-qwen38flash_1|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1638,
+   "sha": "fe197b89e8ee"
+  },
+  "DS-ds_len_3__QW-qwen38flash_3|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1628,
+   "sha": "6151e09d54fc"
+  },
+  "DS-ds_len_3__QW-qwen38flash_3|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1628,
+   "sha": "d0190ff195ca"
+  },
+  "DS-ds_len_3__QW-qwen38flash_3|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1628,
+   "sha": "6151e09d54fc"
+  },
+  "DS-ds_len_3__QW-qwen38flash_3|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1628,
+   "sha": "d0190ff195ca"
+  },
+  "DS-ds_len_3__QW-qwen38flash_5|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1637,
+   "sha": "0ba28a66859d"
+  },
+  "DS-ds_len_3__QW-qwen38flash_5|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1637,
+   "sha": "bc817c23a52b"
+  },
+  "DS-ds_len_3__QW-qwen38flash_5|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1637,
+   "sha": "0ba28a66859d"
+  },
+  "DS-ds_len_3__QW-qwen38flash_5|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_3__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1637,
+   "sha": "bc817c23a52b"
+  },
+  "DS-ds_len_5__QW-qwen38flash_1|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1526,
+   "sha": "4b77afca29d4"
+  },
+  "DS-ds_len_5__QW-qwen38flash_1|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1526,
+   "sha": "07001979c4e5"
+  },
+  "DS-ds_len_5__QW-qwen38flash_1|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1526,
+   "sha": "4b77afca29d4"
+  },
+  "DS-ds_len_5__QW-qwen38flash_1|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A",
+   "plen": 1526,
+   "sha": "07001979c4e5"
+  },
+  "DS-ds_len_5__QW-qwen38flash_3|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1516,
+   "sha": "43c95d400d4d"
+  },
+  "DS-ds_len_5__QW-qwen38flash_3|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_3",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1516,
+   "sha": "7c70178b0c44"
+  },
+  "DS-ds_len_5__QW-qwen38flash_3|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B",
+   "plen": 1516,
+   "sha": "43c95d400d4d"
+  },
+  "DS-ds_len_5__QW-qwen38flash_3|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_3",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1516,
+   "sha": "7c70178b0c44"
+  },
+  "DS-ds_len_5__QW-qwen38flash_5|rep0|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1525,
+   "sha": "9f6205867b5e"
+  },
+  "DS-ds_len_5__QW-qwen38flash_5|rep0|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_5",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1525,
+   "sha": "5efca4a95d9e"
+  },
+  "DS-ds_len_5__QW-qwen38flash_5|rep1|AB": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A",
+   "plen": 1525,
+   "sha": "9f6205867b5e"
+  },
+  "DS-ds_len_5__QW-qwen38flash_5|rep1|BA": {
+   "arm1": "DS",
+   "arm2": "QW",
+   "pair": "DS-ds_len_5__QW-qwen38flash_5",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B",
+   "plen": 1525,
+   "sha": "5efca4a95d9e"
+  }
+ }
+}
