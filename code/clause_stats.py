@@ -21,6 +21,7 @@ ARMS = {
     "N4(r26)": ["samples_r26"],
     "N6(r36+r38)": ["samples_r36", "samples_r38"],
     "N7(r46+r51)": ["samples_r46", "samples_r51"],
+    "N8(r58)": ["samples_r58"],
 }
 
 
@@ -54,8 +55,12 @@ def main() -> int:
     step = max(1, len(wins) // 120)
     wins = wins[::step][:120]
     a, b, c = stats(wins)
+    per = [stats([w])[0] for w in wins]
+    per.sort()
+    lo, hi = per[int(len(per) * .25)], per[int(len(per) * .75)]
     print("对象                     平均分句字数   每句分句数   ，/千字")
     print(f"{'刘慈欣窗口(n=' + str(len(wins)) + ')':22s} {a:12.2f} {b:11.2f} {c:9.1f}")
+    print(f"  → 分句平均字数的作者带：[{lo:.2f}, {hi:.2f}]（P25–P75，逐窗算）")
     for name, dirs in ARMS.items():
         texts = []
         for d in dirs:
