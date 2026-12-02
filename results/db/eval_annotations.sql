@@ -64,3 +64,10 @@ grant usage, select on sequence public.eval_answers_id_seq to anon;
 
 -- 取数：
 --   select tag, uid, item, pick, ord, ms from public.eval_answers order by created_at;
+-- ===== 去重护栏（2026-12-03）=====
+-- 旧版客户端升级后会补发，重复行靠唯一索引挡住；dbsync 把 duplicate 当成功处理。
+create unique index if not exists ux_eval_annotations
+  on public.eval_annotations (tag, uid, item, start_off, end_off, coalesce(comment, ''));
+
+create unique index if not exists ux_eval_answers
+  on public.eval_answers (tag, uid, item);

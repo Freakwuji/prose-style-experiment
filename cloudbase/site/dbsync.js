@@ -75,7 +75,13 @@
     try { p = db.from(it.tbl).insert(it.row); }
     catch (e) { p = Promise.reject(e); }
     Promise.resolve(p).then(function (r) {
-      if (r && r.error) throw r.error;
+      var err = r && r.error;
+      if (err) {
+        var s = '';
+        try { s = JSON.stringify(err); } catch (e) { s = String(err); }
+        // 唯一索引挡下的重复（v1 升级后补发时会出现）当成成功，别让它堵住队列
+        if (!/duplicate|23505|unique/i.test(s)) throw err;
+      }
       out.shift();
       if (!done[it.id]) { done[it.id] = 1; doneOrder.push(it.id); }
       stats.sent++;

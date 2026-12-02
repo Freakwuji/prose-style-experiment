@@ -272,6 +272,10 @@ python code/sync.py -m "arm n4.5: 改段末收尾与环境进入两条装置" -t
 
 # 解析回传的结果码
 python code/parse_eval_codes.py <结果码>
+
+# 人评看板（从库里拉判断 + 点评 → 生成静态网页，不部署）
+python code/make_board.py            # 写到 tmp/board/index.html
+python code/make_board.py --tag h3c  # 只看一轮
 ```
 
 人评页在线位置：`/eval/<tag>/`，当前最新一版

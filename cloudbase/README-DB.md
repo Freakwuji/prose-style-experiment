@@ -47,6 +47,16 @@ cmd /c "tcb db execute --sql ""select tag, count(*) from public.eval_annotations
 cmd /c "tcb db execute --sql ""select uid,item,side,start_off,end_off,left(sent_text,20),comment from public.eval_annotations where tag='h3c' order by created_at limit 20"" --json"
 ```
 
+不想敲 SQL 就用看板（按「轮次 → 评者 → 每题」展开，含臂名、用时、划线原文与想法）：
+
+```powershell
+cd D:\My World\Study\项目\文风
+python code/make_board.py            # → tmp/board/index.html
+python code/make_board.py --tag h3c
+```
+
+看板含 uid 与想法原文，默认只落 `tmp/`、**不部署**。
+
 ## 三、权限怎么设的（为什么敢让浏览器直写）
 
 - 匿名登录是环境已开的（`auth.config.anonymous_login = 1`），不是我们打开的；
