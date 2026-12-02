@@ -14856,6 +14856,176 @@
 "temp|5|BA|1": {
 "pick": "A"
 }
+},
+"R123": {
+"real_刘|0": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|1": {
+"score": 6,
+"raw": "6"
+},
+"real_刘|2": {
+"score": 8,
+"raw": "8"
+},
+"real_刘|3": {
+"score": 9,
+"raw": "9"
+},
+"real_刘|4": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|5": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|6": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|7": {
+"score": 9,
+"raw": "9"
+},
+"d_uneven|0": {
+"score": 7,
+"raw": "7"
+},
+"d_uneven|1": {
+"score": 7,
+"raw": "7"
+},
+"d_uneven|2": {
+"score": 5,
+"raw": "5"
+},
+"d_uneven|3": {
+"score": 6,
+"raw": "6"
+},
+"d_uneven|4": {
+"score": 7,
+"raw": "7"
+},
+"d_uneven|5": {
+"score": 7,
+"raw": "7"
+},
+"d_uneven|6": {
+"score": 6,
+"raw": "6"
+},
+"d_uneven|7": {
+"score": 7,
+"raw": "7"
+},
+"r44|0": {
+"score": 4,
+"raw": "4"
+},
+"r44|1": {
+"score": 7,
+"raw": "7"
+},
+"r44|2": {
+"score": 7,
+"raw": "7"
+},
+"r44|3": {
+"score": 7,
+"raw": "7"
+},
+"r44|4": {
+"score": 7,
+"raw": "7"
+},
+"r44|5": {
+"score": 4,
+"raw": "4"
+},
+"r44|6": {
+"score": 5,
+"raw": "5"
+},
+"r44|7": {
+"score": 7,
+"raw": "7"
+},
+"d|0": {
+"score": 7,
+"raw": "7"
+},
+"d|1": {
+"score": 7,
+"raw": "7"
+},
+"d|2": {
+"score": 6,
+"raw": "6"
+},
+"d|3": {
+"score": 7,
+"raw": "7"
+},
+"d|4": {
+"score": 4,
+"raw": "4"
+},
+"d|5": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|8": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|9": {
+"score": 8,
+"raw": "8"
+},
+"real_刘|10": {
+"score": 8,
+"raw": "8"
+},
+"real_刘|11": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|12": {
+"score": 7,
+"raw": "7"
+},
+"real_刘|13": {
+"score": 8,
+"raw": "8"
+},
+"d_uneven|8": {
+"score": 7,
+"raw": "7"
+},
+"d_uneven|9": {
+"score": 7,
+"raw": "7"
+},
+"r44|8": {
+"score": 7,
+"raw": "7"
+},
+"r44|9": {
+"score": 5,
+"raw": "5"
+},
+"r44|10": {
+"score": 7,
+"raw": "7"
+},
+"r44|11": {
+"score": 7,
+"raw": "7"
+}
 }
 }
 }
