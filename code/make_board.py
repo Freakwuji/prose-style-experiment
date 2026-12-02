@@ -260,6 +260,10 @@ def main() -> int:
         "select tag, uid, item, side, start_off, end_off, sent_text, comment, kind "
         "from public.eval_annotations order by created_at desc limit 1000")
     print(f"拿到 {len(answers)} 条判断、{len(annos)} 条点评")
+    if only:
+        answers = [a for a in answers if (a.get("tag") or "") == only]
+        annos = [x for x in annos if (x.get("tag") or "") == only]
+        print(f"过滤 tag={only} 后：{len(answers)} 条判断、{len(annos)} 条点评")
     page = build(answers, annos, only)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
