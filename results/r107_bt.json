@@ -1,0 +1,433 @@
+{
+ "tag": "r107",
+ "data": {
+  "D1__N1|rep0|AB": {
+   "a": "D1",
+   "b": "N1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__N1|rep0|BA": {
+   "a": "D1",
+   "b": "N1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "D1__N1|rep1|AB": {
+   "a": "D1",
+   "b": "N1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__N1|rep1|BA": {
+   "a": "D1",
+   "b": "N1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "D1__R1|rep0|AB": {
+   "a": "D1",
+   "b": "R1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__R1|rep0|BA": {
+   "a": "D1",
+   "b": "R1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "D1__R1|rep1|AB": {
+   "a": "D1",
+   "b": "R1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__R1|rep1|BA": {
+   "a": "D1",
+   "b": "R1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B"
+  },
+  "D1__R2|rep0|AB": {
+   "a": "D1",
+   "b": "R2",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__R2|rep0|BA": {
+   "a": "D1",
+   "b": "R2",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "D1__R2|rep1|AB": {
+   "a": "D1",
+   "b": "R2",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__R2|rep1|BA": {
+   "a": "D1",
+   "b": "R2",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "D1__RE|rep0|AB": {
+   "a": "D1",
+   "b": "RE",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "D1__RE|rep0|BA": {
+   "a": "D1",
+   "b": "RE",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "D1__RE|rep1|AB": {
+   "a": "D1",
+   "b": "RE",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B"
+  },
+  "D1__RE|rep1|BA": {
+   "a": "D1",
+   "b": "RE",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "D1__V1|rep0|AB": {
+   "a": "D1",
+   "b": "V1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__V1|rep0|BA": {
+   "a": "D1",
+   "b": "V1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "D1__V1|rep1|AB": {
+   "a": "D1",
+   "b": "V1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "D1__V1|rep1|BA": {
+   "a": "D1",
+   "b": "V1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B"
+  },
+  "N1__R1|rep0|AB": {
+   "a": "N1",
+   "b": "R1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__R1|rep0|BA": {
+   "a": "N1",
+   "b": "R1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "N1__R1|rep1|AB": {
+   "a": "N1",
+   "b": "R1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__R1|rep1|BA": {
+   "a": "N1",
+   "b": "R1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B"
+  },
+  "N1__R2|rep0|AB": {
+   "a": "N1",
+   "b": "R2",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__R2|rep0|BA": {
+   "a": "N1",
+   "b": "R2",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "N1__R2|rep1|AB": {
+   "a": "N1",
+   "b": "R2",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__R2|rep1|BA": {
+   "a": "N1",
+   "b": "R2",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "N1__RE|rep0|AB": {
+   "a": "N1",
+   "b": "RE",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "N1__RE|rep0|BA": {
+   "a": "N1",
+   "b": "RE",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "N1__RE|rep1|AB": {
+   "a": "N1",
+   "b": "RE",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__RE|rep1|BA": {
+   "a": "N1",
+   "b": "RE",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "N1__V1|rep0|AB": {
+   "a": "N1",
+   "b": "V1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__V1|rep0|BA": {
+   "a": "N1",
+   "b": "V1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "N1__V1|rep1|AB": {
+   "a": "N1",
+   "b": "V1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "N1__V1|rep1|BA": {
+   "a": "N1",
+   "b": "V1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B"
+  },
+  "R1__R2|rep0|AB": {
+   "a": "R1",
+   "b": "R2",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "R1__R2|rep0|BA": {
+   "a": "R1",
+   "b": "R2",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R1__R2|rep1|AB": {
+   "a": "R1",
+   "b": "R2",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B"
+  },
+  "R1__R2|rep1|BA": {
+   "a": "R1",
+   "b": "R2",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R1__RE|rep0|AB": {
+   "a": "R1",
+   "b": "RE",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "R1__RE|rep0|BA": {
+   "a": "R1",
+   "b": "RE",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R1__RE|rep1|AB": {
+   "a": "R1",
+   "b": "RE",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B"
+  },
+  "R1__RE|rep1|BA": {
+   "a": "R1",
+   "b": "RE",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R1__V1|rep0|AB": {
+   "a": "R1",
+   "b": "V1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "R1__V1|rep0|BA": {
+   "a": "R1",
+   "b": "V1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "R1__V1|rep1|AB": {
+   "a": "R1",
+   "b": "V1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "R1__V1|rep1|BA": {
+   "a": "R1",
+   "b": "V1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B"
+  },
+  "R2__RE|rep0|AB": {
+   "a": "R2",
+   "b": "RE",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "R2__RE|rep0|BA": {
+   "a": "R2",
+   "b": "RE",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R2__RE|rep1|AB": {
+   "a": "R2",
+   "b": "RE",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B"
+  },
+  "R2__RE|rep1|BA": {
+   "a": "R2",
+   "b": "RE",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R2__V1|rep0|AB": {
+   "a": "R2",
+   "b": "V1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "R2__V1|rep0|BA": {
+   "a": "R2",
+   "b": "V1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "R2__V1|rep1|AB": {
+   "a": "R2",
+   "b": "V1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "R2__V1|rep1|BA": {
+   "a": "R2",
+   "b": "V1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "RE__V1|rep0|AB": {
+   "a": "RE",
+   "b": "V1",
+   "rep": 0,
+   "order": "AB",
+   "pick": "A"
+  },
+  "RE__V1|rep0|BA": {
+   "a": "RE",
+   "b": "V1",
+   "rep": 0,
+   "order": "BA",
+   "pick": "B"
+  },
+  "RE__V1|rep1|AB": {
+   "a": "RE",
+   "b": "V1",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "RE__V1|rep1|BA": {
+   "a": "RE",
+   "b": "V1",
+   "rep": 1,
+   "order": "BA",
+   "pick": "B"
+  }
+ },
+ "texts": {
+  "RE": "诅咒1.0成功传播的第二个原因在于系统拟态技术，这倒不是女孩儿的发明，但这项技术被她熟练地用到了极致。系统拟态就是把病毒",
+  "R1": "变电所在镇子的东头，一圈旧的砖墙围着两台老变压器，墙头刷着红色的序号。小袁在这儿值班，值了五年整。\n“操作票签了没有？”",
+  "R2": "泵房在自来水厂的北墙下面，是一间半地下的屋子，四壁刷了一层白灰，灰面有一圈水痕。小袁从变电所调过来，管加氯，管了两年。\n",
+  "N1": "变电所在镇东头，一圈砖墙围着两台变压器，墙上刷着红色的序号。小袁在这儿值班，值了五年整。\n“操作票签了没有？”师傅在门口",
+  "V1": "小陈七点二十拉开行包房的卷帘门，先把磅秤的电源闸刀推上去，再把寄存牌的铁盒搬上台面。台秤的量程是五十公斤，空载时示数停在",
+  "D1": "那天，回声-7从木卫二冰壳下3.2公里处传回一组异常回声。小林二十八岁，是海燕号的通信员。她把频谱铺在控制台上，回声不是"
+ }
+}
