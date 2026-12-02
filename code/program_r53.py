@@ -114,7 +114,19 @@ def build_pairs(left: list[Path], right: list[Path], n_per: int = 2, limit: int 
     return pairs[:limit]
 
 
+def _txt(x):
+    """防御：样本必须是正文 str，绝不能是 Path（否则提示词里只会出现文件名）。"""
+    if isinstance(x, Path):
+        return x.read_text(encoding="utf-8")
+    if not isinstance(x, str):
+        raise TypeError(f"样本必须是 str 或 Path，收到 {type(x)!r}")
+    if len(x) < 50:
+        raise ValueError(f"样本过短（{len(x)} 字），疑似传入了路径或空文本：{x[:60]!r}")
+    return x
+
+
 def run(doc, rnd: str, pairs, frames: dict, model: str, left_label: str, pace: float = 1.2):
+    pairs = [(k, _txt(a), _txt(b)) for k, a, b in pairs]
     for key, left, right in pairs:
         for f in frames:
             for order in ("AB", "BA"):
