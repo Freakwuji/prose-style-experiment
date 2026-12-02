@@ -1,0 +1,173 @@
+{
+ "tag": "r110",
+ "data": {
+  "g1__s1k|rep0|AB": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "g1__s1k|rep0|BA": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s1k|rep1|AB": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "g1__s1k|rep1|BA": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s1k|rep2|AB": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 2,
+   "order": "AB",
+   "pick": "A"
+  },
+  "g1__s1k|rep2|BA": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 2,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s1k|rep3|AB": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 3,
+   "order": "AB",
+   "pick": "B"
+  },
+  "g1__s1k|rep3|BA": {
+   "a": "g1",
+   "b": "s1k",
+   "rep": 3,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s2k|rep0|AB": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "g1__s2k|rep0|BA": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s2k|rep1|AB": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 1,
+   "order": "AB",
+   "pick": "A"
+  },
+  "g1__s2k|rep1|BA": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s2k|rep2|AB": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 2,
+   "order": "AB",
+   "pick": "B"
+  },
+  "g1__s2k|rep2|BA": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 2,
+   "order": "BA",
+   "pick": "A"
+  },
+  "g1__s2k|rep3|AB": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 3,
+   "order": "AB",
+   "pick": "B"
+  },
+  "g1__s2k|rep3|BA": {
+   "a": "g1",
+   "b": "s2k",
+   "rep": 3,
+   "order": "BA",
+   "pick": "A"
+  },
+  "s1k__s2k|rep0|AB": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 0,
+   "order": "AB",
+   "pick": "B"
+  },
+  "s1k__s2k|rep0|BA": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 0,
+   "order": "BA",
+   "pick": "A"
+  },
+  "s1k__s2k|rep1|AB": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 1,
+   "order": "AB",
+   "pick": "B"
+  },
+  "s1k__s2k|rep1|BA": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 1,
+   "order": "BA",
+   "pick": "A"
+  },
+  "s1k__s2k|rep2|AB": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 2,
+   "order": "AB",
+   "pick": "B"
+  },
+  "s1k__s2k|rep2|BA": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 2,
+   "order": "BA",
+   "pick": "A"
+  },
+  "s1k__s2k|rep3|AB": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 3,
+   "order": "AB",
+   "pick": "B"
+  },
+  "s1k__s2k|rep3|BA": {
+   "a": "s1k",
+   "b": "s2k",
+   "rep": 3,
+   "order": "BA",
+   "pick": "A"
+  }
+ }
+}
