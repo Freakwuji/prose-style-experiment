@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """R4-b：用 API 直接生成臂样本，并**强制带版本戳**（§V3.1(4)：缺模型 id / 温度 / seed 的结果不可跨会话比较）。
 
 旧臂（r7 / r25）都没有版本戳，这是项目长期缺陷；本轮生成的两臂一律写 `stamp.json`。
@@ -117,7 +117,7 @@ def main() -> int:
     sp = out / "stamp.json"
     old = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else []
     sp.write_text(json.dumps(old + stamps, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"\n版本戳 → {sp.relative_to(ROOT)}（累计 {len(old) + len(stamps)} 条）")
+    print(f"\n版本戳 → {sp}（累计 {len(old) + len(stamps)} 条）")
     print("⚠ 这两个生成器样本与旧臂（r7 / r25）不同源；旧臂无版本戳，故跨臂比较只作工程读数。")
     return 0
 

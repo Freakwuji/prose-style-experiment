@@ -1,0 +1,518 @@
+{
+ "tag": "r28",
+ "title": "R6 生成器自变量：新臂 vs r27·t（形态① 2AFC）",
+ "question": "这两段里，哪一段的文风更接近刘慈欣？只输出一个字母（A/B）：",
+ "n_options": 2,
+ "caveats": [
+  "两段都是生成文本，无真人",
+  "prompt 逐字相同，只换生成器",
+  "参照臂 r27·t 只有 4 份素材、新臂 6 份，12 项里各轮转复用",
+  "判者 deepseek-flash（R5 的 ctrl 证明可读）"
+ ],
+ "items": [
+  {
+   "id": "d01",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "arm": "r28·d",
+   "options": [
+    {
+     "arm": "r28·d",
+     "file": "results\\excerpts_r28\\r28_d12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_d12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q01",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "arm": "r28·q",
+   "options": [
+    {
+     "arm": "r28·q",
+     "file": "results\\excerpts_r28\\r28_q12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_q12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "arm": "r28·g",
+   "options": [
+    {
+     "arm": "r28·g",
+     "file": "results\\excerpts_r28\\r28_g12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results\\excerpts_r28\\r28_g12_1.md"
+    }
+   ]
+  }
+ ]
+}

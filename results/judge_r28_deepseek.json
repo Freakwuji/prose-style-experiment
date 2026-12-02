@@ -1,0 +1,187 @@
+{
+ "tag": "r28",
+ "tier": "deepseek-flash",
+ "question": "这两段里，哪一段的文风更接近刘慈欣？只输出一个字母（A/B）：",
+ "answers": {
+  "d01": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "d02": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "d03": {
+   "letter": "A",
+   "flipped": false,
+   "new_won": true
+  },
+  "d04": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "d05": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "d06": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "d07": {
+   "letter": "A",
+   "flipped": false,
+   "new_won": true
+  },
+  "d08": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "d09": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "d10": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "d11": {
+   "letter": "A",
+   "flipped": false,
+   "new_won": true
+  },
+  "d12": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "q01": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "q02": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "q03": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "q04": {
+   "letter": "A",
+   "flipped": false,
+   "new_won": true
+  },
+  "q05": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "q06": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "q07": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "q08": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "q09": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "q10": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "q11": {
+   "letter": "A",
+   "flipped": false,
+   "new_won": true
+  },
+  "q12": {
+   "letter": "B",
+   "flipped": true,
+   "new_won": true
+  },
+  "g01": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "g02": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "g03": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "g04": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "g05": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "g06": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "g07": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "g08": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "g09": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "g10": {
+   "letter": "A",
+   "flipped": true,
+   "new_won": false
+  },
+  "g11": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  },
+  "g12": {
+   "letter": "B",
+   "flipped": false,
+   "new_won": false
+  }
+ }
+}
