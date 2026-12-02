@@ -11,7 +11,7 @@ import batch as B  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ARMS = {"samples_r32": "N4c", "samples_r33": "N4c", "samples_r34": "N4c",
-        "samples_r36": "N6"}
+        "samples_r36": "N6", "samples_r38": "N6", "samples_r39": "N6-blind"}
 
 for name, arm in ARMS.items():
     P = ROOT / "results" / name
