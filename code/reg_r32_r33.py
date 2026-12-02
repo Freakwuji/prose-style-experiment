@@ -10,7 +10,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 import batch as B  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-ARMS = {"samples_r32": "N4c", "samples_r33": "N4c", "samples_r34": "N4c"}
+ARMS = {"samples_r32": "N4c", "samples_r33": "N4c", "samples_r34": "N4c",
+        "samples_r36": "N6"}
 
 for name, arm in ARMS.items():
     P = ROOT / "results" / name
