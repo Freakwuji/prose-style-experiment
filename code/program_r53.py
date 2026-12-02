@@ -68,6 +68,15 @@ def load() -> dict:
 
 
 def put(doc, rnd, k, v):
+    # 失败读数不落盘：判者返回空/无法解析时 pick 为 None，
+    # 若照常缓存会让后续运行误以为"已判定"，静默丢掉真实数据。
+    if isinstance(v, dict):
+        if "pick" in v and v.get("pick") not in ("A", "B"):
+            print(f"    [skip-cache] {rnd}/{k} pick={v.get('pick')!r}（失败读数不入库）")
+            return
+        if "score" in v and v.get("score") is None:
+            print(f"    [skip-cache] {rnd}/{k} score=None（失败读数不入库）")
+            return
     doc["data"].setdefault(rnd, {})[k] = v
     STORE.write_text(json.dumps(doc, ensure_ascii=False, indent=0), encoding="utf-8")
 

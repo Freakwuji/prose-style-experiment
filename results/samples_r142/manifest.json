@@ -1,0 +1,110 @@
+{
+ "qwenflash_1": {
+  "model": "qwen-flash",
+  "chars": 1840,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:44"
+ },
+ "qwenflash_2": {
+  "model": "qwen-flash",
+  "chars": 1872,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:44"
+ },
+ "qwenflash_3": {
+  "model": "qwen-flash",
+  "chars": 1827,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:45"
+ },
+ "qwenflash_4": {
+  "model": "qwen-flash",
+  "chars": 1676,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:45"
+ },
+ "qwenflash_5": {
+  "model": "qwen-flash",
+  "chars": 1583,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:45"
+ },
+ "qwenflash_6": {
+  "model": "qwen-flash",
+  "chars": 1608,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:45"
+ },
+ "qwen27b_1": {
+  "model": "qwen-27b",
+  "chars": 1624,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:45"
+ },
+ "qwen27b_2": {
+  "model": "qwen-27b",
+  "chars": 1535,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:46"
+ },
+ "qwen27b_3": {
+  "model": "qwen-27b",
+  "chars": 1496,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:46"
+ },
+ "qwen27b_4": {
+  "model": "qwen-27b",
+  "chars": 1756,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:47"
+ },
+ "qwen27b_5": {
+  "model": "qwen-27b",
+  "chars": 1700,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:47"
+ },
+ "qwen27b_6": {
+  "model": "qwen-27b",
+  "chars": 1733,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:48"
+ },
+ "glm_1": {
+  "model": "glm",
+  "chars": 15863,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:49"
+ },
+ "glm_2": {
+  "model": "glm",
+  "chars": 18071,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:50"
+ },
+ "glm_3": {
+  "model": "glm",
+  "chars": 17398,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:51"
+ },
+ "glm_4": {
+  "model": "glm",
+  "chars": 8289,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:52"
+ },
+ "glm_5": {
+  "model": "glm",
+  "chars": 16777,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:53"
+ },
+ "glm_6": {
+  "model": "glm",
+  "chars": 8634,
+  "brief_sha": "a896c84c41a5",
+  "date": "2026-12-02 18:54"
+ }
+}

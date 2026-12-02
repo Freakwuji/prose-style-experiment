@@ -15532,6 +15532,80 @@
 "插紧邻(同场景)|1": {
 "score": 95
 }
+},
+"R142": {
+"deepseek-flash|0": {
+"score": 62
+},
+"deepseek-flash|1": {
+"score": 62
+},
+"deepseek-flash|2": {
+"score": 62
+},
+"deepseek-flash|3": {
+"score": 62
+},
+"deepseek-flash|4": {
+"score": 62
+},
+"deepseek-flash|5": {
+"score": 62
+},
+"qwen-flash|0": {
+"score": 35
+},
+"qwen-flash|1": {
+"score": 35
+},
+"qwen-flash|2": {
+"score": 62
+},
+"qwen-flash|3": {
+"score": 38
+},
+"qwen-flash|4": {
+"score": 65
+},
+"qwen-flash|5": {
+"score": 62
+},
+"qwen-27b|0": {
+"score": 62
+},
+"qwen-27b|1": {
+"score": 35
+},
+"qwen-27b|2": {
+"score": 35
+},
+"qwen-27b|3": {
+"score": 62
+},
+"qwen-27b|4": {
+"score": null
+},
+"qwen-27b|5": {
+"score": null
+},
+"glm|0": {
+"score": null
+},
+"glm|1": {
+"score": 72
+},
+"glm|2": {
+"score": 72
+},
+"glm|3": {
+"score": 72
+},
+"glm|4": {
+"score": 72
+},
+"glm|5": {
+"score": 72
+}
 }
 }
 }
