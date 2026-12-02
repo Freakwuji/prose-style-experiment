@@ -1,0 +1,349 @@
+{
+ "tag": "r30",
+ "title": "R7-2b 结构受控真假对照（只改换行，不改字）",
+ "question": "这两段里，哪一段更接近刘慈欣的文风？只输出一个字母（A/B）：",
+ "n_options": 2,
+ "caveats": [
+  "B1=两边一句一段；B2=两边恰好 4 段",
+  "基线（自然结构）见 results/pair_r27b.json 的 ctrl 条件",
+  "只改换行位置，未改一个字"
+ ],
+ "items": [
+  {
+   "id": "B1|q01",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q01",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q01_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q01_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q02",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q02",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q02_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q02_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q03",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q03",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q03_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q03_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q04",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q04",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q04_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q04_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q05",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q05",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q05_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q05_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q06",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q06",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q06_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q06_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q07",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q07",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q07_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q07_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q08",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q08",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q08_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q08_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q09",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q09",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q09_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q09_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q10",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q10",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q10_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q10_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q11",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q11",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q11_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q11_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B1|q12",
+   "cond": "B1",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B1_q12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B1_q12_1.md"
+    }
+   ]
+  },
+  {
+   "id": "B2|q12",
+   "cond": "B2",
+   "options": [
+    {
+     "arm": "刘慈欣",
+     "file": "results/excerpts_r30/r30_B2_q12_0.md"
+    },
+    {
+     "arm": "r27·t",
+     "file": "results/excerpts_r30/r30_B2_q12_1.md"
+    }
+   ]
+  }
+ ]
+}

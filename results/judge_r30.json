@@ -1,0 +1,127 @@
+{
+ "tag": "r30",
+ "tier": "deepseek-flash",
+ "question": "这两段里，哪一段更接近刘慈欣的文风？只输出一个字母（A/B）：",
+ "answers": {
+  "B1|q01": {
+   "letter": "A",
+   "flipped": true,
+   "real_won": false
+  },
+  "B2|q01": {
+   "letter": "B",
+   "flipped": false,
+   "real_won": false
+  },
+  "B1|q02": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B2|q02": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B1|q03": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q03": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B1|q04": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q04": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B1|q05": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q05": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B1|q06": {
+   "letter": "A",
+   "flipped": true,
+   "real_won": false
+  },
+  "B2|q06": {
+   "letter": "A",
+   "flipped": true,
+   "real_won": false
+  },
+  "B1|q07": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q07": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B1|q08": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q08": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B1|q09": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q09": {
+   "letter": "A",
+   "flipped": true,
+   "real_won": false
+  },
+  "B1|q10": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B2|q10": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B1|q11": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  },
+  "B2|q11": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B1|q12": {
+   "letter": "B",
+   "flipped": true,
+   "real_won": true
+  },
+  "B2|q12": {
+   "letter": "A",
+   "flipped": false,
+   "real_won": true
+  }
+ }
+}

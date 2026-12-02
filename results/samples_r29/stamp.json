@@ -1,0 +1,68 @@
+[
+ {
+  "file": "s1g.md",
+  "model": "glm",
+  "temperature": 0.85,
+  "seed": 301,
+  "prompt": "results/prompts_r27/new_s1n4_guard.txt",
+  "prompt_sha16": "a52be9046e145015",
+  "n_cjk": 3021,
+  "seconds": 49.1,
+  "generated_at": "2026-12-02T10:28:18+0800"
+ },
+ {
+  "file": "s2g.md",
+  "model": "glm",
+  "temperature": 0.85,
+  "seed": 302,
+  "prompt": "results/prompts_r27/new_s1n4_guard.txt",
+  "prompt_sha16": "a52be9046e145015",
+  "n_cjk": 3697,
+  "seconds": 47.2,
+  "generated_at": "2026-12-02T10:29:07+0800"
+ },
+ {
+  "file": "s3g.md",
+  "model": "glm",
+  "temperature": 0.85,
+  "seed": 303,
+  "prompt": "results/prompts_r27/new_s1n4_guard.txt",
+  "prompt_sha16": "a52be9046e145015",
+  "n_cjk": 1398,
+  "seconds": 50.6,
+  "generated_at": "2026-12-02T10:30:00+0800"
+ },
+ {
+  "file": "s4g.md",
+  "model": "glm",
+  "temperature": 0.85,
+  "seed": 304,
+  "prompt": "results/prompts_r27/new_s1n4_guard.txt",
+  "prompt_sha16": "a52be9046e145015",
+  "n_cjk": 1740,
+  "seconds": 54.3,
+  "generated_at": "2026-12-02T10:30:56+0800"
+ },
+ {
+  "file": "s5g.md",
+  "model": "glm",
+  "temperature": 0.85,
+  "seed": 305,
+  "prompt": "results/prompts_r27/new_s1n4_guard.txt",
+  "prompt_sha16": "a52be9046e145015",
+  "n_cjk": 1484,
+  "seconds": 48.8,
+  "generated_at": "2026-12-02T10:31:47+0800"
+ },
+ {
+  "file": "s6g.md",
+  "model": "glm",
+  "temperature": 0.85,
+  "seed": 306,
+  "prompt": "results/prompts_r27/new_s1n4_guard.txt",
+  "prompt_sha16": "a52be9046e145015",
+  "n_cjk": 1125,
+  "seconds": 44.6,
+  "generated_at": "2026-12-02T10:32:33+0800"
+ }
+]
