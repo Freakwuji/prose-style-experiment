@@ -25,6 +25,17 @@ except Exception:
     pass
 
 TOKEN = re.compile(r"[A-Za-z0-9+/]{40,}={0,2}")
+LAB = ["甲", "乙", "丙", "丁", "戊", "己"]
+
+
+def side_label(tok: str) -> str:
+    """两段页的 key 是 `pid|甲`，四选一页的是 `pid|0`；这里统一成人能读的侧名。"""
+    if tok in ("甲", "乙"):
+        return tok
+    try:
+        return LAB[int(tok)]
+    except (ValueError, IndexError):
+        return tok
 
 
 def decode(tok: str):
@@ -63,12 +74,25 @@ def main() -> int:
             # order=0 → 甲=a 臂；order=1 → 甲=b 臂
             a_won = (order == 0 and pick == "甲") or (order == 1 and pick == "乙")
             mk = a.get("marks") or {}
+            # 新版页面（v2）把划线点评放在顶层 anno 里，key = `pid|侧`
+            my_anno = []
+            for e in (c.get("anno") or []):
+                k = str(e.get("k") or "")
+                if k.split("|")[0] != pid or "|" not in k:
+                    continue
+                my_anno.append((
+                    side_label(k.split("|", 1)[1]),
+                    int(e.get("i") or 0),
+                    (e.get("t") or "").strip(),
+                    [str(x).strip() for x in (e.get("c") or []) if str(x).strip()],
+                ))
             rows.append({
                 "judge": c["uid"][:8], "tag": tag, "pid": pid,
                 "pair": f"{sa} vs {sb}", "winner": sa if a_won else sb,
                 "ms": a.get("ms"), "note": (a.get("note") or "").strip(),
                 "marks甲": [m.get("text", "") for m in (mk.get("甲") or [])],
                 "marks乙": [m.get("text", "") for m in (mk.get("乙") or [])],
+                "anno": my_anno,
             })
 
     if not rows:
@@ -96,6 +120,13 @@ def main() -> int:
         print(f"\n备注 {len(notes)} 条：")
         for n in notes:
             print(f"  · {n}")
+    annos = [(r, a) for r in rows for a in r["anno"]]
+    if annos:
+        print(f"\n划线点评（共 {len(annos)} 处）：")
+        for r, (side, idx, text, cs) in annos:
+            print(f"  {r['pair']} · {side} 第{idx+1}句  {text}")
+            for c in cs:
+                print(f"      · {c}")
     return 0
 
 

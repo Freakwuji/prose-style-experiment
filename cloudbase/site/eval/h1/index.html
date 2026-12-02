@@ -4,13 +4,13 @@
 :root{--fg:#1b1b1f;--muted:#6b6b73;--line:#e3e3e8;--bg:#fafafa;--accent:#0f62fe}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);
 font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:760px;margin:0 auto;padding:18px 16px 90px}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 96px}
 h1{font-size:19px;margin:8px 0 14px}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin:12px 0}
 .q{font-size:16px;font-weight:600;margin:0 0 10px}
-.txt{white-space:pre-wrap;word-break:break-word;font-size:16px;line-height:1.9;
--webkit-user-select:none;user-select:none;max-height:56vh;overflow:auto;padding:10px 12px;
-border:1px solid var(--line);border-radius:10px;background:#fcfcfd}
+.box{white-space:pre-wrap;word-break:break-word;max-height:52vh;overflow:auto;padding:10px 12px;
+border:1px solid var(--line);border-radius:10px;background:#fcfcfd;
+-webkit-user-select:text;user-select:text;line-height:1.95}
 .lbl{font-size:13px;color:var(--muted);margin:14px 0 6px;letter-spacing:.04em}
 .btns{display:flex;gap:10px;margin:16px 0 0}
 .btn{flex:1;appearance:none;border:1px solid var(--line);background:#fff;border-radius:10px;
@@ -20,31 +20,355 @@ padding:14px 10px;font-size:16px;font-weight:600;cursor:pointer}
 .bar{height:4px;background:#eee;border-radius:2px;overflow:hidden;margin:10px 0 18px}
 .bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
 .muted{color:var(--muted);font-size:14px}
-textarea{width:100%;height:64px;border:1px solid var(--line);border-radius:8px;padding:8px;font:14px/1.5 inherit;margin-top:10px}
-.ok{color:#0a7d33;font-weight:600}.err{color:#b42318;font-weight:600}
+.hint{background:#fffbe6;border:1px solid #f2e2a0;border-radius:8px;padding:8px 10px;
+font-size:13px;color:#6b5a00;margin:10px 0}
+textarea{width:100%;height:60px;border:1px solid var(--line);border-radius:8px;padding:8px;
+font:14px/1.5 inherit;margin-top:10px}
+.ok{color:#0a7d33;font-weight:600}
+
+.an-s{cursor:pointer;border-radius:3px;transition:background .12s}
+.an-s:hover{background:#f2f4f7}
+.an-s.an-on{background:#fff2a8;box-shadow:inset 0 -2px 0 #e8c547}
+.an-s.an-on[data-n]:after{content:attr(data-n);font-size:10px;line-height:1;color:#fff;background:#e8a33d;
+ border-radius:999px;padding:2px 4px;margin-left:2px;vertical-align:super;font-family:-apple-system,sans-serif}
+.an-root{position:fixed;inset:0;z-index:9000;display:none}
+.an-root.an-open{display:block}
+.an-mask{position:absolute;inset:0;background:rgba(15,18,25,.38)}
+.an-sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;
+ padding:12px 16px calc(14px + env(safe-area-inset-bottom));max-height:78vh;overflow:auto;
+ box-shadow:0 -8px 34px rgba(0,0,0,.16);animation:anUp .2s ease}
+@keyframes anUp{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
+@media (min-width:760px){
+ .an-sheet{left:50%;right:auto;bottom:26px;width:560px;transform:translateX(-50%);border-radius:14px}
+ @keyframes anUp{from{transform:translate(-50%,14px);opacity:.6}to{transform:translate(-50%,0);opacity:1}}
+}
+.an-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.an-which{font-size:12px;color:#6b6b73;letter-spacing:.04em}
+.an-x{border:0;background:#f2f3f5;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;color:#444}
+.an-q{font-size:14px;line-height:1.7;color:#333;background:#fafafa;border-left:3px solid #e8c547;
+ border-radius:6px;padding:8px 10px;margin:2px 0 10px;max-height:22vh;overflow:auto;white-space:pre-wrap}
+.an-lst{margin:2px 0 4px}
+.an-c{background:#fbfbfc;border:1px solid #eee;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:14px;line-height:1.65}
+.an-c .an-who{font-size:11px;color:#0f62fe;margin-right:6px}
+.an-c .an-rm{float:right;border:0;background:none;color:#b42318;font-size:12px;cursor:pointer}
+.an-empty{font-size:13px;color:#9a9aa2;margin:6px 0}
+.an-ta{width:100%;min-height:62px;border:1px solid #e3e3e8;border-radius:10px;padding:9px 10px;
+ font:14px/1.6 inherit;margin-top:6px;resize:vertical}
+.an-acts{display:flex;gap:8px;margin-top:8px}
+.an-btn{flex:1;border:1px solid #e3e3e8;background:#fff;border-radius:10px;padding:11px 8px;
+ font-size:14px;font-weight:600;cursor:pointer;color:#1b1b1f}
+.an-btn.an-primary{background:#0f62fe;border-color:#0f62fe;color:#fff}
+.an-btn.an-danger{color:#b42318;flex:0 0 auto;padding-left:14px;padding-right:14px}
+.an-fab{position:fixed;right:14px;bottom:16px;z-index:8800;border:1px solid #e3e3e8;background:#fff;
+ border-radius:999px;padding:10px 15px;font-size:13px;font-weight:600;color:#1b1b1f;cursor:pointer;
+ box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.an-fab b{color:#0f62fe;margin-left:4px}
+.an-panel{position:fixed;inset:0;z-index:9100;display:none;background:rgba(15,18,25,.38)}
+.an-panel.an-open{display:block}
+.an-pbox{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;
+ max-height:82vh;display:flex;flex-direction:column;padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
+@media (min-width:760px){.an-pbox{left:50%;right:auto;bottom:26px;width:600px;transform:translateX(-50%);border-radius:14px}}
+.an-pbody{overflow:auto;margin:4px 0 8px}
+.an-grp{font-size:12px;color:#6b6b73;margin:12px 0 4px;letter-spacing:.04em}
+.an-row{border:1px solid #eee;border-radius:10px;padding:8px 10px;margin:5px 0;cursor:pointer;background:#fcfcfd}
+.an-row:active{background:#f6f7f9}
+.an-row .an-rt{font-size:13px;color:#333;line-height:1.55}
+.an-row .an-rc{font-size:12px;color:#0f62fe;margin-top:2px}
+.an-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:rgba(25,28,35,.9);
+ color:#fff;font-size:13px;border-radius:999px;padding:8px 16px;z-index:9500;opacity:0;
+ transition:opacity .18s;pointer-events:none}
+.an-toast.an-show{opacity:1}
+body.an-lock{overflow:hidden}
+
 </style></head><body><div class="wrap" id="app"></div>
 <script>
-const D = {"tag": "h1", "question": "这两段里，哪一段更像是真人作家写的？", "pairs": [{"id": "p1", "a": {"text": "机房很静。一排被人擦过许多次的机柜沿墙立着，散热风扇把铁皮深处的嗡鸣推出来，声音贴着林砚的后颈往下滑，凉得像谁在背后淌了一道水。他盯着屏幕上漏出的一点白光，手指悬在空格键上方，始终没有落下去。\n\n椅子旁边的人拧开保温杯，杯盖磕在桌角，闷响一直散到机柜深处才停。退休工程师周德海把杯子推过来，说，「先喝口热的，那些事问不完。」林砚没有接杯子，只把显示器往老人那边推了推，推到能看清全部图层的角度。\n\n屏幕上那块显示地球演化结果的窗口停在最后一段调参上，光标自己跳动，一个蓝白相间的行星在方框里慢慢转动，转到背光的一面。周德海把椅子拖近，手指落在退休前用惯了的老式键盘上，敲了敲。「别急，先看海。」窗口里的蓝铺得很大，绿沿赤道向两侧摊开，边缘薄得发亮。墙上的旧钟停在某个时辰，秒针却还一格一格往下掉。\n\n林砚问，默认参数里到底留不留生命。老人没答，光标移到一行被默认打勾的勾选框上，轻轻一点，像掐灭一根烟。黄色立刻从大陆中央洇出来，一寸寸吃掉草甸与河口，吃着吃着连河道的骨头都露出来，沟壑朝天，风从里面穿过去。老人说，「留着也没用，草活不过三季。」\n\n他看着那片干涸的沙地，喉头动了一下，没有说话。老人把模型里默认开启的生命选项彻底关掉，关得干净，连一条备用的支路都没留。「你看到的是结果，过程得它自己长。」手边那张从堆栈里翻出来的旧日志被风扇吹得抬起一角，纸角翻卷，又落回原处。\n\n「蚂蚁搬空一座山要十亿年。」周德海用指甲在桌面上划出一道线，线头停在纸边，「风雨削平一块大陆，也要三亿年。」林砚盯着沙地边缘没被吃掉的一线绿，觉得那颜色薄得可怜，像谁随手抹上去又忘了擦。灯还亮着。他问，时间轴能不能往回倒，倒到第一块陆地浮起来的时候。\n\n「倒得回去，也看不出什么。」老人的声音很平，平得像念一份旧报表。「人类连蚂蚁都不如，可蚂蚁不着急。」头顶有一根接触不良的老旧灯管在闪，光一明一暗，同风扇的嗡鸣混在一处，把墙上的人影拉长又收短。\n\n机房的窗玻璃映出两个人的轮廓——外面是一整片没有灯的山影。林砚把手从键盘上收回来，指尖还留着一点余温。他问，这样的模型有多少人在用，老人说，「不少，多到没人记得第一批是谁写的。」\n\n桌上摞着几块没有拆封的旧硬盘，外壳上贴了多年的标签褪成灰色。林砚伸手碰了碰，金属冷得很实在。「这台机器还能跑多少年。」他问，老人说，跑得比这间屋子里的所有人都久。\n\n林砚把时间轴往后拉，沙地开始起伏，暗红的褶皱从内陆推开，盐壳结得一层压一层。这颗行星本来不需要谁批准才转动，他忽然想到这一点，觉得机房里所有的灯都亮得有些多余。周德海把一杯凉茶喝完，站起来，说「明天要拆的机器，比这台还老。」\n\n门在身后合拢，机房重新安静下来，只剩风扇。屏幕上那片从模型里长出来的干燥沙地还在缓慢干裂，纹路细密得看不出深浅，也没有一条是给谁留的。沙地没有边。"}, "b": {"text": "﻿林砚把手掌压在机箱侧板上，凉意顺着骨头往上爬了一截，指尖碰到盖板边缘的划痕里的干胶，硬得像一粒砂，抠不下来，指腹上留下一道白印。屏幕里那颗地球又转回来，大陆边缘从暗面浮起，颜色闷得跟旧课本插图上印的黄差不多，那本书他小时候跟同桌借来翻过很多遍，书上画的海洋蓝得发假，陆地上还画着密密的树，树冠圈成一团一团，页脚被他翻得起了毛。周德海捏住了鼠标。\n\n\"生命这一栏，我把它关了。\"周德海把右手从桌面收回去，指节在膝盖上敲了一下，敲完又按住，像怕自己反悔，\"再跑一遍，你只看颜色。\"林砚的脊背离开椅背，喉咙里应了一声，胸口那口气憋着没散，手指还搭在键盘边缘没挪，键帽上的字被蹭得模糊。那片黄往土褐里沉，海岸先干掉，内陆留着深色的湿斑，斑的边缘发软，像纸被水洇过又晾透，晾透的地方翘起边。周德海松开了鼠标。\n\n\"为什么先关它。\"林砚把打印纸推过去，纸角在桌面上滑出毛边，几个参数框被他用铅笔画了圈，圈线压得很重，纸都凹了。\"颜色最能说话。\"老人往椅背靠，椅背上的塑料罩的裂口贴住肩胛，肩胛在罩面上顶起一块凸，\"黄色下面有活物，土褐下面什么都没有，连菌都养不活。\"沙化从赤道往两极推，退过的海岸露出盐壳，盐壳白得刺眼，风一来就往内陆爬，堆成一条白带。他把纸推了回去。\n\n\"水跑了，蒸进太空，回不来。\"周德海的下巴朝屏幕抬了抬，\"你再看大陆中间那道裂口，裂口底下连虫卵都留不住，埋得再深的骨头也酥了。\"那块陆地裂出干纹，像晒裂的田埂摊平在桌面上，纹路从中心往外岔，岔口越岔越细，细得要用指尖才摸得着，摸上去硌手。林砚用指甲刮杯壁上的茶渍，问声压得很低：\"多久能变成这样。\"\n\n\"蚂蚁搬空一座山要十亿年，人把石头磨成沙只要两代人的工夫，把海熬干要八百年。\"周德海揉着手腕，声音平得没有起伏，指头在腕上捏出红印，\"这些数，课本上都写着，写完就没人再看，看了也记不住。\"林砚问：\"算出来又怎样。\"铅笔停在纸背，笔尖把纸面压出一个小坑，坑边起毛，毛被他一抹就倒，倒向左边。老人把鼠标推开了。\n\n林砚把杯子挪开，最后一片湿斑正缩成针尖大小，随后也干了，土褐连成一大片，从云图上看着跟火星的旧照片一个样，细看能看到一格一格的方块，方块排得比棋盘还齐整。杯里的茶早凉透，茶渍在瓷壁上结成一圈深线，线沿有一处缺口，缺口边上起了毛，指甲一刮就散。他起身关了打印机。\n\n\"还有救吗。\"林砚问完，自己先摇了摇头，摇完又去看屏幕，好像那张图上会有什么东西改口，改成一个他认得的形状，改一片他认得的颜色，一片他认得的边。\"模型里没有活着这一栏了。\"周德海合上笔记本，金属扣弹出脆响，走廊那头的弹性门吸闷响传进来，门板跟着晃了一下。他把外套挂好。\n\n林砚弯腰去够滚到地上的笔帽，手背蹭过机柜后面的深色线槽的边缘，凉而黏，黏住了一点油污，搓不掉，蹭在裤缝上留下暗痕。打印纸叠成小块塞进外套口袋，纸边硌着肋骨，他数着肋骨底下的心跳走到门口，鞋底在门槛上蹭出声，门缝里灌进一股凉气。\"我先回去。\"\n\n\"路滑，慢点。\"周德海没抬头，手指在键盘上按出一串短促的键音，键音停下，屏幕上的沙色又深了一层，深得像烧过的锅底，锅底朝天。林砚手搭在门框上，回头看了一眼那块屏幕，土褐色铺到海洋原来占的位置，边界齐得像被人用尺子削过，连弯都省了，直得像涂改过的答案，答案就这么摊着，摊给谁看都行。他把门带上了。"}}, {"id": "p2", "a": {"text": "﻿林砚把手掌压在机箱侧板上，凉意顺着骨头往上爬了一截，指尖碰到盖板边缘的划痕里的干胶，硬得像一粒砂，抠不下来，指腹上留下一道白印。屏幕里那颗地球又转回来，大陆边缘从暗面浮起，颜色闷得跟旧课本插图上印的黄差不多，那本书他小时候跟同桌借来翻过很多遍，书上画的海洋蓝得发假，陆地上还画着密密的树，树冠圈成一团一团，页脚被他翻得起了毛。周德海捏住了鼠标。\n\n\"生命这一栏，我把它关了。\"周德海把右手从桌面收回去，指节在膝盖上敲了一下，敲完又按住，像怕自己反悔，\"再跑一遍，你只看颜色。\"林砚的脊背离开椅背，喉咙里应了一声，胸口那口气憋着没散，手指还搭在键盘边缘没挪，键帽上的字被蹭得模糊。那片黄往土褐里沉，海岸先干掉，内陆留着深色的湿斑，斑的边缘发软，像纸被水洇过又晾透，晾透的地方翘起边。周德海松开了鼠标。\n\n\"为什么先关它。\"林砚把打印纸推过去，纸角在桌面上滑出毛边，几个参数框被他用铅笔画了圈，圈线压得很重，纸都凹了。\"颜色最能说话。\"老人往椅背靠，椅背上的塑料罩的裂口贴住肩胛，肩胛在罩面上顶起一块凸，\"黄色下面有活物，土褐下面什么都没有，连菌都养不活。\"沙化从赤道往两极推，退过的海岸露出盐壳，盐壳白得刺眼，风一来就往内陆爬，堆成一条白带。他把纸推了回去。\n\n\"水跑了，蒸进太空，回不来。\"周德海的下巴朝屏幕抬了抬，\"你再看大陆中间那道裂口，裂口底下连虫卵都留不住，埋得再深的骨头也酥了。\"那块陆地裂出干纹，像晒裂的田埂摊平在桌面上，纹路从中心往外岔，岔口越岔越细，细得要用指尖才摸得着，摸上去硌手。林砚用指甲刮杯壁上的茶渍，问声压得很低：\"多久能变成这样。\"\n\n\"蚂蚁搬空一座山要十亿年，人把石头磨成沙只要两代人的工夫，把海熬干要八百年。\"周德海揉着手腕，声音平得没有起伏，指头在腕上捏出红印，\"这些数，课本上都写着，写完就没人再看，看了也记不住。\"林砚问：\"算出来又怎样。\"铅笔停在纸背，笔尖把纸面压出一个小坑，坑边起毛，毛被他一抹就倒，倒向左边。老人把鼠标推开了。\n\n林砚把杯子挪开，最后一片湿斑正缩成针尖大小，随后也干了，土褐连成一大片，从云图上看着跟火星的旧照片一个样，细看能看到一格一格的方块，方块排得比棋盘还齐整。杯里的茶早凉透，茶渍在瓷壁上结成一圈深线，线沿有一处缺口，缺口边上起了毛，指甲一刮就散。他起身关了打印机。\n\n\"还有救吗。\"林砚问完，自己先摇了摇头，摇完又去看屏幕，好像那张图上会有什么东西改口，改成一个他认得的形状，改一片他认得的颜色，一片他认得的边。\"模型里没有活着这一栏了。\"周德海合上笔记本，金属扣弹出脆响，走廊那头的弹性门吸闷响传进来，门板跟着晃了一下。他把外套挂好。\n\n林砚弯腰去够滚到地上的笔帽，手背蹭过机柜后面的深色线槽的边缘，凉而黏，黏住了一点油污，搓不掉，蹭在裤缝上留下暗痕。打印纸叠成小块塞进外套口袋，纸边硌着肋骨，他数着肋骨底下的心跳走到门口，鞋底在门槛上蹭出声，门缝里灌进一股凉气。\"我先回去。\"\n\n\"路滑，慢点。\"周德海没抬头，手指在键盘上按出一串短促的键音，键音停下，屏幕上的沙色又深了一层，深得像烧过的锅底，锅底朝天。林砚手搭在门框上，回头看了一眼那块屏幕，土褐色铺到海洋原来占的位置，边界齐得像被人用尺子削过，连弯都省了，直得像涂改过的答案，答案就这么摊着，摊给谁看都行。他把门带上了。"}, "b": {"text": "“真实情况可能比这还惊人。这当融是粗略的模拟，但至少让你看到了生命对地球现在形态的影响有多大。”\n“可。。。。”\n“你是不是以为，生命只是地球表面一层薄薄的、软软的、稀稀拉拉的、脆弱的东西？”\n“不是吗？”\n“那你忽略了时间的力量。一队蚂蚁不停搬运米粒大小的石块，给它们十亿年，就能把泰山搬走。只要把时间拉得足够长，生命比岩石和金属都强壮得多，比飓风和火山更有力。”\n“可造山运动主要还是地质力量在起作用吧。”\n“不一定。生命也许不能造山，但能改变山脉的分布，比如有三座大山，植物在其中两座上生长，没有植物的那座山就会很快被风化夷平，这里说的很快是一千万年左右，在地质上真的不长。”’“那海洋是怎么消失的？”\n“这得看模拟过程的记录，太麻烦，不过可以猜。植物、动物和细菌，都对形成现在这样的大气层产生过重要作用，如果没有生命，现在的大气成分会有很大不同，可能已经无法阻拦紫外线和太阳风，海洋会蒸发，地球大气先是变成金星那样的蒸笼，水汽从大气层顶部向太空蒸发，几十亿年下来，地球就成干的了。”\n杨冬不再说话，默默地看着那个干涸的黄色世界。\n“所以，现在的地球，是生命为自己建的家园，与上帝没什么关系。”绿眼镜对着着摒幕做出拥抱的姿势，显然对自己刚才的口才发挥满意。\n以杨冬现在的精神状态，她本来根本没有心思谈这些和看这些，但就在绿眼镜去掉数学模型中的生命选项时，她的思想突然有了震撼的一闪念，现在，她终于问出了那个可怕的问题：“那宇宙呢？”“宇宙？宇宙怎么了？”正在关闭模拟进程的绿眼镜不解地问。“如果有一个像这样的数学模型来模拟整个宇宙，像刚才那样，在开始运行时把生命选项去掉，那结果中的宇宙看起来是什么样子？”“当然还是现在这样子了，如果结果正确的话。我刚才说的生命对世界的改变仅限于地球，宇宙嘛，生命就是有也极稀少，对演化过程的影响可以忽略不计。”杨冬想说什么但终于没说出来，于是再次同绿眼镜告别，并努力向他露出一个感激的微笑。她来到大楼外面，仰望初现的星空。从妈妈电脑上的那些信息中可知，宇宙中的生命并不稀少，宇宙是很拥挤的。那么，宇宙现在已经被生命改变了多少，这种改变已到了什么层次和深度？后一个问题尤其令杨冬恐惧。她知道已经救不了自己，就停止了思考，努力把思想变成黑色的虚空，但仍有一个最后的问题顽固地留在潜意识中：大自然真是自然的吗？"}}, {"id": "p3", "a": {"text": "机房很静。一排被人擦过许多次的机柜沿墙立着，散热风扇把铁皮深处的嗡鸣推出来，声音贴着林砚的后颈往下滑，凉得像谁在背后淌了一道水。他盯着屏幕上漏出的一点白光，手指悬在空格键上方，始终没有落下去。\n\n椅子旁边的人拧开保温杯，杯盖磕在桌角，闷响一直散到机柜深处才停。退休工程师周德海把杯子推过来，说，「先喝口热的，那些事问不完。」林砚没有接杯子，只把显示器往老人那边推了推，推到能看清全部图层的角度。\n\n屏幕上那块显示地球演化结果的窗口停在最后一段调参上，光标自己跳动，一个蓝白相间的行星在方框里慢慢转动，转到背光的一面。周德海把椅子拖近，手指落在退休前用惯了的老式键盘上，敲了敲。「别急，先看海。」窗口里的蓝铺得很大，绿沿赤道向两侧摊开，边缘薄得发亮。墙上的旧钟停在某个时辰，秒针却还一格一格往下掉。\n\n林砚问，默认参数里到底留不留生命。老人没答，光标移到一行被默认打勾的勾选框上，轻轻一点，像掐灭一根烟。黄色立刻从大陆中央洇出来，一寸寸吃掉草甸与河口，吃着吃着连河道的骨头都露出来，沟壑朝天，风从里面穿过去。老人说，「留着也没用，草活不过三季。」\n\n他看着那片干涸的沙地，喉头动了一下，没有说话。老人把模型里默认开启的生命选项彻底关掉，关得干净，连一条备用的支路都没留。「你看到的是结果，过程得它自己长。」手边那张从堆栈里翻出来的旧日志被风扇吹得抬起一角，纸角翻卷，又落回原处。\n\n「蚂蚁搬空一座山要十亿年。」周德海用指甲在桌面上划出一道线，线头停在纸边，「风雨削平一块大陆，也要三亿年。」林砚盯着沙地边缘没被吃掉的一线绿，觉得那颜色薄得可怜，像谁随手抹上去又忘了擦。灯还亮着。他问，时间轴能不能往回倒，倒到第一块陆地浮起来的时候。\n\n「倒得回去，也看不出什么。」老人的声音很平，平得像念一份旧报表。「人类连蚂蚁都不如，可蚂蚁不着急。」头顶有一根接触不良的老旧灯管在闪，光一明一暗，同风扇的嗡鸣混在一处，把墙上的人影拉长又收短。\n\n机房的窗玻璃映出两个人的轮廓——外面是一整片没有灯的山影。林砚把手从键盘上收回来，指尖还留着一点余温。他问，这样的模型有多少人在用，老人说，「不少，多到没人记得第一批是谁写的。」\n\n桌上摞着几块没有拆封的旧硬盘，外壳上贴了多年的标签褪成灰色。林砚伸手碰了碰，金属冷得很实在。「这台机器还能跑多少年。」他问，老人说，跑得比这间屋子里的所有人都久。\n\n林砚把时间轴往后拉，沙地开始起伏，暗红的褶皱从内陆推开，盐壳结得一层压一层。这颗行星本来不需要谁批准才转动，他忽然想到这一点，觉得机房里所有的灯都亮得有些多余。周德海把一杯凉茶喝完，站起来，说「明天要拆的机器，比这台还老。」\n\n门在身后合拢，机房重新安静下来，只剩风扇。屏幕上那片从模型里长出来的干燥沙地还在缓慢干裂，纹路细密得看不出深浅，也没有一条是给谁留的。沙地没有边。"}, "b": {"text": "“真实情况可能比这还惊人。这当融是粗略的模拟，但至少让你看到了生命对地球现在形态的影响有多大。”\n“可。。。。”\n“你是不是以为，生命只是地球表面一层薄薄的、软软的、稀稀拉拉的、脆弱的东西？”\n“不是吗？”\n“那你忽略了时间的力量。一队蚂蚁不停搬运米粒大小的石块，给它们十亿年，就能把泰山搬走。只要把时间拉得足够长，生命比岩石和金属都强壮得多，比飓风和火山更有力。”\n“可造山运动主要还是地质力量在起作用吧。”\n“不一定。生命也许不能造山，但能改变山脉的分布，比如有三座大山，植物在其中两座上生长，没有植物的那座山就会很快被风化夷平，这里说的很快是一千万年左右，在地质上真的不长。”’“那海洋是怎么消失的？”\n“这得看模拟过程的记录，太麻烦，不过可以猜。植物、动物和细菌，都对形成现在这样的大气层产生过重要作用，如果没有生命，现在的大气成分会有很大不同，可能已经无法阻拦紫外线和太阳风，海洋会蒸发，地球大气先是变成金星那样的蒸笼，水汽从大气层顶部向太空蒸发，几十亿年下来，地球就成干的了。”\n杨冬不再说话，默默地看着那个干涸的黄色世界。\n“所以，现在的地球，是生命为自己建的家园，与上帝没什么关系。”绿眼镜对着着摒幕做出拥抱的姿势，显然对自己刚才的口才发挥满意。\n以杨冬现在的精神状态，她本来根本没有心思谈这些和看这些，但就在绿眼镜去掉数学模型中的生命选项时，她的思想突然有了震撼的一闪念，现在，她终于问出了那个可怕的问题：“那宇宙呢？”“宇宙？宇宙怎么了？”正在关闭模拟进程的绿眼镜不解地问。“如果有一个像这样的数学模型来模拟整个宇宙，像刚才那样，在开始运行时把生命选项去掉，那结果中的宇宙看起来是什么样子？”“当然还是现在这样子了，如果结果正确的话。我刚才说的生命对世界的改变仅限于地球，宇宙嘛，生命就是有也极稀少，对演化过程的影响可以忽略不计。”杨冬想说什么但终于没说出来，于是再次同绿眼镜告别，并努力向他露出一个感激的微笑。她来到大楼外面，仰望初现的星空。从妈妈电脑上的那些信息中可知，宇宙中的生命并不稀少，宇宙是很拥挤的。那么，宇宙现在已经被生命改变了多少，这种改变已到了什么层次和深度？后一个问题尤其令杨冬恐惧。她知道已经救不了自己，就停止了思考，努力把思想变成黑色的虚空，但仍有一个最后的问题顽固地留在潜意识中：大自然真是自然的吗？"}}, {"id": "p4", "a": {"text": "﻿林砚把手掌压在机箱侧板上，凉意顺着骨头往上爬了一截，指尖碰到盖板边缘的划痕里的干胶，硬得像一粒砂，抠不下来，指腹上留下一道白印。屏幕里那颗地球又转回来，大陆边缘从暗面浮起，颜色闷得跟旧课本插图上印的黄差不多，那本书他小时候跟同桌借来翻过很多遍，书上画的海洋蓝得发假，陆地上还画着密密的树，树冠圈成一团一团，页脚被他翻得起了毛。周德海捏住了鼠标。\n\n\"生命这一栏，我把它关了。\"周德海把右手从桌面收回去，指节在膝盖上敲了一下，敲完又按住，像怕自己反悔，\"再跑一遍，你只看颜色。\"林砚的脊背离开椅背，喉咙里应了一声，胸口那口气憋着没散，手指还搭在键盘边缘没挪，键帽上的字被蹭得模糊。那片黄往土褐里沉，海岸先干掉，内陆留着深色的湿斑，斑的边缘发软，像纸被水洇过又晾透，晾透的地方翘起边。周德海松开了鼠标。\n\n\"为什么先关它。\"林砚把打印纸推过去，纸角在桌面上滑出毛边，几个参数框被他用铅笔画了圈，圈线压得很重，纸都凹了。\"颜色最能说话。\"老人往椅背靠，椅背上的塑料罩的裂口贴住肩胛，肩胛在罩面上顶起一块凸，\"黄色下面有活物，土褐下面什么都没有，连菌都养不活。\"沙化从赤道往两极推，退过的海岸露出盐壳，盐壳白得刺眼，风一来就往内陆爬，堆成一条白带。他把纸推了回去。\n\n\"水跑了，蒸进太空，回不来。\"周德海的下巴朝屏幕抬了抬，\"你再看大陆中间那道裂口，裂口底下连虫卵都留不住，埋得再深的骨头也酥了。\"那块陆地裂出干纹，像晒裂的田埂摊平在桌面上，纹路从中心往外岔，岔口越岔越细，细得要用指尖才摸得着，摸上去硌手。林砚用指甲刮杯壁上的茶渍，问声压得很低：\"多久能变成这样。\"\n\n\"蚂蚁搬空一座山要十亿年，人把石头磨成沙只要两代人的工夫，把海熬干要八百年。\"周德海揉着手腕，声音平得没有起伏，指头在腕上捏出红印，\"这些数，课本上都写着，写完就没人再看，看了也记不住。\"林砚问：\"算出来又怎样。\"铅笔停在纸背，笔尖把纸面压出一个小坑，坑边起毛，毛被他一抹就倒，倒向左边。老人把鼠标推开了。\n\n林砚把杯子挪开，最后一片湿斑正缩成针尖大小，随后也干了，土褐连成一大片，从云图上看着跟火星的旧照片一个样，细看能看到一格一格的方块，方块排得比棋盘还齐整。杯里的茶早凉透，茶渍在瓷壁上结成一圈深线，线沿有一处缺口，缺口边上起了毛，指甲一刮就散。他起身关了打印机。\n\n\"还有救吗。\"林砚问完，自己先摇了摇头，摇完又去看屏幕，好像那张图上会有什么东西改口，改成一个他认得的形状，改一片他认得的颜色，一片他认得的边。\"模型里没有活着这一栏了。\"周德海合上笔记本，金属扣弹出脆响，走廊那头的弹性门吸闷响传进来，门板跟着晃了一下。他把外套挂好。\n\n林砚弯腰去够滚到地上的笔帽，手背蹭过机柜后面的深色线槽的边缘，凉而黏，黏住了一点油污，搓不掉，蹭在裤缝上留下暗痕。打印纸叠成小块塞进外套口袋，纸边硌着肋骨，他数着肋骨底下的心跳走到门口，鞋底在门槛上蹭出声，门缝里灌进一股凉气。\"我先回去。\"\n\n\"路滑，慢点。\"周德海没抬头，手指在键盘上按出一串短促的键音，键音停下，屏幕上的沙色又深了一层，深得像烧过的锅底，锅底朝天。林砚手搭在门框上，回头看了一眼那块屏幕，土褐色铺到海洋原来占的位置，边界齐得像被人用尺子削过，连弯都省了，直得像涂改过的答案，答案就这么摊着，摊给谁看都行。他把门带上了。"}, "b": {"text": "是深夜，是死寂，也是这间机房独有的、缓慢流淌的、近乎凝固的静。屏幕幽蓝，光像一层薄而发冷的、潮湿的苔藓，无声地贴在他脸上，带来旧铁柜般微微发涩的凉意。人盯着数据太久，眼睛就会替宇宙记账。\n\n不只是疲惫，更是被数字反复搓洗过的、空空荡荡的、近乎虔诚的倦。周德海坐在右手边，老花镜悄然滑到鼻尖，镜片像两枚磨旧的、温热的、琥珀色的硬币，映着那片缓缓旋转的黄色陆地。空气里有发潮的、灰尘被烤热的焦甜味，仿佛谁在隔壁烘着一件旧毛衣。模型不会骗人，会骗人的是选参数的那只手。\n\n是探讨，是试探，也是一场关于十亿年的、慢得几乎听不见的、沉默无声的对峙。林砚指着屏幕问，这片黄为什么不肯绿，声音低得像一粒沙落进深井，井底只有干燥的、泛白的回声。周德海没有立刻答，他伸出那只布满褐斑的手，像一个迟缓的、熄灭灯火的守夜人。有些答案不必急着说，它自己会长出皱纹。\n\n不只是删减，更是抹去，是从时间深处轻轻抽走一整根骨头。生命选项熄灭的一瞬，黄色大陆像一张被反复曝晒的、干硬的、边缘卷起的老羊皮，颜色一寸寸褪成灰白。林砚闻到极淡的、旧报纸暴晒后的焦味，喉咙忽然发紧，仿佛整座大陆的渴都灌进了他的气管。原来所谓演化，不过是把丰盛慢慢换算成贫瘠。\n\n是沙地，是荒芜，也是被时间反复舔舐过的、寸草不生的、寂静无声的干渴。画面放大，那些曾经河流蜿蜒的、蔚蓝细密的、刺绣一样的纹路，如今全成了干涸的、龟裂的、浅褐色的伤口。屏幕的白光落在他脸上，冷得像冬日清晨结着薄霜的石阶。不是水走了，是水学会了不再回来。\n\n不只是十亿年，更是十亿次耐心的、缓慢的、几乎无望的搬运。他说蚂蚁搬空一座山要十亿年，语气平得像在报早班车的时间，平静里却有被年月磨钝的、近乎悲悯的重量。排风扇在头顶低低地转，声音像一只疲倦的、飞不动的老虫。世间最狠的力量从不喧哗，它只是不休息。\n\n是问答，是往返，也是两人在深夜里缓慢交换的、无解的、彼此试探的沉默。林砚问，那如果生命选项一直开着呢，声音里带着少年式的不肯认输的颤抖。周德海笑了笑，笑纹像干涸河床上细密的、苍老的裂口，眼底有一种看久了荒原的、淡褐色的平静。选项开着也会有人替你关掉，只是那人不会告诉你。\n\n不只是模型，更是预言，是一面照得人无处藏身的、幽深的、沉默的镜子。沙地缓缓转动，沙丘一道道起伏，如同被风写坏的、潦草的、无人辨认的字行，颜色是晒透了的、介于黄与白之间的灰。机箱散出温热的、塑料与灰尘烘焙的气味，他忽然觉得手背发凉。所有精确的模拟，最终都用来模拟我们的不自知。\n\n是深夜，是穷尽，也是关掉一盏灯之后仍然亮着的、无声的、幽蓝的清醒。周德海摘下眼镜，用衣角慢慢地擦拭，动作轻得像在给某件遗物掸去灰，指尖的凉意隔着空气都能看见。屏幕的光在他眼底沉下去，沉成一小片安静的、湿润的、微微发亮的湖。回去吧，明天这台机器还要替我们假装世界很大。\n\n不只是结束，更是开始，是深夜里一个年轻人第一次望见时间边界的、漫长的、无声的醒。林砚关掉终端，机房沉入更深的黑，只剩指示灯像几粒不肯熄灭的、温热的、暗红的火星。他推门出去，走廊的风有点湿，带着雨后的、微凉的、泥土的腥气。所谓十亿年，不过是宇宙打了一个哈欠，我们都活在那口气里。"}}]};
-const LS = 'wf_eval_' + D.tag;
+(function(){
+  'use strict';
+  var ST=null, SAVE=function(){}, TAG='', BOX={}, LAB={}, cur=null, sheet=null, fab=null, panel=null, toastEl=null;
+
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function all(){ if(!ST.anno) ST.anno={}; return ST.anno; }
+  function peek(key){ return all()[key]||{}; }
+  function bk(key){ var a=all(); if(!a[key]) a[key]={}; return a[key]; }
+  function persist(){ try{ SAVE(); }catch(e){} }
+
+  // 断句：以 。！？…!? 与换行为界，收尾的引号/括号跟着前一句走
+  function sents(t){
+    var out=[], n=t.length, start=0, i=0, TAIL='。！？…!?"\u201d\u300d\u300f\u2019\uff09)';
+    while(i<n){
+      var ch=t.charAt(i);
+      if(ch==='\n'){ if(i>start && t.slice(start,i).trim()) out.push([start,i]); start=i+1; i++; continue; }
+      if('。！？…!?'.indexOf(ch)>=0){
+        var j=i+1;
+        while(j<n && TAIL.indexOf(t.charAt(j))>=0) j++;
+        if(j>start && t.slice(start,j).trim()) out.push([start,j]);
+        start=j; i=j; continue;
+      }
+      i++;
+    }
+    if(n>start && t.slice(start,n).trim()) out.push([start,n]);
+    return out;
+  }
+
+  function render(key){
+    var box=BOX[key]; if(!box) return;
+    var t=box.getAttribute('data-raw')||'', ss=sents(t), b=peek(key), out='', pos=0, k;
+    for(k=0;k<ss.length;k++){
+      if(ss[k][0]>pos) out+=esc(t.slice(pos,ss[k][0]));
+      var a=b[k], n=(a&&a.c)?a.c.length:0;
+      out+='<span class="an-s'+(a?' an-on':'')+'" data-i="'+k+'"'+(n?' data-n="'+n+'"':'')+'>'
+         + esc(t.slice(ss[k][0],ss[k][1])) + '</span>';
+      pos=ss[k][1];
+    }
+    if(pos<t.length) out+=esc(t.slice(pos));
+    box.innerHTML=out;
+  }
+
+  function paintFab(){
+    if(!fab) return;
+    var a=all(), n=0, k;
+    for(k in a){ if(a.hasOwnProperty(k)) n+=Object.keys(a[k]||{}).length; }
+    fab.innerHTML='我的划线<b>'+n+'</b>';
+    fab.style.display=n?'block':'none';
+  }
+
+  function toast(msg){
+    if(!toastEl){ toastEl=document.createElement('div'); toastEl.className='an-toast'; document.body.appendChild(toastEl); }
+    toastEl.textContent=msg; toastEl.classList.add('an-show');
+    clearTimeout(toastEl._t); toastEl._t=setTimeout(function(){ toastEl.classList.remove('an-show'); },1300);
+  }
+
+  function ensureSheet(){
+    if(sheet) return sheet;
+    sheet=document.createElement('div');
+    sheet.className='an-root';
+    sheet.innerHTML='<div class="an-mask" data-close="1"></div>'
+      +'<div class="an-sheet" role="dialog" aria-modal="true">'
+      +'<div class="an-head"><span class="an-which"></span>'
+      +'<button class="an-x" data-close="1">关闭</button></div>'
+      +'<div class="an-q"></div><div class="an-lst"></div>'
+      +'<textarea class="an-ta" rows="3" placeholder="写想法：这句好在哪、哪里别扭、像不像人写的"></textarea>'
+      +'<div class="an-acts"><button class="an-btn an-line">仅划线</button>'
+      +'<button class="an-btn an-primary an-send">写下想法</button>'
+      +'<button class="an-btn an-danger an-del">删除</button></div></div>';
+    document.body.appendChild(sheet);
+    sheet.addEventListener('click',function(e){ if(e.target.getAttribute('data-close')) closeSheet(); });
+    sheet.querySelector('.an-send').addEventListener('click',send);
+    sheet.querySelector('.an-line').addEventListener('click',lineOnly);
+    sheet.querySelector('.an-del').addEventListener('click',delEntry);
+    return sheet;
+  }
+
+  function open(key,i){
+    cur={key:key,i:i};
+    ensureSheet();
+    var t=BOX[key].getAttribute('data-raw')||'', ss=sents(t);
+    sheet.querySelector('.an-q').textContent=t.slice(ss[i][0],ss[i][1]);
+    sheet.querySelector('.an-which').textContent=(LAB[key]||'')+' · 第'+(i+1)+'句';
+    paintList();
+    sheet.querySelector('.an-ta').value='';
+    sheet.querySelector('.an-del').style.display=peek(key)[i]?'inline-block':'none';
+    sheet.classList.add('an-open');
+    document.body.classList.add('an-lock');
+  }
+  function closeSheet(){
+    if(sheet) sheet.classList.remove('an-open');
+    document.body.classList.remove('an-lock');
+    cur=null;
+  }
+
+  function paintList(){
+    if(!cur||!sheet) return;
+    var box=sheet.querySelector('.an-lst'), a=peek(cur.key)[cur.i], cs=(a&&a.c)||[];
+    if(!cs.length){
+      box.innerHTML='<div class="an-empty">这句还没有想法。写一句，或在上面点「仅划线」。</div>'; return;
+    }
+    box.innerHTML=cs.map(function(c,k){
+      return '<div class="an-c"><button class="an-rm" data-rm="'+k+'">删除</button>'
+        +'<span class="an-who">我</span>'+esc(c.t||'')+'</div>';
+    }).join('');
+    box.querySelectorAll('[data-rm]').forEach(function(b){
+      b.addEventListener('click',function(){ rmComment(+b.getAttribute('data-rm')); });
+    });
+  }
+
+  function send(){
+    if(!cur) return;
+    var ta=sheet.querySelector('.an-ta'), v=(ta.value||'').trim();
+    if(!v){ lineOnly(); return; }
+    var b=bk(cur.key), t=BOX[cur.key].getAttribute('data-raw'), ss=sents(t);
+    if(!b[cur.i]) b[cur.i]={t:t.slice(ss[cur.i][0],ss[cur.i][1]).slice(0,80),c:[]};
+    b[cur.i].c.push({t:v.slice(0,300),ts:Date.now()});
+    persist(); render(cur.key); paintFab(); paintList(); ta.value='';
+    sheet.querySelector('.an-del').style.display='inline-block';
+    toast('想法已记下');
+  }
+  function lineOnly(){
+    if(!cur) return;
+    var b=bk(cur.key), t=BOX[cur.key].getAttribute('data-raw'), ss=sents(t);
+    if(!b[cur.i]){
+      b[cur.i]={t:t.slice(ss[cur.i][0],ss[cur.i][1]).slice(0,80),c:[]};
+      persist(); render(cur.key); paintFab();
+      sheet.querySelector('.an-del').style.display='inline-block';
+      toast('已划线');
+    } else { toast('这一句已经划过了'); }
+  }
+  function rmComment(k){
+    if(!cur) return;
+    var a=bk(cur.key)[cur.i]; if(!a||!a.c[k]) return;
+    a.c.splice(k,1); persist(); render(cur.key); paintFab(); paintList(); toast('已删除这条想法');
+  }
+  function delEntry(){
+    if(!cur) return;
+    delete bk(cur.key)[cur.i]; persist(); render(cur.key); paintFab(); closeSheet(); toast('已取消这句的划线');
+  }
+
+  function ensurePanel(){
+    if(panel) return panel;
+    panel=document.createElement('div');
+    panel.className='an-panel';
+    panel.innerHTML='<div class="an-pbox"><div class="an-head"><span class="an-which">我的划线与点评</span>'
+      +'<button class="an-x" data-pclose="1">关闭</button></div>'
+      +'<div class="an-pbody"></div>'
+      +'<div class="an-acts"><button class="an-btn an-primary an-cp">复制全部点评</button></div></div>';
+    document.body.appendChild(panel);
+    panel.addEventListener('click',function(e){ if(e.target.getAttribute('data-pclose')) closePanel(); });
+    panel.querySelector('.an-cp').addEventListener('click',function(){
+      copyText(report());
+      toast('已复制全部点评');
+    });
+    return panel;
+  }
+  function openPanel(){
+    ensurePanel();
+    var body=panel.querySelector('.an-pbody'), a=all(), html='', any=false;
+    var keys=Object.keys(a);
+    keys.forEach(function(key){
+      var e=a[key], ids=Object.keys(e).map(Number).sort(function(x,y){return x-y;});
+      if(!ids.length) return; any=true;
+      html+='<div class="an-grp">'+esc(LAB[key]||key)+'</div>';
+      ids.forEach(function(i){
+        var c=e[i].c||[];
+        html+='<div class="an-row" data-k="'+esc(key)+'" data-i="'+i+'">'
+          +'<div class="an-rt">第'+(i+1)+'句 '+esc((e[i].t||'').slice(0,42))+'</div>'
+          +(c.length?'<div class="an-rc">'+c.length+' 条想法：'+esc(c.map(function(x){return x.t;}).join(' ／ ').slice(0,60))+'</div>'
+                    :'<div class="an-rc">仅划线</div>')
+          +'</div>';
+      });
+    });
+    body.innerHTML=any?html:'<div class="an-empty">还没有划线。点任意句子就能划线、写想法。</div>';
+    body.querySelectorAll('.an-row').forEach(function(r){
+      r.addEventListener('click',function(){
+        closePanel(); open(r.getAttribute('data-k'), +r.getAttribute('data-i'));
+      });
+    });
+    panel.classList.add('an-open');
+    document.body.classList.add('an-lock');
+  }
+  function closePanel(){
+    if(panel) panel.classList.remove('an-open');
+    document.body.classList.remove('an-lock');
+  }
+
+  // 可读文本：直接粘给别人看
+  function report(){
+    var a=all(), out=[], keys=Object.keys(a);
+    if(!keys.length) return '';
+    out.push('【'+(TAG||'人评页')+' 点评】');
+    keys.forEach(function(key){
+      var e=a[key], ids=Object.keys(e).map(Number).sort(function(x,y){return x-y;});
+      if(!ids.length) return;
+      out.push('');
+      out.push(esc0(LAB[key]||key));
+      ids.forEach(function(i){
+        out.push('  第'+(i+1)+'句：'+(e[i].t||''));
+        (e[i].c||[]).forEach(function(c){ out.push('    · '+c.t); });
+      });
+    });
+    return out.join('\n');
+  }
+  function esc0(s){ return String(s); }
+
+  async function copyText(t){
+    try{ await navigator.clipboard.writeText(t); }
+    catch(e){
+      var ta=document.createElement('textarea'); ta.value=t; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e2){}
+      ta.remove();
+    }
+  }
+
+  function dump(){
+    var a=all(), out=[];
+    Object.keys(a).forEach(function(key){
+      var e=a[key];
+      Object.keys(e).forEach(function(i){
+        out.push({k:key,i:+i,t:e[i].t||'',c:(e[i].c||[]).map(function(x){return x.t;})});
+      });
+    });
+    return out;
+  }
+
+  function mount(el,key,label,raw){
+    BOX[key]=el; LAB[key]=label||key;
+    el.setAttribute('data-raw',raw);
+    el.setAttribute('data-key',key);
+    if(!el._anBound){
+      el._anBound=1;
+      el.addEventListener('click',function(ev){
+        var sp=ev.target.closest?ev.target.closest('.an-s'):null;
+        if(!sp) return;
+        open(key, +sp.getAttribute('data-i'));
+      });
+    }
+    render(key);
+    if(!fab){
+      fab=document.createElement('button');
+      fab.className='an-fab'; fab.type='button';
+      fab.addEventListener('click',openPanel);
+      document.body.appendChild(fab);
+    }
+    paintFab();
+  }
+
+  window.ANNO={
+    init:function(o){ ST=o.st; SAVE=o.save||function(){}; TAG=o.tag||''; },
+    mount:mount, dump:dump, report:report, open:open,
+    _sents:sents,
+    count:function(){ return dump().length; }
+  };
+})();
+</script>
+<script>
+const D = {"tag": "h1", "question": "这两段里，哪一段更像是真人作家写的？", "pairs": [{"id": "p1", "a": {"text": "机房很静。一排被人擦过许多次的机柜沿墙立着，散热风扇把铁皮深处的嗡鸣推出来，声音贴着林砚的后颈往下滑，凉得像谁在背后淌了一道水。他盯着屏幕上漏出的一点白光，手指悬在空格键上方，始终没有落下去。\n\n椅子旁边的人拧开保温杯，杯盖磕在桌角，闷响一直散到机柜深处才停。退休工程师周德海把杯子推过来，说，「先喝口热的，那些事问不完。」林砚没有接杯子，只把显示器往老人那边推了推，推到能看清全部图层的角度。\n\n屏幕上那块显示地球演化结果的窗口停在最后一段调参上，光标自己跳动，一个蓝白相间的行星在方框里慢慢转动，转到背光的一面。周德海把椅子拖近，手指落在退休前用惯了的老式键盘上，敲了敲。「别急，先看海。」窗口里的蓝铺得很大，绿沿赤道向两侧摊开，边缘薄得发亮。墙上的旧钟停在某个时辰，秒针却还一格一格往下掉。\n\n林砚问，默认参数里到底留不留生命。老人没答，光标移到一行被默认打勾的勾选框上，轻轻一点，像掐灭一根烟。黄色立刻从大陆中央洇出来，一寸寸吃掉草甸与河口，吃着吃着连河道的骨头都露出来，沟壑朝天，风从里面穿过去。老人说，「留着也没用，草活不过三季。」\n\n他看着那片干涸的沙地，喉头动了一下，没有说话。老人把模型里默认开启的生命选项彻底关掉，关得干净，连一条备用的支路都没留。「你看到的是结果，过程得它自己长。」手边那张从堆栈里翻出来的旧日志被风扇吹得抬起一角，纸角翻卷，又落回原处。\n\n「蚂蚁搬空一座山要十亿年。」周德海用指甲在桌面上划出一道线，线头停在纸边，「风雨削平一块大陆，也要三亿年。」林砚盯着沙地边缘没被吃掉的一线绿，觉得那颜色薄得可怜，像谁随手抹上去又忘了擦。灯还亮着。他问，时间轴能不能往回倒，倒到第一块陆地浮起来的时候。\n\n「倒得回去，也看不出什么。」老人的声音很平，平得像念一份旧报表。「人类连蚂蚁都不如，可蚂蚁不着急。」头顶有一根接触不良的老旧灯管在闪，光一明一暗，同风扇的嗡鸣混在一处，把墙上的人影拉长又收短。\n\n机房的窗玻璃映出两个人的轮廓——外面是一整片没有灯的山影。林砚把手从键盘上收回来，指尖还留着一点余温。他问，这样的模型有多少人在用，老人说，「不少，多到没人记得第一批是谁写的。」\n\n桌上摞着几块没有拆封的旧硬盘，外壳上贴了多年的标签褪成灰色。林砚伸手碰了碰，金属冷得很实在。「这台机器还能跑多少年。」他问，老人说，跑得比这间屋子里的所有人都久。\n\n林砚把时间轴往后拉，沙地开始起伏，暗红的褶皱从内陆推开，盐壳结得一层压一层。这颗行星本来不需要谁批准才转动，他忽然想到这一点，觉得机房里所有的灯都亮得有些多余。周德海把一杯凉茶喝完，站起来，说「明天要拆的机器，比这台还老。」\n\n门在身后合拢，机房重新安静下来，只剩风扇。屏幕上那片从模型里长出来的干燥沙地还在缓慢干裂，纹路细密得看不出深浅，也没有一条是给谁留的。沙地没有边。"}, "b": {"text": "林砚把手掌压在机箱侧板上，凉意顺着骨头往上爬了一截，指尖碰到盖板边缘的划痕里的干胶，硬得像一粒砂，抠不下来，指腹上留下一道白印。屏幕里那颗地球又转回来，大陆边缘从暗面浮起，颜色闷得跟旧课本插图上印的黄差不多，那本书他小时候跟同桌借来翻过很多遍，书上画的海洋蓝得发假，陆地上还画着密密的树，树冠圈成一团一团，页脚被他翻得起了毛。周德海捏住了鼠标。\n\n\"生命这一栏，我把它关了。\"周德海把右手从桌面收回去，指节在膝盖上敲了一下，敲完又按住，像怕自己反悔，\"再跑一遍，你只看颜色。\"林砚的脊背离开椅背，喉咙里应了一声，胸口那口气憋着没散，手指还搭在键盘边缘没挪，键帽上的字被蹭得模糊。那片黄往土褐里沉，海岸先干掉，内陆留着深色的湿斑，斑的边缘发软，像纸被水洇过又晾透，晾透的地方翘起边。周德海松开了鼠标。\n\n\"为什么先关它。\"林砚把打印纸推过去，纸角在桌面上滑出毛边，几个参数框被他用铅笔画了圈，圈线压得很重，纸都凹了。\"颜色最能说话。\"老人往椅背靠，椅背上的塑料罩的裂口贴住肩胛，肩胛在罩面上顶起一块凸，\"黄色下面有活物，土褐下面什么都没有，连菌都养不活。\"沙化从赤道往两极推，退过的海岸露出盐壳，盐壳白得刺眼，风一来就往内陆爬，堆成一条白带。他把纸推了回去。\n\n\"水跑了，蒸进太空，回不来。\"周德海的下巴朝屏幕抬了抬，\"你再看大陆中间那道裂口，裂口底下连虫卵都留不住，埋得再深的骨头也酥了。\"那块陆地裂出干纹，像晒裂的田埂摊平在桌面上，纹路从中心往外岔，岔口越岔越细，细得要用指尖才摸得着，摸上去硌手。林砚用指甲刮杯壁上的茶渍，问声压得很低：\"多久能变成这样。\"\n\n\"蚂蚁搬空一座山要十亿年，人把石头磨成沙只要两代人的工夫，把海熬干要八百年。\"周德海揉着手腕，声音平得没有起伏，指头在腕上捏出红印，\"这些数，课本上都写着，写完就没人再看，看了也记不住。\"林砚问：\"算出来又怎样。\"铅笔停在纸背，笔尖把纸面压出一个小坑，坑边起毛，毛被他一抹就倒，倒向左边。老人把鼠标推开了。\n\n林砚把杯子挪开，最后一片湿斑正缩成针尖大小，随后也干了，土褐连成一大片，从云图上看着跟火星的旧照片一个样，细看能看到一格一格的方块，方块排得比棋盘还齐整。杯里的茶早凉透，茶渍在瓷壁上结成一圈深线，线沿有一处缺口，缺口边上起了毛，指甲一刮就散。他起身关了打印机。\n\n\"还有救吗。\"林砚问完，自己先摇了摇头，摇完又去看屏幕，好像那张图上会有什么东西改口，改成一个他认得的形状，改一片他认得的颜色，一片他认得的边。\"模型里没有活着这一栏了。\"周德海合上笔记本，金属扣弹出脆响，走廊那头的弹性门吸闷响传进来，门板跟着晃了一下。他把外套挂好。\n\n林砚弯腰去够滚到地上的笔帽，手背蹭过机柜后面的深色线槽的边缘，凉而黏，黏住了一点油污，搓不掉，蹭在裤缝上留下暗痕。打印纸叠成小块塞进外套口袋，纸边硌着肋骨，他数着肋骨底下的心跳走到门口，鞋底在门槛上蹭出声，门缝里灌进一股凉气。\"我先回去。\"\n\n\"路滑，慢点。\"周德海没抬头，手指在键盘上按出一串短促的键音，键音停下，屏幕上的沙色又深了一层，深得像烧过的锅底，锅底朝天。林砚手搭在门框上，回头看了一眼那块屏幕，土褐色铺到海洋原来占的位置，边界齐得像被人用尺子削过，连弯都省了，直得像涂改过的答案，答案就这么摊着，摊给谁看都行。他把门带上了。"}}, {"id": "p2", "a": {"text": "林砚把手掌压在机箱侧板上，凉意顺着骨头往上爬了一截，指尖碰到盖板边缘的划痕里的干胶，硬得像一粒砂，抠不下来，指腹上留下一道白印。屏幕里那颗地球又转回来，大陆边缘从暗面浮起，颜色闷得跟旧课本插图上印的黄差不多，那本书他小时候跟同桌借来翻过很多遍，书上画的海洋蓝得发假，陆地上还画着密密的树，树冠圈成一团一团，页脚被他翻得起了毛。周德海捏住了鼠标。\n\n\"生命这一栏，我把它关了。\"周德海把右手从桌面收回去，指节在膝盖上敲了一下，敲完又按住，像怕自己反悔，\"再跑一遍，你只看颜色。\"林砚的脊背离开椅背，喉咙里应了一声，胸口那口气憋着没散，手指还搭在键盘边缘没挪，键帽上的字被蹭得模糊。那片黄往土褐里沉，海岸先干掉，内陆留着深色的湿斑，斑的边缘发软，像纸被水洇过又晾透，晾透的地方翘起边。周德海松开了鼠标。\n\n\"为什么先关它。\"林砚把打印纸推过去，纸角在桌面上滑出毛边，几个参数框被他用铅笔画了圈，圈线压得很重，纸都凹了。\"颜色最能说话。\"老人往椅背靠，椅背上的塑料罩的裂口贴住肩胛，肩胛在罩面上顶起一块凸，\"黄色下面有活物，土褐下面什么都没有，连菌都养不活。\"沙化从赤道往两极推，退过的海岸露出盐壳，盐壳白得刺眼，风一来就往内陆爬，堆成一条白带。他把纸推了回去。\n\n\"水跑了，蒸进太空，回不来。\"周德海的下巴朝屏幕抬了抬，\"你再看大陆中间那道裂口，裂口底下连虫卵都留不住，埋得再深的骨头也酥了。\"那块陆地裂出干纹，像晒裂的田埂摊平在桌面上，纹路从中心往外岔，岔口越岔越细，细得要用指尖才摸得着，摸上去硌手。林砚用指甲刮杯壁上的茶渍，问声压得很低：\"多久能变成这样。\"\n\n\"蚂蚁搬空一座山要十亿年，人把石头磨成沙只要两代人的工夫，把海熬干要八百年。\"周德海揉着手腕，声音平得没有起伏，指头在腕上捏出红印，\"这些数，课本上都写着，写完就没人再看，看了也记不住。\"林砚问：\"算出来又怎样。\"铅笔停在纸背，笔尖把纸面压出一个小坑，坑边起毛，毛被他一抹就倒，倒向左边。老人把鼠标推开了。\n\n林砚把杯子挪开，最后一片湿斑正缩成针尖大小，随后也干了，土褐连成一大片，从云图上看着跟火星的旧照片一个样，细看能看到一格一格的方块，方块排得比棋盘还齐整。杯里的茶早凉透，茶渍在瓷壁上结成一圈深线，线沿有一处缺口，缺口边上起了毛，指甲一刮就散。他起身关了打印机。\n\n\"还有救吗。\"林砚问完，自己先摇了摇头，摇完又去看屏幕，好像那张图上会有什么东西改口，改成一个他认得的形状，改一片他认得的颜色，一片他认得的边。\"模型里没有活着这一栏了。\"周德海合上笔记本，金属扣弹出脆响，走廊那头的弹性门吸闷响传进来，门板跟着晃了一下。他把外套挂好。\n\n林砚弯腰去够滚到地上的笔帽，手背蹭过机柜后面的深色线槽的边缘，凉而黏，黏住了一点油污，搓不掉，蹭在裤缝上留下暗痕。打印纸叠成小块塞进外套口袋，纸边硌着肋骨，他数着肋骨底下的心跳走到门口，鞋底在门槛上蹭出声，门缝里灌进一股凉气。\"我先回去。\"\n\n\"路滑，慢点。\"周德海没抬头，手指在键盘上按出一串短促的键音，键音停下，屏幕上的沙色又深了一层，深得像烧过的锅底，锅底朝天。林砚手搭在门框上，回头看了一眼那块屏幕，土褐色铺到海洋原来占的位置，边界齐得像被人用尺子削过，连弯都省了，直得像涂改过的答案，答案就这么摊着，摊给谁看都行。他把门带上了。"}, "b": {"text": "“真实情况可能比这还惊人。这当融是粗略的模拟，但至少让你看到了生命对地球现在形态的影响有多大。”\n“可。。。。”\n“你是不是以为，生命只是地球表面一层薄薄的、软软的、稀稀拉拉的、脆弱的东西？”\n“不是吗？”\n“那你忽略了时间的力量。一队蚂蚁不停搬运米粒大小的石块，给它们十亿年，就能把泰山搬走。只要把时间拉得足够长，生命比岩石和金属都强壮得多，比飓风和火山更有力。”\n“可造山运动主要还是地质力量在起作用吧。”\n“不一定。生命也许不能造山，但能改变山脉的分布，比如有三座大山，植物在其中两座上生长，没有植物的那座山就会很快被风化夷平，这里说的很快是一千万年左右，在地质上真的不长。”’“那海洋是怎么消失的？”\n“这得看模拟过程的记录，太麻烦，不过可以猜。植物、动物和细菌，都对形成现在这样的大气层产生过重要作用，如果没有生命，现在的大气成分会有很大不同，可能已经无法阻拦紫外线和太阳风，海洋会蒸发，地球大气先是变成金星那样的蒸笼，水汽从大气层顶部向太空蒸发，几十亿年下来，地球就成干的了。”\n杨冬不再说话，默默地看着那个干涸的黄色世界。\n“所以，现在的地球，是生命为自己建的家园，与上帝没什么关系。”绿眼镜对着着摒幕做出拥抱的姿势，显然对自己刚才的口才发挥满意。\n以杨冬现在的精神状态，她本来根本没有心思谈这些和看这些，但就在绿眼镜去掉数学模型中的生命选项时，她的思想突然有了震撼的一闪念，现在，她终于问出了那个可怕的问题：“那宇宙呢？”“宇宙？宇宙怎么了？”正在关闭模拟进程的绿眼镜不解地问。“如果有一个像这样的数学模型来模拟整个宇宙，像刚才那样，在开始运行时把生命选项去掉，那结果中的宇宙看起来是什么样子？”“当然还是现在这样子了，如果结果正确的话。我刚才说的生命对世界的改变仅限于地球，宇宙嘛，生命就是有也极稀少，对演化过程的影响可以忽略不计。”杨冬想说什么但终于没说出来，于是再次同绿眼镜告别，并努力向他露出一个感激的微笑。她来到大楼外面，仰望初现的星空。从妈妈电脑上的那些信息中可知，宇宙中的生命并不稀少，宇宙是很拥挤的。那么，宇宙现在已经被生命改变了多少，这种改变已到了什么层次和深度？后一个问题尤其令杨冬恐惧。她知道已经救不了自己，就停止了思考，努力把思想变成黑色的虚空，但仍有一个最后的问题顽固地留在潜意识中：大自然真是自然的吗？"}}, {"id": "p3", "a": {"text": "机房很静。一排被人擦过许多次的机柜沿墙立着，散热风扇把铁皮深处的嗡鸣推出来，声音贴着林砚的后颈往下滑，凉得像谁在背后淌了一道水。他盯着屏幕上漏出的一点白光，手指悬在空格键上方，始终没有落下去。\n\n椅子旁边的人拧开保温杯，杯盖磕在桌角，闷响一直散到机柜深处才停。退休工程师周德海把杯子推过来，说，「先喝口热的，那些事问不完。」林砚没有接杯子，只把显示器往老人那边推了推，推到能看清全部图层的角度。\n\n屏幕上那块显示地球演化结果的窗口停在最后一段调参上，光标自己跳动，一个蓝白相间的行星在方框里慢慢转动，转到背光的一面。周德海把椅子拖近，手指落在退休前用惯了的老式键盘上，敲了敲。「别急，先看海。」窗口里的蓝铺得很大，绿沿赤道向两侧摊开，边缘薄得发亮。墙上的旧钟停在某个时辰，秒针却还一格一格往下掉。\n\n林砚问，默认参数里到底留不留生命。老人没答，光标移到一行被默认打勾的勾选框上，轻轻一点，像掐灭一根烟。黄色立刻从大陆中央洇出来，一寸寸吃掉草甸与河口，吃着吃着连河道的骨头都露出来，沟壑朝天，风从里面穿过去。老人说，「留着也没用，草活不过三季。」\n\n他看着那片干涸的沙地，喉头动了一下，没有说话。老人把模型里默认开启的生命选项彻底关掉，关得干净，连一条备用的支路都没留。「你看到的是结果，过程得它自己长。」手边那张从堆栈里翻出来的旧日志被风扇吹得抬起一角，纸角翻卷，又落回原处。\n\n「蚂蚁搬空一座山要十亿年。」周德海用指甲在桌面上划出一道线，线头停在纸边，「风雨削平一块大陆，也要三亿年。」林砚盯着沙地边缘没被吃掉的一线绿，觉得那颜色薄得可怜，像谁随手抹上去又忘了擦。灯还亮着。他问，时间轴能不能往回倒，倒到第一块陆地浮起来的时候。\n\n「倒得回去，也看不出什么。」老人的声音很平，平得像念一份旧报表。「人类连蚂蚁都不如，可蚂蚁不着急。」头顶有一根接触不良的老旧灯管在闪，光一明一暗，同风扇的嗡鸣混在一处，把墙上的人影拉长又收短。\n\n机房的窗玻璃映出两个人的轮廓——外面是一整片没有灯的山影。林砚把手从键盘上收回来，指尖还留着一点余温。他问，这样的模型有多少人在用，老人说，「不少，多到没人记得第一批是谁写的。」\n\n桌上摞着几块没有拆封的旧硬盘，外壳上贴了多年的标签褪成灰色。林砚伸手碰了碰，金属冷得很实在。「这台机器还能跑多少年。」他问，老人说，跑得比这间屋子里的所有人都久。\n\n林砚把时间轴往后拉，沙地开始起伏，暗红的褶皱从内陆推开，盐壳结得一层压一层。这颗行星本来不需要谁批准才转动，他忽然想到这一点，觉得机房里所有的灯都亮得有些多余。周德海把一杯凉茶喝完，站起来，说「明天要拆的机器，比这台还老。」\n\n门在身后合拢，机房重新安静下来，只剩风扇。屏幕上那片从模型里长出来的干燥沙地还在缓慢干裂，纹路细密得看不出深浅，也没有一条是给谁留的。沙地没有边。"}, "b": {"text": "“真实情况可能比这还惊人。这当融是粗略的模拟，但至少让你看到了生命对地球现在形态的影响有多大。”\n“可。。。。”\n“你是不是以为，生命只是地球表面一层薄薄的、软软的、稀稀拉拉的、脆弱的东西？”\n“不是吗？”\n“那你忽略了时间的力量。一队蚂蚁不停搬运米粒大小的石块，给它们十亿年，就能把泰山搬走。只要把时间拉得足够长，生命比岩石和金属都强壮得多，比飓风和火山更有力。”\n“可造山运动主要还是地质力量在起作用吧。”\n“不一定。生命也许不能造山，但能改变山脉的分布，比如有三座大山，植物在其中两座上生长，没有植物的那座山就会很快被风化夷平，这里说的很快是一千万年左右，在地质上真的不长。”’“那海洋是怎么消失的？”\n“这得看模拟过程的记录，太麻烦，不过可以猜。植物、动物和细菌，都对形成现在这样的大气层产生过重要作用，如果没有生命，现在的大气成分会有很大不同，可能已经无法阻拦紫外线和太阳风，海洋会蒸发，地球大气先是变成金星那样的蒸笼，水汽从大气层顶部向太空蒸发，几十亿年下来，地球就成干的了。”\n杨冬不再说话，默默地看着那个干涸的黄色世界。\n“所以，现在的地球，是生命为自己建的家园，与上帝没什么关系。”绿眼镜对着着摒幕做出拥抱的姿势，显然对自己刚才的口才发挥满意。\n以杨冬现在的精神状态，她本来根本没有心思谈这些和看这些，但就在绿眼镜去掉数学模型中的生命选项时，她的思想突然有了震撼的一闪念，现在，她终于问出了那个可怕的问题：“那宇宙呢？”“宇宙？宇宙怎么了？”正在关闭模拟进程的绿眼镜不解地问。“如果有一个像这样的数学模型来模拟整个宇宙，像刚才那样，在开始运行时把生命选项去掉，那结果中的宇宙看起来是什么样子？”“当然还是现在这样子了，如果结果正确的话。我刚才说的生命对世界的改变仅限于地球，宇宙嘛，生命就是有也极稀少，对演化过程的影响可以忽略不计。”杨冬想说什么但终于没说出来，于是再次同绿眼镜告别，并努力向他露出一个感激的微笑。她来到大楼外面，仰望初现的星空。从妈妈电脑上的那些信息中可知，宇宙中的生命并不稀少，宇宙是很拥挤的。那么，宇宙现在已经被生命改变了多少，这种改变已到了什么层次和深度？后一个问题尤其令杨冬恐惧。她知道已经救不了自己，就停止了思考，努力把思想变成黑色的虚空，但仍有一个最后的问题顽固地留在潜意识中：大自然真是自然的吗？"}}, {"id": "p4", "a": {"text": "林砚把手掌压在机箱侧板上，凉意顺着骨头往上爬了一截，指尖碰到盖板边缘的划痕里的干胶，硬得像一粒砂，抠不下来，指腹上留下一道白印。屏幕里那颗地球又转回来，大陆边缘从暗面浮起，颜色闷得跟旧课本插图上印的黄差不多，那本书他小时候跟同桌借来翻过很多遍，书上画的海洋蓝得发假，陆地上还画着密密的树，树冠圈成一团一团，页脚被他翻得起了毛。周德海捏住了鼠标。\n\n\"生命这一栏，我把它关了。\"周德海把右手从桌面收回去，指节在膝盖上敲了一下，敲完又按住，像怕自己反悔，\"再跑一遍，你只看颜色。\"林砚的脊背离开椅背，喉咙里应了一声，胸口那口气憋着没散，手指还搭在键盘边缘没挪，键帽上的字被蹭得模糊。那片黄往土褐里沉，海岸先干掉，内陆留着深色的湿斑，斑的边缘发软，像纸被水洇过又晾透，晾透的地方翘起边。周德海松开了鼠标。\n\n\"为什么先关它。\"林砚把打印纸推过去，纸角在桌面上滑出毛边，几个参数框被他用铅笔画了圈，圈线压得很重，纸都凹了。\"颜色最能说话。\"老人往椅背靠，椅背上的塑料罩的裂口贴住肩胛，肩胛在罩面上顶起一块凸，\"黄色下面有活物，土褐下面什么都没有，连菌都养不活。\"沙化从赤道往两极推，退过的海岸露出盐壳，盐壳白得刺眼，风一来就往内陆爬，堆成一条白带。他把纸推了回去。\n\n\"水跑了，蒸进太空，回不来。\"周德海的下巴朝屏幕抬了抬，\"你再看大陆中间那道裂口，裂口底下连虫卵都留不住，埋得再深的骨头也酥了。\"那块陆地裂出干纹，像晒裂的田埂摊平在桌面上，纹路从中心往外岔，岔口越岔越细，细得要用指尖才摸得着，摸上去硌手。林砚用指甲刮杯壁上的茶渍，问声压得很低：\"多久能变成这样。\"\n\n\"蚂蚁搬空一座山要十亿年，人把石头磨成沙只要两代人的工夫，把海熬干要八百年。\"周德海揉着手腕，声音平得没有起伏，指头在腕上捏出红印，\"这些数，课本上都写着，写完就没人再看，看了也记不住。\"林砚问：\"算出来又怎样。\"铅笔停在纸背，笔尖把纸面压出一个小坑，坑边起毛，毛被他一抹就倒，倒向左边。老人把鼠标推开了。\n\n林砚把杯子挪开，最后一片湿斑正缩成针尖大小，随后也干了，土褐连成一大片，从云图上看着跟火星的旧照片一个样，细看能看到一格一格的方块，方块排得比棋盘还齐整。杯里的茶早凉透，茶渍在瓷壁上结成一圈深线，线沿有一处缺口，缺口边上起了毛，指甲一刮就散。他起身关了打印机。\n\n\"还有救吗。\"林砚问完，自己先摇了摇头，摇完又去看屏幕，好像那张图上会有什么东西改口，改成一个他认得的形状，改一片他认得的颜色，一片他认得的边。\"模型里没有活着这一栏了。\"周德海合上笔记本，金属扣弹出脆响，走廊那头的弹性门吸闷响传进来，门板跟着晃了一下。他把外套挂好。\n\n林砚弯腰去够滚到地上的笔帽，手背蹭过机柜后面的深色线槽的边缘，凉而黏，黏住了一点油污，搓不掉，蹭在裤缝上留下暗痕。打印纸叠成小块塞进外套口袋，纸边硌着肋骨，他数着肋骨底下的心跳走到门口，鞋底在门槛上蹭出声，门缝里灌进一股凉气。\"我先回去。\"\n\n\"路滑，慢点。\"周德海没抬头，手指在键盘上按出一串短促的键音，键音停下，屏幕上的沙色又深了一层，深得像烧过的锅底，锅底朝天。林砚手搭在门框上，回头看了一眼那块屏幕，土褐色铺到海洋原来占的位置，边界齐得像被人用尺子削过，连弯都省了，直得像涂改过的答案，答案就这么摊着，摊给谁看都行。他把门带上了。"}, "b": {"text": "是深夜，是死寂，也是这间机房独有的、缓慢流淌的、近乎凝固的静。屏幕幽蓝，光像一层薄而发冷的、潮湿的苔藓，无声地贴在他脸上，带来旧铁柜般微微发涩的凉意。人盯着数据太久，眼睛就会替宇宙记账。\n\n不只是疲惫，更是被数字反复搓洗过的、空空荡荡的、近乎虔诚的倦。周德海坐在右手边，老花镜悄然滑到鼻尖，镜片像两枚磨旧的、温热的、琥珀色的硬币，映着那片缓缓旋转的黄色陆地。空气里有发潮的、灰尘被烤热的焦甜味，仿佛谁在隔壁烘着一件旧毛衣。模型不会骗人，会骗人的是选参数的那只手。\n\n是探讨，是试探，也是一场关于十亿年的、慢得几乎听不见的、沉默无声的对峙。林砚指着屏幕问，这片黄为什么不肯绿，声音低得像一粒沙落进深井，井底只有干燥的、泛白的回声。周德海没有立刻答，他伸出那只布满褐斑的手，像一个迟缓的、熄灭灯火的守夜人。有些答案不必急着说，它自己会长出皱纹。\n\n不只是删减，更是抹去，是从时间深处轻轻抽走一整根骨头。生命选项熄灭的一瞬，黄色大陆像一张被反复曝晒的、干硬的、边缘卷起的老羊皮，颜色一寸寸褪成灰白。林砚闻到极淡的、旧报纸暴晒后的焦味，喉咙忽然发紧，仿佛整座大陆的渴都灌进了他的气管。原来所谓演化，不过是把丰盛慢慢换算成贫瘠。\n\n是沙地，是荒芜，也是被时间反复舔舐过的、寸草不生的、寂静无声的干渴。画面放大，那些曾经河流蜿蜒的、蔚蓝细密的、刺绣一样的纹路，如今全成了干涸的、龟裂的、浅褐色的伤口。屏幕的白光落在他脸上，冷得像冬日清晨结着薄霜的石阶。不是水走了，是水学会了不再回来。\n\n不只是十亿年，更是十亿次耐心的、缓慢的、几乎无望的搬运。他说蚂蚁搬空一座山要十亿年，语气平得像在报早班车的时间，平静里却有被年月磨钝的、近乎悲悯的重量。排风扇在头顶低低地转，声音像一只疲倦的、飞不动的老虫。世间最狠的力量从不喧哗，它只是不休息。\n\n是问答，是往返，也是两人在深夜里缓慢交换的、无解的、彼此试探的沉默。林砚问，那如果生命选项一直开着呢，声音里带着少年式的不肯认输的颤抖。周德海笑了笑，笑纹像干涸河床上细密的、苍老的裂口，眼底有一种看久了荒原的、淡褐色的平静。选项开着也会有人替你关掉，只是那人不会告诉你。\n\n不只是模型，更是预言，是一面照得人无处藏身的、幽深的、沉默的镜子。沙地缓缓转动，沙丘一道道起伏，如同被风写坏的、潦草的、无人辨认的字行，颜色是晒透了的、介于黄与白之间的灰。机箱散出温热的、塑料与灰尘烘焙的气味，他忽然觉得手背发凉。所有精确的模拟，最终都用来模拟我们的不自知。\n\n是深夜，是穷尽，也是关掉一盏灯之后仍然亮着的、无声的、幽蓝的清醒。周德海摘下眼镜，用衣角慢慢地擦拭，动作轻得像在给某件遗物掸去灰，指尖的凉意隔着空气都能看见。屏幕的光在他眼底沉下去，沉成一小片安静的、湿润的、微微发亮的湖。回去吧，明天这台机器还要替我们假装世界很大。\n\n不只是结束，更是开始，是深夜里一个年轻人第一次望见时间边界的、漫长的、无声的醒。林砚关掉终端，机房沉入更深的黑，只剩指示灯像几粒不肯熄灭的、温热的、暗红的火星。他推门出去，走廊的风有点湿，带着雨后的、微凉的、泥土的腥气。所谓十亿年，不过是宇宙打了一个哈欠，我们都活在那口气里。"}}]};
+const LS = 'wf_eval2_' + D.tag;
 const ITEMS = D.pairs;
 const app = document.getElementById('app');
 function save(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
 function load(){try{return JSON.parse(localStorage.getItem(LS)||'null')}catch(e){return null}}
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
 let st = load();
-if(!st){ st={uid:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),idx:0,ans:[],t0:Date.now(),done:false}; save(st); }
+if(!st){ st={uid:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),
+             idx:0,ans:[],anno:{},t0:Date.now(),done:false}; save(st); }
+if(!st.anno) st.anno={};
 // 确定性题序与甲乙侧（同一 uid 重进结果一致）
 const ord = ITEMS.map((_,i)=>i).sort((x,y)=>hash(st.uid+'o'+x)-hash(st.uid+'o'+y));
 const flip = {}; ITEMS.forEach((it,i)=>{ flip[it.id] = hash(st.uid+'s'+i)%2; });
 let tick = Date.now();
-document.addEventListener('copy',e=>e.preventDefault());
-document.addEventListener('contextmenu',e=>e.preventDefault());
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+ANNO.init({st: st, tag: D.tag, save: function(){ save(st); }});
+
 function intro(){
   app.innerHTML = `<h1>文字评读 · 第 1 轮</h1><div class="card">
   <p>共 <b>${ITEMS.length}</b> 组，每组两段文字。请两段都读完再选。</p>
   <p>问题：<b>${esc(D.question)}</b></p>
-  <p class="muted">不收集任何个人信息；只保存你的选择、用时和（可选的）一句备注。</p></div>
+  <div class="hint"><b>可以划线点评：</b>点一下任意句子就划上，再点一次能写「想法」——
+  像微信读书那样，哪句别扭、哪句不像人写的，直接标在那句上。<br>
+  右下角「我的划线」里能回看、修改、一次复制全部点评。</div>
+  <p class="muted">不收集任何个人信息；只保存你的选择、划线点评、用时。点评会随结果码一起回传。</p></div>
   <div class="btns"><button class="btn primary" id="go">开始</button></div>`;
   document.getElementById('go').onclick=()=>{st.idx=0;save(st);item();};
 }
@@ -56,15 +380,18 @@ function item(){
   app.innerHTML = `<div class="muted">第 ${st.idx+1} / ${ITEMS.length} 组</div>
   <div class="bar"><i style="width:${Math.round(st.idx/ITEMS.length*100)}%"></i></div>
   <div class="q">${esc(D.question)}</div>
-  <div class="lbl">甲</div><div class="txt">${esc(left.text)}</div>
-  <div class="lbl">乙</div><div class="txt">${esc(right.text)}</div>
-  <textarea id="note" placeholder="这段哪里不对？选填，一句就够"></textarea>
+  <div class="hint">点句子＝划线；再点一下就能写想法。</div>
+  <div class="lbl">甲</div><div class="box" data-side="甲"></div>
+  <div class="lbl">乙</div><div class="box" data-side="乙"></div>
+  <textarea id="note" placeholder="整段一句话印象（选填）"></textarea>
   <div class="btns"><button class="btn primary" data-p="甲">选 甲</button>
   <button class="btn" data-p="乙">选 乙</button></div>`;
+  ANNO.mount(app.querySelector('.box[data-side="甲"]'), it.id+'|甲', '第'+(st.idx+1)+'组 · 甲', left.text);
+  ANNO.mount(app.querySelector('.box[data-side="乙"]'), it.id+'|乙', '第'+(st.idx+1)+'组 · 乙', right.text);
   tick = Date.now();
   app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{
     const note=(document.getElementById('note')||{}).value||'';
-    st.ans.push({pid:it.id,pick:b.dataset.p,order:f,ms:Date.now()-tick,note:note.slice(0,120)});
+    st.ans.push({pid:it.id,pick:b.dataset.p,order:f,ms:Date.now()-tick,note:note.slice(0,160)});
     st.idx++;save(st);
     app.querySelectorAll('[data-p]').forEach(x=>x.disabled=true);
     setTimeout(item,160);
@@ -72,19 +399,32 @@ function item(){
   window.scrollTo(0,0);
 }
 function done(){
-  const payload={tag:D.tag,uid:st.uid,answers:st.ans,totalMs:Date.now()-st.t0,ua:navigator.userAgent.slice(0,160)};
+  const anno = ANNO.dump();
+  const payload={tag:D.tag,uid:st.uid,answers:st.ans,anno:anno,
+                 totalMs:Date.now()-st.t0,ua:navigator.userAgent.slice(0,160)};
   const code=btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
   st.done=true;save(st);
+  const rep = ANNO.report();
   app.innerHTML=`<h1>已完成</h1><div class="card">
-  <p>请点下面按钮复制这段代码，发回给邀请你的人。</p>
+  <p>请点下面按钮复制结果码，发回给邀请你的人。</p>
   <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
   <textarea id="ta" readonly>${esc(code)}</textarea>
+  ${rep?'<div class="btns"><button class="btn" id="cpr">复制点评清单（'+anno.length+' 处）</button></div>':''}
   <p class="muted">按钮没反应就长按上面方框，全选复制。</p></div>`;
   const ta=document.getElementById('ta');
   document.getElementById('cp').onclick=async()=>{ta.select();
     try{await navigator.clipboard.writeText(code)}catch(e){document.execCommand('copy')}
     document.getElementById('cp').textContent='已复制 ✓';};
+  const cpr=document.getElementById('cpr');
+  if(cpr) cpr.onclick=async()=>{
+    try{await navigator.clipboard.writeText(rep)}catch(e){
+      const t=document.createElement('textarea'); t.value=rep; document.body.appendChild(t);
+      t.select(); try{document.execCommand('copy')}catch(e2){} t.remove();
+    }
+    cpr.textContent='已复制 ✓';
+  };
 }
 if(st.done) app.innerHTML='<h1 class="ok">你已经完成了</h1><div class="card"><p>谢谢，可以关闭页面。</p></div>';
-else if(st.idx>0) item(); else intro();
-</script></body></html>
+else if(st.idx>0 && st.idx<ITEMS.length) item(); else intro();
+</script>
+</body></html>

@@ -260,7 +260,7 @@ python code/gate_calibration.py results/samples_r25/s1n4.md
 # 旧七轴闸门（未校准，仅存档；新结论请用上面那个）
 python code/audit_tier1.py
 
-# 生成人评页（spec → 自包含 HTML，逐字标记 + 结果码 + 甲乙随机翻面）
+# 生成人评页（spec → 自包含 HTML，句级划线点评 + 结果码 + 甲乙随机翻面）
 python code/make_eval_page.py results/eval_specs/h4.json
 
 # 部署（.ps1 被执行策略拦时，一律用 .cmd 后缀）
@@ -278,6 +278,14 @@ python code/parse_eval_codes.py <结果码>
 <https://uniform-porpoise-d3eeynv71aaeb6f-1547367092.tcloudbaseapp.com/eval/h4/>
 （E vs N4 + 两个人类锚点）。臂名与甲乙的对应关系只存在
 `results/eval_keys/<tag>.json`，页面本身不暴露。
+
+**2026-12-03 起页面支持划线点评（v2）**：点任意句子即划线，再点可写「想法」，
+有想法的句子带数字角标；右下角「我的划线」抽屉可按组回看、跳回原句、一次复制全部点评。
+点评与选择一起编进结果码（`payload.anno[]`），`parse_eval_codes.py` 会把它们打印成清单；
+「复制点评清单」按钮另给一份人可读文本。页面**不发任何网络请求**——
+这套环境里文档型数据库未开通、云函数无执行角色凭据，能用的 PostgreSQL 还没接浏览器写库，
+所以宁可让评者多按一次「复制」。实测与复现命令见 `cloudbase/README-DB.md`。
+
 
 > ⚠ **h4 是诊断页，不是 v3 判据。** 它问的是"哪段更像真人作家写的"——那是 **H 带问题**，
 > 而 E/N4 都是模仿刘慈欣的臂（属 **L 带**）；§V3.1 明令不许混带。它也没有 2A/2B 结构、
