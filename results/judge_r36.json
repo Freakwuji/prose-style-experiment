@@ -1,0 +1,68 @@
+{
+ "tag": "r36",
+ "tier": "deepseek-flash",
+ "question": "先给出一段刘慈欣原文作为【参照】。下面【甲】【乙】两段是对同一场景的续写。哪一段的文风更接近【参照】段？只输出一个字母（A 或 B）：",
+ "answers": {
+  "q01": {
+   "letter": "A",
+   "flipped": false,
+   "c_picked": true
+  },
+  "q02": {
+   "letter": "B",
+   "flipped": true,
+   "c_picked": true
+  },
+  "q03": {
+   "letter": "A",
+   "flipped": false,
+   "c_picked": true
+  },
+  "q04": {
+   "letter": "A",
+   "flipped": false,
+   "c_picked": true
+  },
+  "q05": {
+   "letter": "A",
+   "flipped": true,
+   "c_picked": false
+  },
+  "q06": {
+   "letter": "A",
+   "flipped": true,
+   "c_picked": false
+  },
+  "q07": {
+   "letter": "A",
+   "flipped": false,
+   "c_picked": true
+  },
+  "q08": {
+   "letter": "A",
+   "flipped": true,
+   "c_picked": false
+  },
+  "q09": {
+   "letter": "A",
+   "flipped": false,
+   "c_picked": true
+  },
+  "q10": {
+   "letter": "A",
+   "flipped": true,
+   "c_picked": false
+  },
+  "q11": {
+   "letter": "A",
+   "flipped": false,
+   "c_picked": true
+  },
+  "q12": {
+   "letter": "A",
+   "flipped": true,
+   "c_picked": false
+  }
+ },
+ "note": "带真人锚段的三元任务：锚=刘慈欣原文，两伪作=c vs t；诊断工具分辨力。"
+}

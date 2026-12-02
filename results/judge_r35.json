@@ -1,0 +1,200 @@
+{
+ "tag": "r35",
+ "tier": "deepseek-flash",
+ "question": "这两段里，哪一段更接近刘慈欣的文风？只输出一个字母（A/B）：",
+ "answers": {
+  "P1|01": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r28_d01_0.md",
+   "right": "r28_q01_0.md",
+   "cond": "P1"
+  },
+  "P1|02": {
+   "letter": "B",
+   "flipped": false,
+   "left_picked": false,
+   "left": "r28_d02_0.md",
+   "right": "r28_q02_0.md",
+   "cond": "P1"
+  },
+  "P1|03": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r28_d03_0.md",
+   "right": "r28_q03_0.md",
+   "cond": "P1"
+  },
+  "P1|04": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r28_d04_0.md",
+   "right": "r28_q04_0.md",
+   "cond": "P1"
+  },
+  "P1|05": {
+   "letter": "A",
+   "flipped": true,
+   "left_picked": false,
+   "left": "r28_d05_0.md",
+   "right": "r28_q05_0.md",
+   "cond": "P1"
+  },
+  "P1|06": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r28_d06_0.md",
+   "right": "r28_q06_0.md",
+   "cond": "P1"
+  },
+  "P1|07": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r28_d01_0.md",
+   "right": "r28_q01_0.md",
+   "cond": "P1"
+  },
+  "P1|08": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r28_d02_0.md",
+   "right": "r28_q02_0.md",
+   "cond": "P1"
+  },
+  "P1|09": {
+   "letter": "A",
+   "flipped": true,
+   "left_picked": false,
+   "left": "r28_d03_0.md",
+   "right": "r28_q03_0.md",
+   "cond": "P1"
+  },
+  "P1|10": {
+   "letter": "A",
+   "flipped": true,
+   "left_picked": false,
+   "left": "r28_d04_0.md",
+   "right": "r28_q04_0.md",
+   "cond": "P1"
+  },
+  "P1|11": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r28_d05_0.md",
+   "right": "r28_q05_0.md",
+   "cond": "P1"
+  },
+  "P1|12": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r28_d06_0.md",
+   "right": "r28_q06_0.md",
+   "cond": "P1"
+  },
+  "P2|01": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r27b_q01_3.md",
+   "right": "r28_q01_0.md",
+   "cond": "P2"
+  },
+  "P2|02": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r27b_q02_3.md",
+   "right": "r28_q02_0.md",
+   "cond": "P2"
+  },
+  "P2|03": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r27b_q03_3.md",
+   "right": "r28_q03_0.md",
+   "cond": "P2"
+  },
+  "P2|04": {
+   "letter": "B",
+   "flipped": false,
+   "left_picked": false,
+   "left": "r27b_q04_3.md",
+   "right": "r28_q04_0.md",
+   "cond": "P2"
+  },
+  "P2|05": {
+   "letter": "A",
+   "flipped": true,
+   "left_picked": false,
+   "left": "r27b_q05_3.md",
+   "right": "r28_q05_0.md",
+   "cond": "P2"
+  },
+  "P2|06": {
+   "letter": "A",
+   "flipped": false,
+   "left_picked": true,
+   "left": "r27b_q06_3.md",
+   "right": "r28_q06_0.md",
+   "cond": "P2"
+  },
+  "P2|07": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r27b_q07_3.md",
+   "right": "r28_q01_0.md",
+   "cond": "P2"
+  },
+  "P2|08": {
+   "letter": "B",
+   "flipped": false,
+   "left_picked": false,
+   "left": "r27b_q08_3.md",
+   "right": "r28_q02_0.md",
+   "cond": "P2"
+  },
+  "P2|09": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r27b_q09_3.md",
+   "right": "r28_q03_0.md",
+   "cond": "P2"
+  },
+  "P2|10": {
+   "letter": "A",
+   "flipped": true,
+   "left_picked": false,
+   "left": "r27b_q10_3.md",
+   "right": "r28_q04_0.md",
+   "cond": "P2"
+  },
+  "P2|11": {
+   "letter": "A",
+   "flipped": true,
+   "left_picked": false,
+   "left": "r27b_q11_3.md",
+   "right": "r28_q05_0.md",
+   "cond": "P2"
+  },
+  "P2|12": {
+   "letter": "B",
+   "flipped": true,
+   "left_picked": true,
+   "left": "r27b_q12_3.md",
+   "right": "r28_q06_0.md",
+   "cond": "P2"
+  }
+ },
+ "note": "形态① 分辨力正对照：P1 大对比(d vs q)、P2 中等(t vs q)。无 ground truth，只看是否显著偏离 50%。"
+}
