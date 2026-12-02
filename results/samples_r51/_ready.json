@@ -1,0 +1,14 @@
+{
+  "s3n7.md": {
+    "sha256": "6a80cfdb0dcfe6497b766ef6d7cff4b74ef889f309d0f09c4175d661f8e94fa6",
+    "chars": 874
+  },
+  "s4n7.md": {
+    "sha256": "6908e63ae24e43db5285d4a574e2e3c672ea5aee521c9befd80a64491c18c2cb",
+    "chars": 805
+  },
+  "s5n7.md": {
+    "sha256": "c891458ac2da7d14efadd50250f0ee05883b72b7f692203e5d3ada0314837c9b",
+    "chars": 944
+  }
+}
