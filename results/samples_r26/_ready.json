@@ -7,6 +7,10 @@
     "sha256": "7e2569b4c9cd2232a2337de8692518b3b5eb999e65184eb04d18710bb169d0f6",
     "chars": 943
   },
+  "s12n4.md": {
+    "sha256": "e127f6f22baf1dc43d3863e29fe98db0df17864d08209f84cb63940bf714cd39",
+    "chars": 924
+  },
   "s1n4.md": {
     "sha256": "f4d66f67689c7e1880f0e1182154d6bf3d9833e4018260326d6ed441512a7150",
     "chars": 924
@@ -32,7 +36,7 @@
     "chars": 934
   },
   "s7n4.md": {
-    "sha256": "5374a8fedf02118e88103a31c210a78ff17c93c20b8410506e6fe8ad0e0c95f9",
+    "sha256": "a883377eaf33787c6e135777849b9bec3513f14e03d9fed17b9f63c62c8dc9e4",
     "chars": 933
   },
   "s8n4.md": {
