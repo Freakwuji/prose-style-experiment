@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """句长 / 语气缺口 / 14 轴复算——三张表。
 
 一、句长对照：作者 vs 各臂（句均长、。/千字、句长 P10/P50/P90）
@@ -40,6 +40,7 @@ ARMS = {
     "N6(r36+r38)": ["samples_r36", "samples_r38"],
     "N7(r46+r51)": ["samples_r46", "samples_r51"],
     "N8(r58)": ["samples_r58"],
+    "N9(r71)": ["samples_r71"],
 }
 
 

@@ -1,0 +1,22 @@
+{
+  "s1n9.md": {
+    "sha256": "ecaa80f9fe4804845e85ba0e51b00d7540872f532a677eb2c271fa47bbbe144e",
+    "chars": 883
+  },
+  "s2n9.md": {
+    "sha256": "831fd16e9eec95c05de2d0c038c3bd7e6f2c704f781a6dabb6dc4d606bc1c98f",
+    "chars": 892
+  },
+  "s3n9.md": {
+    "sha256": "e0e4284de3cead393c9a965a911217265378af97ab1abc2f4843270970280970",
+    "chars": 868
+  },
+  "s4n9.md": {
+    "sha256": "1e604808194111e0b0623a9ab85904c9d9d76ad48896cb8ad1cd4f0b441fb431",
+    "chars": 819
+  },
+  "s5n9.md": {
+    "sha256": "6223d04cf669c0fffd247048c7a456cd212e6fd42c3bac74ee2621b95d08da5a",
+    "chars": 803
+  }
+}

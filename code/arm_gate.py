@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """1a 判定台：同一参考池、同一 Delta，给出「按样本」与「按臂聚合」两套口径的判定表。
 
 ## 为什么需要它
@@ -47,6 +47,7 @@ ARMS: dict[str, list[str]] = {
     "r41(N6规则盲写)": ["samples_r41"],
     "r46+r51(N7分散度)": ["samples_r46", "samples_r51"],
     "r58(N8保形先行)": ["samples_r58"],
+    "r71(N9语气补位)": ["samples_r71"],
 }
 
 
