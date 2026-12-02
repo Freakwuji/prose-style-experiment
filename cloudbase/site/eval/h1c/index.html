@@ -473,6 +473,8 @@ ANNO.init({st: st, tag: D.tag, save: function(){ save(st); }});
 // 点评顺手存一份到云库（失败静默，结果码仍是权威通道）
 if (window.WFDB) WFDB.bind({tag: D.tag, uid: st.uid});
 ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
+// 补发：上次没发成功的点评在 dbsync 的 outbox 里，这里把本地已有的也交过去（幂等）
+if (window.WFDB) WFDB.push(ANNO.dump());
 
 function intro(){
   app.innerHTML = `<h1>文字评读 · 第 1 轮</h1><div class="card">
@@ -513,6 +515,7 @@ function item(){
 }
 function done(){
   const anno = ANNO.dump();
+  if (window.WFDB) WFDB.push(anno);   // 交卷时再补发一次，堵住中途关页漏掉的
   const payload={tag:D.tag,uid:st.uid,answers:st.ans,anno:anno,
                  totalMs:Date.now()-st.t0,ua:navigator.userAgent.slice(0,160)};
   const code=btoa(unescape(encodeURIComponent(JSON.stringify(payload))));

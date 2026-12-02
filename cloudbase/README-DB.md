@@ -32,6 +32,9 @@ CLI：`@cloudbase/cli` 3.9.5（PowerShell 里 `.ps1` 被策略拦，一律走 `c
 
 - ③ 是**尽力而为**：SDK/登录/网络任一步失败都静默，页面只提示「想法已记下」，
   不让评者卡在写入上；首屏不加载 SDK，只有第一次划线才拉。
+- ③ 内部有**发件箱**：先写 localStorage，串行逐条成功后才删；断网/关页下次打开自动补发，
+  成功记录进 done 集合防重复。2026-12-03 曾因「并发 fire-and-forget」把一位评者的 4 条丢了 3 条，
+  该机制就是那次事故的修复（见 `plans/59` §6）。
 - 表结构、RLS、授权语句在 `results/db/eval_annotations.sql`（一条条贴进 `tcb db execute` 跑）。
 - 读只走后台凭据（CLI）：
 

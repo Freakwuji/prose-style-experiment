@@ -71,6 +71,7 @@ if (!st.anno) st.anno = {};
 ANNO.init({ st: st, tag: 'pilot', save: function(){ save(); } });
 if (window.WFDB) WFDB.bind({ tag: 'pilot', uid: st.uid });
 ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
+if (window.WFDB) WFDB.push(ANNO.dump());   // 补发本地已有、上次没发成功的
 const items = D.kits[st.kit];
 // 预试模式：?pilot=1 只走 3 屏（前两题 + 控制题），用于验证链路，数据标 kit 后缀 P
 const PILOT = /[?&]pilot=1/.test(location.search);
@@ -192,6 +193,7 @@ async function finish(){
     totalMs: Date.now() - st.t0,
     ua: navigator.userAgent.slice(0, 160)
   };
+  if (window.WFDB) { WFDB.bind({ tag: 'pilot', uid: st.uid }); WFDB.push(payload.anno); }
   app.innerHTML = `<h1>提交中…</h1><p class="muted">正在上传你的作答，请稍候。</p>`;
   const r = await pushToCloud(payload);
   st.done = true; save();

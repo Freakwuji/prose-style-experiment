@@ -471,6 +471,8 @@ let tick = Date.now();
 ANNO.init({st: st, tag: D.tag, save: function(){ save(st); }});
 if (window.WFDB) WFDB.bind({tag: D.tag, uid: st.uid});
 ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
+// 补发：上次没发成功的点评在 dbsync 的 outbox 里，这里把本地已有的也交过去（幂等）
+if (window.WFDB) WFDB.push(ANNO.dump());
 
 // 每人对每题一套展示顺序：规范序号数组的确定性打乱
 function order(uid, id, n){
@@ -531,6 +533,7 @@ function item(){
 }
 function done(){
   const anno = ANNO.dump();
+  if (window.WFDB) WFDB.push(anno);
   const payload = {tag: D.tag, uid: st.uid, n: ITEMS.length,
                    answers: st.ans,
                    anno: anno,
