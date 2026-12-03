@@ -21,7 +21,7 @@ from check_rounds import ci_rate   # noqa: E402
 from defect_axes import hz      # noqa: E402
 
 H = {"O3c": 55.9, "O3": 636.2, "S1": 40.0, "C2": 128.1, "C": 1.39, "Bc": 1.99, "ci": 58.3}
-SETS = {"v4": "conn2批次1", "v4e": "conn2批次2", "v5_51fam": "r51族"}
+SETS = {"v4": "conn2批次1", "v4g": "conn2批次2", "v5_51fam": "r51族"}
 
 
 def feat(t: str) -> dict:

@@ -147,7 +147,16 @@ def main() -> int:
                 old = (prev + s.strip()) if a.mode == "merge" else s.strip()
                 tpl = TMPL_MERGE if a.mode == "merge" else TMPL
                 new = call(tpl % (prev, s.strip()))
-                new = re.sub(r"^[「“\"']|[」”\"']$", "", new.strip()).strip()
+                old_s = s.strip()
+                new = (new or "").strip()
+                # 只剥掉模型自己多加的外壳引号；原文本来有的引号必须原样保留，
+                # 否则会破坏全篇引号配对（plans/139：1200 份里 15.6% 被这一行弄坏）。
+                for lo, hi in (("“", "”"), ("「", "」"), ('"', '"'), ("'", "'")):
+                    if new.startswith(lo) and not old_s.startswith(lo):
+                        new = new[len(lo):].lstrip()
+                    if new.endswith(hi) and not old_s.endswith(hi):
+                        new = new[: -len(hi)].rstrip()
+                new = new.strip()
                 if not new or len(new) <= 8 or new == old:
                     continue
                 if a.mode == "merge":
