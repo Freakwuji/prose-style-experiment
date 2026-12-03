@@ -179,5 +179,35 @@
    "side": "b",
    "arm": "R101"
   }
- ]
+ ],
+ "predictions": {
+  "p1": {
+   "like_human_side": "平",
+   "arm": "平",
+   "a_arm": "R102",
+   "b_arm": "人类",
+   "basis": "H 在带 12 vs 12；词级顶针 0.00 vs 0.00"
+  },
+  "p2": {
+   "like_human_side": "甲",
+   "arm": "R103",
+   "a_arm": "R103",
+   "b_arm": "人类",
+   "basis": "H 在带 13 vs 8；词级顶针 2.97 vs 1.48"
+  },
+  "p3": {
+   "like_human_side": "甲",
+   "arm": "R102",
+   "a_arm": "R102",
+   "b_arm": "R101",
+   "basis": "H 在带 13 vs 11；词级顶针 0.00 vs 11.83"
+  },
+  "p4": {
+   "like_human_side": "乙",
+   "arm": "R101",
+   "a_arm": "R103",
+   "b_arm": "R101",
+   "basis": "H 在带 10 vs 12；词级顶针 3.03 vs 22.49"
+  }
+ }
 }

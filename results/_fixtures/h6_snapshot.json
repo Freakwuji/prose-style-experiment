@@ -1,0 +1,9 @@
+{
+ "note": "h6 的仪器预测（来自 plans/73 的 h6_recheck：按 14 轴在带排序 + 顶针 tiebreak）。仅作 h7_report 的夹具，不是新结论。",
+ "predictions": {
+  "p1": {"like_human_side": "甲", "arm": "R101", "basis": "11 vs 10"},
+  "p2": {"like_human_side": "平", "arm": "平", "basis": "12 vs 12"},
+  "p3": {"like_human_side": "甲", "arm": "R101", "basis": "11 vs 9"},
+  "p4": {"like_human_side": "甲", "arm": "R101", "basis": "12 vs 8"}
+ }
+}

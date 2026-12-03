@@ -75,15 +75,22 @@ def main() -> int:
             A["anad_strict"], B["anad_strict"], A["anad_strict"] - B["anad_strict"]))
 
     print("\n预测（供收卷后核对，不是结论）：")
+    preds = {}
     for pid in keys:
         A = next(r for r in rows if r["pair"] == pid and r["side"] == "a")
         B = next(r for r in rows if r["pair"] == pid and r["side"] == "b")
         # 更少出带、顶针更低的一侧 = 仪器认为更像人
         score = lambda r: (r["H"]["in"], -r["anad_word"], -r["anad_strict"])   # noqa: E731
         win = "甲" if score(A) > score(B) else ("乙" if score(B) > score(A) else "平")
+        preds[pid] = {"like_human_side": win,
+                      "arm": ("平" if win == "平" else keys[pid]["a" if win == "甲" else "b"]),
+                      "a_arm": keys[pid]["a"], "b_arm": keys[pid]["b"],
+                      "basis": "H 在带 %d vs %d；词级顶针 %.2f vs %.2f" % (
+                          A["H"]["in"], B["H"]["in"], A["anad_word"], B["anad_word"])}
         print("  %s 仪器认为更像人：%s（甲=%s，乙=%s）" % (pid, win, keys[pid]["a"], keys[pid]["b"]))
 
-    (ROOT / a.json).write_text(json.dumps({"spec": str(SPEC.relative_to(ROOT)), "rows": rows},
+    (ROOT / a.json).write_text(json.dumps({"spec": str(SPEC.relative_to(ROOT)), "rows": rows,
+                                           "predictions": preds},
                                           ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n→ %s" % a.json)
     return 0
