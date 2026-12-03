@@ -1,0 +1,62 @@
+{
+ "s1n13.txt": {
+  "scenario": 1,
+  "device": "N13",
+  "chars": 2377,
+  "sha16": "85a2ef5fee46606b"
+ },
+ "s1n14.txt": {
+  "scenario": 1,
+  "device": "N14",
+  "chars": 2665,
+  "sha16": "5225d7c8767e5642"
+ },
+ "s2n13.txt": {
+  "scenario": 2,
+  "device": "N13",
+  "chars": 2375,
+  "sha16": "a0425d0435f1fcdb"
+ },
+ "s2n14.txt": {
+  "scenario": 2,
+  "device": "N14",
+  "chars": 2663,
+  "sha16": "383ff5b86112d507"
+ },
+ "s3n13.txt": {
+  "scenario": 3,
+  "device": "N13",
+  "chars": 2371,
+  "sha16": "ca7300a34a311fc2"
+ },
+ "s3n14.txt": {
+  "scenario": 3,
+  "device": "N14",
+  "chars": 2659,
+  "sha16": "51bf55bf92cde6f8"
+ },
+ "s4n13.txt": {
+  "scenario": 4,
+  "device": "N13",
+  "chars": 2372,
+  "sha16": "bb579d95a2adbfa4"
+ },
+ "s4n14.txt": {
+  "scenario": 4,
+  "device": "N14",
+  "chars": 2660,
+  "sha16": "13278b93be331980"
+ },
+ "s5n13.txt": {
+  "scenario": 5,
+  "device": "N13",
+  "chars": 2385,
+  "sha16": "bc1480ecb4168bda"
+ },
+ "s5n14.txt": {
+  "scenario": 5,
+  "device": "N14",
+  "chars": 2673,
+  "sha16": "3959b0dc2904b095"
+ }
+}

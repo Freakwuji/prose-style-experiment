@@ -1,0 +1,91 @@
+# -*- coding: utf-8 -*-
+"""建池·第四步：把 20 个变体渲染成静态页，外加一个按 uid 定变体的入口页（机制 A）。
+
+为什么是「入口页 + 20 个静态变体」而不是前端现抽：
+- 静态托管没有服务端，前端现抽就要把整个池（200 组、400 段）塞进一个页面，
+  打开即全量下载、且任何人都能翻到别人的题；
+- 变体方案下每个访问者只下载自己那 10 组（约 40KB），答案键仍在仓库里、不进前端。
+
+变体 = `hash(uid) % 20`，同一浏览器刷新/重进仍是同一套题（可续答）；
+`?again=1` 换 uid ⇒ 换一套题，用于同一人重测。
+
+用法：python -X utf8 code/make_pool_page.py
+输出：cloudbase/site/eval/pool/index.html、cloudbase/site/eval/pool/v01..v20/index.html
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "code"))
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+from anno_ui import ANNO_CSS, ANNO_JS        # noqa: E402
+from make_eval_page import HTML               # noqa: E402
+
+SITE = ROOT / "cloudbase" / "site"
+SPECS = ROOT / "results" / "eval_specs"
+KEYS = ROOT / "results" / "eval_keys"
+LANDING = r"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>文字评读</title>
+<style>
+html,body{margin:0;height:100%;background:#fafafa;color:#1b1b1f;
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.w{max-width:560px;margin:0 auto;padding:56px 20px;text-align:center}
+h1{font-size:20px;margin:0 0 10px}.m{color:#6b6b73;font-size:14px}
+</style></head><body><div class="w"><h1>文字评读</h1>
+<p class="m" id="s">正在为你分配题目…</p>
+<p class="m">共 __NV__ 套题，每套 __NP__ 组；系统会为你随机分配一套。同一设备重进还是同一套。</p>
+<p class="m">不收集个人信息；只保存你的选择、划线点评与用时。</p>
+</div><script>
+const NV = __NV__, NP = __NP__;
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
+const K='wf_pool_uid';
+const again=/[?&]again=1/.test(location.search);
+let uid=localStorage.getItem(K);
+if(!uid||again){uid='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  try{localStorage.setItem(K,uid)}catch(e){}}
+const v=(hash(uid)%NV)+1;
+const nn=String(v).padStart(2,'0');
+document.getElementById('s').textContent='第 '+v+' 套题（共 '+NP+' 组），正在进入…';
+location.replace('v'+nn+'/'+(again?'?again=1':''));
+</script></body></html>"""
+
+
+def main() -> int:
+    tags = sorted(p.stem for p in SPECS.glob("pool_v*.json"))
+    if not tags:
+        raise SystemExit("!! 没有 pool_v*.json，先跑 build_pool_specs.py")
+    root = SITE / "eval" / "pool"
+    root.mkdir(parents=True, exist_ok=True)
+    n_items = 0
+    for tag in tags:
+        spec = json.loads((SPECS / (tag + ".json")).read_text(encoding="utf-8-sig"))
+        pairs = []
+        for p in spec["pairs"]:
+            pairs.append({"id": p["id"],
+                          "a": {"text": str(p["a"]["text"]).strip()},
+                          "b": {"text": str(p["b"]["text"]).strip()}})
+        data = {"tag": tag, "question": spec["question"], "pairs": pairs}
+        html = (HTML.replace("__ANNO_CSS__", ANNO_CSS)
+                    .replace("__ANNO_JS__", ANNO_JS)
+                    .replace("__DATA__", json.dumps(data, ensure_ascii=False))
+                    .replace("__TITLE__", spec["title"]))
+        out = root / ("v" + tag[-2:])
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(html, encoding="utf-8")
+        n_items += len(pairs)
+
+    (root / "index.html").write_text(
+        LANDING.replace("__NV__", str(len(tags))).replace("__NP__", str(len(pairs))),
+        encoding="utf-8")
+    print("已生成 %d 个变体（%d 组）+ 入口页 → %s"
+          % (len(tags), n_items, root.relative_to(ROOT)))
+    print("链接：https://uniform-porpoise-d3eeynv71aaeb6f-1547367092.tcloudbaseapp.com/eval/pool/")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

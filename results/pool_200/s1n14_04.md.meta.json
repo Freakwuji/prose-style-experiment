@@ -1,0 +1,11 @@
+{
+ "file": "s1n14_04.md",
+ "prompt": "prompts_pool/s1n14.txt",
+ "seed": 101144,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 975,
+ "seconds": 6.8,
+ "generated_at": "2026-12-03T18:19:06+0800",
+ "blind": "提示词只含定性规则，不含任何指标数值"
+}

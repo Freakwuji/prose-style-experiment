@@ -1,0 +1,609 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>文字评读（第 14 组）</title><style>
+:root{--fg:#1b1b1f;--muted:#6b6b73;--line:#e3e3e8;--bg:#fafafa;--accent:#0f62fe}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);
+font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 96px}
+h1{font-size:19px;margin:8px 0 14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin:12px 0}
+.q{font-size:16px;font-weight:600;margin:0 0 10px}
+.box{white-space:pre-wrap;word-break:break-word;max-height:52vh;overflow:auto;padding:10px 12px;
+border:1px solid var(--line);border-radius:10px;background:#fcfcfd;
+-webkit-user-select:text;user-select:text;line-height:1.95}
+.lbl{font-size:13px;color:var(--muted);margin:14px 0 6px;letter-spacing:.04em}
+.btns{display:flex;gap:10px;margin:16px 0 0}
+.btn{flex:1;appearance:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+padding:14px 10px;font-size:16px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:disabled{opacity:.45}
+.bar{height:4px;background:#eee;border-radius:2px;overflow:hidden;margin:10px 0 18px}
+.bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.muted{color:var(--muted);font-size:14px}
+.hint{background:#fffbe6;border:1px solid #f2e2a0;border-radius:8px;padding:8px 10px;
+font-size:13px;color:#6b5a00;margin:10px 0}
+textarea{width:100%;height:60px;border:1px solid var(--line);border-radius:8px;padding:8px;
+font:14px/1.5 inherit;margin-top:10px}
+textarea.sidenote{height:54px;margin:6px 0 4px;background:#fff;font-size:13.5px}
+textarea.sidenote::placeholder{color:#a0a0a8}
+.ok{color:#0a7d33;font-weight:600}
+
+.an-hi{background:#fff2a8;box-shadow:inset 0 -2px 0 #e8c547;border-radius:2px;cursor:pointer;position:relative}
+.an-hi:hover{background:#ffe97f}
+.an-hi[data-n]:after{content:attr(data-n);font-size:10px;line-height:1;color:#fff;background:#e8a33d;
+ border-radius:999px;padding:1px 4px;margin-left:2px;vertical-align:super;
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-weight:400}
+.an-pick{position:fixed;z-index:8950;transform:translate(-50%,-100%);background:#1b1b1f;color:#fff;
+ border:0;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;
+ box-shadow:0 6px 20px rgba(0,0,0,.22);display:none;white-space:nowrap}
+.an-pick:after{content:'';position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;
+ border-top-color:#1b1b1f}
+.an-root{position:fixed;inset:0;z-index:9000;display:none}
+.an-root.an-open{display:block}
+.an-mask{position:absolute;inset:0;background:rgba(15,18,25,.38)}
+.an-sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;
+ padding:12px 16px calc(14px + env(safe-area-inset-bottom));max-height:66vh;overflow:auto;
+ box-shadow:0 -8px 34px rgba(0,0,0,.16);animation:anUp .2s ease}
+@keyframes anUp{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
+@media (min-width:760px){
+ .an-sheet{left:50%;right:auto;bottom:26px;width:560px;transform:translateX(-50%);border-radius:14px}
+ @keyframes anUp{from{transform:translate(-50%,14px);opacity:.6}to{transform:translate(-50%,0);opacity:1}}
+}
+.an-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.an-which{font-size:12px;color:#6b6b73;letter-spacing:.04em}
+.an-x{border:0;background:#f2f3f5;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;color:#444}
+.an-q{font-size:14px;line-height:1.7;color:#333;background:#fafafa;border-left:3px solid #e8c547;
+ border-radius:6px;padding:8px 10px;margin:2px 0 10px;max-height:22vh;overflow:auto;white-space:pre-wrap}
+.an-lst{margin:2px 0 4px}
+.an-c{background:#fbfbfc;border:1px solid #eee;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:14px;line-height:1.65}
+.an-c .an-who{font-size:11px;color:#0f62fe;margin-right:6px}
+.an-c .an-rm{float:right;border:0;background:none;color:#b42318;font-size:12px;cursor:pointer}
+.an-empty{font-size:13px;color:#9a9aa2;margin:6px 0}
+.an-ta{width:100%;min-height:62px;border:1px solid #e3e3e8;border-radius:10px;padding:9px 10px;
+ font:14px/1.6 inherit;margin-top:6px;resize:vertical}
+.an-acts{display:flex;gap:8px;margin-top:8px}
+.an-btn{flex:1;border:1px solid #e3e3e8;background:#fff;border-radius:10px;padding:11px 8px;
+ font-size:14px;font-weight:600;cursor:pointer;color:#1b1b1f}
+.an-btn.an-primary{background:#0f62fe;border-color:#0f62fe;color:#fff}
+.an-btn.an-danger{color:#b42318;flex:0 0 auto;padding-left:14px;padding-right:14px}
+.an-fab{position:fixed;right:14px;bottom:16px;z-index:8800;border:1px solid #e3e3e8;background:#fff;
+ border-radius:999px;padding:10px 15px;font-size:13px;font-weight:600;color:#1b1b1f;cursor:pointer;
+ box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.an-fab b{color:#0f62fe;margin-left:4px}
+.an-panel{position:fixed;inset:0;z-index:9100;display:none;background:rgba(15,18,25,.38)}
+.an-panel.an-open{display:block}
+.an-pbox{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;
+ max-height:82vh;display:flex;flex-direction:column;padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
+@media (min-width:760px){.an-pbox{left:50%;right:auto;bottom:26px;width:600px;transform:translateX(-50%);border-radius:14px}}
+.an-pbody{overflow:auto;margin:4px 0 8px}
+.an-grp{font-size:12px;color:#6b6b73;margin:12px 0 4px;letter-spacing:.04em}
+.an-row{border:1px solid #eee;border-radius:10px;padding:8px 10px;margin:5px 0;cursor:pointer;background:#fcfcfd}
+.an-row:active{background:#f6f7f9}
+.an-row .an-rt{font-size:13px;color:#333;line-height:1.55}
+.an-row .an-rc{font-size:12px;color:#0f62fe;margin-top:2px}
+.an-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:rgba(25,28,35,.9);
+ color:#fff;font-size:13px;border-radius:999px;padding:8px 16px;z-index:9500;opacity:0;
+ transition:opacity .18s;pointer-events:none}
+.an-toast.an-show{opacity:1}
+body.an-lock{overflow:hidden}
+
+</style></head><body><div class="wrap" id="app"></div>
+<script src="/dbsync.js"></script>
+<script>
+(function(){
+  'use strict';
+  var ST=null, SAVE=function(){}, TAG='', BOX={}, LAB={}, cur=null, sheet=null, fab=null, panel=null, toastEl=null,
+      pick=null, pickKey=null, pickRange=null, SYNC=null, seq=0;
+
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function all(){ if(!ST.anno) ST.anno={}; return ST.anno; }
+  function marks(key){
+    var a=all();
+    if(!a[key] || !a[key].marks) a[key]={marks:[]};
+    return a[key].marks;
+  }
+  function peek(key){ var a=all(); return (a[key] && a[key].marks) ? a[key].marks : []; }
+  function find(key,id){ var ms=peek(key); for(var i=0;i<ms.length;i++) if(ms[i].id===id) return ms[i]; return null; }
+  function newId(){ seq++; return 'm'+Date.now().toString(36)+seq.toString(36); }
+  function persist(key,markId){
+    try{ SAVE(); }catch(e){}
+    if(SYNC){
+      var m = key && markId ? find(key, markId) : null;
+      try{ SYNC(m ? [{k:key,s:m.s,e:m.e,t:m.t,c:(m.c||[]).map(function(x){return x.t;})}] : []); }catch(e2){}
+    }
+  }
+
+  // ---------- 渲染：按边界切段，后建的盖住先建的 ----------
+  function render(key){
+    var box=BOX[key]; if(!box) return;
+    var t=box.getAttribute('data-raw')||'', ms=peek(key), out='', pos=0, i, j;
+    if(!ms.length){ box.innerHTML=esc(t); return; }
+    var pts=[0,t.length];
+    for(i=0;i<ms.length;i++){
+      var s=Math.max(0,Math.min(ms[i].s,t.length)), e=Math.max(0,Math.min(ms[i].e,t.length));
+      pts.push(s,e);
+    }
+    pts.sort(function(a,b){return a-b;});
+    for(i=0;i<pts.length-1;i++){
+      var a=pts[i], b=pts[i+1];
+      if(b<=a) continue;
+      var owner=null;
+      for(j=ms.length-1;j>=0;j--){
+        if(ms[j].s<=a && ms[j].e>=b){ owner=ms[j]; break; }
+      }
+      if(owner){
+        var n=(owner.c&&owner.c.length)?owner.c.length:0;
+        out+='<span class="an-hi" data-id="'+owner.id+'"'+(n?' data-n="'+n+'"':'')+'>'
+           + esc(t.slice(a,b)) + '</span>';
+      } else {
+        out+=esc(t.slice(a,b));
+      }
+      pos=b;
+    }
+    box.innerHTML=out;
+  }
+
+  function paintFab(){
+    if(!fab) return;
+    var a=all(), n=0, k;
+    for(k in a){ if(a.hasOwnProperty(k) && a[k] && a[k].marks) n+=a[k].marks.length; }
+    fab.innerHTML='我的划线<b>'+n+'</b>';
+    fab.style.display=n?'block':'none';
+  }
+
+  function toast(msg){
+    if(!toastEl){ toastEl=document.createElement('div'); toastEl.className='an-toast'; document.body.appendChild(toastEl); }
+    toastEl.textContent=msg; toastEl.classList.add('an-show');
+    clearTimeout(toastEl._t); toastEl._t=setTimeout(function(){ toastEl.classList.remove('an-show'); },1300);
+  }
+
+  // ---------- 面板 ----------
+  function ensureSheet(){
+    if(sheet) return sheet;
+    sheet=document.createElement('div');
+    sheet.className='an-root';
+    sheet.innerHTML='<div class="an-mask" data-close="1"></div>'
+      +'<div class="an-sheet" role="dialog" aria-modal="true">'
+      +'<div class="an-head"><span class="an-which"></span>'
+      +'<button class="an-x" data-close="1">关闭</button></div>'
+      +'<div class="an-q"></div><div class="an-lst"></div>'
+      +'<textarea class="an-ta" rows="3" placeholder="写想法：这一段好在哪、哪里别扭、像不像人写的"></textarea>'
+      +'<div class="an-acts"><button class="an-btn an-line">仅划线</button>'
+      +'<button class="an-btn an-primary an-send">写下想法</button>'
+      +'<button class="an-btn an-danger an-del">取消划线</button></div></div>';
+    document.body.appendChild(sheet);
+    sheet.addEventListener('click',function(e){ if(e.target.getAttribute('data-close')) closeSheet(); });
+    sheet.querySelector('.an-send').addEventListener('click',send);
+    sheet.querySelector('.an-line').addEventListener('click',lineOnly);
+    sheet.querySelector('.an-del').addEventListener('click',delMark);
+    return sheet;
+  }
+
+  // 打开：已有划线（markId）或新选区（s,e）
+  function openMark(key, markId){
+    var m=find(key,markId); if(!m) return;
+    cur={key:key, s:m.s, e:m.e, t:m.t, id:markId};
+    showSheet();
+  }
+  function openRange(key, s, e){
+    var box=BOX[key], t=box.getAttribute('data-raw')||'';
+    var txt=t.slice(s,e);
+    if(!txt || !txt.replace(/\s/g,'')) { hidePick(); return; }
+    // 去掉首尾空白，避免划到段落空白
+    var a=s, b=e;
+    while(a<b && /\s/.test(t.charAt(a))) a++;
+    while(b>a && /\s/.test(t.charAt(b-1))) b--;
+    cur={key:key, s:a, e:b, t:t.slice(a,b), id:null};
+    showSheet();
+  }
+  function showSheet(){
+    ensureSheet();
+    var box=BOX[cur.key], t=box.getAttribute('data-raw')||'';
+    sheet.querySelector('.an-q').textContent=cur.t;
+    sheet.querySelector('.an-which').textContent=(LAB[cur.key]||'')+' · 第'+(cur.s+1)+'–'+cur.e+' 字';
+    paintList();
+    sheet.querySelector('.an-ta').value='';
+    sheet.querySelector('.an-del').style.display=cur.id?'inline-block':'none';
+    sheet.classList.add('an-open');
+    document.body.classList.add('an-lock');
+    hidePick();
+  }
+  function closeSheet(){
+    if(sheet) sheet.classList.remove('an-open');
+    document.body.classList.remove('an-lock');
+    cur=null;
+  }
+  function paintList(){
+    if(!cur||!sheet) return;
+    var box=sheet.querySelector('.an-lst');
+    var m=cur.id?find(cur.key,cur.id):null;
+    var cs=(m&&m.c)||[];
+    if(!cs.length){
+      box.innerHTML='<div class="an-empty">这一段还没有想法。写一句，或点「仅划线」。</div>'; return;
+    }
+    box.innerHTML=cs.map(function(c,k){
+      return '<div class="an-c"><button class="an-rm" data-rm="'+k+'">删除</button>'
+        +'<span class="an-who">我</span>'+esc(c.t||'')+'</div>';
+    }).join('');
+    box.querySelectorAll('[data-rm]').forEach(function(b){
+      b.addEventListener('click',function(){ rmComment(+b.getAttribute('data-rm')); });
+    });
+  }
+
+  function ensureMark(){
+    var ms=marks(cur.key);
+    if(cur.id){ return find(cur.key,cur.id); }
+    // 同一区间已存在（同 s/e）就直接复用，避免重复划
+    for(var i=0;i<ms.length;i++){ if(ms[i].s===cur.s && ms[i].e===cur.e){ cur.id=ms[i].id; return ms[i]; } }
+    var m={id:newId(), s:cur.s, e:cur.e, t:cur.t, c:[]};
+    ms.push(m); cur.id=m.id;
+    return m;
+  }
+
+  function send(){
+    if(!cur) return;
+    var ta=sheet.querySelector('.an-ta'), v=(ta.value||'').trim();
+    if(!v){ lineOnly(); return; }
+    var m=ensureMark();
+    m.c.push({t:v.slice(0,300), ts:Date.now()});
+    persist(cur.key, m.id); render(cur.key); paintFab(); paintList(); ta.value='';
+    sheet.querySelector('.an-del').style.display='inline-block';
+    toast('想法已记下');
+  }
+  function lineOnly(){
+    if(!cur) return;
+    ensureMark();
+    persist(cur.key, cur.id); render(cur.key); paintFab();
+    sheet.querySelector('.an-del').style.display='inline-block';
+    toast('已划线');
+  }
+  function rmComment(k){
+    if(!cur||!cur.id) return;
+    var m=find(cur.key,cur.id); if(!m||!m.c[k]) return;
+    m.c.splice(k,1); persist(cur.key,cur.id); render(cur.key); paintFab(); paintList();
+    toast('已删除这条想法');
+  }
+  function delMark(){
+    if(!cur||!cur.id) return;
+    var ms=marks(cur.key);
+    for(var i=0;i<ms.length;i++){ if(ms[i].id===cur.id){ ms.splice(i,1); break; } }
+    persist(cur.key); render(cur.key); paintFab(); closeSheet(); toast('已取消划线');
+  }
+
+  // ---------- 选区 ----------
+  function trimRange(box, r){
+    if(!r || r.collapsed) return null;
+    if(!box || !box.contains(r.startContainer) || !box.contains(r.endContainer)) return null;
+    var pre=document.createRange();
+    pre.selectNodeContents(box);
+    pre.setEnd(r.startContainer, r.startOffset);
+    var s=pre.toString().length;
+    pre.setEnd(r.endContainer, r.endOffset);
+    var e=pre.toString().length;
+    if(e<=s) return null;
+    return [s,e];
+  }
+  function ensurePick(){
+    if(pick) return pick;
+    pick=document.createElement('button');
+    pick.type='button';
+    pick.className='an-pick';
+    pick.textContent='划线并点评';
+    pick.addEventListener('mousedown',function(e){ e.preventDefault(); });
+    pick.addEventListener('touchstart',function(e){ e.preventDefault(); },{passive:false});
+    pick.addEventListener('click',function(){
+      if(!pickKey||!pickRange) return;
+      openRange(pickKey, pickRange[0], pickRange[1]);
+    });
+    document.body.appendChild(pick);
+    return pick;
+  }
+  function hidePick(){ if(pick) pick.style.display='none'; }
+  function syncPick(){
+    var sel=window.getSelection();
+    if(!sel || sel.rangeCount===0 || sel.isCollapsed) return hidePick();
+    var r=sel.getRangeAt(0), key=null;
+    for(var k in BOX){
+      if(BOX.hasOwnProperty(k) && BOX[k].contains(r.startContainer) && BOX[k].contains(r.endContainer)){ key=k; break; }
+    }
+    if(!key) return hidePick();
+    var off=trimRange(BOX[key], r);
+    if(!off) return hidePick();
+    pickKey=key; pickRange=off;
+    var rect=r.getBoundingClientRect();
+    if(!rect || (!rect.width && !rect.height)) return hidePick();
+    var el=ensurePick();
+    el.style.display='block';
+    var left=rect.left+rect.width/2;
+    var top=rect.top-8;
+    if(top<44) top=rect.bottom+38;
+    left=Math.max(70, Math.min(window.innerWidth-70, left));
+    el.style.left=left+'px';
+    el.style.top=top+'px';
+  }
+
+  // ---------- 抽屉 ----------
+  function ensurePanel(){
+    if(panel) return panel;
+    panel=document.createElement('div');
+    panel.className='an-panel';
+    panel.innerHTML='<div class="an-pbox"><div class="an-head"><span class="an-which">我的划线与点评</span>'
+      +'<button class="an-x" data-pclose="1">关闭</button></div>'
+      +'<div class="an-pbody"></div>'
+      +'<div class="an-acts"><button class="an-btn an-primary an-cp">复制全部点评</button></div></div>';
+    document.body.appendChild(panel);
+    panel.addEventListener('click',function(e){ if(e.target.getAttribute('data-pclose')) closePanel(); });
+    panel.querySelector('.an-cp').addEventListener('click',function(){
+      copyText(report()); toast('已复制全部点评');
+    });
+    return panel;
+  }
+  function openPanel(){
+    ensurePanel();
+    var body=panel.querySelector('.an-pbody'), a=all(), html='', any=false;
+    Object.keys(a).forEach(function(key){
+      var ms=(a[key]&&a[key].marks)||[];
+      if(!ms.length) return;
+      any=true;
+      html+='<div class="an-grp">'+esc(LAB[key]||key)+'</div>';
+      ms.forEach(function(m){
+        var c=m.c||[];
+        html+='<div class="an-row" data-k="'+esc(key)+'" data-id="'+m.id+'">'
+          +'<div class="an-rt">'+(m.t||'').slice(0,42)+(m.t&&m.t.length>42?'…':'')+'</div>'
+          +(c.length?'<div class="an-rc">'+c.length+' 条想法：'+esc(c.map(function(x){return x.t;}).join(' ／ ').slice(0,60))+'</div>'
+                    :'<div class="an-rc">仅划线</div>')
+          +'</div>';
+      });
+    });
+    body.innerHTML=any?html:'<div class="an-empty">还没有划线。选中任意一段字，点「划线并点评」。</div>';
+    body.querySelectorAll('.an-row').forEach(function(r){
+      r.addEventListener('click',function(){
+        closePanel(); openMark(r.getAttribute('data-k'), r.getAttribute('data-id'));
+      });
+    });
+    panel.classList.add('an-open');
+    document.body.classList.add('an-lock');
+  }
+  function closePanel(){
+    if(panel) panel.classList.remove('an-open');
+    document.body.classList.remove('an-lock');
+  }
+
+  function report(){
+    var a=all(), out=[], any=false;
+    Object.keys(a).forEach(function(key){
+      var ms=(a[key]&&a[key].marks)||[];
+      if(!ms.length) return;
+      any=true;
+      out.push('');
+      out.push(LAB[key]||key);
+      ms.slice().sort(function(x,y){return x.s-y.s;}).forEach(function(m){
+        out.push('  第'+(m.s+1)+'–'+m.e+'字：'+(m.t||''));
+        (m.c||[]).forEach(function(c){ out.push('    · '+c.t); });
+      });
+    });
+    if(!any) return '';
+    return '【'+(TAG||'人评页')+' 点评】\n'+out.join('\n');
+  }
+
+  async function copyText(t){
+    try{ await navigator.clipboard.writeText(t); }
+    catch(e){
+      var ta=document.createElement('textarea'); ta.value=t; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e2){}
+      ta.remove();
+    }
+  }
+
+  function dump(){
+    var a=all(), out=[];
+    Object.keys(a).forEach(function(key){
+      ((a[key]&&a[key].marks)||[]).forEach(function(m){
+        out.push({k:key,s:m.s,e:m.e,t:m.t||'',c:(m.c||[]).map(function(x){return x.t;})});
+      });
+    });
+    return out;
+  }
+
+  function mount(el,key,label,raw){
+    BOX[key]=el; LAB[key]=label||key;
+    el.setAttribute('data-raw',raw);
+    el.setAttribute('data-key',key);
+    if(!el._anBound){
+      el._anBound=1;
+      el.addEventListener('click',function(ev){
+        var hi=ev.target.closest?ev.target.closest('.an-hi'):null;
+        if(hi && hi.getAttribute('data-id')) openMark(key, hi.getAttribute('data-id'));
+      });
+      el.addEventListener('scroll',hidePick,true);
+    }
+    render(key);
+    if(!fab){
+      fab=document.createElement('button');
+      fab.className='an-fab'; fab.type='button';
+      fab.addEventListener('click',openPanel);
+      document.body.appendChild(fab);
+    }
+    paintFab();
+  }
+
+  function init(o){
+    ST=o.st; SAVE=o.save||function(){}; TAG=o.tag||'';
+    if(!ST.anno) ST.anno={};
+    document.addEventListener('selectionchange',function(){ setTimeout(syncPick,10); });
+    document.addEventListener('mouseup',function(e){ if(pick && e.target===pick) return; setTimeout(syncPick,10); });
+    document.addEventListener('touchend',function(){ setTimeout(syncPick,120); });
+    window.addEventListener('scroll',hidePick,true);
+    document.addEventListener('mousedown',function(e){ if(pick && e.target!==pick) hidePick(); });
+  }
+
+  window.ANNO={
+    init:init,
+    mount:mount,
+    dump:dump,
+    report:report,
+    openMark:openMark,
+    openRange:openRange,
+    setSync:function(fn){ SYNC=fn||null; },
+    count:function(){ return dump().length; },
+    _marks:peek,
+    _newId:newId
+  };
+})();
+</script>
+<script>
+const D = {"tag": "pool_v14", "question": "这两段里，哪一段更像是真人作家写的？", "pairs": [{"id": "v14p01", "a": {"text": "夜里两点多，方兰又咳醒了。女儿周悦放下手机，扶她坐起来，往背后垫了个枕头。老太太摆摆手表示不用，眼睛却盯着天花板的一角，像那里有什么东西在动。\n\n“六十年了。”方兰忽然开口，嗓子发干，“那年你舅舅十九，我十一。”周悦把水杯递过去，母亲抿了一小口，继续说下去，说那场旱从开春就没停过，河床裂开的口子能塞进整只拳头，生产队派劳力去几十里外挑水，一天来回两趟。她讲话很慢，每说几句就要歇一歇，肺里的痰音压着字尾。\n\n“那天早上他出门，说是去东沟看看还有没有剩水。我追到院门口，他回头冲我笑了一下。”老太太伸手在被子外面比划，“就这个距离，三四步远，他挥挥手让我回去。”周悦问后来呢。母亲说后来就没回来，队里组织人找了三天，沟底、废窑、邻村都翻遍了，没有。\n\n“怪就怪在，我记得那天特别清楚，可年份老对不上。”方兰皱起眉，手指在被面上来回蹭，“你姥爷是六三年走的，我总觉着你舅舅出事在他走之前，可掰指头算算又不对。”她停住，喉咙里咕噜响了一声，“我是不是老糊涂了。”\n\n周悦没接话，起身从柜子里翻出一个铁皮盒子。盒盖有点锈，她使了使劲才掰开，里面压着一沓照片，边角发黄发脆。她从底下抽出一张递过去：“您看这张。”\n\n方兰接过来凑近看。照片上是个瘦高个的年轻人，穿粗布褂子，站在一棵枣树旁边，树下还蹲着个扎小辫的丫头。背面有圆珠笔写的字，蓝颜色洇开了大半。“六五年春。”她念出声，指头在那行字上摩挲，“枣树刚发芽，我记得那年枣花开得晚。”\n\n“背面还有。”周悦指着角落。方兰翻过来细看，底下还有一行小字：东沟挑水回来照。老太太愣住，嘴唇动了动。\n\n“东沟。”她重复一遍，声音低下去，“他那天就是去东沟。”周悦把照片接回去，对着床头那盏小灯又看了一遍，说这照片上的褂子跟您讲的一样，灰粗布，左肩有块补丁。方兰点头，说对，那块补丁是我娘用旧裤腿铰的，针脚歪歪扭扭。\n\n“可年份对不上啊。”老太太又绕回来，眉头拧着，“六五年春，你姥爷还在，那会儿你舅舅应该在家。我怎么记成六三年夏天了。"}, "b": {"text": "——何夕\n\n（引子）\n\n事情缘自那次事故。\n\n当时俞峰同往常一样进入了“脑域”，这么讲并不太准确，因为对俞峰这样的人而言，与其说是进入倒不如说是融合。俞峰本身就是一个中心。F32实验室只专属于他一个人，处于安全等原因，兆脑级研究员分散与世界各地。大约三十名警卫忠实地守卫在实验室四周，“鹰眼”监控系统不会放过任何可疑物。每时每刻都至少有二十名助手围绕着俞峰工作，他的所有要求都必须在第一时间得到满足。而这一切只有一个原因，那就是他叫俞峰。这个名字非常的普通，关键在于，在“脑域”里他也叫这个名字，而在那个世界，这个名字却是唯一的。\n\n“名字与口令。”一个声音在俞峰耳边响起。俞峰报出名字以及长达六十四位的密码。\n\n“正确。”那个声音说。然后伴着“訇”的一声（长期以来俞峰一直以为这只是一种幻觉），那个无限广阔而美妙的世界边便立即在俞峰面前展开了。\n\n脑域。\n\n（一）\n\n傍晚的檀木街行人很少，只有忙碌的出租车往来不停。由于下着小雨，卖小吃的摊贩们也稀稀拉拉的。何夕深一脚浅一脚地走在人行道上，来到一栋棕红色的老楼前，有那么一个瞬间他停下来，踟蹰不前，但是他的身影最终还是融进了楼道。\n\n“这次打算待多久？”黄头发阿金一剪刀何夕便大大咧咧地问，他同何夕是老熟人了。有时候还会帮何夕开点后门，比方说当何夕稍微沾了酒的时候。\n\n“老规矩，五十分钟。”何夕老练地躺到三号那间屋子的平台上，并且自己从脑后牵出导线联上了接驳器。黄头发阿金摇摇头，但没说什么。他仔细地检查了一下设备的情况，然后返回控制台准备开始。\n\n“哎！”黄头发阿金叫起来，他盯着面前的屏幕说，“你这个星期已经是第八次了，这可不好。按章程你已经超限了。”\n\n何夕不耐烦地应声说：“我不是好好的嘛。完事儿我请你喝酒。”\n\n黄头发阿金叹口气，同时又忍不住咽了口唾沫。的确章程是有的，就在墙上贴着，而且还有政府的大印。但是现在已经没有谁会来管这事了。实际上在黄头发阿金的印象里，只要愿意谁都可以来，并且愿待多久待多久。"}}, {"id": "v14p02", "a": {"text": "夜班护士查完房走了，方兰靠在摇起的床头上，手指捻着被角。女儿周晴把折叠椅挪近床边，拧开保温杯倒出半杯温水。母亲不接杯子，开口先问了一句：“你记不记得你大舅？”\n\n周晴当然不记得。大舅失踪那年她还没出生，家里连一张清晰的相片都没留下。方兰说那年她十四岁，刚考上县中，暑假里天天跟着生产队去挖渠。渠挖到第三个月，水没来，土先裂了缝，裂缝宽的地方能塞进一个拳头。\n\n“你大舅那会儿十九，个子高，挑两桶水走三里地不用换肩。”方兰说话很平，眼睛盯着天花板上一条细纹，“他每天早上先给队里那口井淘一遍淤，再回家喝两碗稀糊糊。糊糊稀，照见人脸。”\n\n周晴把杯子搁在床头柜上，柜面贴着一张旧胶布，胶布边角翘起来，粘着一根线头。母亲忽然停住，手指松开被角，又攥回去。“不对，”她说，“我记岔了年份。”\n\n“哪年？”\n\n“六三年？六四年？”方兰皱起眉，“旱是旱了两年，可你大舅走的那天，我记得队里刚分过红薯。红薯是秋里收的，秋里哪来的大旱。”\n\n周晴从包里翻出一个牛皮纸信封，里面装着十几张发黄的照片。她一张张摊在床单上，指给母亲看：这张背面写着六五年春，那张是六四年秋收后拍的合影。方兰凑近，鼻尖几乎碰到相纸。\n\n“这张，”她抽出一张四寸黑白照，照片里一个瘦高青年站在土墙前，肩上搭着条毛巾，“你大舅。墙根底下蹲着的那只黄狗，后来让你姥爷换了两斤盐。”\n\n周晴问：“那天他出门干什么去？”\n\n“找水。”方兰把照片翻过来，背面有几行钢笔字，墨水洇开了，“邻县有人说山背后有一眼泉，他半夜揣了两个窝头就走了。走之前蹲在灶前，拿火钳拨了拨灶膛里的炭，跟我讲，妹，锅里有半块饼。”\n\n“他没回来。”\n\n“没回来。”方兰声音低下去，“第三天队里派人去找，找到一条沟，沟底有他一只鞋。鞋帮上沾着红泥，我们那地方没有红泥。”\n\n周晴拿起另一张照片，画面里是一群人在渠边劳动，远处地平线上有一排电线杆。"}, "b": {"text": "是谁？当何夕平生第一次想到这个问题的时候，事情已经很糟糕了。当时他坐在一只乖巧的小圆凳上，并拢在膝上的双手随着膝头一起颤抖。如果他仰起头来就能够见到七八张凶神恶煞的脸，他们都是保安人员。他们从头到尾就问何夕一句话：你是谁？\n“我当然是何夕，身份代码015123711207。”何夕从头到尾也只会说这一句话。他不仅这样说，同时还把衣兜里所有的物品都翻了个底朝天，以此来证明自己的身份。里面有他的名片、他所在公司发的员工证、他的手绢，甚至于他的手纸，所有能找到的东西何夕都一股脑地把它们掏了出来，满满当当地摆了一桌子，仿佛是在办杂物展览。\n尽管何夕忙了半天才搜出这些东西，但是保安们连看都懒得看一眼。其中一个胖子摆摆手说：“别找啦，这些没用，我问你，你的‘号’哪儿去了？”\n于是何夕便立刻像一个泄了气的皮球般瘫软了下来。\n是的，何夕的“号”丢了。现在想来他倒宁愿把自己弄丢。不过这实际上差不多，因为没有了“号”也就等于把自己弄丢了，甚至于比那还要糟糕。\n何夕并不知道现在的身份验证制度是从什么时候开始启用的，听说那是一套叫做“谛听”的身份识别系统。总之，打他记事起他就知道那个看不见也摸不着的“号”，说它是命根子一点都不为过，因为它是一个人在世界上唯一可以用来证明自己身份的东西。\n当一个孩子不小心降临到这个吵吵嚷嚷的世界上的那一刻起，他或她就面临着这个时代的难题，即要怎么证明自己就是自己。这并不是一句有意绕口的话，因为这是个伟大的时代，技术的进步使人们可以近于随心所欲地创制出任何事物来。比方说，千百年来我们总是靠一个人的容貌来辨认他，而后来我们又会通过查证一个人的指纹来指认他，而在一百年前的亚科技时代我们还常常通过声音分析或是DNA测定等方法来确定某人的身份"}}, {"id": "v14p03", "a": {"text": "方兰把氧气管往鼻尖推了推，手背上的留置针让胶布绷着，一动就扯。她侧过身，盯着床头柜上那只搪瓷缸，缸里剩了半口凉水，水面浮着一层薄皮。女儿小敏趴在折叠椅上翻手机，屏幕亮一下又暗下去。\n\n“那年我十四，你舅舅十七。”方兰开口，嗓子发干，小敏递过杯子，她抿一口就放下。“村里井都见底了，队长带人挖到七丈深，掏上来的泥能攥成团，攥不出水。”\n\n“七丈？”小敏抬起头，“你上回说五丈。”\n\n“五丈是头一口井，挖废了，换地方重来。”方兰皱起眉，指头在床单上划了一下，“我记得清楚，第二口井挖到第七天，你姥姥把最后半瓢面糊糊倒进锅里，锅底结的痂刮下来喂了你舅舅。”\n\n小敏从包里翻出个铁皮盒子，倒出几张发黄的照片。最上面一张是黑白合影，十几个孩子站成两排，后排右数第三个瘦高个，颧骨顶起面皮，嘴角往下撇。“这是舅舅？”她指着那人问。\n\n方兰接过去凑近看，指尖在相纸边缘蹭了蹭。“他左边眉毛断了一截，小时候让驴踢的。”照片上的人眉骨处果然缺一块。“可这照片上他穿的是蓝布褂子，我记得那天他穿白褂。”\n\n“妈，那年你几岁？”\n\n“十四。”方兰答完又摇头，“不对，你姥姥说大旱那年我十三，虚岁十四。舅舅十七，属羊的。”\n\n小敏掏出手机算：“属羊，十七岁那年是一九六三年。六三年华北确实旱。”\n\n“可我记得是六四年。”方兰把照片翻过来，背面用钢笔写着一行小字：六三年秋，公社中学。字迹洇开一团，她眯眼辨认半天。“你姥爷写的。他写字爱把‘秋’字那一撇拉长。”\n\n小敏又翻出一张，这回是单人照，年轻人站在土墙前，手垂在两侧，裤腿卷到膝盖上头。“你看这张，背面有日期。”\n\n方兰接过去没看正面，先翻背面。钢笔字写着六四年七月。“七月？”她声音发紧，“七月他走丢的，可我记得那天穿的是夹袄，早上凉。”\n\n“七月穿夹袄？”小敏把照片拿回来比对，“照片上他穿短袖。”\n\n“短袖是照相那天。”方兰把被子往上拽了拽，盖住肩膀，“走丢那天他穿一件灰夹袄，胳膊肘打了补丁。你姥姥用蓝线补的，针脚歪歪扭扭。他说丢人，出门前翻过来穿，补丁朝里。”"}, "b": {"text": "何夕\n\n包括这个世界在内的一切其实都可以看作是一种假设。\n\n——摘自《虚证主义导论》\n\n“当我们说世界存在的时候，其实只是说我们认可它存在的假设条件。”皮埃尔教授在黑板上很利索地写下这句话，伴随着粉笔磨擦时发出的痛不欲生的吱吱声。讲台下的情形和平时一样热闹异常，学生们都在高兴地干着自己愿意干的事情。不能说大家没有上进心，根本原因在于上进心再强也没用。因为无论多么认真的学生，面对皮埃尔出的考试题都不可能感到轻松―如果有谁能够得到四十分以上，那都是很可以大大得意一番的。皮埃尔讲的学科是一门选修课，从教材到讲义似乎都是他自己编写的。谁也不知道身为物理学教授的皮埃尔，脑子里从什么时候起突然冒出了那些奇怪的思想，但大家碍于他是掌握全系学生生杀大权的系主任，而且还听说他和雷诺校长沾亲带故（这多半是有根据的，否则，再开明的校长恐怕也难以容忍一个系主任像皮埃尔这样胡作非为），所以都不敢多说什么。于是，从上学期开始，系里便多了一门谁也不敢不听、但谁也听不懂的名为虚证主义的课程。 何麦坐在教室的倒数第二排，这是他提前半小时才抢占到的位子。当然，他没忘记给安琪也占了个位子。如果听皮埃尔的课不幸坐在前排的话，那绝对可以称得上是一场噩梦。因为皮埃尔仅次于胡思乱想之外的第二大嗜好便是孜孜不倦地提问，而他选择提问对象的工具是一根轻巧的C60教鞭―随便指着谁便是谁。在这样的情况下，能够让皮埃尔先生鞭长莫及的后排区域自然成为了学生们的首选。现在何麦就坐在这样的位置上，紧挨着靓丽可人的安琪，面有得色地看着前排那些如丧考姚的晚到者。处于这种隔岸观火态势下的何麦，首先在心理上是没有负担的，而也只有在这种时候他反而可以听得进皮埃尔的几句讲话。比如现在，他就听到皮埃尔正在信誓旦旦地宣称整个世界其实都可以看作是虚妄的。"}}, {"id": "v14p04", "a": {"text": "方兰把氧气管往鼻翼下按了按，喉咙里那口痰咳不出来，堵着。她侧过身，指头搭上女儿的手背，掐了一下。“你大舅走的那天，日头毒。”女儿把被角往上提了提，没接话。窗外县城的夜色压得很低，远处省道上有货车碾过接缝，哐当一声。\n\n“六〇年，还是六一年？”方兰自己先摇了头。“记混了。”女儿从陪护椅上坐直，摸出手机翻相册。“你去年还跟我说是六〇年七月。”照片是翻拍的老底片，一个瘦高个青年站在土墙跟前，肩胛骨把汗衫顶出两个尖。方兰把手机凑近鼻尖，指腹蹭过屏幕上那道裂痕。“这衣裳，是你姥姥用面袋改的。”\n\n她说话很慢，每吐几个字就要停一停，让气顺过来。“那天早上他挑着两只木桶出门，去三里外的机井排队。井边围了上百号人，桶挨着桶，扁担横七竖八搁在地上。”方兰的手指在被面上画圈。“等了一晌午，水没上来。他撂下桶，说去北坡看看那眼废井。”\n\n“北坡？”女儿问。“废井早干了。”“干了才去看。”方兰的指甲掐进被面。“他走的时候回头喊了一句，说晌午前回来。那件汗衫后背洇透，贴在脊梁骨上，肋条一根根数得清。”女儿把手机屏幕按灭，搁在床头柜。“后来呢。”\n\n“后来日头偏西，人没回来。”方兰的嗓音往下沉。“你姥爷拄着棍子去寻，井口边只剩两只桶，桶底沾着湿泥。扁担靠在井台石头上，一头拴着麻绳，绳头垂进井里，够不着底。”女儿伸手把氧气管正了正。“报警没有。”“报了。公社来人转了两圈，说井底塌方，堵死了。抽水机架起来抽了三天三夜，抽出来的全是黄泥汤子。”\n\n方兰忽然停住，眼珠往左上角斜了斜。“不对。”她松开女儿的手，去够床头那杯凉白开。“六〇年北坡那眼井还没打。”女儿把杯子递过去。“你上个月说是六一年。”方兰抿了一口，水顺着嘴角淌下来，女儿拿纸巾接住。“六一年……六一年春上你二姨出嫁，嫁妆是一床新棉被。对，是六一年。"}, "b": {"text": "十亿年后的来客\n银河奖征文 四月 28th, 2009\n\n何夕\n\n原载《科幻世界》2009年5期\n\n一\n\n有一种说法，人的名字多半不符合实际，但绰号却绝不会错。以何夕渊博的知识自然知道这句话，不过他以为这句话也有极其错误的时候。比如这几天前的报纸上，在那位二流记者半是道听途说半是臆造的故事里，何夕获得了本年度的一个新称号——“坏种”。\n\n何夕放下报纸，心里涌起些无奈的感觉。不过仔细推敲起来，那位仁兄大概也曾做过一番调查，比如，何夕最好的朋友兼搭裆铁锒就从来不叫他的名字，张口闭口都是一句“坏小子”。朋友尚且如此，那些曾经栽在他手里的人提到他当然更无好话。除开朋友和敌人，剩下的就只有女人了，不过很遗憾，何夕记忆里几个女人说的最多的一句话便是：“你坏死了。”\n\n何夕叹口气，不打算想下去了。一旁的镜子忠实地映照出他的面孔，那是一张微黑的已经被岁月染上风霜的脸；头颅很大，不太整齐的头发向左斜梳，额头的宽度几乎超过一尺，眉毛浓得像是两把剑。何夕端详着自己的这张脸，最后下的结论是：即使退上一万步，也无法否认这张脸的英俊。可这张脸的主人竟然背上了一个坏名，这真是太不公正了。何夕在心里有些愤愤不平。\n但何夕很快发现了一个问题，他的目光停在镜子里自己的嘴角处。他用力收收嘴唇，试图改变镜子里的模样。可是即使他连着换了几个表情，而且每次都用手拉住嘴角帮忙校正，但镜中人的嘴角依然带着那种仿佛与生俱来也许将永远伴随着他的那种笑容。\n何夕无可奈何地发现，这个世界上只有一个词才能够形容那种笑容——\n坏笑。\n何夕再次叹口气，有些认命地收回目光。窗外是寂静的湖畔景色，秋天的色彩正浓重地浸染着世界。何夕喜欢这里的寂静，正如他也喜欢热闹一样。"}}, {"id": "v14p05", "a": {"text": "方兰靠在摇起的床头上，手指无意识捻着被角，那层洗过太多遍的棉布已经起毛。肺部里像塞了团湿棉花，吸一口气都费劲。女儿把枕头垫高些，又递过温水杯，杯壁贴上她干裂的嘴唇。\n\n“你舅那年十七。”方兰抿了口水，嗓子眼还是发涩。“县里三个月没落雨，村东头那口井见了底，井底裂出巴掌宽的口子。”她说话时眼睛望向窗外黑沉沉的夜色，手指仍在捻被角，动作很慢。\n\n女儿把杯子接回去搁在床头柜上，不锈钢杯底碰着漆面，发出一声闷响。“六零年？”她问。方兰摇头，又点头，眉头拧起来。“记不真了。你姥爷那会儿在生产队喂牲口，牲口棚里还剩半缸浑水，人都舍不得喝。”\n\n“你舅跟着邻村几个后生往北走，说山那边有泉眼。走的时候穿一双露脚趾的布鞋，后跟磨穿了，脚后跟露在外头。”方兰抬手比了比，指尖离床沿约莫两寸。“走那天晌午，日头毒，路上浮土烫脚。”\n\n女儿翻手机，相册里存着几张扫描的老照片。她划了几下，停在一张发黄的黑白合影上。照片里五个人站一排，后排左边那个少年瘦高，领口歪着。\n\n“妈你看，这是不是舅？”她把屏幕凑近。方兰眯眼辨认，抬手把手机推远些。“后排左二那个。”女儿指正。方兰又看，忽然迟疑。“这照片上的人穿棉袄……可我记得他走那天光着膀子。”\n\n“照片背面写了字。”女儿把图放大，右下角有行蓝黑墨水的字迹，已经洇开一半。“一九六三年春，送大舅参军。”她念出声。方兰愣住，嘴唇动了动。“六三年……那他走是六二年？可六二年雨水好啊。”\n\n“也许记岔了。”女儿把手机收起来，替她掖了掖被角。“你那年才九岁，隔了六十年。”方兰没接话，手伸到枕下摸出个布包，解开是两张折了角的粮票，票面早作废了，边角磨圆。“他走前塞给我的，说换糖吃。我一直没舍得用。”\n\n“后来呢？”女儿问。方兰闭上眼。“后来你姥爷去北山找了半个月，回来瘦了一圈，再不提这事。村里人说他许是走到外省落了户，许是半道遇上好心人收留。”她睁开眼，目光落在女儿脸上。"}, "b": {"text": "第三章\r\n              第二天傍晚，索雷尔带着五个助手赶到了派克县，除了伊斯曼、松本好子外，还有黎元德，面目黝黑的越南青年；吉贝尔，个子高大，满头金发的挪威人；斯捷潘诺夫，浓眉毛的俄国人。马高腾出了全部卧室，又感出一间办公室，才把他们安顿下来。\r\n我们的传输能力又进步了！江志丽喜滋滋地告诉教授。5岁的小山提偎在她身边，像是一对亲热的母子。她摩挲着山提的脑袋说：\r\n小山提，你和我现在就为教授表演，好吗？\r\n小山提兴冲冲地答应了。他们来到客厅，一张长桌中间隔着黑色的帷幕，两人在帷幕两边坐好。江志丽把一副扑克递给教授，笑嘻嘻地对帷幕对面的小山提说：注意，现在就开始。\r\n她让教授随意抽出一张扑克交给小山提，山提认真看一眼，点点头，教授再递过去第二张。一分钟后，教授手里有了12张扑克。帷幕这边，江志丽按接收到的脑波信息也排出12张扑克，交给教授。两套牌的花色次序完全一样！\r\n江志丽得意地说：我们还能传输文字呢。我发现用汉字传输最为有效，因为拼音文字可以说是一维的，汉字却是二维的，比较直观，包含的信息量大。这两天我教山提学会了几个汉字，你看\r\n她在帷幕这边挑出几张汉字卡片，那边的小山提很快地拣出几张，组成一句：阿牛是个好孩了。他得意洋洋地问：凯伦姑姑，我挑对了吗？\r\n江志而走过去看看，笑着把了字挑出来，换上子字。她向大家说：阿牛是我给他起的中国名字。\r\n这一连串表演令几个后来者眼花缘乱，他们目不转眼地看着，觉得在几天之间，江志丽已经跨进了科幻时代，他们的目光中有强烈的失落感。江志丽安慰他们：思维传输能力的激发是很容易的，我只用了半天时间，我想你们也不会费时太久的。教授，直到现在我还不敢相信这是真的，人类苦苦盼望的超感觉能力就这么轻易地得到了，它是怎么突然出现的？是马高父子的基因突变？"}}, {"id": "v14p06", "a": {"text": "方兰伸手去够床头柜上的水杯，指节碰到杯壁，凉。她抿了一口，杯底磕在柜面，响了一声。女儿周宁从折叠床上坐起来，把枕头往墙根推了推。\n\n“妈，睡不着？”\n\n“那年大旱，你舅走丢，也是这么个节气。”方兰盯着天花板上一条细长的裂纹，裂纹从墙角往中间爬，停在吊扇挂钩旁边。“我记得清楚，麦子刚抽穗，队里井都见了底。”\n\n周宁摸出手机看了眼时间，又塞回枕下。“您讲过好几回，说舅去河滩找水。”\n\n“找水。”方兰把这两个字咬住，喉咙里滚了一下。“他挎着家里那只铁皮桶，桶沿磕掉一块瓷，露出底下黑铁。出门前他回头冲我摆摆手，身上那件蓝布褂子洗得发白，后领磨出毛边。”\n\n“那年您多大？”\n\n“十四。”方兰答得很快，随即皱起眉。“不对，可能十五。你姥姥总说我记岔了，那年你姨还没出嫁，算下来我该十五。”\n\n周宁翻枕头底下的帆布包，抽出个硬纸信封，里面夹着几张发黄的相片。“上回收拾老屋带出来的，您瞧瞧。”\n\n方兰捏住相片边角，往床头灯那边偏了偏。照片上三个孩子站成一排，后排高个少年穿蓝布褂，袖口挽到小臂中段，前襟第二颗扣子缺了。“这是你舅。”她指尖点在少年脸上。“你看看，褂子颜色对得上。”\n\n“旁边这丫头是谁？”\n\n“你姨。”方兰移开手指，又停住。“你姨那年才十岁，个头不该这么高。”她把相片翻过来，背面有一行褪色钢笔字，写着“六二年春”。“六二年……可我记得旱灾是六三年。”\n\n周宁凑近看那行字。“钢笔写的，可能是后来补记。”\n\n“补记也错不了年份。”方兰把相片搁在膝头，手掌压住。“那天你舅出门，隔壁刘婶在院墙那头喊他，问井里还有没有水。他应了一声，说去河滩看看。河滩离村口二里地，他走的小路，路边有棵歪脖子柳树，树底下埋着咱家一只死猫。”\n\n“后来呢？”\n\n“后来他没回来。”方兰声音低下去。“天黑透，你姥爷提马灯沿路找，找到河滩，铁皮桶搁在干河床上，桶里剩半指深浑水，旁边泥地有脚印往上游去，再往前就断了。那地方全是卵石，踩不出印。"}, "b": {"text": "第六章\r\n              江志丽站在山崖边，讥讽地说：开枪吧，伊斯曼，我愿意看着一个信仰上帝的同事把子弹射人我的眉头。怎么不开枪？良心上有重负吗？\r\n伊斯曼手中的罗姆枪重如千斤，他艰难地把枪举起，对准江志丽的眉心。不过，当他与江目光相撞那里包含着如此深重的悲凉、痛苦和愤怒他的精神支柱便崩溃了。他垂下手枪，低下头说：教授，我干不了。\r\n教授苦笑一声，声音低沉地说：凯伦，我真的非常抱歉，但我没有别的选择。他边说边去掏枪，但他的手忽然停住了，那一瞬间的惊慌冻结在脸上，因为那支小巧的0.22口径鲁格枪已在江志丽的手里，黑森森的枪口正对着他。\r\n伊斯曼大吃一惊，下意识地想抬起枪口，江志丽立即把枪口转向他：把枪扔掉！伊斯曼，你不要逼我开枪。\r\n伊斯曼看看教授，爽快地扔下手枪，又遵从江的命令把手枪踢过去。\r\n江志丽一脚把它踢下山崖，冷笑着说：没想到吧，教授，我在车上就偷了你的手枪。因为我忘不了那场噩梦，我偶然想起，那个图像很可能是山提临死前的心灵感受。你们突然到来，我在伊斯曼的表情中看到了负罪感。当然，教授你没有什么内疚，你从容不迫，谈笑自如。为了你的种族，几个人的死算不了什么，哪怕是5岁的孩子，或者是你的情人。可惜，你的行为露出了破绽，你在假装显示你的思维传输能力时，不该那样仔细地洗牌。结果是欲盖弥彰，因为我恰巧知道，按照数学规律，一副牌在绝对均匀地洗过几次后，又会恢复原来的次序，所以你的表演只是魔术。后来，我在你的头脑里感受到了异常；混饨中一个深不可测的黑洞，黑气氤氲，使人毛骨惊然。我想这个不可知的黑洞只能解释为你的杀机。她的目光有深深的悲伤，可惜我太傻，我努力说服自己不要相信这个结论，我不相信自己深爱的索雷尔先生会是这样一个冷酷的凶手，否则，我本来能把好子、黎元德他们从死亡中救出来的"}}, {"id": "v14p07", "a": {"text": "方兰把枕头垫高两寸，后背抵住床头铁架。她伸手够床头柜上的搪瓷杯，指尖碰着杯沿，凉意顺着指腹爬上来。“那年你舅舅十七。”她抿一口水，喉咙里咕噜一响。“队里派他去北坡看水泵，清早走的，揣两个红薯面窝头。”女儿周红梅从陪护椅上直起腰，把毛毯往上拽了拽，盖住母亲露在外面的肩膀。窗外有辆卡车碾过减速带，车身哐当一颠，铁皮车厢板跟着晃了两晃。\n\n“北坡那口井，井口直径一米二、深九米、底下水深四尺。”方兰放下杯子，掌心在床单上蹭了蹭。“他扛着铁锹走的，走之前把院里水缸挑满了。”周红梅把手机屏幕按灭，塞进枕头底下。“妈，你上回说是一九六三年。”方兰愣住，眉头拧成个疙瘩，手指头在被面上无意识地敲着。“六三年？不对，六四年开春才旱，麦苗都抽穗了。你姥爷蹲在门槛上抽烟，烟锅磕了三回。”她越说语速越快，尾音往上飘，像在跟自己较劲。\n\n周红梅从床头柜抽屉里翻出个牛皮纸信封，倒出几张黑白照片。最上面那张边角卷了，画面里一排人站在土坯房前，中间那个半大小子咧着嘴，门牙缺一颗。“你看，背面有字。”方兰接过去凑近看，嘴唇翕动：“六五年……五月。”她拿拇指反复摩挲那行蓝墨水字迹，指节泛白。“那水泵是六五年装的？”周红梅把照片翻过来对着床头小夜灯又看一遍：“你写的，底下还有你名字。”方兰把照片扣在胸口，闭上眼喘了两口气。\n\n“那天晌午没见人回来。”方兰重新开口，声音压低了。“你姥姥让我提上瓦罐送饭，走到半道碰见放羊的老韩头。他蹲在坡沿上，手里攥着根柳条。”她停住，舔了舔嘴唇。“老韩头说北坡井沿上搁着把铁锹，锹把上缠着布条。我跑过去一看，布条是你舅舅裤腿上撕下来的。”周红梅把照片收拢，按原样塞回信封。“后来呢？”方兰摇头，脖颈梗着：“村里人下井捞，捞到天黑，只捞上来一只鞋。”\n\n母女俩沉默了一阵。走廊尽头传来推车轱辘轧过地砖的声响，由远及近又拐进隔壁病房。方兰伸手去够床头铃，周红梅先一步按住了她手腕。“叫护士做什么？”“问问今儿几号。”周红梅笑了一声：“二月十七。"}, "b": {"text": "第一章\r\n              江志丽已是第五次观察这个神秘的过程，但她仍有一种喘不过气的敬畏感。在这种原始的生物中，群体和个体的界限被泯灭了。她记得第一次观察时，导师乔索雷尔曾对新弟子们有一次讲话，讲话中既有哲人的睿智，也有年轻人才有的汹涌激情要知道他已经55岁了江志丽几乎在听完这段讲话后立刻就爱上他了。\r\n那天教授说：请你们用仰视的目光来看这些小小的粘菌，这是宇宙奥秘和生命奥秘的交汇。这种在混沌中（是远离平衡态的混沌）所产生的自组织过程，是宇宙及生命得以诞生的最根本的机制。粘菌螺旋波和宇宙混沌中产生的漩涡星云的本质是相同的，只是尺度不同而已；同时，这又是原始智力的自组织过程。单个粘菌谈不上什么智力，它们也确实太简单了，甚至没有神经系统。但只要它们的数量达到某一临界值，形成一个社会或者叫大个体，它就能趋光、趋水，作最简单的但是有预定目的的运动，并启用新的繁殖方式。无数微不足道的个体形成了高一级的智力，动物社会、人类社会也都是如此。\r\n当时，伊斯曼曾插话问：教授，这就是你常说的智力的外结构？\r\n对。还有一个典型的例子是白蚁，它们的个体也十分简单，不过是几条神经纤维连着几个神经节而已。几只白蚁在一块儿搞不出什么名堂，它们只会把土粒搬来搬去。但只要白蚁的数量超过临界值，信息素就把它们组织在一起，它们就能同心协力，令行禁止，建造连人类也为之咋舌的复杂建筑。人们常认为智力是生物体内的、脑（神经节）内的玩意儿，是单独的有封闭边界的东西，这是一个错误。实际上，在任何一种生物社会中，智力都是开放的，个体智力通过种种外结构信息素、声媒介等构成一个大整体。\r\n江志丽记得自己当时说：人类智力的外结构主要是语言。\r\n对。遗憾的是，人们通常只把它看成是一种交流方式，而不是智力结构的有机部分。人类已经把语言发展得尽善尽美，并为此志满意得。"}}, {"id": "v14p08", "a": {"text": "方兰把床头摇高两寸，枕头垫到腰后。她伸手摸保温杯，拧开盖，水汽扑上鼻尖。走廊尽头有人推车经过，轮子碾过地砖缝，咔哒一响。\n\n“你哥走那天，井底还剩一层泥浆。”她抿了口水，“我蹲在灶房门口刮锅底，刮下来的糊糊兑水，一家四口分两碗。”女儿周瑾把陪护椅拉近床边，膝盖抵住床沿。窗外黑沉，楼下的路灯杆戳进夜空里，一根接一根往远处排。\n\n“那年旱了整整一百三十七天，咱村那口老井从端午见底，到秋分都没返上来。”方兰说话时手指在杯盖上画圈，“生产队分水，一人一瓢，瓢是葫芦剖的，边沿磨得发毛。”周瑾递过纸巾，她接过去擦嘴角，团成球攥在手心。\n\n“你姥爷让哥哥去邻村借水车。”方兰顿住，眼珠往天花板上移，“他走的时候穿一双布鞋，鞋底快磨穿了，脚后跟露在外头。”周瑾问后来呢，她摇头，说记不清是第几天了，只记得自己站在村口那棵槐树底下等，等日头从头顶挪到西边山梁。\n\n“我好像记岔了年份。”方兰忽然坐直，被子滑到腰上，“你姥爷那件褂子是蓝的，可我记得他穿黑棉袄送哥哥出门。”周瑾从手机相册翻出一张翻拍的老照片，屏幕凑到她眼前。照片里三个孩子站土墙根，中间那个男孩高半头，肩上挎一只军绿布包。\n\n“你看这包带子。”周瑾用指甲点了点屏幕，“我姑说这包是借的，还的时候包底破了个洞。”方兰把手机往远处推了推，眯眼辨认。照片边角发黄，男孩脚上确实是一双布鞋，鞋帮裂口处翻出白边，跟记忆里对得上。\n\n“那年份就没错。”她松口气，靠回枕头，“六零年，我十一。”周瑾把手机搁到床头柜，柜面摆着半碗凉粥、一板药片、一支电子体温计。方兰伸手够体温计，夹进腋下，胳膊贴着肋骨收紧。\n\n“哥哥走之前蹲在门槛上系鞋带。”她声音低下去，“鞋带是麻绳搓的，两根接一根，接头处有个疙瘩"}, "b": {"text": "第四章\r\n              教授带上小山提走了。生性内向的山提不愿离开父亲，但凯伦姑姑终于说服了他，并答应一星期后就回纽约陪他，山提才恋恋不舍地同她吻别。\r\n之后江志丽他们日以继夜地投人工作，他们已不再要求马高先生参加，因为他的文化素质已不能理解一些微妙之处。三名研究者几乎已达到心意相通的地步，有时他们会作一个接力游戏：江志丽先在脑中形成一个图像，比如沙滩风光，发送出去；松本好子加上一轮圆月后送给黎元德，黎元德再加上一朵浮云或雁阵返回给江志丽。几次循环后他们的脑中都有了这幅复杂的图像，于是爆发出一阵大笑。\r\n他们仍然只能传递图像而不能传送抽象的概念。不过在这上边也取得了一些进展，除了用传递文字的办法来传输思维外，还形成了一些约定俗成的符号，比如：头脑中画出一个感叹号表示赞成，问号表示反对，下括弧表示高兴，上括弧表示生气这些符号日渐丰富，以至于他们能开一场简单的讨论会了。\r\n晚上，高强度的脑力活动使三人都精疲力尽，但他们仍不愿结束。黎元德说：等到这种能力在全人类普及，你们想，那时人类会有什么感想？\r\n什么感想？\r\n他们一定非常可怜过去那些只会用语言传递思维的人类，就像我们可怜那些只会哼哼的猪崽。\r\n几个人都笑了。江志丽欣慰地说：对，这个发现肯定能改变世界。下一个时代将从我们的发现开始。\r\n回到住室，江志丽草草浴罢，躺在那张简陋的床上。她想这几天过于劳累，没有同教授联系，估计那儿仍未取得进展，否则教授会打电话的。她朦胧梦见自己已来到了未来，几个人在合力思考一个数学难题，就像旧人类在合力抬一根木头。碰到一个更难的题目，那就再唤来几十个人。这种无"}}, {"id": "v14p09", "a": {"text": "方兰把枕头垫高半寸，后背抵住摇起的床栏。肺部感染让她说话带喘，一句分作两截。“六零年，你舅舅十七。”女儿周宁正削苹果，果皮垂到膝盖上，一截一截断进塑料袋。她停住刀：“妈，六零年您才八岁，舅舅怎么会十七？”方兰愣住，手指在被面上捻了两下，指甲刮过棉布发出细响。那场大旱她记得清清楚楚，村口老井见了底，井壁的青苔干成卷曲的碎条，风一吹就往井心掉。\n\n“可能我记岔了年份。”方兰把被角往上拽了拽，盖住手腕。周宁放下苹果，从陪护床底下拖出帆布包，翻出一只铁皮饼干盒。盒盖锈了边，掀开时带落几片漆皮。里面压着黑白照片，背面用圆珠笔写着日期，数字洇开了花。方兰接过去凑近看，拇指摩挲照片里哥哥的圆脸。他站在打谷场边上，身后堆着半人高的干草垛，裤腿卷到膝盖上面。\n\n“你看这日期，六二年。”周宁指着背面一行蓝字。方兰摇头，说那字是你外婆写的，她写字爱把六写成歪脖子。照片里哥哥穿的粗布褂子她认得，左肩补过一块三角布，针脚斜着走。可大旱那年哥哥明明穿的是一件洗白了的蓝布衫。记忆里那件蓝布衫晾在院里的竹竿上，袖子被风吹得拍打晾绳，啪嗒啪嗒响了一整夜。\n\n“妈，您那天讲了多少回了。”周宁把照片收进盒里，动作很轻。方兰没接话，眼睛盯着天花板角落一块水渍。水渍形状像只歪嘴的碗，边缘泛黄，中间颜色深些。她忽然开口：“那天早上他出门挑水，扁担两头各挂一只木桶。桶底有块铁皮补丁，走起来叮当响。”周宁转过身来，手搁在床沿。“后来呢？”“后来井边围满了人，水越打越浑，他嫌排队慢，说要翻过后山梁去寻泉眼。”\n\n方兰停了一下，喉咙里咳出几声闷响。周宁递过搪瓷杯，她抿一口温水，杯底磕在床头柜上。“后山梁那条路长满酸枣棵，刺扎进裤腿里拔不出来。他拿镰刀开路，刀刃砍在石头上崩了个口子。”方兰把杯子递回去，手指碰到周宁的手背。“我追到梁底下喊他回来，他回头挥了挥手，肩上扁担一颤一颤。”周宁问：“然后您就再没见着他？”“没见着。"}, "b": {"text": "第七章\r\n              丰田车陡然下了公路，冲进一条山区便道，尖啸着左拐右转，石子在后轮处四散飞射。江志丽两眼发直，双手紧握方向盘。她并没有一定的行驶目的，她只是想用飞车的刺激麻醉自己的思维。\r\n她的视野中不是公路，而是一幅一幅的画面。一个紫色火蛇缠绕的金属笼子，然后是突然的、绝对的停顿；一辆正向深渊坠落的大道吉，它随后变成了一团火球；索雷尔教授捂住伤腿慢慢倾倒，但他的表情仍然带着令人愤恨的优越。\r\n她不由得又踩足了油门，汽车呼啸着在山路上颠簸跳荡，偶然遇上的逆行的车辆惊恐地躲到一边。20分钟后，她才放松了踏板，开始梳理自已的思路。\r\n现在她该怎么办？该往哪儿去？\r\n她恍然悟到，刚才一直啮噬心房的羞辱、绝望、愤恨，原来正基于这种无家可归的感觉。三年前负气离开祖国时，她已经对学校死水一潭的环境彻底厌倦了。她破釜沉舟，亲手斩断了所有退路，尤其是感情上的退路。在短短的三年里她已经从心理上真正融人了美国社会可惜，看来她是一厢情愿，这个世界并未接纳她。\r\n她想起不久前看到的一篇《纽约时报》社论，社论鼓吹要遏制日本，说尽管日本已经极度西方化，但是一旦欧美的西方文明和亚洲文明爆发冲突，日本最终还是要回到亚洲文明的家庭中去的。记得那时她曾为日本人悲哀。她接触到不少日本人，能感受到他们对西方文明的极度依赖，对其他黄种人潜意识的疏远。不知道这些对白人有恋母癖的日本人；看到这篇社论会作何感想。她也十分畏惧某些深不可测的美国人，他们在日常交往中爽朗、坦荡，像一群永远学不会世故的大孩子。他们真诚地向世人（包括印第安人、日本人、黑人）撒播友谊，但这并不妨碍他们冷静地计划着遏制日本、遏制中国一句话，他们知道必须保持自己的绝对优势，可以向别人普洒仁慈的优势，而绝不能落到依赖别人的仁慈的软弱地位。他们自认为是天生的世界领导人。"}}, {"id": "v14p10", "a": {"text": "方兰捏了捏被角，指尖蹭过粗布上凸起的线结。七楼病房的窗子朝西，午后晒进来的热气到夜里还没散尽，铁架床的漆皮剥落处蹭着她的小臂。女儿把折叠椅挪近床沿，替她掖了掖后背垫的枕头。\n\n“你舅舅走的那天，井底还剩一尺来深的水。”方兰嗓子里有痰，说话断断续续，“我端着木盆去舀，舀到第三盆就见了泥。队里派人去后山找泉眼，他跟着去了，走前把褂子脱下来盖在我头上。”\n\n女儿从包里摸出保温杯，旋开盖递过去。方兰抿一口温水，喉头咕噜响了一下。“那年我十四，他十七。大旱从开春撑到立秋，地里裂开的口子能塞进拳头。后来县里来了打井队，说山背后有地下水脉，要挑壮劳力去挖。”\n\n“您上回说是六二年？”女儿翻开手机备忘录。\n\n“六三年。”方兰把杯子推回去，手背蹭过女儿指节，“我记得清，那年我考上县中，学费两块五，家里拿不出。他临走前一夜在灶房蹲到后半夜，第二天兜里揣着借来的钱塞给我。”\n\n女儿没接话，拇指在屏幕上划了几下，翻出一张扫描的老照片。画面里一男一女并排站在土墙前，男的穿对襟白褂，女的扎两条辫子，墙根下摆着一只搪瓷脸盆。\n\n“这是您寄到杂志社那篇回忆文章配的图。”女儿把手机凑近些，“底下标注写的是六四年春。”\n\n方兰撑起半个身子，眯眼看屏幕。照片边角泛黄，土墙的裂缝里钻出一簇枯草。她认得那草，碱蓬，旱年里牲口都不啃。“这墙是咱家老屋东墙，拍照那天他刚领回工钱，给我扯了块蓝布做衬衫。”她手指戳了戳照片里男孩的袖口，“你看这补丁，我缝的，针脚歪歪扭扭。”\n\n“可标注写六四年。”\n\n“杂志社的人瞎填。”方兰躺回去，枕头窸窣响，“你舅舅走后第三年才修的东墙，原先那堵塌了半截，他走那年墙根还埋着个腌菜坛子。”\n\n女儿把照片放大，角落里有只坛子露出圆肚。她沉默一阵，指尖在屏幕上点了点。“坛子旁边蹲着一只猫，您记得咱家养过猫吗？”\n\n方兰愣住。记忆里老屋确实有只三花猫，总趴在灶台边等剩饭。可那猫是她哥走后第二年从邻村抱来的，不该出现在更早的照片里。“你姥爷抱回来的？”她语气发虚。"}, "b": {"text": "第二章\r\n              第二天早上，江志刚汪纽约机场乘上了德尔他航空公司的麦道飞机。不久，她就看到了连绵不断的落基山脉和著名的科罗拉多大峡谷，峡谷两侧，红黄两色的山崖壁立千尺。空中小姐热情地介绍亚利桑那州的旅游名胜，除了大峡谷外，还有著名的索诺兰彩色沙漠和几百万年前留下的化石林。\r\n飞机很快就在亚利桑那州首府府菲尼克斯降验，江面则租了一辆银云牌轿车，驱车向派克县开去。\r\n下午她找到了那个印第安人之家，它类似一个小型的自然保护区，坐落在一个山弯里，满坡是翠绿的黄松和长叶松，北美红雀和野云雀在林中鸣叫。路口立着一根2米高的神柢，但雕刻精美，显然是后人的仿造而不是真品。图腾旁还有一块低矮的铜制铭牌，简单地记述着印第安摩其部落的历史，及建立印第安人之家以保存印第安人文化的意义。江志丽取出理光相机照了两张，便匆匆上车。\r\n落日的余辉照着图腾柱上的面孔，志丽似乎感受到那双目光穿越时空的沧桑。她知道印第安人同中国人一样，同属蒙古人种，他们的语言也属于孤立语，他们和亚洲人一样，尿中含有－氨基异丁酸。据说，他们是在2万5千年前从亚洲出发，踏着串珠般的阿留申群岛和白令海峡的浮冰来到北美的。时间似乎已经淹没了一切痕迹，但生物学家从印第安人的线粒体DNA中，挖掘出了他们从北美的西部逐渐向东向南扩散直到南美洲的踪迹。北美印第安人在极盛时达到150万人，但白人殖民者的到来中断了这个过程。\r\n碑文中没有记下这段血迹斑斑的历史，志丽想，即使在以自由、平等、客观、公正著称的美国，历史的真实也是有限度的。不过，她并不想批评美国，毕竟，为贤者讳的传统在亚洲要更为浓厚一些。\r\n在山间公路上绕行了十分钟，她看见山脚下有一幢小小的二层楼房，这肯定就是马高先生所说的那个印第安民俗博物馆了。一个三十岁左右的男人在门口迎候，他穿着印第安人服装，但那显然是向游人展示的道具，就像中国的宋城饭店让女招待穿上簇新的宋朝服饰一样。"}}]};
+const LS = 'wf_eval2_' + D.tag;
+const ITEMS = D.pairs;
+const app = document.getElementById('app');
+function save(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
+function load(){try{return JSON.parse(localStorage.getItem(LS)||'null')}catch(e){return null}}
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
+function fresh(){
+  return {uid:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),
+          idx:0,ans:[],anno:{},t0:Date.now(),done:false};
+}
+// ?again=1 强制开新会话（同一个浏览器重测用）
+const AGAIN = /[?&]again=1/.test(location.search);
+let st = AGAIN ? fresh() : load();
+if(!st){ st=fresh(); }
+save(st);
+if(!st.anno) st.anno={};
+// 确定性题序与甲乙侧（同一 uid 重进结果一致）
+const ord = ITEMS.map((_,i)=>i).sort((x,y)=>hash(st.uid+'o'+x)-hash(st.uid+'o'+y));
+const flip = {}; ITEMS.forEach((it,i)=>{ flip[it.id] = hash(st.uid+'s'+i)%2; });
+let tick = Date.now();
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+ANNO.init({st: st, tag: D.tag, save: function(){ save(st); }});
+// 点评顺手存一份到云库（失败静默，结果码仍是权威通道）
+if (window.WFDB) WFDB.bind({tag: D.tag, uid: st.uid});
+ANNO.setSync(function(rows){ if (window.WFDB) WFDB.push(rows); });
+// 补发：上次没发成功的点评在 dbsync 的 outbox 里，这里把本地已有的也交过去（幂等）
+if (window.WFDB) WFDB.push(ANNO.dump());
+
+function intro(){
+  app.innerHTML = `<h1>文字评读（第 14 组）</h1><div class="card">
+  <p>共 <b>${ITEMS.length}</b> 组，每组两段文字。请两段都读完再选。</p>
+  <p>问题：<b>${esc(D.question)}</b></p>
+  <div class="hint"><b>可以划线点评：</b>用鼠标拖动（手机长按拖动）选中任意一段字，浮出的「划线并点评」一点就能写「想法」——
+  像微信读书那样，哪句别扭、哪句不像人写的，直接标在那几个字上。<br>
+  右下角「我的划线」里能回看、修改、一次复制全部点评。</div>
+  <p class="muted">不收集任何个人信息；只保存你的选择、划线点评、用时。点评会随结果码一起回传。</p></div>
+  <div class="btns"><button class="btn primary" id="go">开始</button></div>`;
+  document.getElementById('go').onclick=()=>{st.idx=0;save(st);item();};
+}
+function item(){
+  if(st.idx>=ITEMS.length) return done();
+  const it = ITEMS[ord[st.idx]];
+  const f = flip[it.id];
+  const left = f? it.b : it.a, right = f? it.a : it.b;
+  app.innerHTML = `<div class="muted">第 ${st.idx+1} / ${ITEMS.length} 组</div>
+  <div class="bar"><i style="width:${Math.round(st.idx/ITEMS.length*100)}%"></i></div>
+  <div class="q">${esc(D.question)}</div>
+  <div class="hint">选中一段字 → 点浮出的「划线并点评」。</div>
+  <div class="lbl">甲</div><div class="box" data-side="甲"></div>
+  <textarea class="sidenote" data-side="甲" placeholder="甲段：整体印象或哪里不像人写的（选填）"></textarea>
+  <div class="lbl">乙</div><div class="box" data-side="乙"></div>
+  <textarea class="sidenote" data-side="乙" placeholder="乙段：整体印象或哪里不像人写的（选填）"></textarea>
+  <div class="btns"><button class="btn primary" data-p="甲">选 甲</button>
+  <button class="btn" data-p="乙">选 乙</button></div>`;
+  ANNO.mount(app.querySelector('.box[data-side="甲"]'), it.id+'|甲', '第'+(st.idx+1)+'组 · 甲', left.text);
+  ANNO.mount(app.querySelector('.box[data-side="乙"]'), it.id+'|乙', '第'+(st.idx+1)+'组 · 乙', right.text);
+  // 每段一个段评框：输入即存草稿（换题/刷新都不丢）
+  st.notes = st.notes || {};
+  app.querySelectorAll('.sidenote').forEach(ta=>{
+    const key = it.id+'|'+ta.dataset.side;
+    ta.value = (st.notes[key]||'');
+    ta.addEventListener('input', ()=>{ st.notes[key]=ta.value.slice(0,300); save(st); });
+  });
+  tick = Date.now();
+  app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{
+    const noteOf = side => ((st.notes||{})[it.id+'|'+side]||'').trim();
+    const ms = Date.now()-tick;
+    const ans = {pid:it.id, pick:b.dataset.p, order:f, ms:ms,
+                 notes:{甲:noteOf('甲').slice(0,300), 乙:noteOf('乙').slice(0,300)}};
+    st.ans.push(ans);
+    if (window.WFDB) WFDB.pushAnswers([{item:it.id, pick:b.dataset.p, ord:f, ms:ms,
+                                        note_a:ans.notes['甲'], note_b:ans.notes['乙']}]);
+    st.idx++;save(st);
+    app.querySelectorAll('[data-p]').forEach(x=>x.disabled=true);
+    setTimeout(item,160);
+  });
+  window.scrollTo(0,0);
+}
+function payloadOf(){
+  return {tag:D.tag,uid:st.uid,answers:st.ans,anno:ANNO.dump(),
+          totalMs:Date.now()-st.t0,ua:navigator.userAgent.slice(0,160)};
+}
+function codeOf(){
+  return btoa(unescape(encodeURIComponent(JSON.stringify(payloadOf()))));
+}
+async function copyText(t){
+  try{ await navigator.clipboard.writeText(t); }
+  catch(e){
+    const a=document.createElement('textarea'); a.value=t; a.style.position='fixed'; a.style.opacity='0';
+    document.body.appendChild(a); a.select(); try{document.execCommand('copy')}catch(e2){} a.remove();
+  }
+}
+// 「查看我的结果码」：老用户回来也能拿到，不必重做
+function showCode(){
+  const box=document.getElementById('codebox');
+  const code=codeOf(), rep=ANNO.report(), n=ANNO.dump().length;
+  box.innerHTML=`<textarea id="ta" readonly>${esc(code)}</textarea>
+    <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
+    ${rep?'<div class="btns"><button class="btn" id="cpr">复制点评清单（'+n+' 处）</button></div>':''}`;
+  const ta=document.getElementById('ta');
+  document.getElementById('cp').onclick=async()=>{ ta.select(); await copyText(code);
+    document.getElementById('cp').textContent='已复制 ✓'; };
+  const cpr=document.getElementById('cpr');
+  if(cpr) cpr.onclick=async()=>{ await copyText(rep); cpr.textContent='已复制 ✓'; };
+}
+function redo(){
+  st=fresh(); save(st);
+  location.replace(location.pathname);   // 去掉 ?again=1，重新开始
+}
+function done(){
+  const anno = ANNO.dump();
+  if (window.WFDB) {   // 交卷时把判断与点评一起补发一次，堵住中途关页漏掉的
+    WFDB.push(anno);
+    WFDB.pushAnswers(st.ans.map(a => ({item:a.pid, pick:a.pick, ord:a.order, ms:a.ms,
+      note:a.note, note_a:((a.notes||{})['甲']||''), note_b:((a.notes||{})['乙']||'')})));
+  }
+  const code=codeOf();
+  st.done=true;save(st);
+  const rep = ANNO.report();
+  app.innerHTML=`<h1>已完成</h1><div class="card">
+  <p>请点下面按钮复制结果码，发回给邀请你的人。</p>
+  <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
+  <textarea id="ta" readonly>${esc(code)}</textarea>
+  ${rep?'<div class="btns"><button class="btn" id="cpr">复制点评清单（'+anno.length+' 处）</button></div>':''}
+  <p class="muted">按钮没反应就长按上面方框，全选复制。</p></div>`;
+  const ta=document.getElementById('ta');
+  document.getElementById('cp').onclick=async()=>{ta.select();
+    try{await navigator.clipboard.writeText(code)}catch(e){document.execCommand('copy')}
+    document.getElementById('cp').textContent='已复制 ✓';};
+  const cpr=document.getElementById('cpr');
+  if(cpr) cpr.onclick=async()=>{
+    try{await navigator.clipboard.writeText(rep)}catch(e){
+      const t=document.createElement('textarea'); t.value=rep; document.body.appendChild(t);
+      t.select(); try{document.execCommand('copy')}catch(e2){} t.remove();
+    }
+    cpr.textContent='已复制 ✓';
+  };
+}
+if(st.done){
+  app.innerHTML='<h1 class="ok">你已经完成了</h1><div class="card">'+
+    '<p>谢谢，可以关闭页面。</p>'+
+    '<div class="btns"><button class="btn" id="show">查看我的结果码</button></div>'+
+    '<div class="btns"><button class="btn" id="again">重新测评</button></div>'+
+    '<p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p>'+
+    '<div id="codebox"></div></div>';
+  document.getElementById('show').onclick=showCode;
+  document.getElementById('again').onclick=redo;
+}
+else if(st.idx>0 && st.idx<ITEMS.length) item(); else intro();
+</script>
+</body></html>

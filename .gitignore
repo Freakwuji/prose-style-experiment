@@ -53,3 +53,6 @@ Desktop.ini
 
 # 670 带重建缓存（485KB，可用 verdict_levels --fresh 重建）
 /results/human670_rows.json
+
+# 池生成日志
+/results/_pool_gen.log

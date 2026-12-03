@@ -1,0 +1,11 @@
+{
+ "file": "s4n13_20.md",
+ "prompt": "prompts_pool/s4n13.txt",
+ "seed": 104150,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1270,
+ "seconds": 9.7,
+ "generated_at": "2026-12-03T18:22:03+0800",
+ "blind": "提示词只含定性规则，不含任何指标数值"
+}

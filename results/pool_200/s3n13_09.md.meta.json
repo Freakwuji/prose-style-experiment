@@ -1,0 +1,11 @@
+{
+ "file": "s3n13_09.md",
+ "prompt": "prompts_pool/s3n13.txt",
+ "seed": 103139,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1058,
+ "seconds": 9.0,
+ "generated_at": "2026-12-03T18:20:37+0800",
+ "blind": "提示词只含定性规则，不含任何指标数值"
+}

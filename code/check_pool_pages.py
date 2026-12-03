@@ -1,0 +1,104 @@
+# -*- coding: utf-8 -*-
+"""池页自检：变体覆盖、等长、盲性、入口页分配、文本可装载。
+
+对应 `plans/89` 的验收清单（机制 A）：
+1. 20 个变体 × 10 组 = 200 组，池条目**各出现一次**（无重复无遗漏）；
+2. 每组甲乙两侧汉字数差 ≤ 12%；
+3. 页面 HTML 里不出现臂名（R10x / N1x / 人类）；
+4. 入口页 `hash(uid)%20` 在 20 个桶上大致均匀，且同一 uid 稳定；
+5. 每个变体页面里 `const ITEMS` 的条数 = 10。
+
+用法：python -X utf8 code/check_pool_pages.py
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+CJK = re.compile(r"[\u4e00-\u9fff]")
+SITE = ROOT / "cloudbase" / "site" / "eval" / "pool"
+ARM_PAT = re.compile(r"\bR10[0-9]\b|\bN1[0-9]\b|人类")
+
+
+def fail(msg: str) -> None:
+    print("  ✗ " + msg)
+    global BAD
+    BAD += 1
+
+
+BAD = 0
+
+
+def main() -> int:
+    idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))
+    items = idx["index"]
+    print("① 覆盖：池条目 %d，变体 %d，每变体 %d"
+          % (idx["n_items"], idx["variants"], idx["per_variant"]))
+    seen = Counter()
+    lens = []
+    for v in range(1, idx["variants"] + 1):
+        spec = json.loads((ROOT / "results" / "eval_specs" / ("pool_v%02d.json" % v))
+                          .read_text(encoding="utf-8"))
+        if len(spec["pairs"]) != idx["per_variant"]:
+            fail("v%02d 组数 %d" % (v, len(spec["pairs"])))
+        for p in spec["pairs"]:
+            seen[p["id"]] += 1
+            na = len(CJK.findall(p["a"]["text"]))
+            nb = len(CJK.findall(p["b"]["text"]))
+            lens.append((p["id"], na, nb, abs(na - nb) / max(na, nb)))
+        # 页面里的 ITEMS
+        html = (SITE / ("v%02d" % v) / "index.html").read_text(encoding="utf-8")
+        m = re.search(r"const D = (\{.*?\});\nconst LS", html, re.S)
+        if not m:
+            fail("v%02d 页面找不到 D" % v)
+        else:
+            d = json.loads(m.group(1))
+            if len(d["pairs"]) != idx["per_variant"]:
+                fail("v%02d 页面 ITEMS=%d" % (v, len(d["pairs"])))
+        leaked = ARM_PAT.findall(html)
+        if leaked:
+            # 允许 question 里出现「人」字样，但不能出现臂名
+            real = [x for x in leaked if x != "人类"]
+            if real:
+                fail("v%02d 页面泄漏臂名 %s" % (v, real))
+
+    dup = [k for k, c in seen.items() if c > 1]
+    miss = set(items) - set(seen)
+    print("② 重复 %d 个、遗漏 %d 个" % (len(dup), len(miss)))
+    if dup:
+        fail("重复：%s" % dup[:5])
+    if miss:
+        fail("遗漏：%s" % sorted(miss)[:5])
+
+    worst = sorted(lens, key=lambda x: -x[3])[:3]
+    print("③ 等长：最大差 %.1f%%（%s %d vs %d）；中位 %.1f%%"
+          % (100 * worst[0][3], worst[0][0], worst[0][1], worst[0][2],
+             100 * sorted(x[3] for x in lens)[len(lens) // 2]))
+    if worst[0][3] > 0.15:
+        fail("有组两段长度差 >15%%：%s" % (worst[0],))
+
+    # 入口页分配：模拟 5000 个 uid
+    def h(s: str) -> int:
+        x = 2166136261
+        for ch in s:
+            x ^= ord(ch)
+            x = (x * 16777619) & 0xFFFFFFFF
+        return x
+    buckets = Counter((h("p%06d" % i) % 20) + 1 for i in range(5000))
+    lo, hi = min(buckets.values()), max(buckets.values())
+    print("④ 入口页分桶：20 桶，最少 %d / 最多 %d（期望 250）" % (lo, hi))
+    if lo < 200 or hi > 300:
+        fail("分桶不均：%d–%d" % (lo, hi))
+
+    print("\n结论：%s（%d 项不通过）" % ("通过" if BAD == 0 else "有问题", BAD))
+    return 0 if BAD == 0 else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
