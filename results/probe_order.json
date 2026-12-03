@@ -1,0 +1,130 @@
+{
+ "seed": 20261203,
+ "n_human": 40,
+ "n_machine": 200,
+ "skipped_machine": 0,
+ "summary": {
+  "human": {
+   "O1": {
+    "label": "O1",
+    "n": 40,
+    "orig_median": 0.0,
+    "shuf_median": 0.0,
+    "d_median": 0.0,
+    "worse_frac": 0.25,
+    "sign_p_one_sided": 0.99966
+   },
+   "O3": {
+    "label": "O3",
+    "n": 40,
+    "orig_median": 636.24,
+    "shuf_median": 762.1,
+    "d_median": 125.85,
+    "worse_frac": 0.75,
+    "sign_p_one_sided": 0.001111
+   },
+   "O3long": {
+    "label": "O3long",
+    "n": 40,
+    "orig_median": 636.24,
+    "shuf_median": 741.67,
+    "d_median": 105.42,
+    "worse_frac": 0.825,
+    "sign_p_one_sided": 2.1e-05
+   },
+   "O": {
+    "label": "O",
+    "n": 40,
+    "orig_median": 636.24,
+    "shuf_median": 796.08,
+    "d_median": 159.84,
+    "worse_frac": 0.75,
+    "sign_p_one_sided": 0.001111
+   },
+   "S1": {
+    "orig_median": 40.0
+   }
+  },
+  "machine": {
+   "O1": {
+    "label": "O1",
+    "n": 200,
+    "orig_median": 48.78,
+    "shuf_median": 34.79,
+    "d_median": -14.0,
+    "worse_frac": 0.23,
+    "sign_p_one_sided": 1.0
+   },
+   "O3": {
+    "label": "O3",
+    "n": 200,
+    "orig_median": 925.0,
+    "shuf_median": 871.79,
+    "d_median": -53.21,
+    "worse_frac": 0.14,
+    "sign_p_one_sided": 1.0
+   },
+   "O3long": {
+    "label": "O3long",
+    "n": 200,
+    "orig_median": 913.04,
+    "shuf_median": 826.09,
+    "d_median": -86.96,
+    "worse_frac": 0.175,
+    "sign_p_one_sided": 1.0
+   },
+   "O": {
+    "label": "O",
+    "n": 200,
+    "orig_median": 974.68,
+    "shuf_median": 904.34,
+    "d_median": -70.33,
+    "worse_frac": 0.165,
+    "sign_p_one_sided": 1.0
+   },
+   "S1": {
+    "orig_median": 0.0
+   }
+  }
+ },
+ "groups": {
+  "human_orig": {
+   "median": 636.2,
+   "p5": 311.88,
+   "p95": 882.97
+  },
+  "human_shuf": {
+   "median": 796.1,
+   "p5": 517.08,
+   "p95": 972.06
+  },
+  "machine_orig": {
+   "median": 974.7,
+   "p5": 840.79,
+   "p95": 1081.57
+  }
+ },
+ "auc_human_vs_shuffled": 0.323,
+ "auc_machine_vs_human": 0.969,
+ "s1": {
+  "human_median": 40.0,
+  "machine_median": 0.0,
+  "human_zero": "12/40",
+  "machine_zero": "162/200",
+  "auc_machine_vs_human": 0.194
+ },
+ "confound_spearman": {
+  "O3_vs_dialogue_share": 0.079,
+  "O3_vs_S1": -0.266,
+  "O3_vs_mean_sentlen": 0.167
+ },
+ "threshold": 882.97,
+ "fp_human": 0.05,
+ "hit_shuffled": 0.325,
+ "hit_machine": 0.9,
+ "verdict": {
+  "order_sensitive_on_human": true,
+  "fp_ok": true,
+  "pass": true
+ }
+}
