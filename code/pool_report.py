@@ -29,6 +29,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import gate_axes as G                        # noqa: E402
 from probe_anad_vf import rate_vf            # noqa: E402
 from h6_summary import resolve as resolve_arm  # noqa: E402  「甲/乙 + ord → 臂名」的唯一权威实现
+from cue_taxonomy import CUES, parse          # noqa: E402  「不像人」的勾选清单（plans/98）
 
 
 MIN_VOTES = 6      # 判者侧实测：同一配对 6 次读数才稳定（收件箱 Q4 依据 R195）
@@ -63,6 +64,8 @@ def main() -> int:
                     help="附 场景×装置 表：机器胜率越低=越容易被一眼认出")
     ap.add_argument("--defects", action="store_true",
                     help="附缺陷谱诊断（Bc/Dc/A），只看装置侧、不参与判决")
+    ap.add_argument("--why", action="store_true",
+                    help="附「为什么觉得不像人」勾选统计（C1–C10，按被判为人的一侧对齐）")
     a = ap.parse_args()
 
     keys, idx = {}, {}
@@ -78,7 +81,7 @@ def main() -> int:
                 idx.update(json.loads(f.read_text(encoding="utf-8"))["index"])
             for kf in (ROOT / "results" / kdir).glob(pat):
                 keys.update(json.loads(kf.read_text(encoding="utf-8")))
-        rows = run_sql("select uid,item,pick,ord,tag from eval_answers "
+        rows = run_sql("select uid,item,pick,ord,tag,why from eval_answers "
                        "where tag like 'pool%' order by id")
         # 只保留本 wave 答案键里有的条目：wave=3 时旧 wave1/2 的票不该混进来
         # （早先这里没过滤，reads 出「34 条票」但按装置只有 14 条，看着像矛盾）
@@ -94,7 +97,7 @@ def main() -> int:
         if not single.exists():
             raise SystemExit("!! 没有 %s 的答案键：%s" % (a.tag, single))
         keys = json.loads(single.read_text(encoding="utf-8"))
-        rows = run_sql("select uid,item,pick,ord,tag from eval_answers "
+        rows = run_sql("select uid,item,pick,ord,tag,why from eval_answers "
                        "where tag='%s' order by id" % a.tag)
     n_h7 = sum(1 for r in rows if idx.get(r["item"], {}).get("instrument") == "h7")
     print("原始判断 %d 条（其中 h7 固定题 %d 条），评者 %d 人"
@@ -108,6 +111,8 @@ def main() -> int:
     uid_pick = defaultdict(lambda: Counter())      # uid → 该人的机器/人类 票数（按人聚合用）
     bad = 0
     h7_votes = 0
+    why_counts = defaultdict(Counter)   # 被拒一侧（机器/人类）→ cue code 计数
+    why_rows = 0
     for r in rows:
         it = r["item"]
         k = keys.get(it)
@@ -130,6 +135,14 @@ def main() -> int:
         per_item_u[it].add(u)
         dev_u[idx.get(it, {}).get("device", "?")].add(u)
         uid_pick[u][side] += 1
+        # 「另一段哪里不像人」的勾选：对齐到**被判为不像人**的那一侧
+        # （选了人类 ⇒ 被拒的是机器，勾的正是机器的毛病；选机器 ⇒ 被拒的是人类，作对照）
+        rej = "人类" if side == "机器" else "机器"
+        codes = parse(r.get("why") or "")
+        if codes:
+            why_rows += 1
+        for c in codes:
+            why_counts[rej][c] += 1
     if bad:
         print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)
     if h7_votes:
@@ -175,6 +188,25 @@ def main() -> int:
         n = c["机器"] + c["人类"]
         print("%-8s 机器 %3d / 人类 %3d（机器胜率 %.0f%%）"
               % (sc, c["机器"], c["人类"], 100.0 * c["机器"] / max(n, 1)))
+
+    if a.why:
+        tot = {k: sum(c.values()) for k, c in why_counts.items()}
+        print("\n== 为什么觉得不像人（%d 票有勾选；同一票可多选）" % why_rows)
+        print("%-4s %-14s %8s %8s" % ("code", "标签", "机器被拒", "人类被拒"))
+        from cue_taxonomy import LABEL as CUE_LABEL
+        rows_c = [(c[0], c[1]) for c in CUES] + [("C0", CUE_LABEL["C0"])]
+        for code, label in sorted(rows_c, key=lambda c: -why_counts["机器"].get(c[0], 0)):
+            m, h = why_counts["机器"].get(code, 0), why_counts["人类"].get(code, 0)
+            if not (m or h):
+                continue
+            print("%-4s %-14s %8d %8d" % (code, label, m, h))
+        print("提示：机器被拒那一列才会是「被看见的机器毛病」；人类被拒列是反向对照。")
+        legacy_m = {k: v for k, v in why_counts["机器"].items() if k not in {c[0] for c in CUES}}
+        legacy_h = {k: v for k, v in why_counts["人类"].items() if k not in {c[0] for c in CUES}}
+        if legacy_m or legacy_h:
+            print("（旧版页面的自由标签，未能映射到 code，单列备查）")
+            for k in sorted(set(legacy_m) | set(legacy_h)):
+                print("   %-14s %8d %8d" % (k, legacy_m.get(k, 0), legacy_h.get(k, 0)))
 
     if a.by_scene_device:
         by_sd = defaultdict(lambda: Counter())

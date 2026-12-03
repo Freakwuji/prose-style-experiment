@@ -34,6 +34,17 @@ KEYS = ROOT / "results" / "eval_keys"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from anno_ui import ANNO_CSS, ANNO_JS  # noqa: E402
+from cue_taxonomy import CUES          # noqa: E402
+
+
+def cues_html() -> str:
+    """把 cue_taxonomy 的清单渲染成可勾选按钮（code 存库，label 给人看）。"""
+    out = []
+    for code, label, note, eg in CUES:
+        tip = note + ("｜例：" + eg if eg else "")
+        out.append('<button data-w="%s" title="%s">%s</button>'
+                   % (code, tip.replace('"', "&quot;"), label))
+    return "".join(out)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -67,6 +78,9 @@ background:#f4f7ff;border:1px solid #d8e2f8;border-radius:10px}
 padding:7px 12px;font-size:14px;cursor:pointer;color:#1b1b1f}
 .why button:disabled{opacity:.45}
 .why button:active{background:#e8efff}
+.why button.on{background:#e8efff;border-color:#6f92d6;font-weight:600}
+.why .whynav{flex:0 0 100%;display:flex;gap:8px;margin-top:4px}
+.why .whynav button{flex:1}
 .bar{height:4px;background:#eee;border-radius:2px;overflow:hidden;margin:10px 0 18px}
 .bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
 .muted{color:var(--muted);font-size:14px}
@@ -138,7 +152,7 @@ function item(){
   <textarea class="sidenote" data-side="乙" placeholder="乙段：整体印象或哪里不像人写的（选填）"></textarea>
   <div class="btns"><button class="btn primary" data-p="甲">选 甲</button>
   <button class="btn" data-p="乙">选 乙</button></div>
-  <div class="why" data-why hidden><span class="whylab">哪里露馅的？（点一下就下一组，不点也行）</span><button data-w="排比堆叠">排比堆叠</button><button data-w="无主语">无主语</button><button data-w="省虚词（着/了）">省虚词</button><button data-w="比喻怪">比喻怪</button><button data-w="逻辑断">逻辑断</button><button data-w="说不清">说不清</button><button data-w="跳过">跳过</button></div>`;
+  <div class="why" data-why hidden><span class="whylab">另一段哪里不像人？（可多选；不勾也行）</span>__CUES__<div class="whynav"><button class="btn" data-skip>跳过</button><button class="btn primary" data-next>下一组</button></div></div>`;
   ANNO.mount(app.querySelector('.box[data-side="甲"]'), it.id+'|甲', '第'+(st.idx+1)+'组 · 甲', left.text);
   ANNO.mount(app.querySelector('.box[data-side="乙"]'), it.id+'|乙', '第'+(st.idx+1)+'组 · 乙', right.text);
   // 每段一个段评框：输入即存草稿（换题/刷新都不丢）
@@ -157,22 +171,36 @@ function item(){
     let done = false;
     const finish = (why) => {
       if (done) return; done = true;
-      const w = (why && why !== '跳过') ? String(why).slice(0,40) : '';
+      const raw = Array.isArray(why) ? why.join(',') : String(why || '');
+      const w = raw.indexOf('跳过') === 0 ? '' : raw.slice(0, 40);
       const ans = {pid:it.id, pick:pick, order:f, ms:ms, why:w,
                    notes:{甲:noteOf('甲').slice(0,300), 乙:noteOf('乙').slice(0,300)}};
       st.ans.push(ans);
       if (window.WFDB) WFDB.pushAnswers([{item:it.id, pick:pick, ord:f, ms:ms, why:w,
                                           note_a:ans.notes['甲'], note_b:ans.notes['乙']}]);
       st.idx++;save(st);
-      app.querySelectorAll('[data-p],[data-w]').forEach(x=>x.disabled=true);
+      app.querySelectorAll('[data-p],[data-w],[data-next],[data-skip]').forEach(x=>x.disabled=true);
       setTimeout(item,160);
     };
     app.querySelectorAll('[data-p]').forEach(x=>x.disabled=true);
     if (!whyEl) { finish(''); return; }
     whyEl.hidden = false;                    // 选完再露标签，不干扰判断
-    whyEl.querySelectorAll('[data-w]').forEach(c=>c.onclick=()=>finish(c.dataset.w));
-    setTimeout(()=>finish(''), 6000);        // 不勾也自动往下走，绝不卡住评者
-    window.addEventListener('pagehide', ()=>{ if(!done) finish(''); }, {once:true});  // 关页也留票
+    // 多选：点一下开关，点「下一组」提交；20 秒不动作自动往下走（绝不给评者卡住的机会）
+    const picked = new Set();
+    let timer = null;
+    const arm = () => { clearTimeout(timer); timer = setTimeout(()=>finish([...picked].join(',')), 20000); };
+    whyEl.querySelectorAll('[data-w]').forEach(c=>c.onclick=()=>{
+      const k = c.dataset.w;
+      if (picked.has(k)) { picked.delete(k); c.classList.remove('on'); }
+      else { picked.add(k); c.classList.add('on'); }
+      arm();
+    });
+    const nx = whyEl.querySelector('[data-next]');
+    if (nx) nx.onclick = ()=>finish([...picked].join(','));
+    const sk = whyEl.querySelector('[data-skip]');
+    if (sk) sk.onclick = ()=>finish('');
+    arm();
+    window.addEventListener('pagehide', ()=>{ if(!done) finish([...picked].join(',')); }, {once:true});  // 关页也留票
   });
   window.scrollTo(0,0);
 }
@@ -275,6 +303,7 @@ def main() -> int:
     out.mkdir(parents=True, exist_ok=True)
     html = (HTML.replace("__ANNO_CSS__", ANNO_CSS)
                 .replace("__ANNO_JS__", ANNO_JS)
+                .replace("__CUES__", cues_html())
                 .replace("__DATA__", json.dumps(data, ensure_ascii=False))
                 .replace("__TITLE__", spec.get("title", "文字评读")))
     (out / "index.html").write_text(html, encoding="utf-8")

@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 from anno_ui import ANNO_CSS, ANNO_JS        # noqa: E402
-from make_eval_page import HTML               # noqa: E402
+from make_eval_page import HTML, cues_html  # noqa: E402
 
 SITE = ROOT / "cloudbase" / "site"
 SPECS = ROOT / "results" / "eval_specs"
@@ -88,6 +88,7 @@ def main() -> int:
         data = {"tag": tag, "question": spec["question"], "pairs": pairs}
         html = (HTML.replace("__ANNO_CSS__", ANNO_CSS)
                     .replace("__ANNO_JS__", ANNO_JS)
+                    .replace("__CUES__", cues_html())
                     .replace("__DATA__", json.dumps(data, ensure_ascii=False))
                     .replace("__TITLE__", spec["title"]))
         # 池页专属：完成页挂「再来一套」，让同一评者能连续做多套（人少时的补数据办法）
