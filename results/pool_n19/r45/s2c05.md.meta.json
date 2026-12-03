@@ -1,0 +1,11 @@
+{
+ "file": "s2c05.md",
+ "tag": "r45",
+ "skel": "conn1",
+ "fill": "dense,charhook,nosim,nobare,nb2,oneclause,short2,holdobj,sim12",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 421,
+ "seconds": 5.0,
+ "generated_at": "2026-12-04T00:33:42+0800"
+}
