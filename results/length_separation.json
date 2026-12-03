@@ -4,42 +4,55 @@
    "len": 450,
    "n_human": 100,
    "n_machine": 11,
-   "human_median": 10.0,
-   "machine_median": 11,
-   "human_p90": 12.0,
-   "machine_above_p90": 0.0,
-   "auc": 0.642
+   "human_median_13": 10.0,
+   "machine_median_13": 11,
+   "human_median_14": 11.0,
+   "machine_median_14": 12,
+   "sep13": 0.642,
+   "sep14": 0.642,
+   "higher_13": "机器",
+   "higher_14": "机器"
   },
   {
    "len": 670,
    "n_human": 100,
    "n_machine": 134,
-   "human_median": 11.0,
-   "machine_median": 10.0,
-   "human_p90": 13.0,
-   "machine_above_p90": 0.0,
-   "auc": 0.404
+   "human_median_13": 11.0,
+   "machine_median_13": 10.0,
+   "human_median_14": 12.0,
+   "machine_median_14": 10.0,
+   "sep13": 0.596,
+   "sep14": 0.687,
+   "higher_13": "真人",
+   "higher_14": "真人"
   },
   {
    "len": 1000,
    "n_human": 100,
    "n_machine": 573,
-   "human_median": 11.0,
-   "machine_median": 10,
-   "human_p90": 13.0,
-   "machine_above_p90": 0.0,
-   "auc": 0.318
+   "human_median_13": 11.0,
+   "machine_median_13": 10,
+   "human_median_14": 12.0,
+   "machine_median_14": 10,
+   "sep13": 0.682,
+   "sep14": 0.72,
+   "higher_13": "真人",
+   "higher_14": "真人"
   },
   {
    "len": 1500,
    "n_human": 100,
    "n_machine": 169,
-   "human_median": 11.0,
-   "machine_median": 10,
-   "human_p90": 12.100000000000009,
-   "machine_above_p90": 3.6,
-   "auc": 0.338
+   "human_median_13": 11.0,
+   "machine_median_13": 10,
+   "human_median_14": 12.0,
+   "machine_median_14": 11,
+   "sep13": 0.662,
+   "sep14": 0.674,
+   "higher_13": "真人",
+   "higher_14": "真人"
   }
  ],
- "n_machine": 834
+ "n_machine": 834,
+ "note": "sep = max(AUC, 1-AUC)；13 轴 vs 加严格顶针的 14 轴，同批样本同参照"
 }

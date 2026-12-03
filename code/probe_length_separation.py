@@ -37,11 +37,16 @@ H_STATS = GATE["bands"]["H"]["stats"]
 LENGTHS = [450, 670, 1000, 1500]
 
 
-def inband(text: str) -> int | None:
+def inband(text: str, with_anad: bool = False) -> int | None:
     ax = G.axes(text)
     if not ax:
         return None
-    return sum(1 for k in G.ALL_AXES if H_STATS[k]["p10"] <= ax[k] <= H_STATS[k]["p90"])
+    n = sum(1 for k in G.ALL_AXES if H_STATS[k]["p10"] <= ax[k] <= H_STATS[k]["p90"])
+    if with_anad:
+        # 第 14 根轴：严格顶针（v3.15-e），单侧上界 3.0
+        from probe_anad_strict import rate_strict
+        n += 1 if rate_strict(text) <= 3.0 else 0
+    return n
 
 
 def auc(pos, neg) -> float:
@@ -65,27 +70,28 @@ def pct(vals, q):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--per", type=int, default=100)
+    ap.add_argument("--with-anad", action="store_true", help="只报 14 轴口径（默认两种都给）")
     a = ap.parse_args()
 
-    # 机器样本一次性算完（按汉字数缓存）
+    # 机器样本一次性算完：13 轴与 14 轴（+严格顶针）两种口径一起算，省一遍全量遍历
     mach = []
     for f in sorted(ROOT.glob("results/samples_*/*.md")):
         t = f.read_text(encoding="utf-8", errors="replace")
         n = len(CJK.findall(t))
         if n < 300:
             continue
-        ib = inband(t)
-        if ib is None:
+        i13 = inband(t, False)
+        if i13 is None:
             continue
-        mach.append({"file": f.name, "n": n, "in": ib})
+        mach.append({"file": f.name, "n": n, "in": i13, "in14": inband(t, True)})
     print("机器样本 %d 份（≥300 汉字）" % len(mach))
 
     corps = corpora()
     rnd = random.Random(31)
     rows = []
-    print("\n%-6s %5s %6s %6s %6s %6s %6s" % ("长度", "真人n", "机器n", "真人中位", "机器中位", "机器>P90", "AUC"))
+    print("\n%-6s %5s %6s %10s %10s %10s" % ("长度", "真人n", "机器n", "13轴分离", "14轴分离", "提升"))
     for L in LENGTHS:
-        hum = []
+        hum, hum14 = [], []
         for name, text in corps:
             got = 0
             tries = 0
@@ -94,36 +100,43 @@ def main() -> int:
                 e = excerpt(text, L, rnd)
                 if not e:
                     continue
-                ib = inband(e)
+                ib = inband(e, False)
                 if ib is None:
                     continue
                 hum.append(ib)
+                hum14.append(inband(e, True))
                 got += 1
         lo, hi = L * 0.8, L * 1.25
-        m = [x["in"] for x in mach if lo <= x["n"] <= hi]
-        if not hum or not m:
-            print("%-6d （样本不足：真人 %d / 机器 %d）" % (L, len(hum), len(m)))
+        m13 = [x["in"] for x in mach if lo <= x["n"] <= hi]
+        m14 = [x["in14"] for x in mach if lo <= x["n"] <= hi]
+        if not hum or not m13:
+            print("%-6d （样本不足：真人 %d / 机器 %d）" % (L, len(hum), len(m13)))
             continue
-        p90 = pct(hum, .90)
-        rows.append({"len": L, "n_human": len(hum), "n_machine": len(m),
-                     "human_median": st.median(hum), "machine_median": st.median(m),
-                     "human_p90": p90, "machine_above_p90": round(100.0 * sum(1 for x in m if x > p90) / len(m), 1),
-                     "auc": round(auc(m, hum), 3)})
-        print("%-6d %5d %6d %8.1f %8.1f %7.1f%% %6.3f" % (
-            L, len(hum), len(m), st.median(hum), st.median(m),
-            rows[-1]["machine_above_p90"], rows[-1]["auc"]))
+        s13 = max(auc(m13, hum), 1 - auc(m13, hum))
+        s14 = max(auc(m14, hum14), 1 - auc(m14, hum14))
+        rows.append({"len": L, "n_human": len(hum), "n_machine": len(m13),
+                     "human_median_13": st.median(hum), "machine_median_13": st.median(m13),
+                     "human_median_14": st.median(hum14), "machine_median_14": st.median(m14),
+                     "sep13": round(s13, 3), "sep14": round(s14, 3),
+                     "higher_13": "机器" if auc(m13, hum) > .5 else "真人",
+                     "higher_14": "机器" if auc(m14, hum14) > .5 else "真人"})
+        print("%-6d %5d %6d %10.3f %10.3f %+10.3f  %s / %s" % (
+            L, len(hum), len(m13), s13, s14, s14 - s13,
+            rows[-1]["higher_13"], rows[-1]["higher_14"]))
 
-    print("\n读法：AUC 0.5 = 完全分不开；0.7 = 随机挑一份机器、一份真人，七成能挑对。")
+    print("\n读法：分离度 = max(AUC, 1−AUC)，0.5 = 完全分不开。最后两列是「谁分更高」。")
     if rows:
-        best = max(rows, key=lambda r: r["auc"])
-        print("最大分离出现在 %d 字（AUC %.3f）" % (best["len"], best["auc"]))
-        if all(r["auc"] < 0.65 for r in rows):
-            print("⇒ 所有长度段 AUC 都 < 0.65：**换个长度救不了，这个指标本身分离力弱**")
-        elif best["auc"] > 0.75:
-            print("⇒ 长度会显著改变分离力，下一轮应当把文本拉到 %d 字以上再判" % best["len"])
+        print("13 轴基线：1000 字 sep=%.3f，670 字 sep=%.3f" % (
+            next(r["sep13"] for r in rows if r["len"] == 1000),
+            next(r["sep13"] for r in rows if r["len"] == 670)))
+        print("加入严格顶针后：1000 字 sep=%.3f，670 字 sep=%.3f" % (
+            next(r["sep14"] for r in rows if r["len"] == 1000),
+            next(r["sep14"] for r in rows if r["len"] == 670)))
 
     (ROOT / "results" / "length_separation.json").write_text(
-        json.dumps({"rows": rows, "n_machine": len(mach)}, ensure_ascii=False, indent=1),
+        json.dumps({"rows": rows, "n_machine": len(mach),
+                    "note": "sep = max(AUC, 1-AUC)；13 轴 vs 加严格顶针的 14 轴，同批样本同参照"},
+                   ensure_ascii=False, indent=1),
         encoding="utf-8")
     print("→ results/length_separation.json")
     return 0
