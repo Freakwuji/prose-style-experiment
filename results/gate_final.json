@@ -1,0 +1,227 @@
+{
+ "r36": {
+  "human": {
+   "median": 640,
+   "p90": 800,
+   "p95": 824,
+   "max": 857
+  },
+  "machine": {
+   "median": 905,
+   "p5": 767,
+   "p10": 800,
+   "min": 516
+  },
+  "auc": 0.967
+ },
+ "r37": {
+  "thr": {
+   "o3": 823.53,
+   "s1": 142.86,
+   "sp": 64,
+   "ax": 1.5
+  },
+  "human_pass": 80.5,
+  "machine_pass": 11.5,
+  "auc_max_over": 0.883,
+  "parts": {
+   "O3long": {
+    "human": 94.9,
+    "machine": 16.5
+   },
+   "S1": {
+    "human": 94.9,
+    "machine": 100.0
+   },
+   "句长p90": {
+    "human": 95.9,
+    "machine": 100.0
+   },
+   "轴距离": {
+    "human": 94.9,
+    "machine": 80.0
+   }
+  }
+ },
+ "r38": {
+  "hard_v01": {
+   "n_mix": 10,
+   "mix_pass": 30.0,
+   "hum_pass": 100.0
+  },
+  "hard_v02": {
+   "n_mix": 10,
+   "mix_pass": 40.0,
+   "hum_pass": 50.0
+  },
+  "hard_v03": {
+   "n_mix": 9,
+   "mix_pass": 66.7,
+   "hum_pass": 60.0
+  },
+  "hard_v04": {
+   "n_mix": 10,
+   "mix_pass": 60.0,
+   "hum_pass": 70.0
+  },
+  "xauth_v01": {
+   "n_mix": 10,
+   "mix_pass": 0.0,
+   "hum_pass": 90.0
+  },
+  "xauth_v02": {
+   "n_mix": 10,
+   "mix_pass": 20.0,
+   "hum_pass": 80.0
+  },
+  "xauth_v03": {
+   "n_mix": 10,
+   "mix_pass": 20.0,
+   "hum_pass": 80.0
+  },
+  "xauth_v04": {
+   "n_mix": 10,
+   "mix_pass": 30.0,
+   "hum_pass": 90.0
+  },
+  "c18b": {
+   "n_mix": 12,
+   "mix_pass": 66.7
+  }
+ },
+ "r39": {
+  "原稿": 16.0,
+  "合并句对": 1.0,
+  "句首加连接": 7.0,
+  "句子打乱": 39.0,
+  "长句拆两半": 12.0,
+  "改换行(4句/段)": 17.0,
+  "删引号": 20.0
+ },
+ "r40": {
+  "table": {
+   "O3long_max": 823.53,
+   "S1_max": 143,
+   "sent_p90_max": 64,
+   "axis_distance_max": 1.5,
+   "min_cjk": 250
+  },
+  "human_pass": 80.5,
+  "machine_pass": 11.5,
+  "auc": 0.883,
+  "adversarial_worst": [
+   "句子打乱",
+   39.0
+  ],
+  "packs": {
+   "hard_v01": {
+    "n_mix": 10,
+    "mix_pass": 30.0,
+    "hum_pass": 100.0
+   },
+   "hard_v02": {
+    "n_mix": 10,
+    "mix_pass": 40.0,
+    "hum_pass": 50.0
+   },
+   "hard_v03": {
+    "n_mix": 9,
+    "mix_pass": 66.7,
+    "hum_pass": 60.0
+   },
+   "hard_v04": {
+    "n_mix": 10,
+    "mix_pass": 60.0,
+    "hum_pass": 70.0
+   },
+   "xauth_v01": {
+    "n_mix": 10,
+    "mix_pass": 0.0,
+    "hum_pass": 90.0
+   },
+   "xauth_v02": {
+    "n_mix": 10,
+    "mix_pass": 20.0,
+    "hum_pass": 80.0
+   },
+   "xauth_v03": {
+    "n_mix": 10,
+    "mix_pass": 20.0,
+    "hum_pass": 80.0
+   },
+   "xauth_v04": {
+    "n_mix": 10,
+    "mix_pass": 30.0,
+    "hum_pass": 90.0
+   },
+   "c18b": {
+    "n_mix": 12,
+    "mix_pass": 66.7
+   }
+  },
+  "tune": {
+   "rows": [
+    {
+     "q": 0.85,
+     "human_pass": 50.8,
+     "machine_pass": 1.5,
+     "thr": {
+      "o3": 777.78,
+      "s1": 76.92,
+      "sp": 59,
+      "ax": 1.04
+     }
+    },
+    {
+     "q": 0.9,
+     "human_pass": 65.6,
+     "machine_pass": 5.5,
+     "thr": {
+      "o3": 800.0,
+      "s1": 100.0,
+      "sp": 61,
+      "ax": 1.25
+     }
+    },
+    {
+     "q": 0.95,
+     "human_pass": 80.5,
+     "machine_pass": 11.5,
+     "thr": {
+      "o3": 823.53,
+      "s1": 142.86,
+      "sp": 64,
+      "ax": 1.5
+     }
+    },
+    {
+     "q": 0.99,
+     "human_pass": 98.5,
+     "machine_pass": 26.5,
+     "thr": {
+      "o3": 857.14,
+      "s1": 214.29,
+      "sp": 75,
+      "ax": 2.0
+     }
+    }
+   ],
+   "best": {
+    "q": 0.99,
+    "human_pass": 98.5,
+    "machine_pass": 26.5,
+    "thr": {
+     "o3": 857.14,
+     "s1": 214.29,
+     "sp": 75,
+     "ax": 2.0
+    }
+   }
+  }
+ },
+ "meta": {
+  "seed": 20261203,
+  "n_human": 195,
+  "n_machine": 200
+ }
+}
