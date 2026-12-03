@@ -236,6 +236,50 @@ def rewrite(n: int) -> int:
     return 0
 
 
+def score_pair(files_a, files_b, label_a: str, label_b: str, out_json: str) -> dict:
+    """通用两组对照：中位逐指标比较（A vs B）。给后续方案复用。"""
+    import cohesion as K
+    import cue_detect as C
+    import defect_axes as D
+
+    def row(t: str) -> dict:
+        r = dict(K.rates(t))
+        cu = C.score(t) or {}
+        for code in ("C2", "C3", "C6"):
+            r[code] = float((cu.get(code) or {}).get("rate", 0) or 0)
+        for k, v in D.rates(t).items():
+            r["ax_" + k] = v
+        return r
+
+    A = [row(f.read_text(encoding="utf-8-sig")) for f in files_a]
+    B = [row(f.read_text(encoding="utf-8-sig")) for f in files_b]
+    if not A or not B:
+        raise SystemExit("!! 两组里有一组是空的：%s %d / %s %d" % (label_a, len(A), label_b, len(B)))
+    keys = [("S1", "S1 承接词 ↑像人"), ("O3", "O3 零重叠 ↓"), ("O1", "O1 悬空指代 ↓"),
+            ("C2", "C2 短句罗列 ↓"), ("C3", "C3 顶针 ↓"), ("C6", "C6 形容词裸用 ↓")]
+    print("%s %d 份 vs %s %d 份（中位）" % (label_a, len(A), label_b, len(B)))
+    print("  %-18s %9s %9s %9s" % ("指标", label_a, label_b, "变化"))
+    out = {}
+    for k, label in keys:
+        a = st.median([r[k] for r in A])
+        b = st.median([r[k] for r in B])
+        out[k] = {label_a: round(a, 1), label_b: round(b, 1), "delta": round(a - b, 1)}
+        print("  %-18s %9.1f %9.1f %+9.1f" % (label, a, b, a - b))
+    print("  --- 六轴（缺陷，越大越差）")
+    for ax in D.AXES:
+        a = st.median([r.get("ax_" + ax, 0) for r in A])
+        b = st.median([r.get("ax_" + ax, 0) for r in B])
+        out["ax_" + ax] = {label_a: round(a, 2), label_b: round(b, 2), "delta": round(a - b, 2)}
+        print("  %-18s %9.2f %9.2f %+9.2f" % (ax, a, b, a - b))
+    print("  长度中位：%s %d ／ %s %d 汉字"
+          % (label_a, st.median([r["n_hz"] for r in A]), label_b, st.median([r["n_hz"] for r in B])))
+    (ROOT / out_json).write_text(json.dumps(
+        {"a": label_a, "b": label_b, "n_a": len(A), "n_b": len(B), "median": out},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    print("→ " + out_json)
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=6, help="每场景份数")

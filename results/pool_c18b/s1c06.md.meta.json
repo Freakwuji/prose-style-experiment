@@ -1,0 +1,10 @@
+{
+ "file": "s1c06.md",
+ "patch": "方案C/b：骨架重写（衔接优先）",
+ "seed": 610106,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1302,
+ "seconds": 8.0,
+ "generated_at": "2026-12-03T21:51:34+0800"
+}

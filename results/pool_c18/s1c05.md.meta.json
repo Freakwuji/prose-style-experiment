@@ -1,0 +1,10 @@
+{
+ "file": "s1c05.md",
+ "patch": "方案C：提示词骨架重写（衔接优先，删互斥美学禁令）",
+ "seed": 610105,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1340,
+ "seconds": 8.5,
+ "generated_at": "2026-12-03T21:49:14+0800"
+}
