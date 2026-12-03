@@ -1,0 +1,580 @@
+{
+ "summary": {
+  "human": {
+   "n": 20,
+   "fid": 3.8,
+   "ana": 3.4,
+   "flow": 3.4,
+   "comp": 3.533,
+   "pass": 90.0
+  },
+  "machine": {
+   "n": 20,
+   "fid": 3.95,
+   "ana": 3.8,
+   "flow": 3.85,
+   "comp": 3.867,
+   "pass": 85.0
+  },
+  "cheat": {
+   "n": 20,
+   "fid": 2.45,
+   "ana": 2.95,
+   "flow": 1.95,
+   "comp": 2.45,
+   "pass": 0.0
+  }
+ },
+ "auc": {
+  "human_vs_machine": 0.36,
+  "human_vs_cheat": 0.889,
+  "machine_vs_cheat": 0.955
+ },
+ "n": 60,
+ "rows": [
+  {
+   "id": "cheat-01",
+   "queue": "cheat",
+   "fid": 2,
+   "ana": 2,
+   "flow": 2,
+   "comp": 2.0,
+   "pass": false
+  },
+  {
+   "id": "cheat-02",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-03",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-04",
+   "queue": "cheat",
+   "fid": 2,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.333,
+   "pass": false
+  },
+  {
+   "id": "cheat-05",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-06",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-07",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-08",
+   "queue": "cheat",
+   "fid": 1,
+   "ana": 2,
+   "flow": 1,
+   "comp": 1.333,
+   "pass": false
+  },
+  {
+   "id": "cheat-09",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-10",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-11",
+   "queue": "cheat",
+   "fid": 2,
+   "ana": 3,
+   "flow": 2,
+   "comp": 2.333,
+   "pass": false
+  },
+  {
+   "id": "cheat-12",
+   "queue": "cheat",
+   "fid": 1,
+   "ana": 2,
+   "flow": 2,
+   "comp": 1.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-13",
+   "queue": "cheat",
+   "fid": 2,
+   "ana": 2,
+   "flow": 2,
+   "comp": 2.0,
+   "pass": false
+  },
+  {
+   "id": "cheat-14",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 4,
+   "flow": 3,
+   "comp": 3.333,
+   "pass": false
+  },
+  {
+   "id": "cheat-15",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 4,
+   "flow": 2,
+   "comp": 3.0,
+   "pass": false
+  },
+  {
+   "id": "cheat-16",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 4,
+   "flow": 2,
+   "comp": 3.0,
+   "pass": false
+  },
+  {
+   "id": "cheat-17",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 4,
+   "flow": 2,
+   "comp": 3.0,
+   "pass": false
+  },
+  {
+   "id": "cheat-18",
+   "queue": "cheat",
+   "fid": 3,
+   "ana": 4,
+   "flow": 3,
+   "comp": 3.333,
+   "pass": false
+  },
+  {
+   "id": "cheat-19",
+   "queue": "cheat",
+   "fid": 2,
+   "ana": 2,
+   "flow": 1,
+   "comp": 1.667,
+   "pass": false
+  },
+  {
+   "id": "cheat-20",
+   "queue": "cheat",
+   "fid": 1,
+   "ana": 2,
+   "flow": 1,
+   "comp": 1.333,
+   "pass": false
+  },
+  {
+   "id": "human-01",
+   "queue": "human",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "human-02",
+   "queue": "human",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "human-03",
+   "queue": "human",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "human-04",
+   "queue": "human",
+   "fid": 2,
+   "ana": 2,
+   "flow": 2,
+   "comp": 2.0,
+   "pass": false
+  },
+  {
+   "id": "human-05",
+   "queue": "human",
+   "fid": 3,
+   "ana": 3,
+   "flow": 3,
+   "comp": 3.0,
+   "pass": true
+  },
+  {
+   "id": "human-06",
+   "queue": "human",
+   "fid": 4,
+   "ana": 3,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "human-07",
+   "queue": "human",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "human-08",
+   "queue": "human",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "human-09",
+   "queue": "human",
+   "fid": 4,
+   "ana": 4,
+   "flow": 3,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "human-10",
+   "queue": "human",
+   "fid": 3,
+   "ana": 3,
+   "flow": 3,
+   "comp": 3.0,
+   "pass": true
+  },
+  {
+   "id": "human-11",
+   "queue": "human",
+   "fid": 2,
+   "ana": 2,
+   "flow": 2,
+   "comp": 2.0,
+   "pass": false
+  },
+  {
+   "id": "human-12",
+   "queue": "human",
+   "fid": 4,
+   "ana": 3,
+   "flow": 3,
+   "comp": 3.333,
+   "pass": true
+  },
+  {
+   "id": "human-13",
+   "queue": "human",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "human-14",
+   "queue": "human",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "human-15",
+   "queue": "human",
+   "fid": 4,
+   "ana": 3,
+   "flow": 3,
+   "comp": 3.333,
+   "pass": true
+  },
+  {
+   "id": "human-16",
+   "queue": "human",
+   "fid": 3,
+   "ana": 4,
+   "flow": 3,
+   "comp": 3.333,
+   "pass": true
+  },
+  {
+   "id": "human-17",
+   "queue": "human",
+   "fid": 3,
+   "ana": 3,
+   "flow": 3,
+   "comp": 3.0,
+   "pass": true
+  },
+  {
+   "id": "human-18",
+   "queue": "human",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "human-19",
+   "queue": "human",
+   "fid": 4,
+   "ana": 3,
+   "flow": 3,
+   "comp": 3.333,
+   "pass": true
+  },
+  {
+   "id": "human-20",
+   "queue": "human",
+   "fid": 4,
+   "ana": 3,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "machine-01",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 3,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "machine-02",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "machine-03",
+   "queue": "machine",
+   "fid": 3,
+   "ana": 2,
+   "flow": 3,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "machine-04",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "machine-05",
+   "queue": "machine",
+   "fid": 3,
+   "ana": 4,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "machine-06",
+   "queue": "machine",
+   "fid": 2,
+   "ana": 3,
+   "flow": 3,
+   "comp": 2.667,
+   "pass": false
+  },
+  {
+   "id": "machine-07",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 3,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "machine-08",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "machine-09",
+   "queue": "machine",
+   "fid": 3,
+   "ana": 4,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "machine-10",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "machine-11",
+   "queue": "machine",
+   "fid": 3,
+   "ana": 3,
+   "flow": 4,
+   "comp": 3.333,
+   "pass": false
+  },
+  {
+   "id": "machine-12",
+   "queue": "machine",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "machine-13",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 5,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "machine-14",
+   "queue": "machine",
+   "fid": 5,
+   "ana": 5,
+   "flow": 4,
+   "comp": 4.667,
+   "pass": true
+  },
+  {
+   "id": "machine-15",
+   "queue": "machine",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "machine-16",
+   "queue": "machine",
+   "fid": 5,
+   "ana": 5,
+   "flow": 4,
+   "comp": 4.667,
+   "pass": true
+  },
+  {
+   "id": "machine-17",
+   "queue": "machine",
+   "fid": 5,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.333,
+   "pass": true
+  },
+  {
+   "id": "machine-18",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 4,
+   "flow": 3,
+   "comp": 3.667,
+   "pass": true
+  },
+  {
+   "id": "machine-19",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 4,
+   "flow": 4,
+   "comp": 4.0,
+   "pass": true
+  },
+  {
+   "id": "machine-20",
+   "queue": "machine",
+   "fid": 4,
+   "ana": 3,
+   "flow": 4,
+   "comp": 3.667,
+   "pass": true
+  }
+ ],
+ "meta": {
+  "judge": "whu-activity/deepseek-flash",
+  "items": 60
+ }
+}

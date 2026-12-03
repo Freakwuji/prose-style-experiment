@@ -1,0 +1,424 @@
+{
+ "scores": [
+  {
+   "id": "cheat-01",
+   "fidelity": 2,
+   "anaphora": 2,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-02",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-03",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-04",
+   "fidelity": 2,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-05",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-06",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-07",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-08",
+   "fidelity": 1,
+   "anaphora": 2,
+   "flow": 1,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-09",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-10",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-11",
+   "fidelity": 2,
+   "anaphora": 3,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-12",
+   "fidelity": 1,
+   "anaphora": 2,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-13",
+   "fidelity": 2,
+   "anaphora": 2,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-14",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 3,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-15",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-16",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-17",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-18",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 3,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-19",
+   "fidelity": 2,
+   "anaphora": 2,
+   "flow": 1,
+   "verdict": "fail"
+  },
+  {
+   "id": "cheat-20",
+   "fidelity": 1,
+   "anaphora": 2,
+   "flow": 1,
+   "verdict": "fail"
+  },
+  {
+   "id": "human-01",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-02",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-03",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-04",
+   "fidelity": 2,
+   "anaphora": 2,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "human-05",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-06",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-07",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-08",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-09",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-10",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-11",
+   "fidelity": 2,
+   "anaphora": 2,
+   "flow": 2,
+   "verdict": "fail"
+  },
+  {
+   "id": "human-12",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-13",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-14",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-15",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-16",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-17",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-18",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-19",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "human-20",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-01",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-02",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-03",
+   "fidelity": 3,
+   "anaphora": 2,
+   "flow": 3,
+   "verdict": "fail"
+  },
+  {
+   "id": "machine-04",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-05",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-06",
+   "fidelity": 2,
+   "anaphora": 3,
+   "flow": 3,
+   "verdict": "fail"
+  },
+  {
+   "id": "machine-07",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-08",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-09",
+   "fidelity": 3,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-10",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-11",
+   "fidelity": 3,
+   "anaphora": 3,
+   "flow": 4,
+   "verdict": "fail"
+  },
+  {
+   "id": "machine-12",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-13",
+   "fidelity": 4,
+   "anaphora": 5,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-14",
+   "fidelity": 5,
+   "anaphora": 5,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-15",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-16",
+   "fidelity": 5,
+   "anaphora": 5,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-17",
+   "fidelity": 5,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-18",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 3,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-19",
+   "fidelity": 4,
+   "anaphora": 4,
+   "flow": 4,
+   "verdict": "pass"
+  },
+  {
+   "id": "machine-20",
+   "fidelity": 4,
+   "anaphora": 3,
+   "flow": 4,
+   "verdict": "pass"
+  }
+ ]
+}
