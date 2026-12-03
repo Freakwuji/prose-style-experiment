@@ -29,9 +29,36 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 from defect_axes import CJK, rates   # noqa: E402
 from make_board import rows_of       # noqa: E402
+from h6_summary import resolve       # noqa: E402  「甲/乙 + ord → 臂名」的唯一权威实现
 
 TAG = "pool"
 MIN_N = 6
+
+
+def count_by_item(rows: list[dict], keys: dict) -> tuple[dict, int]:
+    """按组统计「机器被选 / 人类被选」，返回 (per, 跳过的坏行数)。
+
+    两个口径坑（2026-12-03 实测）：
+    1. 库里 `pick` 存的是**页面位置**「甲/乙」，不是边名；`ord`（'0'/'1' 字符串）决定
+       该次展示甲乙是否对调。必须一起还原，否则整体颠倒。
+    2. 早先这里直接把原始 pick 与 'a'/'b' 比 —— 等于**每一票都记成「人类」**：
+       p_machine 恒 0 ⇒ spearman 退化为 0.0，而它看起来像一份正常读数。
+       还原统一走 `h6_summary.resolve`（h7_report.py 同一条实现）。
+    回归口径：拿 h6 的真实 28 票（7 人）跑本函数，应得 机器 16 / 人类 12。
+    """
+    per = defaultdict(Counter)
+    bad = 0
+    for r in rows:
+        if r["item"] not in keys:
+            continue
+        try:
+            arm = resolve(keys, r["item"], (r.get("pick") or "").strip(),
+                          int(r.get("ord") or 0))
+        except (KeyError, ValueError):
+            bad += 1
+            continue
+        per[r["item"]]["机器" if arm != "人类" else "人类"] += 1
+    return per, bad
 
 
 def spearman(xs: list[float], ys: list[float]) -> float:
@@ -67,13 +94,9 @@ def main() -> int:
         keys.update(json.loads(f.read_text(encoding="utf-8")))
 
     rows = rows_of("select uid,item,pick,ord from eval_answers where tag='%s'" % TAG)
-    per = defaultdict(Counter)
-    for r in rows:
-        k = keys.get(r["item"])
-        if not k:
-            continue
-        mach = "a" if k["a"] != "人类" else "b"
-        per[r["item"]]["机器" if (r.get("pick") or "").lower() == mach else "人类"] += 1
+    per, bad = count_by_item(rows, keys)
+    if bad:
+        print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)
 
     usable = [it for it, c in per.items() if sum(c.values()) >= MIN_N]
     print("票：%d 条 / %d 人；被看到的组 %d 个，其中 n≥%d 的 %d 个"
