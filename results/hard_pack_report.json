@@ -1,0 +1,68 @@
+{
+ "build": {
+  "hard_v01": {
+   "device": "M50",
+   "dose": 0.5,
+   "n_pairs": 10,
+   "spec": "results\\eval_specs_hard\\hard_v01.json",
+   "keys": "results\\eval_keys_hard\\hard_v01.json"
+  },
+  "hard_v02": {
+   "device": "M50",
+   "dose": 0.5,
+   "n_pairs": 10,
+   "spec": "results\\eval_specs_hard\\hard_v02.json",
+   "keys": "results\\eval_keys_hard\\hard_v02.json"
+  },
+  "hard_v03": {
+   "device": "M20",
+   "dose": 0.2,
+   "n_pairs": 10,
+   "spec": "results\\eval_specs_hard\\hard_v03.json",
+   "keys": "results\\eval_keys_hard\\hard_v03.json"
+  },
+  "hard_v04": {
+   "device": "M20",
+   "dose": 0.2,
+   "n_pairs": 10,
+   "spec": "results\\eval_specs_hard\\hard_v04.json",
+   "keys": "results\\eval_keys_hard\\hard_v04.json"
+  }
+ },
+ "mode": "replace(等长替换，段首不明显)",
+ "check": {
+  "hard_v01": {
+   "device": "M50",
+   "o3long_auc": 0.87,
+   "cjk_ratio": 0.933,
+   "duplicates": 0,
+   "a_side_count": 5,
+   "n": 10
+  },
+  "hard_v02": {
+   "device": "M50",
+   "o3long_auc": 0.815,
+   "cjk_ratio": 0.955,
+   "duplicates": 0,
+   "a_side_count": 5,
+   "n": 10
+  },
+  "hard_v03": {
+   "device": "M20",
+   "o3long_auc": 0.75,
+   "cjk_ratio": 0.955,
+   "duplicates": 0,
+   "a_side_count": 5,
+   "n": 10
+  },
+  "hard_v04": {
+   "device": "M20",
+   "o3long_auc": 0.705,
+   "cjk_ratio": 1.0,
+   "duplicates": 0,
+   "a_side_count": 5,
+   "n": 10
+  }
+ },
+ "ok": true
+}
