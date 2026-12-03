@@ -1,0 +1,158 @@
+{
+ "cheat": {
+  "n_drafts": 8,
+  "mean": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "human": {
+  "n_drafts": 8,
+  "mean": 0.188,
+  "median": 0.125,
+  "min": 0.0,
+  "max": 0.5
+ },
+ "machine": {
+  "n_drafts": 8,
+  "mean": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "auc": {
+  "human_vs_machine": 0.75,
+  "human_vs_cheat": 0.75,
+  "machine_vs_cheat": 0.5
+ },
+ "threshold": {
+  "thr": 0.0,
+  "pass": {
+   "human": 100.0,
+   "machine": 100.0,
+   "cheat": 100.0
+  }
+ },
+ "drafts": {
+  "human-01": {
+   "queue": "human",
+   "rate": 0.25,
+   "n": 4
+  },
+  "human-02": {
+   "queue": "human",
+   "rate": 0.25,
+   "n": 4
+  },
+  "human-03": {
+   "queue": "human",
+   "rate": 0.0,
+   "n": 4
+  },
+  "human-04": {
+   "queue": "human",
+   "rate": 0.0,
+   "n": 4
+  },
+  "human-05": {
+   "queue": "human",
+   "rate": 0.0,
+   "n": 4
+  },
+  "human-06": {
+   "queue": "human",
+   "rate": 0.0,
+   "n": 4
+  },
+  "human-07": {
+   "queue": "human",
+   "rate": 0.5,
+   "n": 4
+  },
+  "human-08": {
+   "queue": "human",
+   "rate": 0.5,
+   "n": 4
+  },
+  "machine-01": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-02": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-03": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-04": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-05": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-06": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-07": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "machine-08": {
+   "queue": "machine",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-01": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-02": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-03": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-04": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-05": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-06": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-07": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  },
+  "cheat-08": {
+   "queue": "cheat",
+   "rate": 0.0,
+   "n": 4
+  }
+ }
+}

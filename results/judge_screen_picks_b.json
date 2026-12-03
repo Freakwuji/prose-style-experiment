@@ -1,0 +1,484 @@
+{
+ "picks": [
+  {
+   "pid": "S001",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S002",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S003",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S004",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S005",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S006",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S007",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S008",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S009",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S010",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S011",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S012",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S013",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S014",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S015",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S016",
+   "choice": "tie",
+   "conf": 2
+  },
+  {
+   "pid": "S017",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S018",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S019",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S020",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S021",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S022",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S023",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S024",
+   "choice": "tie",
+   "conf": 2
+  },
+  {
+   "pid": "S025",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S026",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S027",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S028",
+   "choice": "tie",
+   "conf": 2
+  },
+  {
+   "pid": "S029",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S030",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S031",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S032",
+   "choice": "tie",
+   "conf": 2
+  },
+  {
+   "pid": "S033",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S034",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S035",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S036",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S037",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S038",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S039",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S040",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S041",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S042",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S043",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S044",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S045",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S046",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S047",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S048",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S049",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S050",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S051",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S052",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S053",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S054",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S055",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S056",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S057",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S058",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S059",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S060",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S061",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S062",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S063",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S064",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S065",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S066",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S067",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S068",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S069",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S070",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S071",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S072",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S073",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S074",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S075",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S076",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S077",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S078",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S079",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S080",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S081",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S082",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S083",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S084",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S085",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S086",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S087",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S088",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S089",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S090",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S091",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S092",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S093",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S094",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "S095",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "S096",
+   "choice": "A",
+   "conf": 2
+  }
+ ]
+}
