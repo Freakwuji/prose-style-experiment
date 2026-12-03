@@ -119,7 +119,7 @@ def main() -> int:
     if "--render" in sys.argv:
         p = ROOT / "plans" / "175-能回答与不能回答-2026-12-04.md"
         head = ("# 本系列能回答什么 / 不能回答什么（R316–R320）\n\n"
-                "> 2026-12-04 09:35–09:55，s31。表格由 `code/claims.py --render` 生成；\n"
+                "> 表格由 `code/claims.py --render` 生成（时间以 git 提交时间为准）；\n"
                 "> `code/claims.py --check` 逐条回读证据文件，数字对不上即 FAIL。\n\n")
         p.write_text(head + render(), encoding="utf-8", newline="")
         print("→ %s" % p)
