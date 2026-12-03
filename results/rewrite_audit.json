@@ -1,0 +1,146 @@
+{
+ "rows": [
+  {
+   "rid": "R01",
+   "sim": 1.0,
+   "ident": true,
+   "period_src": 15,
+   "period_dst": 12,
+   "comma_src": 41,
+   "comma_dst": 44,
+   "para_src": 6,
+   "para_dst": 6
+  },
+  {
+   "rid": "R02",
+   "sim": 1.0,
+   "ident": true,
+   "period_src": 22,
+   "period_dst": 12,
+   "comma_src": 29,
+   "comma_dst": 39,
+   "para_src": 4,
+   "para_dst": 4
+  },
+  {
+   "rid": "R03",
+   "sim": 1.0,
+   "ident": true,
+   "period_src": 19,
+   "period_dst": 10,
+   "comma_src": 31,
+   "comma_dst": 40,
+   "para_src": 7,
+   "para_dst": 6
+  },
+  {
+   "rid": "R04",
+   "sim": 1.0,
+   "ident": true,
+   "period_src": 31,
+   "period_dst": 9,
+   "comma_src": 40,
+   "comma_dst": 56,
+   "para_src": 11,
+   "para_dst": 10
+  },
+  {
+   "rid": "R05",
+   "sim": 0.9746,
+   "ident": false,
+   "period_src": 25,
+   "period_dst": 12,
+   "comma_src": 27,
+   "comma_dst": 39,
+   "para_src": 4,
+   "para_dst": 4
+  },
+  {
+   "rid": "R06",
+   "sim": 0.9896,
+   "ident": false,
+   "period_src": 23,
+   "period_dst": 11,
+   "comma_src": 37,
+   "comma_dst": 49,
+   "para_src": 4,
+   "para_dst": 4
+  },
+  {
+   "rid": "R07",
+   "sim": 0.9572,
+   "ident": false,
+   "period_src": 26,
+   "period_dst": 12,
+   "comma_src": 36,
+   "comma_dst": 48,
+   "para_src": 5,
+   "para_dst": 5
+  },
+  {
+   "rid": "R08",
+   "sim": 0.9895,
+   "ident": false,
+   "period_src": 24,
+   "period_dst": 13,
+   "comma_src": 43,
+   "comma_dst": 54,
+   "para_src": 6,
+   "para_dst": 6
+  },
+  {
+   "rid": "R09",
+   "sim": 0.9805,
+   "ident": false,
+   "period_src": 38,
+   "period_dst": 14,
+   "comma_src": 32,
+   "comma_dst": 55,
+   "para_src": 8,
+   "para_dst": 1
+  },
+  {
+   "rid": "R10",
+   "sim": 0.9979,
+   "ident": false,
+   "period_src": 22,
+   "period_dst": 13,
+   "comma_src": 36,
+   "comma_dst": 45,
+   "para_src": 9,
+   "para_dst": 1
+  },
+  {
+   "rid": "R11",
+   "sim": 0.9958,
+   "ident": false,
+   "period_src": 26,
+   "period_dst": 13,
+   "comma_src": 38,
+   "comma_dst": 51,
+   "para_src": 7,
+   "para_dst": 1
+  },
+  {
+   "rid": "R12",
+   "sim": 1.0,
+   "ident": true,
+   "period_src": 23,
+   "period_dst": 13,
+   "comma_src": 29,
+   "comma_dst": 39,
+   "para_src": 4,
+   "para_dst": 1
+  }
+ ],
+ "identical_after_strip": 5,
+ "sim_mean": 0.9904,
+ "period": [
+  294,
+  144
+ ],
+ "para": [
+  75,
+  49
+ ]
+}
