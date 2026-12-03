@@ -42,7 +42,7 @@ def main() -> int:
     steps = [("regress.py", "--json")]
     if not fast:
         steps += [("pipeline_v4.py", "--json")]
-    steps += [("ledger_page.py", "--write"), ("ledger_verify.py", "")]
+    steps += [("ledger_page.py", "--write"), ("ledger_verify.py", ""), ("judge_precheck.py", "--selftest")]
     rc = {}
     for script, flag in steps:
         rc[script] = run(script, flag) if flag else run(script)
