@@ -1,0 +1,2332 @@
+{
+ "n": 200,
+ "target": 670,
+ "median_in": 10.0,
+ "mean_in": 10.285,
+ "full13": 21,
+ "corr_quote": -0.408,
+ "rows": [
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "comma_per_sent",
+    "sent_cv",
+    "para_end_cv"
+   ],
+   "quote_pct": 1.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 14.0,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 7,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "quote_len",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 63.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 12,
+   "out": [
+    "n_para"
+   ],
+   "quote_pct": 0.1,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_ratio"
+   ],
+   "quote_pct": 3.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "three_short"
+   ],
+   "quote_pct": 34.2,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "comma_per_sent",
+    "sent_cv",
+    "sim_per1k"
+   ],
+   "quote_pct": 19.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 9.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 12.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "quote_len",
+    "para_end_cv"
+   ],
+   "quote_pct": 50.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "quote_len"
+   ],
+   "quote_pct": 39.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 29.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 5,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "quote_len",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 80.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "sent_cv"
+   ],
+   "quote_pct": 28.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "para_end_pron%"
+   ],
+   "quote_pct": 21.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "sent_cv",
+    "three_short"
+   ],
+   "quote_pct": 26.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "sim_per1k",
+    "para_end_cv"
+   ],
+   "quote_pct": 29.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct",
+    "quote_pct"
+   ],
+   "quote_pct": 54.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "quote_len",
+    "sim_per1k"
+   ],
+   "quote_pct": 23.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_mean",
+    "para_end_cv"
+   ],
+   "quote_pct": 27.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 7,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "quote_len",
+    "para_end_ratio"
+   ],
+   "quote_pct": 32.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sim_per1k"
+   ],
+   "quote_pct": 1.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 17.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "sent_cv",
+    "quote_pct",
+    "three_short",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 48.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "quote_len"
+   ],
+   "quote_pct": 11.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "para_mean",
+    "sent_cv",
+    "short4_pct",
+    "three_short",
+    "para_end_short10%"
+   ],
+   "quote_pct": 32.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "quote_pct",
+    "quote_len",
+    "sim_per1k"
+   ],
+   "quote_pct": 72.3,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "para_end_cv"
+   ],
+   "quote_pct": 12.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "quote_len",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 43.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_len",
+    "para_end_ratio"
+   ],
+   "quote_pct": 18.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 4,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 61.9,
+   "strict": 2.99,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "quote_len"
+   ],
+   "quote_pct": 28.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "n_para",
+    "quote_len"
+   ],
+   "quote_pct": 23.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "quote_pct"
+   ],
+   "quote_pct": 47.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_len",
+    "sim_per1k"
+   ],
+   "quote_pct": 29.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "quote_len",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 65.4,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 13.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 35.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "n_para",
+    "para_mean"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "para_end_ratio"
+   ],
+   "quote_pct": 1.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 44.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 6,
+   "out": [
+    "comma_per_sent",
+    "short4_pct",
+    "quote_pct",
+    "quote_len",
+    "sim_per1k",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 58.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 30.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 29.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 6,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "quote_len",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 63.7,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 8,
+   "out": [
+    "para_mean",
+    "short4_pct",
+    "quote_pct",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 62.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "刘慈欣"
+  },
+  {
+   "in": 10,
+   "out": [
+    "quote_pct",
+    "quote_len",
+    "para_end_cv"
+   ],
+   "quote_pct": 51.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "n_para",
+    "para_mean"
+   ],
+   "quote_pct": 1.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv",
+    "para_end_cv"
+   ],
+   "quote_pct": 3.8,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "short4_pct"
+   ],
+   "quote_pct": 23.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_cv"
+   ],
+   "quote_pct": 3.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 33.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 10,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "para_end_ratio"
+   ],
+   "quote_pct": 0.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "n_para"
+   ],
+   "quote_pct": 1.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 7,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "quote_len",
+    "para_end_cv"
+   ],
+   "quote_pct": 10.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "quote_pct"
+   ],
+   "quote_pct": 54.1,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv",
+    "para_end_ratio"
+   ],
+   "quote_pct": 19.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "sim_per1k"
+   ],
+   "quote_pct": 25.1,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "n_para",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv",
+    "sim_per1k",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_pct",
+    "sim_per1k"
+   ],
+   "quote_pct": 49.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "short4_pct",
+    "quote_pct"
+   ],
+   "quote_pct": 44.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 25.9,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_pct",
+    "quote_len"
+   ],
+   "quote_pct": 47.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 8,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 23.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "quote_len",
+    "sim_per1k"
+   ],
+   "quote_pct": 40.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_len",
+    "sim_per1k"
+   ],
+   "quote_pct": 30.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv",
+    "sim_per1k",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "sim_per1k",
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "short4_pct",
+    "para_end_ratio"
+   ],
+   "quote_pct": 26.3,
+   "strict": 4.48,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "para_end_ratio",
+    "para_end_short10%"
+   ],
+   "quote_pct": 28.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 0.0,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_cv"
+   ],
+   "quote_pct": 27.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "short4_pct"
+   ],
+   "quote_pct": 10.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 37.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "quote_pct",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 60.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "short4_pct"
+   ],
+   "quote_pct": 2.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "n_para",
+    "sim_per1k"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "quote_pct",
+    "quote_len",
+    "sim_per1k",
+    "para_end_ratio"
+   ],
+   "quote_pct": 56.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "para_mean",
+    "short4_pct",
+    "three_short",
+    "para_end_ratio"
+   ],
+   "quote_pct": 30.4,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "para_mean",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_len",
+    "sim_per1k"
+   ],
+   "quote_pct": 35.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 43.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 27.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "short4_pct"
+   ],
+   "quote_pct": 7.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 40.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_mean",
+    "sent_cv"
+   ],
+   "quote_pct": 30.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sim_per1k"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 10,
+   "out": [
+    "quote_pct",
+    "quote_len",
+    "para_end_cv"
+   ],
+   "quote_pct": 69.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sim_per1k"
+   ],
+   "quote_pct": 7.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "何夕"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 67.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "short4_pct",
+    "three_short"
+   ],
+   "quote_pct": 19.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 8,
+   "out": [
+    "sent_cv",
+    "quote_len",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 42.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 17.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "short4_pct",
+    "para_end_short10%"
+   ],
+   "quote_pct": 22.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 33.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_cv"
+   ],
+   "quote_pct": 20.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_ratio"
+   ],
+   "quote_pct": 18.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "three_short"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 66.1,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "three_short",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 26.9,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "quote_pct",
+    "para_end_cv"
+   ],
+   "quote_pct": 61.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "three_short",
+    "para_end_cv",
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 6,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "quote_len",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 78.8,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "quote_len",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 52.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 6,
+   "out": [
+    "comma_per_sent",
+    "quote_pct",
+    "quote_len",
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 56.3,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "n_para",
+    "para_mean",
+    "para_end_ratio"
+   ],
+   "quote_pct": 15.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "n_para",
+    "comma_per_sent",
+    "para_end_ratio"
+   ],
+   "quote_pct": 10.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 45.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 7,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 8.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 24.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "comma_per_sent"
+   ],
+   "quote_pct": 1.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 48.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "quote_len"
+   ],
+   "quote_pct": 18.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 35.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "quote_len"
+   ],
+   "quote_pct": 30.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 26.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "short4_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 38.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 6,
+   "out": [
+    "comma_per_sent",
+    "quote_len",
+    "sim_per1k",
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 38.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_cv"
+   ],
+   "quote_pct": 0.4,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 16.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sim_per1k"
+   ],
+   "quote_pct": 12.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 8,
+   "out": [
+    "short4_pct",
+    "quote_pct",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 79.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 36.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "three_short",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 25.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sent_cv",
+    "short4_pct"
+   ],
+   "quote_pct": 19.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "short4_pct",
+    "three_short",
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "three_short",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 36.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_cv"
+   ],
+   "quote_pct": 0.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "sent_cv"
+   ],
+   "quote_pct": 19.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 21.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 18.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "quote_pct",
+    "quote_len",
+    "para_end_ratio",
+    "para_end_short10%"
+   ],
+   "quote_pct": 62.6,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_end_ratio"
+   ],
+   "quote_pct": 1.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 2.99,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 10,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 13.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 8,
+   "out": [
+    "sim_per1k",
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 25.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 25.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "王晋康"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_mean",
+    "para_end_ratio"
+   ],
+   "quote_pct": 11.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "sim_per1k"
+   ],
+   "quote_pct": 15.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "comma_per_sent",
+    "short4_pct",
+    "quote_pct",
+    "sim_per1k"
+   ],
+   "quote_pct": 43.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 1.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 7,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sim_per1k",
+    "para_end_ratio",
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 1.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "para_mean",
+    "sim_per1k",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 2.0,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 8,
+   "out": [
+    "sent_cv",
+    "quote_pct",
+    "quote_len",
+    "sim_per1k",
+    "three_short"
+   ],
+   "quote_pct": 44.6,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 9.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "para_mean"
+   ],
+   "quote_pct": 16.8,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 18.9,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "short4_pct"
+   ],
+   "quote_pct": 42.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "three_short"
+   ],
+   "quote_pct": 13.9,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sim_per1k",
+    "three_short"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_mean",
+    "comma_per_sent"
+   ],
+   "quote_pct": 3.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 24.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "sim_per1k",
+    "para_end_ratio"
+   ],
+   "quote_pct": 28.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 2.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "comma_per_sent",
+    "three_short",
+    "para_end_pron%"
+   ],
+   "quote_pct": 32.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "three_short"
+   ],
+   "quote_pct": 9.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 7,
+   "out": [
+    "n_para",
+    "para_mean",
+    "sent_cv",
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "three_short"
+   ],
+   "quote_pct": 20.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 10.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 35.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "quote_pct"
+   ],
+   "quote_pct": 46.6,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_mean",
+    "three_short"
+   ],
+   "quote_pct": 30.3,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sim_per1k"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "para_end_ratio",
+    "para_end_pron%"
+   ],
+   "quote_pct": 12.7,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 8,
+   "out": [
+    "quote_pct",
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "quote_pct": 70.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "short4_pct"
+   ],
+   "quote_pct": 6.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 8,
+   "out": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "para_end_ratio",
+    "para_end_pron%"
+   ],
+   "quote_pct": 0.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sim_per1k"
+   ],
+   "quote_pct": 9.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "n_para",
+    "comma_per_sent",
+    "sim_per1k",
+    "para_end_ratio"
+   ],
+   "quote_pct": 1.9,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "short4_pct",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 2.8,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 3.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 13,
+   "out": [],
+   "quote_pct": 1.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "comma_per_sent",
+    "short4_pct"
+   ],
+   "quote_pct": 8.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "comma_per_sent",
+    "sent_cv",
+    "para_end_cv"
+   ],
+   "quote_pct": 4.2,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "three_short",
+    "para_end_ratio"
+   ],
+   "quote_pct": 4.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 11,
+   "out": [
+    "sim_per1k",
+    "para_end_ratio"
+   ],
+   "quote_pct": 3.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "comma_per_sent"
+   ],
+   "quote_pct": 15.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "three_short",
+    "para_end_ratio"
+   ],
+   "quote_pct": 0.0,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "para_end_ratio",
+    "para_end_cv"
+   ],
+   "quote_pct": 0.5,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 12,
+   "out": [
+    "sent_cv"
+   ],
+   "quote_pct": 0.3,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "para_mean",
+    "three_short",
+    "para_end_ratio"
+   ],
+   "quote_pct": 13.8,
+   "strict": 1.49,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 9,
+   "out": [
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "para_end_ratio"
+   ],
+   "quote_pct": 2.1,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  },
+  {
+   "in": 10,
+   "out": [
+    "sent_cv",
+    "short4_pct",
+    "para_end_ratio"
+   ],
+   "quote_pct": 0.4,
+   "strict": 0.0,
+   "n_cjk": 670,
+   "author": "韩松"
+  }
+ ]
+}
