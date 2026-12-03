@@ -1,0 +1,34 @@
+[
+ {
+  "file": "s1_r1404.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1404,
+  "device": "results/prompts_r103/s1n14.txt",
+  "prompt_sha16": "d1d3bbd5b91461d6"
+ },
+ {
+  "file": "s1_r1405.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1405,
+  "device": "results/prompts_r103/s1n14.txt",
+  "prompt_sha16": "d1d3bbd5b91461d6"
+ },
+ {
+  "file": "s2_r1406.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1406,
+  "device": "results/prompts_r103/s2n14.txt",
+  "prompt_sha16": "2e3949ad049f9ef9"
+ },
+ {
+  "file": "s2_r1407.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1407,
+  "device": "results/prompts_r103/s2n14.txt",
+  "prompt_sha16": "2e3949ad049f9ef9"
+ }
+]
