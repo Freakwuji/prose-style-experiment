@@ -31,16 +31,46 @@
    "human_fr_strict": 0.2
   },
   {
-   "thr": 4.5,
-   "human_fr_word": 0.4,
-   "machine_hit_word": 26.5,
-   "human_fr_strict": 0.2
-  },
-  {
    "thr": 5.0,
    "human_fr_word": 0.4,
    "machine_hit_word": 24.0,
    "human_fr_strict": 0.2
+  },
+  {
+   "thr": 5.35,
+   "human_fr_word": 0.2,
+   "machine_hit_word": 22.1,
+   "human_fr_strict": 0.0
+  },
+  {
+   "thr": 6.0,
+   "human_fr_word": 0.0,
+   "machine_hit_word": 20.1,
+   "human_fr_strict": 0.0
+  },
+  {
+   "thr": 7.0,
+   "human_fr_word": 0.0,
+   "machine_hit_word": 17.4,
+   "human_fr_strict": 0.0
+  },
+  {
+   "thr": 8.0,
+   "human_fr_word": 0.0,
+   "machine_hit_word": 15.2,
+   "human_fr_strict": 0.0
+  },
+  {
+   "thr": 10.0,
+   "human_fr_word": 0.0,
+   "machine_hit_word": 11.7,
+   "human_fr_strict": 0.0
+  },
+  {
+   "thr": 12.0,
+   "human_fr_word": 0.0,
+   "machine_hit_word": 8.8,
+   "human_fr_strict": 0.0
   }
  ],
  "n_human": 480,

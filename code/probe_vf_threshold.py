@@ -26,7 +26,7 @@ from probe_anad_vf import rate_vf     # noqa: E402
 from probe_anad_strict import rate_strict, window_texts   # noqa: E402
 
 CJK = G.CJK
-THRESH = [2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0]
+THRESH = [2.0, 2.5, 3.0, 3.5, 4.0, 5.0, 5.35, 6.0, 7.0, 8.0, 10.0, 12.0]
 
 
 def main() -> int:
