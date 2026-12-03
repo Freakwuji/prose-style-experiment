@@ -1,0 +1,62 @@
+[
+ {
+  "uid": "emx6fa1dutwy58d",
+  "item": "p1",
+  "side": "甲",
+  "start_off": "295",
+  "end_off": "306",
+  "sent_text": "像一根绳子绷紧了又松开",
+  "kind": "comment",
+  "comment": "没有人类会使用这种比喻"
+ },
+ {
+  "uid": "emx6fl7ece84qxt",
+  "item": "p4",
+  "side": "乙",
+  "start_off": "22",
+  "end_off": "28",
+  "sent_text": "铜芯塞进盘仓",
+  "kind": "comment",
+  "comment": "主语？这一段的主人公“把铜芯塞进盘仓”显得比较合适"
+ },
+ {
+  "uid": "emx6fl7ece84qxt",
+  "item": "p4",
+  "side": "乙",
+  "start_off": "44",
+  "end_off": "54",
+  "sent_text": "一起晃，晃出一层薄响",
+  "kind": "comment",
+  "comment": "同样的“晃，晃”出现在首尾交接之处"
+ },
+ {
+  "uid": "emx6fl7ece84qxt",
+  "item": "p4",
+  "side": "甲",
+  "start_off": "582",
+  "end_off": "592",
+  "sent_text": "加氯间的墙面挂一张表",
+  "kind": "comment",
+  "comment": "人类一般会用“挂着”，不会省略“着”"
+ },
+ {
+  "uid": "emx6fl7ece84qxt",
+  "item": "p4",
+  "side": "甲",
+  "start_off": "610",
+  "end_off": "616",
+  "sent_text": "一项一项填满",
+  "kind": "comment",
+  "comment": "同样，主语不当。填满什么？或者什么被填满？语法结构怪异"
+ },
+ {
+  "uid": "emx6fl7ece84qxt",
+  "item": "p4",
+  "side": "甲",
+  "start_off": "696",
+  "end_off": "773",
+  "sent_text": "小袁守在泵房里连值了三个夜班，夜班时小袁将椅子搬到流量计跟前坐，坐一整夜，眼睛盯住那支浮子，浮子往下掉一毫米就起身去拧阀门，拧完回来再坐。一整夜不许合眼。",
+  "kind": "comment",
+  "comment": "夜班、坐，坐，浮子，浮子，拧阀门，拧。出现同样的问题，某些词语出现在前句的尾部和后句的首部，现象极其严重。"
+ }
+]
