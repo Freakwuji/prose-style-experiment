@@ -1,0 +1,10 @@
+{
+ "file": "s1c05.md",
+ "patch": "cohesion（顶针禁令收窄到句首三字 + 显式要求复现 + 要求承接词）",
+ "seed": 900105,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1467,
+ "seconds": 9.6,
+ "generated_at": "2026-12-03T21:42:43+0800"
+}

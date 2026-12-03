@@ -1,0 +1,40 @@
+{
+ "n": 6,
+ "median": {
+  "S1": {
+   "before": 15.3,
+   "after": 15.3,
+   "delta": 0.0,
+   "better": 0,
+   "n": 6
+  },
+  "O3": {
+   "before": 921.4,
+   "after": 921.4,
+   "delta": 0.0,
+   "better": 0,
+   "n": 6
+  },
+  "O1": {
+   "before": 54.8,
+   "after": 54.8,
+   "delta": 0.0,
+   "better": 0,
+   "n": 6
+  },
+  "C2": {
+   "before": 453.6,
+   "after": 453.6,
+   "delta": 0.0,
+   "better": 0,
+   "n": 6
+  },
+  "C6": {
+   "before": 7.1,
+   "after": 7.1,
+   "delta": 0.0,
+   "better": 0,
+   "n": 6
+  }
+ }
+}
