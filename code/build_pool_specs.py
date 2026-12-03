@@ -218,12 +218,15 @@ def main() -> int:
                                             encoding="utf-8")
         (keys / (tag + ".json")).write_text(json.dumps(key, ensure_ascii=False, indent=1),
                                            encoding="utf-8")
+    n_h7 = 0
+    if a.with_h7:
+        n_h7 = len(json.loads((ROOT / a.with_h7).read_text(encoding="utf-8"))["pairs"])
     index_path.write_text(
         json.dumps({"n_items": len(items), "n_anchors": len(anchors),
                     "variants": N_VARIANTS,
-                    "per_variant": PER_VARIANT + (4 if a.with_h7 else 0),
+                    "per_variant": PER_VARIANT + n_h7,
                     "n_pool_items": PER_VARIANT,
-                    "with_h7": bool(a.with_h7),
+                    "with_h7": bool(a.with_h7), "n_h7": n_h7,
                     "strata": bool(a.strata), "wave": a.wave, "id_prefix": pref,
                     "note": a.waves_note, "index": index},
                    ensure_ascii=False, indent=1), encoding="utf-8")

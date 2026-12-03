@@ -2,13 +2,14 @@
  "n_items": 200,
  "n_anchors": 40,
  "variants": 20,
- "per_variant": 14,
+ "per_variant": 15,
  "n_pool_items": 10,
  "with_h7": true,
+ "n_h7": 5,
  "strata": true,
  "wave": 3,
  "id_prefix": "x",
- "note": "T7 去同质化 + h7 四组嵌入",
+ "note": "h7 加 p5=N19 vs 人类（T29）",
  "index": {
   "x01p01": {
    "variant": 1,
@@ -140,6 +141,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h01p5": {
+   "variant": 1,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x02p01": {
    "variant": 2,
    "scenario": "1",
@@ -269,6 +280,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h02p5": {
+   "variant": 2,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x03p01": {
    "variant": 3,
@@ -400,6 +421,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h03p5": {
+   "variant": 3,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x04p01": {
    "variant": 4,
    "scenario": "1",
@@ -529,6 +560,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h04p5": {
+   "variant": 4,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x05p01": {
    "variant": 5,
@@ -660,6 +701,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h05p5": {
+   "variant": 5,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x06p01": {
    "variant": 6,
    "scenario": "1",
@@ -789,6 +840,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h06p5": {
+   "variant": 6,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x07p01": {
    "variant": 7,
@@ -920,6 +981,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h07p5": {
+   "variant": 7,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x08p01": {
    "variant": 8,
    "scenario": "1",
@@ -1049,6 +1120,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h08p5": {
+   "variant": 8,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x09p01": {
    "variant": 9,
@@ -1180,6 +1261,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h09p5": {
+   "variant": 9,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x10p01": {
    "variant": 10,
    "scenario": "1",
@@ -1309,6 +1400,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h10p5": {
+   "variant": 10,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x11p01": {
    "variant": 11,
@@ -1440,6 +1541,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h11p5": {
+   "variant": 11,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x12p01": {
    "variant": 12,
    "scenario": "1",
@@ -1569,6 +1680,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h12p5": {
+   "variant": 12,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x13p01": {
    "variant": 13,
@@ -1700,6 +1821,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h13p5": {
+   "variant": 13,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x14p01": {
    "variant": 14,
    "scenario": "1",
@@ -1829,6 +1960,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h14p5": {
+   "variant": 14,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x15p01": {
    "variant": 15,
@@ -1960,6 +2101,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h15p5": {
+   "variant": 15,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x16p01": {
    "variant": 16,
    "scenario": "1",
@@ -2089,6 +2240,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h16p5": {
+   "variant": 16,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x17p01": {
    "variant": 17,
@@ -2220,6 +2381,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h17p5": {
+   "variant": 17,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x18p01": {
    "variant": 18,
    "scenario": "1",
@@ -2349,6 +2520,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h18p5": {
+   "variant": 18,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   },
   "x19p01": {
    "variant": 19,
@@ -2480,6 +2661,16 @@
    "n_cjk_a": 661,
    "n_cjk_b": 667
   },
+  "h19p5": {
+   "variant": 19,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
+  },
   "x20p01": {
    "variant": 20,
    "scenario": "1",
@@ -2609,6 +2800,16 @@
    "b_arm": "R101",
    "n_cjk_a": 661,
    "n_cjk_b": 667
+  },
+  "h20p5": {
+   "variant": 20,
+   "instrument": "h7",
+   "h7_pair": "p5",
+   "scene": "h7对照",
+   "device": "N19",
+   "b_arm": "人类",
+   "n_cjk_a": 660,
+   "n_cjk_b": 660
   }
  }
 }

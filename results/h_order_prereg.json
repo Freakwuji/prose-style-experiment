@@ -1,0 +1,60 @@
+{
+ "created_at": "2026-12-04T00:52:36+0800",
+ "rule": "同组中 O3 更低的一边，被选为「更像真人」的次数更多",
+ "metric": "O3 = 相邻句零实词重叠 / 每千句（越低越连贯）",
+ "human_ref_O3": 636.2,
+ "n13_ref_O3": 927.4,
+ "pairs": [
+  {
+   "id": "p1",
+   "a_arm": "R102",
+   "b_arm": "人类",
+   "O3_a": 970.6,
+   "O3_b": 727.3,
+   "predicted_more_human": "b",
+   "predicted_arm": "人类",
+   "gap": 243.3
+  },
+  {
+   "id": "p2",
+   "a_arm": "R103",
+   "b_arm": "人类",
+   "O3_a": 1000.0,
+   "O3_b": 800.0,
+   "predicted_more_human": "b",
+   "predicted_arm": "人类",
+   "gap": 200.0
+  },
+  {
+   "id": "p3",
+   "a_arm": "R102",
+   "b_arm": "R101",
+   "O3_a": 1000.0,
+   "O3_b": 814.8,
+   "predicted_more_human": "b",
+   "predicted_arm": "R101",
+   "gap": 185.2
+  },
+  {
+   "id": "p4",
+   "a_arm": "R103",
+   "b_arm": "R101",
+   "O3_a": 906.2,
+   "O3_b": 714.3,
+   "predicted_more_human": "b",
+   "predicted_arm": "R101",
+   "gap": 192.0
+  },
+  {
+   "id": "p5",
+   "a_arm": "N19",
+   "b_arm": "人类",
+   "O3_a": 862.1,
+   "O3_b": 928.6,
+   "predicted_more_human": "a",
+   "predicted_arm": "N19",
+   "gap": 66.5
+  }
+ ],
+ "n_pairs": 5
+}

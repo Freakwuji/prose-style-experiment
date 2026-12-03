@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""从池页（wave3）里取 h7 的 4 组固定题读数。
+"""从池页（wave3）里取 h7 的固定题读数（T29 起 5 组：p1–p5）。
 
 h7 原来独立成页、独立收票，但没人去评；现在它的 4 组被嵌进池页每个变体
 （`build_pool_specs.py --with-h7`），评者一次访问 = 10 池组 + 4 h7 组，
@@ -64,9 +64,11 @@ def main() -> int:
         raise SystemExit("!! index 里没有 instrument=h7 的条目；先带 --with-h7 重建")
     rows = rows_of("select uid,item,pick,ord from eval_answers where tag like 'pool%s%%'" % a.wave)
     rows = [r for r in rows if r["item"] in h7]
-    print("h7 嵌入组：%d 个条目（%d 个变体 × 4）；已收到 %d 票 / %d 人"
-          % (len(h7), len({v["variant"] for v in h7.values()}), len(rows),
-             len({r["uid"] for r in rows})))
+    n_pairs = len({v.get("h7_pair") for v in h7.values()})
+    n_var = len({v["variant"] for v in h7.values()})
+    print("h7 嵌入组：%d 个条目（%d 个变体 × %d 组）；已收到 %d 票 / %d 人"
+          % (len(h7), n_var, n_pairs,
+             len(rows), len({r["uid"] for r in rows})))
 
     per_pair = defaultdict(Counter)
     per_uid = defaultdict(dict)          # uid → {pair: arm}

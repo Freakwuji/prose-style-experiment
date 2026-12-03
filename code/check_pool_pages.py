@@ -72,8 +72,11 @@ def main() -> int:
             fail("v%02d 只含单一装置 %s" % (v, devs))
         if idx.get("with_h7"):
             hp = [m.get("h7_pair") for m in metas if m.get("instrument") == "h7"]
-            if sorted(hp) != ["p1", "p2", "p3", "p4"]:
-                fail("v%02d 的 h7 组不齐：%s" % (v, hp))
+            # 期望的组从 index 里取（T29 起有 p5，不再写死 p1–p4）
+            want = sorted({m["h7_pair"] for m in items.values()
+                           if m.get("instrument") == "h7"})
+            if sorted(hp) != want or len(hp) != idx.get("n_h7", len(want)):
+                fail("v%02d 的 h7 组不齐：%s（期望 %s）" % (v, sorted(hp), want))
         for p in spec["pairs"]:
             meta = items.get(p["id"], {})
             if meta.get("instrument") != "h7":      # h7 组是每变体重复的固定题，不参与唯一性

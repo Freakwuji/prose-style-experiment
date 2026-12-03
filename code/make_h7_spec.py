@@ -43,6 +43,9 @@ PAIRS = [
     ("p2", "R103", "results/samples_r103/s1n14b.md", "人类", "evals/blind/r6/src/s4.txt"),
     ("p3", "R102", "results/samples_r102/s2n13.md", "R101", "results/samples_r97/s1n12.md"),
     ("p4", "R103", "results/samples_r103/s2n14.md", "R101", "results/samples_r97/s2n12.md"),
+    # T29（2026-12-04）：N19 = 今晚的流水线成品（holdobj 配置 → 整句两遍法 → 丢 C3≠0，成品率 50%）。
+    # 人锚换成 h_band 三位作者里两段没被 h6/h7 用过的（h1/h2 由 code/make_n19_pool.py 落地）。
+    ("p5", "N19", "results/n19_pool/n19_04.md", "人类", "evals/blind/r7/src/h1.txt"),
 ]
 
 
