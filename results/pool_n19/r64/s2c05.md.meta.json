@@ -1,0 +1,11 @@
+{
+ "file": "s2c05.md",
+ "tag": "r64",
+ "skel": "conn1f",
+ "fill": "dense,charhook,nobare,nb2,short2,holdobj,zeroana,figquota2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 650,
+ "seconds": 7.2,
+ "generated_at": "2026-12-04T03:19:37+0800"
+}

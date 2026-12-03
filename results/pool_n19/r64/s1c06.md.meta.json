@@ -1,0 +1,11 @@
+{
+ "file": "s1c06.md",
+ "tag": "r64",
+ "skel": "conn1f",
+ "fill": "dense,charhook,nobare,nb2,short2,holdobj,zeroana,figquota2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 690,
+ "seconds": 7.4,
+ "generated_at": "2026-12-04T03:19:25+0800"
+}
