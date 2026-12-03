@@ -226,11 +226,20 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-band", action="store_true", help="跳过刘慈欣基线（调参用）")
     ap.add_argument("--compare-aux", action="store_true", help="与辅助侧 aux_defects.json 对拍")
+    ap.add_argument("--add", action="append", default=[],
+                    metavar="标签=相对路径", help="追加待测文本，可重复")
     ap.add_argument("--json", default="results/probe_defects.json")
     a = ap.parse_args()
 
+    files = dict(FILES)
+    for spec in a.add:
+        if "=" not in spec:
+            raise SystemExit("!! --add 需要 标签=路径 形式：%s" % spec)
+        label, rel = spec.split("=", 1)
+        files[label] = rel
+
     res = {}
-    for k, rel in FILES.items():
+    for k, rel in files.items():
         p = ROOT / rel
         if not p.exists():
             print("!! 缺文件 %s" % rel)

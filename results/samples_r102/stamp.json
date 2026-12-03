@@ -1,0 +1,38 @@
+[
+ {
+  "file": "s1n13.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1301,
+  "prompt": "results/prompts_r102/s1n13.txt",
+  "prompt_sha16": "85a2ef5fee46606b",
+  "n_cjk": 1079,
+  "seconds": 9.9,
+  "generated_at": "2026-12-03T13:55:55+0800",
+  "blind": "提示词只含定性规则，不含任何指标数值"
+ },
+ {
+  "file": "s2n13.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1302,
+  "prompt": "results/prompts_r102/s2n13.txt",
+  "prompt_sha16": "a0425d0435f1fcdb",
+  "n_cjk": 1025,
+  "seconds": 9.8,
+  "generated_at": "2026-12-03T13:56:04+0800",
+  "blind": "提示词只含定性规则，不含任何指标数值"
+ },
+ {
+  "file": "s1n13b.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 1303,
+  "prompt": "results/prompts_r102/s1n13.txt",
+  "prompt_sha16": "85a2ef5fee46606b",
+  "n_cjk": 1329,
+  "seconds": 19.3,
+  "generated_at": "2026-12-03T13:56:24+0800",
+  "blind": "提示词只含定性规则，不含任何指标数值"
+ }
+]
