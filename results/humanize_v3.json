@@ -1,0 +1,53 @@
+{
+ "metric": {
+  "sent_mean": {
+   "human": 37.217,
+   "before": 19.08,
+   "after": 32.319,
+   "auc_before": 0.062,
+   "auc_after": 0.427
+  },
+  "four_gram": {
+   "human": 0.014,
+   "before": 0.002,
+   "after": 0.002,
+   "auc_before": 0.094,
+   "auc_after": 0.094
+  },
+  "punct_dens": {
+   "human": 0.126,
+   "before": 0.17,
+   "after": 0.167,
+   "auc_before": 0.889,
+   "auc_after": 0.882
+  },
+  "para_len": {
+   "human": 54.499,
+   "before": 84.191,
+   "after": 68.855,
+   "auc_before": 0.854,
+   "auc_after": 0.819
+  }
+ },
+ "auc_mean": {
+  "before": 0.475,
+  "after": 0.555
+ },
+ "cost": {
+  "long_share": {
+   "human": 0.084,
+   "before": 0.0,
+   "after": 0.151
+  },
+  "longest_run": {
+   "human": 79,
+   "before": 40.167,
+   "after": 79.333
+  }
+ },
+ "dist": {
+  "human": 1.846,
+  "before": 3.273,
+  "after": 2.194
+ }
+}
