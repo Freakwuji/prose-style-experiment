@@ -47,85 +47,11 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 from defect_axes import hz          # noqa: E402
 from make_controls import machine_side_specs, shuffle_sentences, SEED   # noqa: E402
+from cohesion import rates as order_rates, split_sents, composite   # noqa: E402  量在 cohesion.py，唯一实现
 
 OUT = ROOT / "results" / "probe_order.json"
-SENT_END = "。！？…"
+SENT_END = "。！？…"          # 切句口径同 cohesion.split_sents（此处仅用于 --show 展示）
 
-# 指代词：出现在句首时需要上文有人/物可指
-ANAPHOR = ("他们", "她们", "它们", "他", "她", "它", "这", "那", "此")
-PERSON = set("他她它我你您咱")
-PERSON_W = ("男人", "女人", "孩子", "老人", "师傅", "姑娘", "小伙子", "医生", "护士", "工程师",
-            "妻子", "丈夫", "母亲", "父亲", "儿子", "女儿", "青年", "中年", "对方", "来人",
-            "客人", "人们", "人家", "大伙", "队长", "所长", "主任", "同事", "朋友")
-# 承接词：句首出现是「衔接」的标志（S1 正向计数）
-CONNECT = ("于是", "所以", "因此", "但是", "可是", "然而", "然后", "接着", "后来", "随即",
-           "紧接着", "与此同时", "不过", "而且", "并且", "结果", "果然", "总之")
-# 判断「共享内容」时排除的字
-FUNC = set("的了着过是在和与把被给对从向就也都很更太挺还又才只不没个一这那有到于而且但所以因为如果虽然"
-           "他她它我你您咱其之此上下里中后前时外")
-
-
-def split_sents(text: str) -> list[str]:
-    """按句末标点切句（与 make_controls 同口径）。"""
-    out, buf = [], ""
-    for ch in text:
-        buf += ch
-        if ch in SENT_END and len(buf) > 1:
-            out.append(buf)
-            buf = ""
-    if buf.strip():
-        out.append(buf)
-    return [s for s in out if hz(s)]
-
-
-def content(s: str) -> str:
-    return "".join(c for c in hz(s) if c not in FUNC)
-
-
-def bigrams(s: str) -> set[str]:
-    c = content(s)
-    return {c[i:i + 2] for i in range(len(c) - 1)} if len(c) >= 2 else set()
-
-
-def starts_with(s: str, words) -> bool:
-    return any(s.lstrip("“「‘ \n").startswith(w) for w in words)
-
-
-def has_person_ref(s: str) -> bool:
-    return any(ch in PERSON for ch in s) or any(w in s for w in PERSON_W)
-
-
-def order_rates(text: str) -> dict:
-    """每千句率。O1/O3 越大越差（顺序敏感）；S1 是登记用的正向计数。"""
-    ss = split_sents(text)
-    n = len(ss)
-    if n < 3:
-        return {"n_sents": n, "O1": 0.0, "O3": 0.0, "S1": 0.0, "O3long": 0.0, "dlg": 0.0}
-    k = 1000.0 / (n - 1)
-    o1 = o3 = s1 = o3l = nl = 0
-    for i in range(1, n):
-        cur, prev1 = ss[i], ss[i - 1]
-        prev2 = ss[max(0, i - 2):i]
-        if starts_with(cur, ANAPHOR) and len(hz(cur)) >= 5:
-            if not any(has_person_ref(x) for x in prev2):
-                o1 += 1
-        if content(cur) and content(prev1) and not (bigrams(cur) & bigrams(prev1)):
-            o3 += 1
-            # 稳健性变体：只数「两句都够长」的相邻对，排除碎片/对话句天然不共享词
-            if len(hz(cur)) >= 10 and len(hz(prev1)) >= 10:
-                o3l += 1
-        if len(hz(cur)) >= 10 and len(hz(prev1)) >= 10:
-            nl += 1
-        if starts_with(cur, CONNECT) and len(hz(cur)) >= 5:
-            s1 += 1
-    qh = sum(len(hz(q)) for q in re.findall(r"[“「]([^”」]{1,200})[”」]", text))
-    tot = max(len(hz(text)), 1)
-    return {"n_sents": n, "O1": o1 * k, "O3": o3 * k, "S1": s1 * k,
-            "O3long": (o3l * 1000.0 / nl) if nl else 0.0, "dlg": 100.0 * qh / tot}
-
-
-def composite(r: dict) -> float:
-    return r["O1"] + r["O3"]
 
 
 # ---------------------------------------------------------------- 统计
