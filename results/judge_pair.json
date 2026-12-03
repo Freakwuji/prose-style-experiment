@@ -1,0 +1,277 @@
+{
+ "rows": [
+  {
+   "pid": "P01",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P02",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P03",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P04",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P05",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P06",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P07",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P08",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P09",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P10",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P11",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P12",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P13",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P14",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P15",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P16",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P17",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P18",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P19",
+   "kind": "H_vs_M",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P20",
+   "kind": "H_vs_M",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P21",
+   "kind": "H_vs_C",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P22",
+   "kind": "H_vs_C",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P23",
+   "kind": "H_vs_C",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P24",
+   "kind": "H_vs_C",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P25",
+   "kind": "H_vs_C",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P26",
+   "kind": "H_vs_C",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P27",
+   "kind": "H_vs_C",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P28",
+   "kind": "H_vs_C",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P29",
+   "kind": "H_vs_C",
+   "human_side": "A",
+   "choice": "A",
+   "conf": 3,
+   "win": 1.0
+  },
+  {
+   "pid": "P30",
+   "kind": "H_vs_C",
+   "human_side": "B",
+   "choice": "B",
+   "conf": 3,
+   "win": 1.0
+  }
+ ],
+ "summary": {
+  "H_vs_M": {
+   "n": 20,
+   "ties": 0,
+   "acc": 100.0,
+   "win_rate": 100.0,
+   "p": 0.0,
+   "pos_a_win": 100.0,
+   "pos_b_win": 100.0
+  },
+  "H_vs_C": {
+   "n": 10,
+   "ties": 0,
+   "acc": 100.0,
+   "win_rate": 100.0,
+   "p": 0.002,
+   "pos_a_win": 100.0,
+   "pos_b_win": 100.0
+  },
+  "ALL": {
+   "n": 30,
+   "ties": 0,
+   "acc": 100.0,
+   "win_rate": 100.0,
+   "p": 0.0,
+   "pos_a_win": 100.0,
+   "pos_b_win": 100.0
+  }
+ },
+ "meta": {
+  "judge": "whu-activity/deepseek-flash",
+  "pairs": 30
+ }
+}
