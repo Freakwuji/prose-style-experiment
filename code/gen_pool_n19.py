@@ -113,6 +113,17 @@ SKEL = {
 输出格式：1. 谁做什么 → 复用：某物 → 之后：某物变成……
 
 场景：%s""",
+    "conn": """把下面这段小说要写的情节，拆成 7 个 beat（事件拍），每个 beat 一行。
+每一行写清三件事：
+  (a) 谁做了什么、结果怎样；
+  (b) 这个 beat 复用了上一个 beat 的哪一件实物（写名字）；
+  (c) 这个 beat 之后，那件实物变成了什么样。
+另外，第 2 到第 7 个 beat 的每一行末尾，都要写出**这一拍的第一句用哪个词开头**，
+从这些词里选：于是、所以、但是、然后、后来、因此、不过（每个 beat 选的词不要连续两拍相同）。
+第 1 个 beat 不写开头词。只写这七行，不要写正文。
+输出格式：1. 谁做什么 → 复用：某物 → 之后：某物变成…… ｜ 开头：于是
+
+场景：%s""",
 }
 
 FILL_HEAD = """下面是一段中文科幻小说片段的写作任务，以及已经定好的七个 beat。请照着这七个 beat 写成正文。
@@ -150,11 +161,34 @@ FILL_EXTRA = {
     "dense": "- **下面这条覆盖前面「每个 beat 写 2 到 3 句」**：每个 beat 只写 1 到 2 句。\n"
              "- 一个 beat 里如果写两句，第二句必须是对第一句那件事的补充说明（同一个东西的另一面、\n"
              "  它导致的下一个现象），不要引入新的人、新的地点、新的动作。\n",
+    # R6：r5 的 O3c 有一半靠明喻换说法（「铁柜似的机箱」），把 C 轴（比喻）从 1.73 推到 4.25。
+    "nosim": "- **换说法不许用比喻**：不要用「像／好像／似的／仿佛／如同」给上一句的东西造喻体。\n"
+             "  换说法只走三条路：上下位词（机箱→那台柜子）、部位词（柜门、指示灯、螺丝）、指代（它、那台东西）。\n",
+    # R7：人锚 O3 636 而 r5 755 —— 人更常在**句内**把同一个词再说一遍，只是不摆在接缝上。
+    "inword": "- **下面这条覆盖前面「同一个词不要原样连写两遍」**：同一个名词（屏幕、机柜、烧饼）可以在句中反复出现，\n"
+              "  让读者一眼认出说的是同一件东西；但**相邻两句的接缝**仍要干净：上一句末尾的词，不要出现在下一句开头。\n"
+              "  也就是说：让词在句子中间回来，不要在句子之间来回摆渡。\n",
+    # R8：直接对着 O3c 的成因下指令 —— 每一句都挂着上一句的一个实字（但不许放句首、不许贴着接缝）。
+    "charhook": "- **每一句都要挂着上一句的一个实字**：写这一句之前，先看上一句里出现过的一个实词（人、物、动作都算），\n"
+                "  把那个字（或那个词）放进这一句的句中或句末，让人顺着这个字看出两句在说同一件事。\n"
+                "  但不要放在句首三个字里，也不要紧贴上一句的末尾。\n",
+    # R8 配套：骨架里已经指定了每拍的开头词，这里只负责「照做」。
+    "openword": "- 骨架里给每一拍指定了开头词，那一拍的第一句就用那个词开头，别的句子不要再用它。\n",
+    # R9：r8 把六个开头词全用上，S1 冲到 260/千句（人锚 40，6.5 倍）。人写 25 句只用一次。
+    "openfew": "- 骨架里备了 6 个开头词，但**整篇只挑 1 到 2 个来用**（其余拍的第一句不要用承接词开头，\n"
+               "  直接从人、物、动作起笔）。挑最需要转折或承接的那两处。\n",
+    # R10：诊断发现 O3c 与篇幅强负相关（× 汉字数 = −0.41），而 N19 各轮只有 450–650 汉字，
+    # 比 N13 的 856 短一半。dense 把 beat 压到 1–2 句是对的（话题聚拢），代价是篇幅掉下来。
+    # 这条把每种拍放回 3–4 句，但每句仍只能做补充说明——保机理、补篇幅。
+    "dense4": "- **下面这条覆盖前面「每个 beat 写 2 到 3 句」**：每个 beat 写 3 到 4 句，\n"
+              "  每一句都只做补充说明（同一个东西的另一面、它的下一步变化、它引起的下一个现象），\n"
+              "  不许引入新的人、新的地点、新的动作。全文因此要写到 1100 汉字以上。\n",
 }
 
 
 def prompt_pair(scene: int, skel: str, fill: str) -> tuple[str, str]:
-    return SKEL[skel] % brief(scene), (FILL_HEAD % (FILL_EXTRA[fill], brief(scene)))
+    extra = "".join(FILL_EXTRA[f] for f in fill.split(",") if f)
+    return SKEL[skel] % brief(scene), (FILL_HEAD % (extra, brief(scene)))
 
 
 def one(tag: str, scene: int, k: int, skel: str, fill: str, skel_cache: Path | None) -> dict:
@@ -204,7 +238,8 @@ def gen(tag: str, skel: str, fill: str, scenes: list[int], n: int, workers: int)
 
 # ---------------------------------------------------------------- 打分
 KEYS = [("O3c", "O3c 实字咬合 ↑主诊断"), ("O3", "O3 零重叠 ↓"), ("S1", "S1 承接词 ↑"),
-        ("C3", "C3 顶针 ↓"), ("C2", "C2 短句罗列 ↓"), ("C6", "C6 形容词裸用 ↓")]
+        ("C3", "C3 顶针 ↓"), ("C2", "C2 短句罗列 ↓"), ("C6", "C6 形容词裸用 ↓"),
+        ("ax_C", "C 比喻 ↓"), ("ax_Bc", "Bc 无主小句 ↓")]
 
 
 def measure(text: str) -> dict:
@@ -257,13 +292,17 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="r1")
     ap.add_argument("--skel", default="chain", choices=tuple(SKEL))
-    ap.add_argument("--fill", default="base", choices=tuple(FILL_EXTRA))
+    ap.add_argument("--fill", default="base",
+                    help="可叠加，逗号分隔，如 dense,nosim；合法项：%s" % ",".join(FILL_EXTRA))
     ap.add_argument("--n", type=int, default=6)
     ap.add_argument("--scenes", default="1,2")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--score", action="store_true")
     a = ap.parse_args()
     scenes = [int(x) for x in a.scenes.split(",") if x.strip()]
+    bad = [f for f in a.fill.split(",") if f not in FILL_EXTRA]
+    if bad:
+        raise SystemExit("!! 未知 fill 片段：%s（可选 %s）" % (bad, list(FILL_EXTRA)))
     if a.score:
         return table(scenes)
     return gen(a.tag, a.skel, a.fill, scenes, a.n, a.workers)

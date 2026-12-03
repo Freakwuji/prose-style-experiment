@@ -1,0 +1,11 @@
+{
+ "file": "s2c02.md",
+ "tag": "r8",
+ "skel": "conn",
+ "fill": "dense,nosim,openword",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 450,
+ "seconds": 6.0,
+ "generated_at": "2026-12-03T22:22:22+0800"
+}

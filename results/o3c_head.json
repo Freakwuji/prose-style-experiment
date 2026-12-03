@@ -1,0 +1,89 @@
+{
+ "n_sent": 20,
+ "groups": {
+  "人锚": {
+   "n_head": 30,
+   "n_all": 40,
+   "o3c_head": 55.9,
+   "o3c_full": 52.6,
+   "skipped": 10
+  },
+  "N13基线": {
+   "n_head": 100,
+   "n_all": 100,
+   "o3c_head": 22.1,
+   "o3c_full": 22.9,
+   "skipped": 0
+  },
+  "r1": {
+   "n_head": 12,
+   "n_all": 12,
+   "o3c_head": 28.6,
+   "o3c_full": 29.9,
+   "skipped": 0
+  },
+  "r10": {
+   "n_head": 12,
+   "n_all": 12,
+   "o3c_head": 39.1,
+   "o3c_full": 43.9,
+   "skipped": 0
+  },
+  "r2": {
+   "n_head": 12,
+   "n_all": 12,
+   "o3c_head": 29.7,
+   "o3c_full": 28.6,
+   "skipped": 0
+  },
+  "r3": {
+   "n_head": 12,
+   "n_all": 12,
+   "o3c_head": 21.1,
+   "o3c_full": 24.2,
+   "skipped": 0
+  },
+  "r4": {
+   "n_head": 11,
+   "n_all": 12,
+   "o3c_head": 33.8,
+   "o3c_full": 37.2,
+   "skipped": 1
+  },
+  "r5": {
+   "n_head": 11,
+   "n_all": 12,
+   "o3c_head": 36.5,
+   "o3c_full": 38.0,
+   "skipped": 1
+  },
+  "r6": {
+   "n_head": 12,
+   "n_all": 12,
+   "o3c_head": 29.9,
+   "o3c_full": 30.0,
+   "skipped": 0
+  },
+  "r7": {
+   "n_head": 11,
+   "n_all": 12,
+   "o3c_head": 26.1,
+   "o3c_full": 32.4,
+   "skipped": 1
+  },
+  "r8": {
+   "n_head": 9,
+   "n_all": 12,
+   "o3c_head": 35.9,
+   "o3c_full": 43.0,
+   "skipped": 3
+  },
+  "r9": {
+   "n_head": 12,
+   "n_all": 12,
+   "o3c_head": 24.6,
+   "o3c_full": 29.8,
+   "skipped": 0
+  }
+ }
+}
