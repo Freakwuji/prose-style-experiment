@@ -1,0 +1,184 @@
+{
+ "picks": [
+  {
+   "pid": "X001",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X002",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X003",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X004",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X005",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X006",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X007",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X008",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X009",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X010",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X011",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X012",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X013",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X014",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X015",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X016",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X017",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X018",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X019",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X020",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X021",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X022",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X023",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X024",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X025",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X026",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X027",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X028",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X029",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X030",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X031",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X032",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X033",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "X034",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X035",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "X036",
+   "choice": "A",
+   "conf": 2
+  }
+ ]
+}
