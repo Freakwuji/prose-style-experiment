@@ -101,6 +101,8 @@ ARMS = [
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", default="results/anad_strict.json")
+    ap.add_argument("--pools", action="store_true", help="额外跑何夕/王晋康/韩松池的严格分布")
+    ap.add_argument("--impact", action="store_true", help="额外跑 834 份历史样本的严格命中率")
     a = ap.parse_args()
 
     LIU = ROOT / "作品" / "刘慈欣小说全合集-50篇短中长.txt"
@@ -151,6 +153,49 @@ def main() -> int:
     out = {"human_pool": {"n": len(hw), "wide": {"p50": pct(hw_wide, .5), "p95": pct(hw_wide, .95)},
                           "strict": {"p50": pct(hw, .5), "p90": pct(hw, .9), "p95": pct(hw, .95)}},
            "arms": rows}
+
+    # ① 另外三位作家的池（严格口径在一人一池上的稳定性）
+    if a.pools:
+        import probe_anad_axis as AX
+        import h_band as HB
+        print("\n各作家池（严格口径，各取 120 窗口）：")
+        print("%-8s %6s %8s %8s %8s %8s" % ("池", "窗口", "P50", "P90", "P95", ">3.0"))
+        pools = {}
+        for nm, d, loader in (("刘慈欣", None, None), ("何夕", AX.HEXI, HB.load_files),
+                              ("王晋康", AX.WANG, HB.load_sections), ("韩松", AX.HAN, HB.load_sections)):
+            if d is None:
+                vals = hw[:120]
+            else:
+                works = loader(d) if nm == "何夕" else HB.load_sections(d)
+                works, _ = HB.dedupe(works)
+                txt = "\n".join(t for _, t in works)
+                vals = [rate_strict(w) for w in window_texts(txt, 120)]
+            if not vals:
+                print("%-8s （空）" % nm)
+                continue
+            pools[nm] = {"n": len(vals), "p50": round(pct(vals, .5), 2),
+                         "p90": round(pct(vals, .9), 2), "p95": round(pct(vals, .95), 2),
+                         "over3": sum(1 for x in vals if x > 3.0)}
+            print("%-8s %6d %8.2f %8.2f %8.2f %8d" % (
+                nm, len(vals), pct(vals, .5), pct(vals, .9), pct(vals, .95),
+                pools[nm]["over3"]))
+        out["pools"] = pools
+
+    # ② 834 份历史样本：严格口径在 3.0 上的命中率
+    if a.impact:
+        vals, names = [], []
+        for f in sorted(ROOT.glob("results/samples_*/*.md")):
+            t = f.read_text(encoding="utf-8", errors="replace")
+            if len(CJK.findall(t)) < 300:
+                continue
+            vals.append(rate_strict(t))
+            names.append(f.name)
+        over = sum(1 for x in vals if x > 3.0)
+        print("\n历史样本（%d 份，≥300 汉字）：严格口径 >3.0 命中 %d 份（%.1f%%）" % (
+            len(vals), over, 100.0 * over / max(len(vals), 1)))
+        out["impact"] = {"n": len(vals), "over3": over,
+                         "rate": round(100.0 * over / max(len(vals), 1), 2)}
+
     (ROOT / a.json).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print("→ %s" % a.json)
     return 0
