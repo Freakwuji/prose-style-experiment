@@ -2,7 +2,8 @@
  *
  * 两张表：
  *   · public.eval_annotations —— 划线点评（tag/uid/item/side/start_off/end_off/sent_text/comment/kind）
- *   · public.eval_answers     —— 判断结果（tag/uid/item/pick/ord/ms/note）
+ *   · public.eval_answers     —— 判断结果（tag/uid/item/pick/ord/ms/note/note_a/note_b）
+ *     note_a/note_b 是逐题段评（甲/乙各一格，300 字）；`note` 是旧版单栏版评，留作兼容。
  *
  * 三条规矩（2026-12-03 修复「4 条点评只进 1 条」之后定的）：
  *   1. **先入发件箱，再发网络**：先写 localStorage 的 outbox，成功后删除；

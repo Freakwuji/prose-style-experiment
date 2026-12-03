@@ -569,7 +569,9 @@ function done(){
   const anno = ANNO.dump();
   if (window.WFDB) {   // 交卷时把判断与点评一起补发一次，堵住中途关页漏掉的
     WFDB.push(anno);
-    WFDB.pushAnswers(st.ans.map(a => ({item:a.pid, pick:a.pick, ord:a.order, ms:a.ms, note:a.note})));
+    // 逐题段评也必须带上：中途断网时这一遍是唯一的重发机会，丢了就找不回来
+    WFDB.pushAnswers(st.ans.map(a => ({item:a.pid, pick:a.pick, ord:a.order, ms:a.ms,
+      note:a.note, note_a:((a.notes||{})['甲']||''), note_b:((a.notes||{})['乙']||'')})));
   }
   const code=codeOf();
   st.done=true;save(st);

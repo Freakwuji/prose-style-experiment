@@ -135,6 +135,15 @@ def main() -> int:
             v = g["bands"][band_key]["stats"][k]
             inside = "在带内" if v["p10"] <= a[k] <= v["p90"] else "出带"
             print(f"{k:<20}{a[k]:>9.2f}{pctl:>10.1f}%{inside:>10}")
+        # 接线盲区提示：这 13 根轴里没有「跨句重复量」，顶针也不在带表里。
+        # 不算分、不改判定，只把读者往对的地方引（plans/60 §2、plans/61）。
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            from probe_defects import rate_of_text as _anad  # 延迟导入，避免循环
+            print(f"{'【未入闸】顶针/千字':<14}{_anad(p.read_text(encoding='utf-8', errors='replace')):>9.2f}"
+                  f"{'（候选轴 v3.15-d，阈值 3.0，见 plans/61）':>28}")
+        except Exception:      # noqa: BLE001  —— 提示行失败不能影响打分
+            pass
 
     if 1 <= len(samples) < 5:
         print(f"\n!! 只有 {len(samples)} 个样本 < 5：按 §V3.2 1b 记「未检出」，"

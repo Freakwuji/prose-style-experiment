@@ -127,6 +127,12 @@ def m_list(text: str) -> list[dict]:
     return out
 
 
+def rate_of_text(text: str) -> float:
+    """单篇顶针率（每千汉字）。供 gate_calibration 的「未入闸」提示行复用。"""
+    n = max(len(hanzis(text)), 1)
+    return anadiplosis(text) * 1000.0 / n
+
+
 def measure(text: str) -> dict:
     """一篇文本的六项读数。"""
     t = hanzis(text)
@@ -136,7 +142,7 @@ def measure(text: str) -> dict:
     ml = m_list(text)
     return {
         "hanzi": len(t),
-        "anad_per1k": anadiplosis(text) * 1000.0 / n,
+        "anad_per1k": rate_of_text(text),
         "wide_rate": wide_anad(text)[0],
         "e_per1k": len(eh) * 1000.0 / n,
         "e_hits": eh,
