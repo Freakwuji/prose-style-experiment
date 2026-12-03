@@ -152,7 +152,7 @@ function item(){
   <textarea class="sidenote" data-side="乙" placeholder="乙段：整体印象或哪里不像人写的（选填）"></textarea>
   <div class="btns"><button class="btn primary" data-p="甲">选 甲</button>
   <button class="btn" data-p="乙">选 乙</button></div>
-  <div class="why" data-why hidden><span class="whylab">另一段哪里不像人？（可多选；不勾也行）</span>__CUES__<div class="whynav"><button class="btn" data-skip>跳过</button><button class="btn primary" data-next>下一组</button></div></div>`;
+  <div class="why" data-why hidden><span class="whylab">另一段哪里不像人？（可多选；不勾也行）</span>__CUES__<div class="whynav"><button class="btn" data-both>两段都不像</button><button class="btn" data-skip>跳过</button><button class="btn primary" data-next>下一组</button></div></div>`;
   ANNO.mount(app.querySelector('.box[data-side="甲"]'), it.id+'|甲', '第'+(st.idx+1)+'组 · 甲', left.text);
   ANNO.mount(app.querySelector('.box[data-side="乙"]'), it.id+'|乙', '第'+(st.idx+1)+'组 · 乙', right.text);
   // 每段一个段评框：输入即存草稿（换题/刷新都不丢）
@@ -197,6 +197,13 @@ function item(){
     });
     const nx = whyEl.querySelector('[data-next]');
     if (nx) nx.onclick = ()=>finish([...picked].join(','));
+    const bt = whyEl.querySelector('[data-both]');
+    if (bt) bt.onclick = ()=>{                 // 「两段都不像」：与原因正交，单独一格
+      const k = 'BOTH';
+      if (picked.has(k)) { picked.delete(k); bt.classList.remove('on'); }
+      else { picked.add(k); bt.classList.add('on'); }
+      arm();
+    };
     const sk = whyEl.querySelector('[data-skip]');
     if (sk) sk.onclick = ()=>finish('');
     arm();

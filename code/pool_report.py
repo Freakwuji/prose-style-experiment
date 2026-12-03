@@ -191,6 +191,7 @@ def main() -> int:
 
     if a.why:
         tot = {k: sum(c.values()) for k, c in why_counts.items()}
+        both = (why_counts["机器"].get("BOTH", 0) + why_counts["人类"].get("BOTH", 0))
         print("\n== 为什么觉得不像人（%d 票有勾选；同一票可多选）" % why_rows)
         print("%-4s %-14s %8s %8s" % ("code", "标签", "机器被拒", "人类被拒"))
         from cue_taxonomy import LABEL as CUE_LABEL
@@ -201,6 +202,10 @@ def main() -> int:
                 continue
             print("%-4s %-14s %8d %8d" % (code, label, m, h))
         print("提示：机器被拒那一列才会是「被看见的机器毛病」；人类被拒列是反向对照。")
+        if both:
+            print("两段都不像人：%d 票（其中被拒的是机器 %d 票、人类 %d 票）——"
+                  "这部分票的「强制二选一」是勉强的，做胜率时应知悉。"
+                  % (both, why_counts["机器"].get("BOTH", 0), why_counts["人类"].get("BOTH", 0)))
         legacy_m = {k: v for k, v in why_counts["机器"].items() if k not in {c[0] for c in CUES}}
         legacy_h = {k: v for k, v in why_counts["人类"].items() if k not in {c[0] for c in CUES}}
         if legacy_m or legacy_h:
