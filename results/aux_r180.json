@@ -1,0 +1,167 @@
+{
+"tag": "r53",
+"data": {
+"AA_L180": {
+"real1|r0": {
+"pick": "A"
+},
+"real2|r0": {
+"pick": "A"
+},
+"r109|r0": {
+"pick": "A"
+},
+"r145|r0": {
+"pick": "A"
+}
+},
+"R180C": {
+"p1|r0|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "228ac088d3b7",
+"plen": 2697
+},
+"p1|r0|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "ff38d695ba92",
+"plen": 2697
+},
+"p1|r1|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "228ac088d3b7",
+"plen": 2697
+},
+"p1|r1|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "ff38d695ba92",
+"plen": 2697
+},
+"p1|r2|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "228ac088d3b7",
+"plen": 2697
+},
+"p1|r2|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "ff38d695ba92",
+"plen": 2697
+},
+"p2|r0|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "4df5a77069af",
+"plen": 2128
+},
+"p2|r0|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8de0dd6cd257",
+"plen": 2128
+},
+"p2|r1|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "4df5a77069af",
+"plen": 2128
+},
+"p2|r1|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8de0dd6cd257",
+"plen": 2128
+},
+"p2|r2|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "4df5a77069af",
+"plen": 2128
+},
+"p2|r2|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "8de0dd6cd257",
+"plen": 2128
+}
+},
+"R180B": {
+"q1|r0|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "005ba81c3b3b",
+"plen": 2625
+},
+"q1|r0|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "1d1dd36ca10e",
+"plen": 2625
+},
+"q1|r1|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "005ba81c3b3b",
+"plen": 2625
+},
+"q1|r1|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "1d1dd36ca10e",
+"plen": 2625
+},
+"q1|r2|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "005ba81c3b3b",
+"plen": 2625
+},
+"q1|r2|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "1d1dd36ca10e",
+"plen": 2625
+},
+"q2|r0|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "2f8e3d43b73b",
+"plen": 2216
+},
+"q2|r0|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "dc6adc9785fa",
+"plen": 2216
+},
+"q2|r1|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "2f8e3d43b73b",
+"plen": 2216
+},
+"q2|r1|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "dc6adc9785fa",
+"plen": 2216
+},
+"q2|r2|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "2f8e3d43b73b",
+"plen": 2216
+},
+"q2|r2|L|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "dc6adc9785fa",
+"plen": 2216
+}
+}
+}
+}
