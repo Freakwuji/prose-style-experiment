@@ -1,0 +1,72 @@
+{
+ "sent_mean": {
+  "human": 37.217,
+  "before": 19.08,
+  "after_0": 28.78,
+  "after_1": 36.149,
+  "auc_before": 0.062,
+  "auc_after_0": 0.316,
+  "auc_after_1": 0.58
+ },
+ "punct_dens": {
+  "human": 0.126,
+  "before": 0.17,
+  "after_0": 0.17,
+  "after_1": 0.169,
+  "auc_before": 0.889,
+  "auc_after_0": 0.882,
+  "auc_after_1": 0.889
+ },
+ "para_len": {
+  "human": 54.499,
+  "before": 84.191,
+  "after_0": 54.779,
+  "after_1": 220.857,
+  "auc_before": 0.854,
+  "auc_after_0": 0.635,
+  "auc_after_1": 0.917
+ },
+ "four_gram": {
+  "human": 0.014,
+  "before": 0.002,
+  "after_0": 0.002,
+  "after_1": 0.002,
+  "auc_before": 0.094,
+  "auc_after_0": 0.094,
+  "auc_after_1": 0.066
+ },
+ "subj_rep": {
+  "human": 0.167,
+  "before": 0.375,
+  "after_0": 0.319,
+  "after_1": 0.306,
+  "auc_before": 0.646,
+  "auc_after_0": 0.611,
+  "auc_after_1": 0.576
+ },
+ "pron_share": {
+  "human": 0.016,
+  "before": 0.076,
+  "after_0": 0.061,
+  "after_1": 0.078,
+  "auc_before": 0.858,
+  "auc_after_0": 0.75,
+  "auc_after_1": 0.792
+ },
+ "fidelity": {
+  "内容层改写": {
+   "num_keep": 1.0,
+   "name_keep": 1.0,
+   "key4_keep": 0.717,
+   "sim": 0.956,
+   "len_ratio": 0.986
+  },
+  "标点搬运版": {
+   "num_keep": 1.0,
+   "name_keep": 1.0,
+   "key4_keep": 0.713,
+   "sim": 0.99,
+   "len_ratio": 1.007
+  }
+ }
+}
