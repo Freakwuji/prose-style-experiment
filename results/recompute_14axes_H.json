@@ -1,0 +1,185 @@
+{
+ "threshold": 4.0,
+ "band": "H",
+ "rows": [
+  {
+   "name": "R101-s1",
+   "note": "曾宣布 13/13",
+   "n_cjk": 719,
+   "in13": 11,
+   "total13": 13,
+   "out13": [
+    "sent_cv",
+    "short4_pct"
+   ],
+   "anad": 9.74,
+   "anad_reject": true,
+   "in14": 11,
+   "total14": 14
+  },
+  {
+   "name": "R101-s2",
+   "note": "曾宣布 13/13",
+   "n_cjk": 749,
+   "in13": 12,
+   "total13": 13,
+   "out13": [
+    "comma_per_sent"
+   ],
+   "anad": 21.36,
+   "anad_reject": true,
+   "in14": 12,
+   "total14": 14
+  },
+  {
+   "name": "R102-s1",
+   "note": "只给规则盲写",
+   "n_cjk": 1079,
+   "in13": 11,
+   "total13": 13,
+   "out13": [
+    "short4_pct",
+    "three_short"
+   ],
+   "anad": 0.0,
+   "anad_reject": false,
+   "in14": 12,
+   "total14": 14
+  },
+  {
+   "name": "R102-s2",
+   "note": "只给规则盲写",
+   "n_cjk": 1025,
+   "in13": 12,
+   "total13": 13,
+   "out13": [
+    "short4_pct"
+   ],
+   "anad": 1.95,
+   "anad_reject": false,
+   "in14": 13,
+   "total14": 14
+  },
+  {
+   "name": "R102-s1b",
+   "note": "只给规则盲写",
+   "n_cjk": 1329,
+   "in13": 11,
+   "total13": 13,
+   "out13": [
+    "n_para",
+    "short4_pct"
+   ],
+   "anad": 0.75,
+   "anad_reject": false,
+   "in14": 12,
+   "total14": 14
+  },
+  {
+   "name": "R103-s1",
+   "note": "规则+体例",
+   "n_cjk": 906,
+   "in13": 11,
+   "total13": 13,
+   "out13": [
+    "short4_pct",
+    "three_short"
+   ],
+   "anad": 1.1,
+   "anad_reject": false,
+   "in14": 12,
+   "total14": 14
+  },
+  {
+   "name": "R103-s2",
+   "note": "规则+体例",
+   "n_cjk": 1334,
+   "in13": 8,
+   "total13": 13,
+   "out13": [
+    "n_para",
+    "para_mean",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "anad": 2.25,
+   "anad_reject": false,
+   "in14": 9,
+   "total14": 14
+  },
+  {
+   "name": "R103-s1b",
+   "note": "规则+体例（最好的一份）",
+   "n_cjk": 1305,
+   "in13": 13,
+   "total13": 13,
+   "out13": [],
+   "anad": 2.3,
+   "anad_reject": false,
+   "in14": 14,
+   "total14": 14
+  },
+  {
+   "name": "真人-s1",
+   "note": "人类锚点",
+   "n_cjk": 845,
+   "in13": 9,
+   "total13": 13,
+   "out13": [
+    "sent_cv",
+    "short4_pct",
+    "quote_pct",
+    "para_end_cv"
+   ],
+   "anad": 1.18,
+   "anad_reject": false,
+   "in14": 10,
+   "total14": 14
+  },
+  {
+   "name": "真人-s2",
+   "note": "人类锚点",
+   "n_cjk": 930,
+   "in13": 12,
+   "total13": 13,
+   "out13": [
+    "comma_per_sent"
+   ],
+   "anad": 0.0,
+   "anad_reject": false,
+   "in14": 13,
+   "total14": 14
+  },
+  {
+   "name": "真人-s3",
+   "note": "人类锚点（h7）",
+   "n_cjk": 948,
+   "in13": 13,
+   "total13": 13,
+   "out13": [],
+   "anad": 1.05,
+   "anad_reject": false,
+   "in14": 14,
+   "total14": 14
+  },
+  {
+   "name": "真人-s4",
+   "note": "人类锚点（h7）",
+   "n_cjk": 1033,
+   "in13": 8,
+   "total13": 13,
+   "out13": [
+    "quote_pct",
+    "quote_len",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_short10%"
+   ],
+   "anad": 0.97,
+   "anad_reject": false,
+   "in14": 9,
+   "total14": 14
+  }
+ ]
+}
