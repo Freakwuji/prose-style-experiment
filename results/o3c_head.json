@@ -29,6 +29,41 @@
    "o3c_full": 43.9,
    "skipped": 0
   },
+  "r11": {
+   "n_head": 11,
+   "n_all": 12,
+   "o3c_head": 43.0,
+   "o3c_full": 43.7,
+   "skipped": 1
+  },
+  "r12": {
+   "n_head": 11,
+   "n_all": 12,
+   "o3c_head": 44.2,
+   "o3c_full": 42.3,
+   "skipped": 1
+  },
+  "r13": {
+   "n_head": 10,
+   "n_all": 12,
+   "o3c_head": 50.5,
+   "o3c_full": 46.0,
+   "skipped": 2
+  },
+  "r14": {
+   "n_head": 10,
+   "n_all": 12,
+   "o3c_head": 38.2,
+   "o3c_full": 45.6,
+   "skipped": 2
+  },
+  "r15": {
+   "n_head": 10,
+   "n_all": 12,
+   "o3c_head": 42.9,
+   "o3c_full": 44.4,
+   "skipped": 2
+  },
   "r2": {
    "n_head": 12,
    "n_all": 12,

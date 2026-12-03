@@ -1,0 +1,11 @@
+{
+ "file": "s2c06.md",
+ "tag": "r15",
+ "skel": "conn2",
+ "fill": "dense,charhook,nosim,nofig,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 839,
+ "seconds": 7.8,
+ "generated_at": "2026-12-03T22:37:24+0800"
+}
