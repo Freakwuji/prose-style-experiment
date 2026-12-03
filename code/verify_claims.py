@@ -23,6 +23,8 @@ sys.path.insert(0, str(ROOT / "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 OUT = ROOT / "results" / "claims.json"
+BATCHES = 15   # R26–R100
+ROUNDS = 75
 
 
 def load(rel: str):
@@ -60,6 +62,17 @@ CLAIMS = [
     ("C24", "作弊上界（换3段）全过", "results/para_rewrite.json", "r74.3.all", 67.0, 0.5),
     ("C25", "wave3 配方迁移后全过", "results/recipe_migrate.json", "r77.all.pct.all", 1.7, 0.5),
     ("C26", "xauth_v01 配方后全过", "results/recipe_migrate.json", "r78.xauth_v01.after.all", 40.0, 0.5),
+    # --- v2：R86–R100 新增 ---
+    ("C27", "自适应循环 c18b 通过篇数", "results/adaptive_loop.json", "r87.passed", 4, 0),
+    ("C28", "自适应循环 wave3 通过率", "results/adaptive_loop.json", "r88.pct", 8.3, 0.5),
+    ("C29", "6 作者全局阈值下最严的条", "results/author_strictness.json", "r92.worst", None, None),
+    ("C30", "作者重拟后机器平均全过", "results/author_strictness.json", "r94.avg", 4.2, 0.5),
+    ("C31", "人写平均通过（Δ 条）", "results/author_strictness.json", "r92.avg.delta", 70.8, 0.5),
+    ("C32", "700 字窗口人写全过", "results/metric_sensitivity.json", "r97.pass_by_len.700", 25.0, 0.5),
+    ("C33", "300 字窗口人写全过", "results/metric_sensitivity.json", "r97.pass_by_len.300", 21.0, 0.5),
+    ("C34", "配方 bootstrap 观测值", "results/metric_sensitivity.json", "r98.pct", 42.0, 0.5),
+    ("C35", "配方 bootstrap CI 下限", "results/metric_sensitivity.json", "r98.ci.0", 17.0, 1.5),
+    ("C36", "配方 bootstrap CI 上限", "results/metric_sensitivity.json", "r98.ci.1", 67.0, 1.5),
 ]
 
 
@@ -127,8 +140,9 @@ def r83(r82res: dict) -> dict:
 
 def r84(r82res: dict) -> dict:
     print("\n== R84 汇总（写进 plans/127）")
-    print("   今晚 11 批、55 轮；claims 核对 %d 条，%d 条漂移" % (len(CLAIMS), r82res["n_bad"]))
-    return {"batches": 11, "rounds": 55, "claims": len(CLAIMS), "n_bad": r82res["n_bad"]}
+    print("   今晚 %d 批、%d 轮；claims 核对 %d 条，%d 条漂移"
+          % (BATCHES, ROUNDS, len(CLAIMS), r82res["n_bad"]))
+    return {"batches": BATCHES, "rounds": ROUNDS, "claims": len(CLAIMS), "n_bad": r82res["n_bad"]}
 
 
 def r85(r81res, r82res, r83res, r84res) -> dict:

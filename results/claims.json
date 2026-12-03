@@ -1,6 +1,6 @@
 {
  "r81": {
-  "n": 26
+  "n": 36
  },
  "r82": {
   "rows": [
@@ -239,6 +239,93 @@
     "expected": 40.0,
     "drift": 0.0,
     "src": "results/recipe_migrate.json"
+   },
+   {
+    "id": "C27",
+    "desc": "自适应循环 c18b 通过篇数",
+    "status": "ok",
+    "value": 4,
+    "expected": 4,
+    "drift": 0.0,
+    "src": "results/adaptive_loop.json"
+   },
+   {
+    "id": "C28",
+    "desc": "自适应循环 wave3 通过率",
+    "status": "ok",
+    "value": 8.3,
+    "expected": 8.3,
+    "drift": 0.0,
+    "src": "results/adaptive_loop.json"
+   },
+   {
+    "id": "C29",
+    "status": "仅记录",
+    "value": "delta",
+    "src": "results/author_strictness.json"
+   },
+   {
+    "id": "C30",
+    "desc": "作者重拟后机器平均全过",
+    "status": "ok",
+    "value": 4.2,
+    "expected": 4.2,
+    "drift": 0.0,
+    "src": "results/author_strictness.json"
+   },
+   {
+    "id": "C31",
+    "desc": "人写平均通过（Δ 条）",
+    "status": "ok",
+    "value": 70.8,
+    "expected": 70.8,
+    "drift": 0.0,
+    "src": "results/author_strictness.json"
+   },
+   {
+    "id": "C32",
+    "desc": "700 字窗口人写全过",
+    "status": "ok",
+    "value": 25.0,
+    "expected": 25.0,
+    "drift": 0.0,
+    "src": "results/metric_sensitivity.json"
+   },
+   {
+    "id": "C33",
+    "desc": "300 字窗口人写全过",
+    "status": "ok",
+    "value": 20.8,
+    "expected": 21.0,
+    "drift": 0.2,
+    "src": "results/metric_sensitivity.json"
+   },
+   {
+    "id": "C34",
+    "desc": "配方 bootstrap 观测值",
+    "status": "ok",
+    "value": 41.7,
+    "expected": 42.0,
+    "drift": 0.3,
+    "src": "results/metric_sensitivity.json"
+   },
+   {
+    "id": "C35",
+    "desc": "配方 bootstrap CI 下限",
+    "status": "ok",
+    "value": 16.7,
+    "expected": 17.0,
+    "drift": 0.3,
+    "src": "results/metric_sensitivity.json"
+   },
+   {
+    "id": "C36",
+    "desc": "配方 bootstrap CI 上限",
+    "status": "ok",
+    "value": 66.7,
+    "expected": 67.0,
+    "drift": 0.3,
+    "src": "results/metric_sensitivity.json"
    }
   ],
   "n_bad": 0
@@ -247,13 +334,13 @@
   "note": "640 vs 625 = 195 段 vs 200 段；引用时报样本量"
  },
  "r84": {
-  "batches": 11,
-  "rounds": 55,
-  "claims": 26,
+  "batches": 15,
+  "rounds": 75,
+  "claims": 36,
   "n_bad": 0
  },
  "r85": {
-  "claims": 26,
+  "claims": 36,
   "n_bad": 0
  },
  "claims": [
@@ -464,6 +551,86 @@
    "path": "r78.xauth_v01.after.all",
    "expected": 40.0,
    "tol": 0.5
+  },
+  {
+   "id": "C27",
+   "desc": "自适应循环 c18b 通过篇数",
+   "src": "results/adaptive_loop.json",
+   "path": "r87.passed",
+   "expected": 4,
+   "tol": 0
+  },
+  {
+   "id": "C28",
+   "desc": "自适应循环 wave3 通过率",
+   "src": "results/adaptive_loop.json",
+   "path": "r88.pct",
+   "expected": 8.3,
+   "tol": 0.5
+  },
+  {
+   "id": "C29",
+   "desc": "6 作者全局阈值下最严的条",
+   "src": "results/author_strictness.json",
+   "path": "r92.worst",
+   "expected": null,
+   "tol": null
+  },
+  {
+   "id": "C30",
+   "desc": "作者重拟后机器平均全过",
+   "src": "results/author_strictness.json",
+   "path": "r94.avg",
+   "expected": 4.2,
+   "tol": 0.5
+  },
+  {
+   "id": "C31",
+   "desc": "人写平均通过（Δ 条）",
+   "src": "results/author_strictness.json",
+   "path": "r92.avg.delta",
+   "expected": 70.8,
+   "tol": 0.5
+  },
+  {
+   "id": "C32",
+   "desc": "700 字窗口人写全过",
+   "src": "results/metric_sensitivity.json",
+   "path": "r97.pass_by_len.700",
+   "expected": 25.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C33",
+   "desc": "300 字窗口人写全过",
+   "src": "results/metric_sensitivity.json",
+   "path": "r97.pass_by_len.300",
+   "expected": 21.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C34",
+   "desc": "配方 bootstrap 观测值",
+   "src": "results/metric_sensitivity.json",
+   "path": "r98.pct",
+   "expected": 42.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C35",
+   "desc": "配方 bootstrap CI 下限",
+   "src": "results/metric_sensitivity.json",
+   "path": "r98.ci.0",
+   "expected": 17.0,
+   "tol": 1.5
+  },
+  {
+   "id": "C36",
+   "desc": "配方 bootstrap CI 上限",
+   "src": "results/metric_sensitivity.json",
+   "path": "r98.ci.1",
+   "expected": 67.0,
+   "tol": 1.5
   }
  ]
 }
