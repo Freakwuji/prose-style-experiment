@@ -1,0 +1,50 @@
+[
+ {
+  "file": "S450_1.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 4101,
+  "prompt_sha16": "2868ea4dc227b35a",
+  "scale": "S450"
+ },
+ {
+  "file": "S450_2.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 4102,
+  "prompt_sha16": "2868ea4dc227b35a",
+  "scale": "S450"
+ },
+ {
+  "file": "S900_1.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 4103,
+  "prompt_sha16": "2bbb6f607cf74795",
+  "scale": "S900"
+ },
+ {
+  "file": "S900_2.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 4104,
+  "prompt_sha16": "2bbb6f607cf74795",
+  "scale": "S900"
+ },
+ {
+  "file": "S1800_1.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 4105,
+  "prompt_sha16": "c85de2515ea1ca99",
+  "scale": "S1800"
+ },
+ {
+  "file": "S1800_2.md",
+  "model": "deepseek-flash",
+  "temperature": 0.85,
+  "seed": 4106,
+  "prompt_sha16": "c85de2515ea1ca99",
+  "scale": "S1800"
+ }
+]
