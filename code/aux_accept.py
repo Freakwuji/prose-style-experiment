@@ -1,23 +1,21 @@
 # -*- coding: utf-8 -*-
-"""辅助侧 R192：把「L 帧分辨率阈值」做成可执行的验收规程（EXPERIMENT → TOOL）。
+"""辅助侧 R196：验收规程 v2——直接跑配对，跳过噪声大的绝对分前置筛。
 
-依据本会话已测结论：
-  · L 帧是段落质量排序器，分辨率约 2 分（10 分制，R166 绝对分尺度）；缺口 <2 分时必零翻（§36）。
-  · 判读口径：配对结果必须报 @A / @B（翻默认）/ 合计；零翻默认 = 无信息 ≠ 相当（§27.5、§33.3）。
-  · H 帧禁止用于「像不像人写」的判断（方向与人评相反，§27.9、§38）。
-  · 缺陷闸门 A>2.5、Dc>3 仅作硬异常拦截，不是质量分（§28）。
-  · 【R194 新增】绝对分本身在「中间质量」文本上有 ±1 的请求级噪声（s3 六次得 6,7,7,5,5,5，极差 2），
-    而「明显好」的文本极稳（s1 六次全 9，极差 0）。因此缺口判定不能只看均值，必须看两篇的分数区间：
-    区间重叠 ⇒ 不确定，直接人评。
+依据（本会话已测）：
+  · 配对判定**零方差**：有信号案例 4/4 区块全 6/6（R195）；零翻案例 2/2 区块全零翻（R195b）。
+  · 绝对分在中间质量文本上**极不稳**：s3 六次 6,7,7,5,5,5（极差 2），跨会话覆盖 5.0–7.0（R194）。
+  · ⇒ 用绝对分估缺口会给规程引入它本来没有的误差；而配对本身会通过「零翻」自报无信息。
 
-用法：
-  python -X utf8 code/aux_accept.py <文本A> <文本B> [--reps 3] [--gap 2.0]
+v2 流程（默认 8 次调用，2 序 × 4 重复）：
+  ① 直接 L 帧成对比较，左臂 A 文本、右臂 B 文本，正反各 4 次；
+  ② 报 @A / @B(翻默认) / 合计；
+  ③ 判定：@B==0 或 @A==0 ⇒ 无信息（默认锁定，≠ 相当）；两侧>0 且 ≥7/8 ⇒ 有内容偏好；
+  ④ 缺陷闸门拦截（A>2.5 / Dc>3），只作硬异常提示。
+可选 --gate：额外做绝对分（各 4 次）并打印缺口估计，仅供研究/解释，不参与判定。
 
-流程（默认 8 + 6 = 14 次判者调用）：
-  1) 绝对 L 打分：每篇 reps 次取均值；
-  2) 缺口 = |均分A - 均分B|；若 < gap 阈值 → 直接判「分辨率不足，请人评」，**不花配对调用的钱**；
-  3) 否则 L 帧成对比较：2 序 × 3 重复 = 6 次，报 @A / @B / 合计；
-  4) 两篇都过缺陷闸门检查，任一触发即输出硬异常提示。
+与 v1 的成本对比：v1 = 8 次绝对分 + 6 次配对 = 14 次；v2 = 8 次配对。**更便宜且更稳。**
+
+禁令（运行即打印）：H 帧禁判「像不像人写」；L 帧禁作「像不像刘慈欣」的验收；零翻 ≠ 相当；过闸门 ≠ 写得好。
 """
 from __future__ import annotations
 
@@ -56,11 +54,6 @@ def abs_vals(doc, key: str, text: str, reps: int) -> list[int]:
     return vals
 
 
-def abs_score(doc, key: str, text: str, reps: int) -> float | None:
-    vals = abs_vals(doc, key, text, reps)
-    return sum(vals) / len(vals) if vals else None
-
-
 def gate_of(text: str) -> dict:
     r = detect(text)
     d = {k: r["n"][k] * 1000 / max(r["hanzi"], 1) for k in GATE}
@@ -71,8 +64,8 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("a")
     ap.add_argument("b")
-    ap.add_argument("--reps", type=int, default=4)
-    ap.add_argument("--gap", type=float, default=2.0)
+    ap.add_argument("--reps", type=int, default=4, help="每序重复次数（默认 4 ⇒ 共 8 次）")
+    ap.add_argument("--gate", action="store_true", help="额外做绝对分估计缺口（仅研究用，不参与判定）")
     args = ap.parse_args()
 
     ta = Path(args.a).read_text(encoding="utf-8")
@@ -82,62 +75,47 @@ def main() -> None:
     P.STORE.parent.mkdir(parents=True, exist_ok=True)
     doc = P.load()
 
-    print("=" * 68)
-    print("【发现】H 帧禁止用于「像不像人写」的判断（方向与人评相反：§27.9/§38）")
-    print("=" * 68)
+    print("=" * 70)
+    print("【禁令】H 帧禁判「像不像人写」｜L 帧禁作「像不像刘慈欣」验收")
+    print("        零翻 ≠ 两者相当｜过缺陷闸门 ≠ 写得好")
+    print("=" * 70)
 
-    va, vb = abs_vals(doc, "A", ta, args.reps), abs_vals(doc, "B", tb, args.reps)
-    if not va or not vb:
-        print("❌ 绝对打分解析失败，终止。")
-        return
-    sa, sb = sum(va) / len(va), sum(vb) / len(vb)
-    gap = abs(sa - sb)
-    ra, rb = max(va) - min(va), max(vb) - min(vb)
-    hi_a = sa > sb
-    top = (min(va), max(va)) if hi_a else (min(vb), max(vb))
-    low = (min(vb), max(vb)) if hi_a else (min(va), max(va))
-    print(f"\n① 绝对 L 打分（各 {args.reps} 次）：")
-    print(f"   A = {sa:.2f} {sorted(va)} 极差 {ra}")
-    print(f"   B = {sb:.2f} {sorted(vb)} 极差 {rb}")
-    print(f"   缺口 {gap:.2f}")
-
-    if gap < args.gap:
-        print(f"② 缺口 {gap:.2f} < 阈值 {args.gap} ⇒ **分辨率不足**：L 帧在此缺口上必给零翻（§36），")
-        print("   不做成对比较（省下配对调用）。结论：**无法用 L 帧判定这两篇，请人评。**")
-        return
-
-    overlap = top[0] <= low[1]
-    print(f"② 区间检验：高分组 {top} 与低分组 {low} {'**重叠**' if overlap else '不重叠'}")
-    if overlap:
-        print("   ⇒ **边界不确定**（R194：中间质量文本的绝对分极差可达 2），")
-        print("   缺口可能被噪声造出。不做成对比较，结论：**请人评**。")
-        return
-    print(f"   缺口 {gap:.2f} ≥ 阈值 {args.gap} 且区间不重叠 ⇒ 进入成对比较")
-
-    pairs = [(f"p|r{rep}", ta, tb) for rep in range(3)]
-    P.run(doc, "ACC", pairs, {"L": L}, "deepseek-flash", "左臂=A 文本")
-    rows = {k: v for k, v in doc["data"].get("ACC", {}).items() if isinstance(v, dict)}
+    pairs = [(f"p|r{rep}", ta, tb) for rep in range(args.reps)]
+    P.run(doc, "ACC2", pairs, {"L": L}, "deepseek-flash", "左臂=A 文本")
+    rows = {k: v for k, v in doc["data"].get("ACC2", {}).items() if isinstance(v, dict)}
     x = [v for v in rows.values() if v.get("left_is_A") and v.get("pick") in ("A", "B")]
     y = [v for v in rows.values() if not v.get("left_is_A") and v.get("pick") in ("A", "B")]
     wa, wb = sum(1 for v in x if v["pick"] == "A"), sum(1 for v in y if v["pick"] == "B")
     n = len(x) + len(y)
-    print(f"\n③ 成对比较（L 帧，{n} 次）：A 文本 @A {wa}/{len(x)}、@B(翻默认) {wb}/{len(y)} ⇒ 合计 {wa + wb}/{n}")
 
-    if wb == 0:
-        verdict = "**无信息**（零翻默认 = 默认锁定，不得读作「两者相当」）⇒ 请人评"
-    elif wa == 0:
-        verdict = "**无信息**（A 文本在 A 位全败 = 位置锁定）⇒ 请人评"
+    print(f"\n① 配对比较（L 帧，{n} 次 = 2 序 × {args.reps}）：")
+    print(f"    A 文本胜：@A {wa}/{len(x)}（A 位）；@B {wb}/{len(y)}（B 位，即翻默认胜）")
+    print(f"    合计 A 文本胜 {wa + wb}/{n}")
+
+    if wb == 0 or wa == 0:
+        verdict = ("**无信息**：出现默认锁定（一侧全胜/全败），L 帧未能克服位置默认 ⇒ 请人评"
+                   "（注意：这不是「两者相当」）")
     elif wa + wb >= n - 1:
-        verdict = f"**有内容偏好**：{'A' if wa + wb > n / 2 and wa >= wb else 'B'} 文本质量更高（两侧一致）"
+        verdict = f"**有内容偏好**：{'A' if wa + wb > n / 2 else 'B'} 文本质量更高（两侧一致，{wa + wb}/{n}）"
+    elif wa + wb >= round(n * 0.67):
+        verdict = f"**倾向有偏好但未达一致**（{wa + wb}/{n}），倾向 {'A' if wa + wb > n / 2 else 'B'}"
     else:
-        verdict = f"**有内容偏好但未达一致**（{wa + wb}/{n}），倾向 {'A' if wa >= wb else 'B'}"
-    print(f"④ 判定：{verdict}")
+        verdict = f"**证据不足**（{wa + wb}/{n}）⇒ 请人评"
+    print(f"\n② 判定：{verdict}")
 
-    ga, gb = gate_of(ta), gate_of(tb)
-    for nm, g in (("A", ga), ("B", gb)):
+    for nm, t in (("A", ta), ("B", tb)):
+        g = gate_of(t)
         s = "、".join(f"{k}={g['dens'][k]:.2f}" for k in GATE)
         flag = f"⛔ 触发 {g['fired']}（硬异常拦截，不是质量分）" if g["fired"] else "✅ 过闸门"
-        print(f"⑤ 缺陷闸门 {nm}：{s} → {flag}")
+        print(f"③ 缺陷闸门 {nm}：{s} → {flag}")
+
+    if args.gate:
+        va, vb = abs_vals(doc, "A", ta, 4), abs_vals(doc, "B", tb, 4)
+        if va and vb:
+            print(f"\n④ 附：绝对分估计（不参与判定）A {sorted(va)}、B {sorted(vb)}"
+                  f"，均值 {sum(va) / len(va):.2f} vs {sum(vb) / len(vb):.2f}"
+                  f"，缺口 {abs(sum(va) / len(va) - sum(vb) / len(vb)):.2f}")
+
     print(f"\n（结果存于 results/aux_accept/{tag}.json）")
 
 
