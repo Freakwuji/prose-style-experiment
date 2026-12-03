@@ -172,6 +172,7 @@ function item(){
     whyEl.hidden = false;                    // 选完再露标签，不干扰判断
     whyEl.querySelectorAll('[data-w]').forEach(c=>c.onclick=()=>finish(c.dataset.w));
     setTimeout(()=>finish(''), 6000);        // 不勾也自动往下走，绝不卡住评者
+    window.addEventListener('pagehide', ()=>{ if(!done) finish(''); }, {once:true});  // 关页也留票
   });
   window.scrollTo(0,0);
 }
