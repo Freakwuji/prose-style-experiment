@@ -16,11 +16,11 @@ border:1px solid #c9d6f0;background:#fff;cursor:pointer}
   <p><button class="btn" data-n="10">中 · 10 组（约 13 分钟）</button></p>
   <p><button class="btn" data-n="14">多 · 14 组（约 18 分钟）</button></p>
 </div>
-<p class="m">共 20 套题，每套最多 14 组。做完一套可以点「再来一套」，会换新的一套题；
+<p class="m">共 20 套题，每套最多 15 组。做完一套可以点「再来一套」，会换新的一套题；
 同一设备重进还是当前这一套（没做完可以接着做）。</p>
 <p class="m">不收集个人信息；只保存你的选择、划线点评与用时。</p>
 </div><script>
-const NV = 20, NP = 14;
+const NV = 20, NP = 15;
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
 const K='wf_pool_uid', RK='wf_pool_round', NK='wf_pool_n';
 const q=new URLSearchParams(location.search);
