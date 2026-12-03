@@ -37,12 +37,16 @@ def main() -> int:
     ap.add_argument("--tag", default="h7")
     ap.add_argument("--json", default=None)
     ap.add_argument("--snapshot", default=None, help="预注册快照路径；省略则用 results/<tag>_snapshot.json")
+    ap.add_argument("--spec", default=None, help="spec 路径覆盖（预演/夹具用）")
+    ap.add_argument("--keys", default=None, help="keys 路径覆盖（预演/夹具用）")
     a = ap.parse_args()
     tag = a.tag
     out_json = ROOT / (a.json or f"results/{tag}_report.json")
 
-    spec = json.loads((ROOT / "results" / "eval_specs" / f"{tag}.json").read_text(encoding="utf-8"))
-    keys = json.loads((ROOT / "results" / "eval_keys" / f"{tag}.json").read_text(encoding="utf-8"))
+    spec_path = Path(a.spec) if a.spec else ROOT / "results" / "eval_specs" / f"{tag}.json"
+    keys_path = Path(a.keys) if a.keys else ROOT / "results" / "eval_keys" / f"{tag}.json"
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    keys = json.loads(keys_path.read_text(encoding="utf-8"))
     items = [p["id"] for p in spec["pairs"]]
     arms = {pid: (keys[pid]["a"], keys[pid]["b"]) for pid in items}
 

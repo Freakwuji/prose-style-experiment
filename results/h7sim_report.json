@@ -1,0 +1,107 @@
+{
+ "tag": "h7sim",
+ "n_rows": 28,
+ "n_voters": 7,
+ "per_item": {
+  "p1": {
+   "R102": 2,
+   "人类": 5
+  },
+  "p2": {
+   "R103": 5,
+   "人类": 2
+  },
+  "p3": {
+   "R102": 5,
+   "R101": 2
+  },
+  "p4": {
+   "R101": 5,
+   "R103": 2
+  }
+ },
+ "arms": {
+  "p1": [
+   "R102",
+   "人类"
+  ],
+  "p2": [
+   "R103",
+   "人类"
+  ],
+  "p3": [
+   "R102",
+   "R101"
+  ],
+  "p4": [
+   "R103",
+   "R101"
+  ]
+ },
+ "pairs": [
+  {
+   "pair": 1,
+   "items": [
+    "p1",
+    "p2"
+   ],
+   "back_arm": "人类",
+   "back": 7,
+   "front": 7,
+   "n": 14,
+   "p": 1.0,
+   "back_share": 50.0,
+   "wilson": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "pair": 2,
+   "items": [
+    "p3",
+    "p4"
+   ],
+   "back_arm": "R101",
+   "back": 7,
+   "front": 7,
+   "n": 14,
+   "p": 1.0,
+   "back_share": 50.0,
+   "wilson": [
+    0.3,
+    0.7
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "item": "p1",
+   "instrument": "平",
+   "human": "人类",
+   "verdict": "仪器判平，人评有方向（人类）",
+   "void": null
+  },
+  {
+   "item": "p2",
+   "instrument": "R103",
+   "human": "R103",
+   "verdict": "✅ 一致",
+   "void": null
+  },
+  {
+   "item": "p3",
+   "instrument": "R102",
+   "human": "R102",
+   "verdict": "✅ 一致",
+   "void": null
+  },
+  {
+   "item": "p4",
+   "instrument": "R101",
+   "human": "R101",
+   "verdict": "✅ 一致",
+   "void": null
+  }
+ ]
+}
