@@ -1,0 +1,11 @@
+{
+ "file": "s3c81.md",
+ "tag": "r58",
+ "skel": "conn1f",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana,long2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 937,
+ "seconds": 8.3,
+ "generated_at": "2026-12-04T03:45:20+0800"
+}

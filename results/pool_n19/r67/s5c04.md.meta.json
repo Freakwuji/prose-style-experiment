@@ -1,0 +1,11 @@
+{
+ "file": "s5c04.md",
+ "tag": "r67",
+ "skel": "conn1g",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 619,
+ "seconds": 6.3,
+ "generated_at": "2026-12-04T04:07:58+0800"
+}
