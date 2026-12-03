@@ -195,7 +195,7 @@ def main() -> int:
         print("\n== 为什么觉得不像人（%d 票有勾选；同一票可多选）" % why_rows)
         print("%-4s %-14s %8s %8s" % ("code", "标签", "机器被拒", "人类被拒"))
         from cue_taxonomy import LABEL as CUE_LABEL
-        rows_c = [(c[0], c[1]) for c in CUES] + [("C0", CUE_LABEL["C0"])]
+        rows_c = [(c[0], c[1]) for c in CUES] + [("C0", CUE_LABEL["C0"]), ("C9", CUE_LABEL["C9"])]
         for code, label in sorted(rows_c, key=lambda c: -why_counts["机器"].get(c[0], 0)):
             m, h = why_counts["机器"].get(code, 0), why_counts["人类"].get(code, 0)
             if not (m or h):
