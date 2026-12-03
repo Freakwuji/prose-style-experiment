@@ -1,0 +1,433 @@
+{
+ "generated_at": "2026-12-03T21:23:56+08:00",
+ "corpus": {
+  "machine": {
+   "n": 200,
+   "dir": "results\\pool_v3",
+   "clip": 680,
+   "median_hz": 715
+  },
+  "human": {
+   "n": 40,
+   "src": "build_pool_specs.human_anchors()",
+   "median_hz": 692
+  }
+ },
+ "cues": {
+  "C1": {
+   "n_machine": 200,
+   "n_human": 40,
+   "mean_rate_machine": 1.28,
+   "mean_rate_human": 0.37,
+   "median_machine": 0.0,
+   "median_human": 0.0,
+   "human_p95": 0.0,
+   "machine_p5": 0.0,
+   "machine_below_human_p95": 0.0,
+   "zero_share_machine": 0.88,
+   "zero_share_human": 0.975,
+   "auc": 0.546,
+   "ci95": [
+    0.508,
+    0.578
+   ],
+   "cliff_delta": 0.093,
+   "perm_p": 0.074,
+   "verdict": "无区分",
+   "examples_machine": [
+    {
+     "src": "s1n13_02",
+     "s": "搬不完"
+    },
+    {
+     "src": "s1n13_09",
+     "s": "走到门口停住"
+    },
+    {
+     "src": "s1n13_12",
+     "s": "擦不掉"
+    },
+    {
+     "src": "s1n13_19",
+     "s": "拧了半圈就松开"
+    }
+   ]
+  },
+  "C2": {
+   "n_machine": 200,
+   "n_human": 40,
+   "mean_rate_machine": 405.25,
+   "mean_rate_human": 123.3,
+   "median_machine": 396.03,
+   "median_human": 128.07,
+   "human_p95": 283.79,
+   "machine_p5": 207.43,
+   "machine_below_human_p95": 0.175,
+   "zero_share_machine": 0.0,
+   "zero_share_human": 0.225,
+   "auc": 0.965,
+   "ci95": [
+    0.941,
+    0.984
+   ],
+   "cliff_delta": 0.93,
+   "perm_p": 0.0005,
+   "verdict": "仪器化",
+   "examples_machine": [
+    {
+     "src": "s1n13_01",
+     "s": "边缘发软｜像被水泡过的纸箱｜他弯腰扯了扯裤脚"
+    },
+    {
+     "src": "s1n13_02",
+     "s": "像关掉｜又像过掉｜两个音黏在一起"
+    },
+    {
+     "src": "s1n13_03",
+     "s": "笔尖顿了顿｜塑料桶搁在脚边｜桶里还剩半格菜汤"
+    },
+    {
+     "src": "s1n13_04",
+     "s": "蚂蚁搬空一座山｜要十亿年｜这模型跑完十亿年｜只用四分钟"
+    }
+   ]
+  },
+  "C3": {
+   "n_machine": 200,
+   "n_human": 40,
+   "mean_rate_machine": 18.48,
+   "mean_rate_human": 4.46,
+   "median_machine": 11.56,
+   "median_human": 0.0,
+   "human_p95": 17.92,
+   "machine_p5": 0.0,
+   "machine_below_human_p95": 0.565,
+   "zero_share_machine": 0.19,
+   "zero_share_human": 0.75,
+   "auc": 0.784,
+   "ci95": [
+    0.712,
+    0.857
+   ],
+   "cliff_delta": 0.569,
+   "perm_p": 0.0005,
+   "verdict": "仪器化",
+   "examples_machine": [
+    {
+     "src": "s1n13_01",
+     "s": "工装口袋 ‖2‖ 口袋边缘"
+    },
+    {
+     "src": "s1n13_03",
+     "s": "只搪瓷缸 ‖1‖ 缸底磕掉"
+    },
+    {
+     "src": "s1n13_05",
+     "s": "着有机质 ‖3‖ 有机质改"
+    },
+    {
+     "src": "s1n13_06",
+     "s": "着拖把桶 ‖1‖ 桶沿磕在"
+    }
+   ]
+  },
+  "C6": {
+   "n_machine": 200,
+   "n_human": 40,
+   "mean_rate_machine": 10.51,
+   "mean_rate_human": 1.59,
+   "median_machine": 9.62,
+   "median_human": 0.0,
+   "human_p95": 11.17,
+   "machine_p5": 0.0,
+   "machine_below_human_p95": 0.685,
+   "zero_share_machine": 0.37,
+   "zero_share_human": 0.925,
+   "auc": 0.77,
+   "ci95": [
+    0.708,
+    0.825
+   ],
+   "cliff_delta": 0.54,
+   "perm_p": 0.0005,
+   "verdict": "仪器化",
+   "examples_machine": [
+    {
+     "src": "s1n13_01",
+     "s": "边缘发软"
+    },
+    {
+     "src": "s1n13_03",
+     "s": "大陆板块泛黄"
+    },
+    {
+     "src": "s1n13_05",
+     "s": "窗外雾正浓"
+    },
+    {
+     "src": "s1n13_07",
+     "s": "踩上去软"
+    }
+   ]
+  },
+  "C7": {
+   "n_machine": 200,
+   "n_human": 40,
+   "mean_rate_machine": 1.11,
+   "mean_rate_human": 0.44,
+   "median_machine": 0.0,
+   "median_human": 0.0,
+   "human_p95": 0.0,
+   "machine_p5": 0.0,
+   "machine_below_human_p95": 0.0,
+   "zero_share_machine": 0.89,
+   "zero_share_human": 0.975,
+   "auc": 0.541,
+   "ci95": [
+    0.502,
+    0.573
+   ],
+   "cliff_delta": 0.083,
+   "perm_p": 0.1354,
+   "verdict": "无区分",
+   "examples_machine": [
+    {
+     "src": "s1n14_02",
+     "s": "布衫洇出一小片潮"
+    },
+    {
+     "src": "s1n14_15",
+     "s": "走廊尽头那扇窗糊成一片白"
+    },
+    {
+     "src": "s1n14_16",
+     "s": "插针有点涩"
+    },
+    {
+     "src": "s1n14_17",
+     "s": "火柴棍上沾了点潮"
+    }
+   ]
+  },
+  "C8": {
+   "n_machine": 200,
+   "n_human": 40,
+   "mean_rate_machine": 2.06,
+   "mean_rate_human": 0.86,
+   "median_machine": 0.0,
+   "median_human": 0.0,
+   "human_p95": 0.85,
+   "machine_p5": 0.0,
+   "machine_below_human_p95": 0.82,
+   "zero_share_machine": 0.82,
+   "zero_share_human": 0.95,
+   "auc": 0.561,
+   "ci95": [
+    0.51,
+    0.605
+   ],
+   "cliff_delta": 0.123,
+   "perm_p": 0.0495,
+   "verdict": "方向对但弱",
+   "examples_machine": [
+    {
+     "src": "s1n13_15",
+     "s": "指头，从饭盒夹层里抽出那张排班条，条"
+    },
+    {
+     "src": "s1n13_20",
+     "s": "子，右手探进夹层摸到那块烧焦的板子。"
+    },
+    {
+     "src": "s1n14_05",
+     "s": "装不进新槽，搁手里掂掂分量。”周"
+    },
+    {
+     "src": "s1n14_11",
+     "s": "又破了，他摆摆手，蹲下身去理那堆散乱"
+    }
+   ]
+  },
+  "C12": {
+   "n_machine": 185,
+   "n_human": 17,
+   "mean_rate_machine": 94.91,
+   "mean_rate_human": 88.21,
+   "median_machine": 95.65,
+   "median_human": 90.91,
+   "human_p95": 100.0,
+   "machine_p5": 83.81,
+   "machine_below_human_p95": 0.67,
+   "zero_share_machine": 0.0,
+   "zero_share_human": 0.0,
+   "auc": 0.733,
+   "ci95": [
+    0.587,
+    0.865
+   ],
+   "cliff_delta": 0.467,
+   "perm_p": 0.0005,
+   "verdict": "弱",
+   "examples_machine": [
+    {
+     "src": "s1n13_01",
+     "s": "关掉生命选项"
+    },
+    {
+     "src": "s1n13_02",
+     "s": "关掉"
+    },
+    {
+     "src": "s1n13_03",
+     "s": "生命"
+    },
+    {
+     "src": "s1n13_04",
+     "s": "它自己会飘"
+    }
+   ]
+  }
+ },
+ "variants": {
+  "C1": [
+   {
+    "label": "放宽：无主+量词重叠，长度≤15",
+    "auc": 0.509,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 0.4,
+    "mean_human": 0.3,
+    "corr_c2": -0.003,
+    "note": ""
+   },
+   {
+    "label": "只收动词收尾那一半",
+    "auc": 0.527,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 0.9,
+    "mean_human": 0.4,
+    "corr_c2": 0.18,
+    "note": ""
+   }
+  ],
+  "C2": [
+   {
+    "label": "只在同一句内找串",
+    "auc": 0.914,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 221.5,
+    "mean_human": 65.2,
+    "corr_c2": null,
+    "note": "更保守，但漏掉跨句号的串"
+   },
+   {
+    "label": "短句上限放到 10 汉字",
+    "auc": 0.979,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 656.3,
+    "mean_human": 245.8,
+    "corr_c2": null,
+    "note": ""
+   }
+  ],
+  "C6": [
+   {
+    "label": "形容词表含结果补语字（旧表）",
+    "auc": 0.774,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 12.9,
+    "mean_human": 2.4,
+    "corr_c2": 0.056,
+    "note": "误抓「侦破」「擦干」这类动补，已从主表剔除"
+   }
+  ],
+  "C7": [
+   {
+    "label": "不要求位于小句末",
+    "auc": 0.607,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 6.5,
+    "mean_human": 4.0,
+    "corr_c2": -0.279,
+    "note": ""
+   }
+  ],
+  "C8": [
+   {
+    "label": "分母换成每千汉字",
+    "auc": 0.565,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 0.3,
+    "mean_human": 0.1,
+    "corr_c2": 0.001,
+    "note": "同一批命中换个分母，检验是不是归一化造成的"
+   },
+   {
+    "label": "放宽到裸动宾",
+    "auc": 0.764,
+    "n_machine": 200,
+    "n_human": 40,
+    "mean_machine": 57.4,
+    "mean_human": 30.2,
+    "corr_c2": -0.044,
+    "note": "伪信号：命中的是人锚里的正常动宾（「担任」「调集」），不是虚词缺失"
+   }
+  ],
+  "C12": [
+   {
+    "label": "引号内书面连接词（原设）",
+    "auc": 0.5,
+    "n_machine": 185,
+    "n_human": 17,
+    "mean_machine": 0.0,
+    "mean_human": 0.0,
+    "corr_c2": null,
+    "note": "全零：这批稿子的对话本身很口语，原设不成立"
+   },
+   {
+    "label": "无停顿长句",
+    "auc": 0.33,
+    "n_machine": 185,
+    "n_human": 17,
+    "mean_machine": 5.8,
+    "mean_human": 8.8,
+    "corr_c2": -0.122,
+    "note": ""
+   }
+  ]
+ },
+ "corr_with_c2": {
+  "C1": 0.107,
+  "C3": 0.051,
+  "C6": 0.018,
+  "C7": 0.11,
+  "C8": -0.024,
+  "C12": 0.058
+ },
+ "unimplemented": {
+  "C4": "比喻生硬：要判断喻体与本体是否同域，浅规则只能找到「像」字位置，判不了「生硬」",
+  "C5": "语序别扭：「孩子被放上长椅，她用棉袄裹住」依赖事件结构常识，规则写不出",
+  "C10": "多余描写：涉及「这段细节推进了什么」，是篇章功能判断，不是句法特征",
+  "C11": "搭配怪：「养机器」这类需要动宾搭配知识库，词表覆盖不了开放搭配",
+  "C13": "逻辑性差：与 C5 同因，且评者举的例（「换了别人早就报废了」）句法本身完全正常"
+ },
+ "composite": {
+  "members": [
+   "C2",
+   "C3",
+   "C6"
+  ],
+  "auc": 0.968,
+  "leave_one_out": {
+   "C2": 0.874,
+   "C3": 0.958,
+   "C6": 0.949
+  }
+ }
+}
