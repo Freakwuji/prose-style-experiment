@@ -1,0 +1,288 @@
+{
+ "n": 40,
+ "down": 9,
+ "up": 0,
+ "flat": 31,
+ "pairs": [
+  {
+   "file": "s4n14_01.md",
+   "bc_old": 6.5,
+   "bc_new": 3.2,
+   "ratio": 0.993,
+   "size": 1.016
+  },
+  {
+   "file": "s4n14_02.md",
+   "bc_old": 10.7,
+   "bc_new": 10.7,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_03.md",
+   "bc_old": 4.48,
+   "bc_new": 4.48,
+   "ratio": 1.0,
+   "size": 1.001
+  },
+  {
+   "file": "s4n14_04.md",
+   "bc_old": 9.66,
+   "bc_new": 7.57,
+   "ratio": 0.999,
+   "size": 1.003
+  },
+  {
+   "file": "s4n14_05.md",
+   "bc_old": 7.47,
+   "bc_new": 6.21,
+   "ratio": 0.999,
+   "size": 1.002
+  },
+  {
+   "file": "s4n14_06.md",
+   "bc_old": 7.58,
+   "bc_new": 4.88,
+   "ratio": 0.986,
+   "size": 1.035
+  },
+  {
+   "file": "s4n14_07.md",
+   "bc_old": 8.88,
+   "bc_new": 8.88,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_08.md",
+   "bc_old": 6.37,
+   "bc_new": 6.37,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_09.md",
+   "bc_old": 5.91,
+   "bc_new": 5.83,
+   "ratio": 0.995,
+   "size": 1.014
+  },
+  {
+   "file": "s4n14_10.md",
+   "bc_old": 8.44,
+   "bc_new": 8.44,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_11.md",
+   "bc_old": 5.79,
+   "bc_new": 5.79,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_12.md",
+   "bc_old": 5.9,
+   "bc_new": 4.91,
+   "ratio": 0.999,
+   "size": 1.002
+  },
+  {
+   "file": "s4n14_13.md",
+   "bc_old": 7.38,
+   "bc_new": 7.38,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_14.md",
+   "bc_old": 5.0,
+   "bc_new": 5.0,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_15.md",
+   "bc_old": 10.14,
+   "bc_new": 10.12,
+   "ratio": 0.999,
+   "size": 1.002
+  },
+  {
+   "file": "s4n14_16.md",
+   "bc_old": 8.23,
+   "bc_new": 8.23,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_17.md",
+   "bc_old": 3.78,
+   "bc_new": 3.1,
+   "ratio": 0.994,
+   "size": 1.015
+  },
+  {
+   "file": "s4n14_18.md",
+   "bc_old": 5.22,
+   "bc_new": 5.17,
+   "ratio": 0.993,
+   "size": 1.01
+  },
+  {
+   "file": "s4n14_19.md",
+   "bc_old": 9.36,
+   "bc_new": 9.36,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s4n14_20.md",
+   "bc_old": 3.6,
+   "bc_new": 3.6,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_01.md",
+   "bc_old": 8.7,
+   "bc_new": 8.66,
+   "ratio": 0.998,
+   "size": 1.004
+  },
+  {
+   "file": "s5n14_02.md",
+   "bc_old": 11.81,
+   "bc_new": 11.8,
+   "ratio": 1.0,
+   "size": 1.001
+  },
+  {
+   "file": "s5n14_03.md",
+   "bc_old": 5.65,
+   "bc_new": 5.65,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_04.md",
+   "bc_old": 6.0,
+   "bc_new": 2.92,
+   "ratio": 0.989,
+   "size": 1.028
+  },
+  {
+   "file": "s5n14_05.md",
+   "bc_old": 10.14,
+   "bc_new": 10.14,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_06.md",
+   "bc_old": 8.63,
+   "bc_new": 7.75,
+   "ratio": 0.991,
+   "size": 1.021
+  },
+  {
+   "file": "s5n14_07.md",
+   "bc_old": 7.74,
+   "bc_new": 7.74,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_08.md",
+   "bc_old": 9.69,
+   "bc_new": 9.69,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_09.md",
+   "bc_old": 7.55,
+   "bc_new": 7.55,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_10.md",
+   "bc_old": 8.1,
+   "bc_new": 8.03,
+   "ratio": 0.994,
+   "size": 1.009
+  },
+  {
+   "file": "s5n14_11.md",
+   "bc_old": 14.75,
+   "bc_new": 14.39,
+   "ratio": 0.968,
+   "size": 1.064
+  },
+  {
+   "file": "s5n14_12.md",
+   "bc_old": 7.82,
+   "bc_new": 7.73,
+   "ratio": 0.993,
+   "size": 1.012
+  },
+  {
+   "file": "s5n14_13.md",
+   "bc_old": 11.58,
+   "bc_new": 11.58,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_14.md",
+   "bc_old": 8.73,
+   "bc_new": 8.71,
+   "ratio": 0.999,
+   "size": 1.002
+  },
+  {
+   "file": "s5n14_15.md",
+   "bc_old": 6.26,
+   "bc_new": 6.26,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_16.md",
+   "bc_old": 6.05,
+   "bc_new": 6.04,
+   "ratio": 1.0,
+   "size": 1.001
+  },
+  {
+   "file": "s5n14_17.md",
+   "bc_old": 10.82,
+   "bc_new": 10.82,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_18.md",
+   "bc_old": 15.08,
+   "bc_new": 15.08,
+   "ratio": 1.0,
+   "size": 1.0
+  },
+  {
+   "file": "s5n14_19.md",
+   "bc_old": 9.21,
+   "bc_new": 8.47,
+   "ratio": 0.999,
+   "size": 1.004
+  },
+  {
+   "file": "s5n14_20.md",
+   "bc_old": 8.79,
+   "bc_new": 8.79,
+   "ratio": 1.0,
+   "size": 1.0
+  }
+ ]
+}
