@@ -23,7 +23,7 @@
     "short4_pct",
     "quote_pct"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "h6-p1b",
    "arm": "人类"
   },
@@ -48,7 +48,7 @@
     "comma_per_sent",
     "sim_per1k"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "h6-p2b",
    "arm": "人类"
   },
@@ -75,7 +75,7 @@
     "short4_pct",
     "para_end_ratio"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "h6-p3b",
    "arm": "N4"
   },
@@ -101,7 +101,7 @@
     "three_short",
     "para_end_ratio"
    ],
-   "verdict": "拒",
+   "verdict": "警告强",
    "src": "h6-p4b",
    "arm": "N4"
   },
@@ -113,7 +113,7 @@
    "out": [
     "short4_pct"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "h7-p1a",
    "arm": "R102"
   },
@@ -125,7 +125,7 @@
    "out": [
     "sim_per1k"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "h7-p1b",
    "arm": "人类"
   },
@@ -149,7 +149,7 @@
     "quote_len",
     "para_end_ratio"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "h7-p2b",
    "arm": "人类"
   },
@@ -224,7 +224,7 @@
     "short4_pct",
     "three_short"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "R102-s1",
    "arm": "R102-s1"
   },
@@ -236,7 +236,7 @@
    "out": [
     "short4_pct"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "R102-s2",
    "arm": "R102-s2"
   },
@@ -260,7 +260,7 @@
     "para_mean",
     "para_end_ratio"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "R103-s2",
    "arm": "R103-s2"
   },
@@ -284,7 +284,7 @@
     "quote_len",
     "para_end_ratio"
    ],
-   "verdict": "警告",
+   "verdict": "警告弱",
    "src": "真人-s4",
    "arm": "真人-s4"
   }

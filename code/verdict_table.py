@@ -34,6 +34,7 @@ BASE = sorted(r["free"] for r in json.loads(
     (ROOT / "results" / "conditional_band.json").read_text(encoding="utf-8"))["human"])
 ANAD_THR = 3.5
 WARN_THR = 2.5
+HARD_THR = 8.0      # plans/80-81：800 个真人窗口无一例超过 5.35‰，8‰ 为硬失败线
 
 
 def side_text(side: dict) -> str:
@@ -49,10 +50,15 @@ def judge(text: str) -> dict:
     anad = round(rate_vf(text), 2)
     n14 = n13 + (1 if anad <= ANAD_THR else 0)
     pct = round(100.0 * sum(1 for x in BASE if x < n13) / len(BASE), 1)
-    if n14 == 14 and anad <= ANAD_THR:
+    # 四档（plans/81）：8‰ 硬失败线在真人池 0/480 误伤，故单列「拒」
+    if anad > HARD_THR:
+        v = "拒"
+    elif n14 == 14 and anad <= ANAD_THR:
         v = "通过"
+    elif anad > ANAD_THR:
+        v = "警告强"
     elif n14 >= 13 or anad <= WARN_THR:
-        v = "警告"
+        v = "警告弱"
     else:
         v = "拒"
     return {"n_cjk": len(CJK.findall(text)), "in14": n14, "anad": anad, "pct": pct,
@@ -96,10 +102,12 @@ def main() -> int:
     print("\n判决分布：%s" % "、".join("%s %d" % (k, v) for k, v in sorted(cnt.items())))
     human = [r for r in rows if r["arm"].startswith("人类") or r["arm"] == "真人-s3" or r["arm"] == "真人-s4"]
     if human:
-        print("真人侧：%d 份，通过 %d、警告 %d、拒 %d" % (
-            len(human), sum(1 for r in human if r["verdict"] == "通过"),
-            sum(1 for r in human if r["verdict"] == "警告"),
-            sum(1 for r in human if r["verdict"] == "拒")))
+        def fam(v: str) -> str:
+            return "警告" if v.startswith("警告") else v
+        hc = {}
+        for r in human:
+            hc[fam(r["verdict"])] = hc.get(fam(r["verdict"]), 0) + 1
+        print("真人侧：%d 份，%s" % (len(human), "、".join("%s %d" % (k, v) for k, v in sorted(hc.items()))))
 
     (ROOT / a.json).write_text(json.dumps({"rows": rows, "criteria": {
         "band": "H", "axes": 14, "anad": "v3.15-f@3.5", "percentile_base": len(BASE)}},
