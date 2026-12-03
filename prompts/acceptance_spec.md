@@ -11,6 +11,7 @@
 |---|---|---|
 | O3long | 长句对无共同实词二元组的密度 | `cohesion_repair.metrics(t)["O3long"]` |
 | S1 | 句首连接词密度（每千字）——**仅诊断，已移出闸门** | 同上 `["S1"]` |
+| mid_pct | 句内承接词占比（%）——**v3.3 起为软目标** | 见 `code/conn_split.py` |
 | 句长 p90 | 句子长度 90 分位 | 同上 `["sent_p90"]` |
 | Δ | O3long(原) − median O3long(打乱 5 次) | `hard_pack.o3long` + `cohesion.split_sents` |
 
@@ -20,8 +21,9 @@
 
 ```
 z_x = (x − 目标作者均值) / 目标作者 sd
-score = max(z_O3long, |z_句长|, z_Δ)        # v3.2：S1 不进闸门（plans/137、plans/138）
+score = max(z_O3long, |z_句长|, z_Δ)        # v3.3（plans/140）
 通过 ⇔ score ≤ 1.645
+句内承接目标（软，不作硬闸门，600–820 字窗口）：句内承接词占比 ≥ 5%（mid_pct，plans/140）
 ```
 
 **S1 为什么被彻底移出闸门**：
@@ -73,4 +75,4 @@ score = max(z_O3long, |z_句长|, z_Δ)        # v3.2：S1 不进闸门（plans/
 
 - 三条承接规则：`prompts/order_carry_patch.md`；
 - 句长：每章至少 2–3 个 60+ 字长句（人写占比 4.9%，c18b 只有 0.3%，见 `plans/123` R61）；
-- 连接词：每千字 8–9 个（机器稿只有 0.7，见 `plans/120` R48），但别句首堆。
+- 连接词：**位置在句中，不在句首**——句中承接词占比（mid_pct）人写 10.91%、机器 1.49%，目标 ≥ 5%/句（`plans/140`）；句首连接词无信号（AUC 0.47–0.49），别硬加。

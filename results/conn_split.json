@@ -1,0 +1,43 @@
+{
+ "r146": {
+  "锚": {
+   "para_head_pct": 0.0,
+   "sent_head_pct": 3.64,
+   "mid_pct": 6.78
+  },
+  "6书": {
+   "para_head_pct": 0.0,
+   "sent_head_pct": 0.0,
+   "mid_pct": 10.91
+  },
+  "机器": {
+   "para_head_pct": 0.0,
+   "sent_head_pct": 0.0,
+   "mid_pct": 1.49
+  }
+ },
+ "r147": {
+  "para_head_pct": 0.473,
+  "sent_head_pct": 0.491,
+  "mid_pct": 0.153
+ },
+ "r148": {
+  "best": "mid_pct",
+  "auc": 0.153,
+  "strength": 0.847
+ },
+ "r149": {
+  "300": 0.0,
+  "500": 5.13,
+  "700": 4.0,
+  "900": 5.41
+ },
+ "r150": {
+  "keep": true,
+  "best": "mid_pct",
+  "strength": 0.847
+ },
+ "meta": {
+  "seed": 20261203
+ }
+}
