@@ -1,0 +1,84 @@
+{
+ "fresh_abs": {
+  "真人-s1": 9.0,
+  "真人-s2": 4.666666666666667,
+  "真人-s3": 6.333333333333333,
+  "真人-s4": 5.333333333333333,
+  "R101-s1": 5.666666666666667,
+  "R101-s2": 7.0
+ },
+ "levels": [
+  {
+   "id": "L1",
+   "pair": [
+    "真人-s1",
+    "真人-s4"
+   ],
+   "hist_gap": 4.0,
+   "new_gap": 3.666666666666667,
+   "expect": "signal",
+   "verdict": "@A 3/3 @B 3/3",
+   "ok": true
+  },
+  {
+   "id": "L2",
+   "pair": [
+    "真人-s1",
+    "R101-s1"
+   ],
+   "hist_gap": 3.67,
+   "new_gap": 3.333333333333333,
+   "expect": "signal",
+   "verdict": "@A 3/3 @B 3/3",
+   "ok": true
+  },
+  {
+   "id": "L3",
+   "pair": [
+    "真人-s1",
+    "真人-s3"
+   ],
+   "hist_gap": 3.33,
+   "new_gap": 2.666666666666667,
+   "expect": "signal",
+   "verdict": "@A 3/3 @B 3/3",
+   "ok": true
+  },
+  {
+   "id": "L4",
+   "pair": [
+    "R101-s2",
+    "真人-s2"
+   ],
+   "hist_gap": 2.0,
+   "new_gap": 2.333333333333333,
+   "expect": "signal",
+   "verdict": "@A 3/3 @B 3/3",
+   "ok": true
+  },
+  {
+   "id": "L5",
+   "pair": [
+    "R101-s2",
+    "真人-s4"
+   ],
+   "hist_gap": 1.67,
+   "new_gap": 1.666666666666667,
+   "expect": "null",
+   "verdict": "止损（不配对）",
+   "ok": true
+  },
+  {
+   "id": "L6",
+   "pair": [
+    "真人-s3",
+    "真人-s4"
+   ],
+   "hist_gap": 0.67,
+   "new_gap": 1.0,
+   "expect": "null",
+   "verdict": "止损（不配对）",
+   "ok": true
+  }
+ ]
+}
