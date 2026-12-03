@@ -108,6 +108,10 @@ def main() -> int:
         for r in human:
             hc[fam(r["verdict"])] = hc.get(fam(r["verdict"]), 0) + 1
         print("真人侧：%d 份，%s" % (len(human), "、".join("%s %d" % (k, v) for k, v in sorted(hc.items()))))
+    print("注意：本表用 1000 汉字标定的 H 带判约 670 字物料（见 plans/87）。"
+          "「通过/拒」是绝对档位，对长度错配敏感；")
+    print("      配对方向（谁更像人）对长度错配不敏感（h6 两带均 3/4）。"
+          "报结论时优先报相对方向。")
 
     (ROOT / a.json).write_text(json.dumps({"rows": rows, "criteria": {
         "band": "H", "axes": 14, "anad": "v3.15-f@3.5", "percentile_base": len(BASE)}},
