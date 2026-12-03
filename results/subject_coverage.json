@@ -1,0 +1,14 @@
+{
+ "human": {
+  "n_sent": 13.75,
+  "detected": 0.082,
+  "pairs": 0.167,
+  "mergeable": 0.167
+ },
+ "machine": {
+  "n_sent": 26.083,
+  "detected": 0.237,
+  "pairs": 1.417,
+  "mergeable": 0.833
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "merges": 0.5,
+ "metric": {
+  "sent_mean": {
+   "human": 37.217,
+   "before": 19.08,
+   "after": 19.541,
+   "auc_before": 0.062,
+   "auc_after": 0.062
+  },
+  "punct_dens": {
+   "human": 0.126,
+   "before": 0.17,
+   "after": 0.17,
+   "auc_before": 0.889,
+   "auc_after": 0.889
+  },
+  "para_len": {
+   "human": 54.499,
+   "before": 84.191,
+   "after": 84.08,
+   "auc_before": 0.854,
+   "auc_after": 0.854
+  },
+  "four_gram": {
+   "human": 0.014,
+   "before": 0.002,
+   "after": 0.002,
+   "auc_before": 0.094,
+   "auc_after": 0.094
+  },
+  "subj_rep": {
+   "human": 0.167,
+   "before": 0.375,
+   "after": 0.222,
+   "auc_before": 0.646,
+   "auc_after": 0.569
+  },
+  "pron_share": {
+   "human": 0.016,
+   "before": 0.076,
+   "after": 0.055,
+   "auc_before": 0.858,
+   "auc_after": 0.785
+  }
+ },
+ "auc_mean": {
+  "before": 0.849,
+  "after": 0.824
+ }
+}
