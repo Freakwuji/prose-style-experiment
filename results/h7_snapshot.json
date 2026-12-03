@@ -4,6 +4,7 @@
   {
    "n_cjk": 672,
    "anad_strict": 0.0,
+   "anad_word": 0.0,
    "anad_wide": 0.0,
    "H": {
     "in": 12,
@@ -26,6 +27,7 @@
   {
    "n_cjk": 669,
    "anad_strict": 0.0,
+   "anad_word": 0.0,
    "anad_wide": 1.49,
    "H": {
     "in": 12,
@@ -44,6 +46,7 @@
   {
    "n_cjk": 674,
    "anad_strict": 2.97,
+   "anad_word": 2.97,
    "anad_wide": 2.97,
    "H": {
     "in": 13,
@@ -62,6 +65,7 @@
   {
    "n_cjk": 675,
    "anad_strict": 1.48,
+   "anad_word": 1.48,
    "anad_wide": 1.48,
    "H": {
     "in": 8,
@@ -90,6 +94,7 @@
   {
    "n_cjk": 667,
    "anad_strict": 0.0,
+   "anad_word": 0.0,
    "anad_wide": 0.0,
    "H": {
     "in": 13,
@@ -111,6 +116,7 @@
   {
    "n_cjk": 676,
    "anad_strict": 4.44,
+   "anad_word": 11.83,
    "anad_wide": 10.36,
    "H": {
     "in": 11,
@@ -130,6 +136,7 @@
   {
    "n_cjk": 661,
    "anad_strict": 3.03,
+   "anad_word": 3.03,
    "anad_wide": 3.03,
    "H": {
     "in": 10,
@@ -156,6 +163,7 @@
   {
    "n_cjk": 667,
    "anad_strict": 10.49,
+   "anad_word": 22.49,
    "anad_wide": 20.99,
    "H": {
     "in": 12,

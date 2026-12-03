@@ -25,6 +25,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import gate_axes as G                       # noqa: E402
 from probe_defects import rate_of_text      # noqa: E402
 from probe_anad_strict import rate_strict   # noqa: E402
+from probe_anad_vf import rate_vf          # noqa: E402
 
 SPEC = ROOT / "results" / "eval_specs" / "h7.json"
 KEYS = ROOT / "results" / "eval_keys" / "h7.json"
@@ -36,6 +37,7 @@ def side(text: str) -> dict:
     ax = G.axes(text) or {}
     r = {"n_cjk": len(CJK.findall(text)),
          "anad_strict": round(rate_strict(text), 2),
+         "anad_word": round(rate_vf(text), 2),
          "anad_wide": round(rate_of_text(text), 2)}
     for band in ("H", "L"):
         st = GATE["bands"][band]["stats"]
@@ -77,7 +79,7 @@ def main() -> int:
         A = next(r for r in rows if r["pair"] == pid and r["side"] == "a")
         B = next(r for r in rows if r["pair"] == pid and r["side"] == "b")
         # 更少出带、顶针更低的一侧 = 仪器认为更像人
-        score = lambda r: (r["H"]["in"], -r["anad_strict"], -r["anad_wide"])   # noqa: E731
+        score = lambda r: (r["H"]["in"], -r["anad_word"], -r["anad_strict"])   # noqa: E731
         win = "甲" if score(A) > score(B) else ("乙" if score(B) > score(A) else "平")
         print("  %s 仪器认为更像人：%s（甲=%s，乙=%s）" % (pid, win, keys[pid]["a"], keys[pid]["b"]))
 
