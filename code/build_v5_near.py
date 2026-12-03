@@ -24,7 +24,7 @@ from defect_axes import hz      # noqa: E402
 
 H = {"O3c": 55.9, "O3": 636.2, "S1": 40.0, "C2": 128.1, "C": 1.39, "Bc": 1.99, "ci": 58.3}
 W = {"O3c": 1.0, "O3": 0.6, "S1": 0.5, "C2": 1.0, "C": 1.0, "Bc": 0.8, "ci": 1.0}
-DIRS = ("v4", "v4b", "s1_60b", "v3", "zero60b")
+DIRS = ("v4", "v4b", "v4c", "s1_60b", "zero60b")
 
 
 def feat(t: str) -> dict:
@@ -50,7 +50,7 @@ for tag in DIRS:
             continue
         t = p.read_text(encoding="utf-8-sig")
         f = feat(t)
-        if f["C3"] != 0 or f["len"] < 600 or f["Bc"] > 2.4 or not (50 <= f["ci"] <= 68):
+        if f["C3"] != 0 or f["len"] < 600 or f["Bc"] > 2.6 or not (50 <= f["ci"] <= 68):
             continue
         rows.append((tag, p.name, p.name[1], t, f))
     seen.update(p.name for p in d.glob("s*c*.md"))

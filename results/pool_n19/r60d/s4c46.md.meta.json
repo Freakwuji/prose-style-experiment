@@ -1,0 +1,11 @@
+{
+ "file": "s4c46.md",
+ "tag": "r60d",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 506,
+ "seconds": 5.3,
+ "generated_at": "2026-12-04T05:41:08+0800"
+}
