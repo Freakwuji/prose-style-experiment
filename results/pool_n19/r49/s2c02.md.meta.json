@@ -1,0 +1,11 @@
+{
+ "file": "s2c02.md",
+ "tag": "r49",
+ "skel": "conn1f",
+ "fill": "dense,charhook,nosim,nobare,nb2,oneclause,short2,holdobj,c2fill",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 624,
+ "seconds": 7.2,
+ "generated_at": "2026-12-04T01:12:31+0800"
+}

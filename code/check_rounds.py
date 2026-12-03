@@ -34,14 +34,18 @@ def head_o3c(t: str) -> float | None:
 
 def metrics(texts: list[str]) -> dict:
     o3c = [x for x in (head_o3c(t) for t in texts) if x is not None]
+    g = lambda t, k: float(((C.score(t) or {}).get(k) or {}).get("rate", 0) or 0)  # noqa: E731
+    c3v = [g(t, "C3") for t in texts]
     rows = {
         "o3c_head": st.median(o3c) if o3c else None,
         "o3c_all": st.median([K.char_overlap(t)["O3c"] for t in texts]),
         "O3": st.median([K.rates(t)["O3"] for t in texts]),
         "S1": st.median([K.rates(t)["S1"] for t in texts]),
-        "C3": st.median([float(((C.score(t) or {}).get("C3") or {}).get("rate", 0) or 0) for t in texts]),
-        "C2": st.median([float(((C.score(t) or {}).get("C2") or {}).get("rate", 0) or 0) for t in texts]),
-        "C6": st.median([float(((C.score(t) or {}).get("C6") or {}).get("rate", 0) or 0) for t in texts]),
+        "C3": st.median(c3v),
+        # C3 是双峰（要么 0 要么 ~18），中位会骗人：并列给出「阳性率」
+        "C3pos": 100.0 * sum(1 for x in c3v if x > 0) / max(len(c3v), 1),
+        "C2": st.median([g(t, "C2") for t in texts]),
+        "C6": st.median([g(t, "C6") for t in texts]),
         "C": st.median([D.rates(t)["C"] for t in texts]),
         "Bc": st.median([D.rates(t)["Bc"] for t in texts]),
         "n": len(texts), "n_head": len(o3c),
@@ -63,7 +67,7 @@ def main() -> int:
     base_o3c = [x for x in (head_o3c(t) for t in n13) if x is not None]
     hum_o3c = [x for x in (head_o3c(t) for t in hum) if x is not None]
 
-    cols = ("o3c_head", "o3c_all", "O3", "S1", "C3", "C2", "C6", "C", "Bc")
+    cols = ("o3c_head", "o3c_all", "O3", "S1", "C3", "C3pos", "C2", "C6", "C", "Bc")
     print("场景 %s" % (scenes,))
     print("%-8s %4s" % ("组", "n") + "".join("%9s" % c for c in cols))
     out = {}

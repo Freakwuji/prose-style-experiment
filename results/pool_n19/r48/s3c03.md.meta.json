@@ -1,0 +1,11 @@
+{
+ "file": "s3c03.md",
+ "tag": "r48",
+ "skel": "conn1c",
+ "fill": "dense,charhook,nosim,nobare,nb2,oneclause,short2,holdobj",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 718,
+ "seconds": 8.0,
+ "generated_at": "2026-12-04T01:11:16+0800"
+}
