@@ -1,0 +1,236 @@
+{
+ "r31": {
+  "profile": {
+   "med": {
+    "n_para": 8.0,
+    "para_mean": 98.143,
+    "comma_per_sent": 1.545,
+    "sent_cv": 0.558,
+    "short4_pct": 0.0,
+    "quote_pct": 3.842,
+    "quote_len": 5.333,
+    "sim_per1k": 1.264,
+    "three_short": 2.424,
+    "para_end_ratio": 0.302,
+    "para_end_cv": 0.742,
+    "para_end_pron%": 10.0,
+    "para_end_short10%": 16.667
+   },
+   "scale": {
+    "n_para": 3.706,
+    "para_mean": 44.045,
+    "comma_per_sent": 0.405,
+    "sent_cv": 0.128,
+    "short4_pct": 4.783,
+    "quote_pct": 10.536,
+    "quote_len": 8.154,
+    "sim_per1k": 1.071,
+    "three_short": 2.213,
+    "para_end_ratio": 0.119,
+    "para_end_cv": 0.39,
+    "para_end_pron%": 12.355,
+    "para_end_short10%": 37.064
+   }
+  },
+  "gate13_count": {
+   "auc": 0.711
+  },
+  "variants": {
+   "A": {
+    "name": "均值|z|",
+    "auc": 0.791,
+    "human": {
+     "median": 0.79,
+     "p90": 1.25,
+     "p95": 1.5
+    },
+    "machine": {
+     "median": 1.12,
+     "p10": 0.74
+    }
+   },
+   "B": {
+    "name": "最大4个|z|均值",
+    "auc": 0.783,
+    "human": {
+     "median": 1.42,
+     "p90": 2.55,
+     "p95": 2.96
+    },
+    "machine": {
+     "median": 2.23,
+     "p10": 1.37
+    }
+   },
+   "C": {
+    "name": "|z|>2.5 的轴数",
+    "auc": 0.72,
+    "human": {
+     "median": 0.0,
+     "p90": 1.0,
+     "p95": 3.0
+    },
+    "machine": {
+     "median": 1.0,
+     "p10": 0.0
+    }
+   }
+  },
+  "best": "A"
+ },
+ "r32": {
+  "variant": "A",
+  "p90": {
+   "thr": 1.25,
+   "human_pass": 88.5,
+   "machine_pass": 66.5
+  },
+  "p95": {
+   "thr": 1.5,
+   "human_pass": 92.5,
+   "machine_pass": 80.0
+  }
+ },
+ "r33": {
+  "by_transform": {
+   "原稿": {
+    "median_score": 1.12,
+    "pass_pct": 80.0
+   },
+   "合并句对": {
+    "median_score": 2.17,
+    "pass_pct": 1.0
+   },
+   "句首加连接": {
+    "median_score": 1.33,
+    "pass_pct": 69.5
+   },
+   "句子打乱": {
+    "median_score": 1.31,
+    "pass_pct": 71.5
+   },
+   "长句拆两半": {
+    "median_score": 1.1,
+    "pass_pct": 82.0
+   },
+   "改换行(4句/段)": {
+    "median_score": 1.22,
+    "pass_pct": 80.0
+   },
+   "删引号": {
+    "median_score": 1.0,
+    "pass_pct": 95.0
+   }
+  },
+  "worst": "删引号"
+ },
+ "r34": {
+  "这游戏也太真实了": {
+   "thr": 12.363,
+   "human_p95": 12.363,
+   "machine_pass": 45.5
+  },
+  "走进修仙": {
+   "thr": 27.274,
+   "human_p95": 27.274,
+   "machine_pass": 48.5
+  },
+  "诡秘之主": {
+   "thr": 18.002,
+   "human_p95": 18.002,
+   "machine_pass": 66.0
+  },
+  "道诡异仙": {
+   "thr": 1.237,
+   "human_p95": 1.237,
+   "machine_pass": 0.0
+  },
+  "深海余烬 远瞳": {
+   "thr": 21.052,
+   "human_p95": 21.052,
+   "machine_pass": 75.5
+  },
+  "刘慈欣小说全合集-50篇短中长": {
+   "thr": 34.106,
+   "human_p95": 34.106,
+   "machine_pass": 61.0
+  },
+  "_range": [
+   0.0,
+   75.5
+  ]
+ },
+ "r35": {
+  "variant": "均值|z|",
+  "threshold_p95": 1.5,
+  "human_pass": 92.5,
+  "machine_pass": 80.0,
+  "auc": 0.791,
+  "gate13_auc": 0.711,
+  "guards": {
+   "sent_p90_max": 90,
+   "S1_max": 90,
+   "n_cjk_min": 300
+  },
+  "portability_range": [
+   0.0,
+   75.5
+  ],
+  "subset_removed_zeroable": {
+   "axes": [
+    "n_para",
+    "para_mean",
+    "comma_per_sent",
+    "sent_cv",
+    "short4_pct",
+    "sim_per1k",
+    "three_short",
+    "para_end_ratio",
+    "para_end_cv",
+    "para_end_pron%",
+    "para_end_short10%"
+   ],
+   "auc": 0.78,
+   "thr": 1.261,
+   "machine_pass": 64.5,
+   "transform_pass": {
+    "原稿": 64.5,
+    "合并句对": 0.0,
+    "句首加连接": 35.5,
+    "句子打乱": 65.5,
+    "长句拆两半": 67.0,
+    "改换行(4句/段)": 56.0,
+    "删引号": 75.5
+   }
+  }
+ },
+ "meta": {
+  "seed": 20261203,
+  "axes": [
+   "n_para",
+   "para_mean",
+   "comma_per_sent",
+   "sent_cv",
+   "short4_pct",
+   "quote_pct",
+   "quote_len",
+   "sim_per1k",
+   "three_short",
+   "para_end_ratio",
+   "para_end_cv",
+   "para_end_pron%",
+   "para_end_short10%"
+  ],
+  "free_axes": [
+   "short4_pct",
+   "quote_pct",
+   "quote_len",
+   "sim_per1k",
+   "three_short",
+   "para_end_pron%",
+   "para_end_short10%"
+  ],
+  "n_human": 200,
+  "n_machine": 200
+ }
+}
