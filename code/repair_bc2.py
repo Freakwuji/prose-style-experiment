@@ -29,6 +29,21 @@ import gen_pool_n19 as N19       # noqa: E402
 P = N19.P
 SENT = re.compile(r"[^。！？]*[。！？]")
 
+# 语法护栏（plans/117 的失败形态）：代词后面直接拖一个长名词再跟副词/系词，读作「它荒原地球表面已经平了」。
+BAD_REWRITE = re.compile(r"(他|她|它)(?!的|们)[\u4e00-\u9fff]{3,}(已经|都|也|还|正|就|又|才|便|很|太)")
+PRON = re.compile(r"(他|她|它|我|你|咱)")
+
+
+def guard(old: str, new: str) -> tuple[bool, str]:
+    """挡掉「贴代词」式改坏：命中坏形态、长度暴涨、代词净增 >2 的一律退回原文。"""
+    if BAD_REWRITE.search(new):
+        return False, "坏形态"
+    if len(new) > 1.6 * len(old) or len(new) < 0.5 * len(old):
+        return False, "长度"
+    if len(PRON.findall(new)) - len(PRON.findall(old)) > 2:
+        return False, "代词暴涨"
+    return True, ""
+
 TMPL = """这是一段中文小说。下面给你一句原文，以及它前面的一句（语境）。
 这一句里有一处小句没有主语，读起来像谁在做什么不明确。
 
@@ -74,6 +89,7 @@ def main() -> int:
     od.mkdir(parents=True, exist_ok=True)
 
     before, after, fixn = [], [], 0
+    rejected: dict[str, int] = {}
     for f in files:
         text = f.read_text(encoding="utf-8-sig")
         before.append(D.rates(text)["Bc"])
@@ -85,9 +101,14 @@ def main() -> int:
             prev = sents[idx - 1].strip() if idx else ""
             new = call(TMPL % (prev, s.strip()))
             new = re.sub(r"^[「“\"']|[」”\"']$", "", new.strip()).strip()
-            if new and len(new) > 8 and new != s.strip():
-                text = text.replace(s.strip(), new, 1)
-                fixn += 1
+            if not new or len(new) <= 8 or new == s.strip():
+                continue
+            ok, why = guard(s.strip(), new)
+            if not ok:
+                rejected[why] = rejected.get(why, 0) + 1
+                continue
+            text = text.replace(s.strip(), new, 1)
+            fixn += 1
         (od / f.name).write_text(text, encoding="utf-8")
         after.append(D.rates(text)["Bc"])
 
@@ -102,9 +123,11 @@ def main() -> int:
     names = [f.name for f in files]
     b = m(ROOT / "results" / "pool_n19" / a.src, names)
     c = m(od, names)
-    print("\n%d 份：Bc %.2f → %.2f ｜ O3c %.1f → %.1f ｜ O3 %.0f → %.0f ｜ C3 %.1f → %.1f ｜ 改了 %d 句"
-          % (len(files), b["Bc"], c["Bc"], b["O3c"], c["O3c"], b["O3"], c["O3"], b["C3"], c["C3"], fixn))
-    json.dump({"src": a.src, "n": len(files), "fixed_sentences": fixn, "before": b, "after": c},
+    print("\n%d 份：Bc %.2f → %.2f ｜ O3c %.1f → %.1f ｜ O3 %.0f → %.0f ｜ C3 %.1f → %.1f ｜ 改了 %d 句 ｜ 护栏退回 %s"
+          % (len(files), b["Bc"], c["Bc"], b["O3c"], c["O3c"], b["O3"], c["O3"], b["C3"], c["C3"],
+             fixn, rejected or "无"))
+    json.dump({"src": a.src, "n": len(files), "fixed_sentences": fixn,
+               "rejected": rejected, "before": b, "after": c},
               open(ROOT / "results" / "bc_repair2.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return 0
 
