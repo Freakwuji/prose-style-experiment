@@ -1,0 +1,275 @@
+{
+ "chunk": 670,
+ "rows": [
+  {
+   "src": "h6-p1a",
+   "arm": "R101",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p1b",
+   "arm": "人类",
+   "n_chunks": 1,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 1
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p2a",
+   "arm": "R101",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p2b",
+   "arm": "人类",
+   "n_chunks": 1,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 1
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p3a",
+   "arm": "R101",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p3b",
+   "arm": "N4",
+   "n_chunks": 1,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 1
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p4a",
+   "arm": "R101",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h6-p4b",
+   "arm": "N4",
+   "n_chunks": 1,
+   "whole": "警告强",
+   "chunks": {
+    "警告强": 1
+   },
+   "mode": "警告强",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p1a",
+   "arm": "R102",
+   "n_chunks": 1,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 1
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p1b",
+   "arm": "人类",
+   "n_chunks": 1,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 1
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p2a",
+   "arm": "R103",
+   "n_chunks": 1,
+   "whole": "通过",
+   "chunks": {
+    "通过": 1
+   },
+   "mode": "通过",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p2b",
+   "arm": "人类",
+   "n_chunks": 1,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 1
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p3a",
+   "arm": "R102",
+   "n_chunks": 1,
+   "whole": "通过",
+   "chunks": {
+    "通过": 1
+   },
+   "mode": "通过",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p3b",
+   "arm": "R101",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p4a",
+   "arm": "R103",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "h7-p4b",
+   "arm": "R101",
+   "n_chunks": 1,
+   "whole": "拒",
+   "chunks": {
+    "拒": 1
+   },
+   "mode": "拒",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "R102-s1",
+   "arm": "R102-s1",
+   "n_chunks": 4,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 4
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  },
+  {
+   "src": "R102-s2",
+   "arm": "R102-s2",
+   "n_chunks": 3,
+   "whole": "警告弱",
+   "chunks": {
+    "通过": 1,
+    "警告弱": 2
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 66.7
+  },
+  {
+   "src": "R103-s1b",
+   "arm": "R103-s1b",
+   "n_chunks": 6,
+   "whole": "通过",
+   "chunks": {
+    "通过": 3,
+    "警告弱": 1,
+    "拒": 2
+   },
+   "mode": "通过",
+   "same": true,
+   "mode_share": 50.0
+  },
+  {
+   "src": "R103-s2",
+   "arm": "R103-s2",
+   "n_chunks": 6,
+   "whole": "警告弱",
+   "chunks": {
+    "拒": 3,
+    "警告弱": 3
+   },
+   "mode": "拒",
+   "same": false,
+   "mode_share": 50.0
+  },
+  {
+   "src": "真人-s3",
+   "arm": "真人-s3",
+   "n_chunks": 3,
+   "whole": "通过",
+   "chunks": {
+    "警告弱": 3
+   },
+   "mode": "警告弱",
+   "same": false,
+   "mode_share": 100.0
+  },
+  {
+   "src": "真人-s4",
+   "arm": "真人-s4",
+   "n_chunks": 4,
+   "whole": "警告弱",
+   "chunks": {
+    "警告弱": 4
+   },
+   "mode": "警告弱",
+   "same": true,
+   "mode_share": 100.0
+  }
+ ],
+ "same": 20,
+ "total": 22
+}
