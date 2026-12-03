@@ -81,35 +81,49 @@ def call(prompt: str, seed: int, retries: int = 6) -> tuple[str, float]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--src", default="results/prompts_r102", help="装置目录")
+    ap.add_argument("--dst", default="results/samples_r102", help="成稿目录")
+    ap.add_argument("--jobs", default="", help="name:file:seed[,name:file:seed…]，省略用 R102 的默认三份")
+    ap.add_argument("--tag", default="R102", help="写进 stamp 的轮次名")
     a = ap.parse_args()
+
+    prompts = ROOT / a.src
+    out = ROOT / a.dst
+    jobs = JOBS
+    if a.jobs:
+        jobs = []
+        for spec in a.jobs.split(","):
+            name, pfile, seed = spec.split(":")
+            jobs.append((name, pfile, int(seed)))
 
     if not P.KEY:
         raise SystemExit("!! 没有读到 API key（~/.dsh/.credentials.yaml）")
 
-    OUT.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     stamp = []
-    for name, pfile, seed in JOBS:
-        prompt = (PROMPTS / pfile).read_text(encoding="utf-8")
+    for name, pfile, seed in jobs:
+        prompt = (prompts / pfile).read_text(encoding="utf-8")
         sha = hashlib.sha256(prompt.encode("utf-8")).hexdigest()[:16]
         if a.dry_run:
             print("%-12s ← %-12s sha16=%s（dry-run，未调用）" % (name, pfile, sha))
             continue
         txt, secs = call(prompt, seed)
-        (OUT / name).write_text(txt + "\n", encoding="utf-8")
+        (out / name).write_text(txt + "\n", encoding="utf-8")
         n_cjk = sum(1 for ch in txt if "\u4e00" <= ch <= "\u9fff")
         stamp.append({
             "file": name, "model": MODEL, "temperature": TEMP, "seed": seed,
-            "prompt": "results/prompts_r102/" + pfile, "prompt_sha16": sha,
+            "prompt": a.src + "/" + pfile, "prompt_sha16": sha,
             "n_cjk": n_cjk, "seconds": round(secs, 1),
             "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S+0800"),
             "blind": "提示词只含定性规则，不含任何指标数值",
+            "round": a.tag,
         })
         print("%-12s %5d 汉字  %.1fs  sha16=%s" % (name, n_cjk, secs, sha))
 
     if stamp:
-        (OUT / "stamp.json").write_text(
+        (out / "stamp.json").write_text(
             json.dumps(stamp, ensure_ascii=False, indent=1), encoding="utf-8")
-        print("→ results/samples_r102/stamp.json（%d 条）" % len(stamp))
+        print("→ %s/stamp.json（%d 条）" % (a.dst, len(stamp)))
     return 0
 
 
