@@ -1,0 +1,469 @@
+{
+ "r81": {
+  "n": 26
+ },
+ "r82": {
+  "rows": [
+   {
+    "id": "C01",
+    "desc": "13轴闸门机器原稿通过率",
+    "status": "ok",
+    "value": 51.5,
+    "expected": 51.5,
+    "drift": 0.0,
+    "src": "results/gate_gameability.json"
+   },
+   {
+    "id": "C02",
+    "desc": "13轴闸门人写通过率",
+    "status": "ok",
+    "value": 77.4,
+    "expected": 77.4,
+    "drift": 0.0,
+    "src": "results/gate_gameability.json"
+   },
+   {
+    "id": "C03",
+    "status": "仅记录",
+    "value": [
+     "para_end_ratio",
+     "para_mean",
+     "para_end_cv",
+     "n_para"
+    ],
+    "src": "results/gate_gameability.json"
+   },
+   {
+    "id": "C04",
+    "desc": "距离口径 AUC（均值|z|）",
+    "status": "ok",
+    "value": 0.791,
+    "expected": 0.791,
+    "drift": 0.0,
+    "src": "results/gate_score.json"
+   },
+   {
+    "id": "C05",
+    "desc": "带内计数 AUC",
+    "status": "ok",
+    "value": 0.711,
+    "expected": 0.711,
+    "drift": 0.0,
+    "src": "results/gate_score.json"
+   },
+   {
+    "id": "C06",
+    "desc": "O3long 单轴 AUC",
+    "status": "ok",
+    "value": 0.967,
+    "expected": 0.967,
+    "drift": 0.0,
+    "src": "results/gate_final.json"
+   },
+   {
+    "id": "C07",
+    "desc": "人写 O3long 中位",
+    "status": "ok",
+    "value": 640,
+    "expected": 640,
+    "drift": 0.0,
+    "src": "results/gate_final.json"
+   },
+   {
+    "id": "C08",
+    "desc": "机器 O3long 中位",
+    "status": "ok",
+    "value": 905,
+    "expected": 905,
+    "drift": 0.0,
+    "src": "results/gate_final.json"
+   },
+   {
+    "id": "C09",
+    "desc": "复合闸门人写通过",
+    "status": "ok",
+    "value": 80.5,
+    "expected": 80.5,
+    "drift": 0.0,
+    "src": "results/gate_final.json"
+   },
+   {
+    "id": "C10",
+    "desc": "复合闸门机器通过",
+    "status": "ok",
+    "value": 11.5,
+    "expected": 11.5,
+    "drift": 0.0,
+    "src": "results/gate_final.json"
+   },
+   {
+    "id": "C11",
+    "desc": "打乱后通过率",
+    "status": "ok",
+    "value": 39.0,
+    "expected": 39.0,
+    "drift": 0.0,
+    "src": "results/gate_final.json"
+   },
+   {
+    "id": "C12",
+    "desc": "Δ 单特征 AUC",
+    "status": "ok",
+    "value": 0.93,
+    "expected": 0.93,
+    "drift": 0.0,
+    "src": "results/order_score.json"
+   },
+   {
+    "id": "C13",
+    "desc": "人写 Δ 中位",
+    "status": "ok",
+    "value": -117,
+    "expected": -117,
+    "drift": 0.0,
+    "src": "results/order_score.json"
+   },
+   {
+    "id": "C14",
+    "desc": "机器 Δ 中位",
+    "status": "ok",
+    "value": 87,
+    "expected": 87,
+    "drift": 0.0,
+    "src": "results/order_score.json"
+   },
+   {
+    "id": "C15",
+    "desc": "c18b 衔接断占比",
+    "status": "ok",
+    "value": 33.3,
+    "expected": 33.3,
+    "drift": 0.0,
+    "src": "results/failure_modes.json"
+   },
+   {
+    "id": "C16",
+    "desc": "c18b 平均犯条数",
+    "status": "ok",
+    "value": 1.5,
+    "expected": 1.5,
+    "drift": 0.0,
+    "src": "results/failure_modes.json"
+   },
+   {
+    "id": "C17",
+    "desc": "wave3 平均犯条数",
+    "status": "ok",
+    "value": 2.84,
+    "expected": 2.8,
+    "drift": 0.04,
+    "src": "results/failure_modes.json"
+   },
+   {
+    "id": "C18",
+    "desc": "c18b 四条全过基线",
+    "status": "ok",
+    "value": 8.3,
+    "expected": 8.0,
+    "drift": 0.3,
+    "src": "results/rewrite_spec.json"
+   },
+   {
+    "id": "C19",
+    "desc": "靶向8对后全过",
+    "status": "ok",
+    "value": 25.0,
+    "expected": 25.0,
+    "drift": 0.0,
+    "src": "results/rewrite_spec.json"
+   },
+   {
+    "id": "C20",
+    "desc": "局部合并b=4全过",
+    "status": "ok",
+    "value": 33.3,
+    "expected": 33.0,
+    "drift": 0.3,
+    "src": "results/short_merge.json"
+   },
+   {
+    "id": "C21",
+    "desc": "靶向8+b=4全过",
+    "status": "ok",
+    "value": 50.0,
+    "expected": 50.0,
+    "drift": 0.0,
+    "src": "results/short_merge.json"
+   },
+   {
+    "id": "C22",
+    "desc": "造长句 n=3 全过",
+    "status": "ok",
+    "value": 25.0,
+    "expected": 25.0,
+    "drift": 0.0,
+    "src": "results/long_forge.json"
+   },
+   {
+    "id": "C23",
+    "desc": "三件套全过（n=0）",
+    "status": "ok",
+    "value": 50.0,
+    "expected": 50.0,
+    "drift": 0.0,
+    "src": "results/long_forge.json"
+   },
+   {
+    "id": "C24",
+    "desc": "作弊上界（换3段）全过",
+    "status": "ok",
+    "value": 66.7,
+    "expected": 67.0,
+    "drift": 0.3,
+    "src": "results/para_rewrite.json"
+   },
+   {
+    "id": "C25",
+    "desc": "wave3 配方迁移后全过",
+    "status": "ok",
+    "value": 1.7,
+    "expected": 1.7,
+    "drift": 0.0,
+    "src": "results/recipe_migrate.json"
+   },
+   {
+    "id": "C26",
+    "desc": "xauth_v01 配方后全过",
+    "status": "ok",
+    "value": 40.0,
+    "expected": 40.0,
+    "drift": 0.0,
+    "src": "results/recipe_migrate.json"
+   }
+  ],
+  "n_bad": 0
+ },
+ "r83": {
+  "note": "640 vs 625 = 195 段 vs 200 段；引用时报样本量"
+ },
+ "r84": {
+  "batches": 11,
+  "rounds": 55,
+  "claims": 26,
+  "n_bad": 0
+ },
+ "r85": {
+  "claims": 26,
+  "n_bad": 0
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "desc": "13轴闸门机器原稿通过率",
+   "src": "results/gate_gameability.json",
+   "path": "r26.transforms.原稿.pass_pct",
+   "expected": 51.5,
+   "tol": 0.5
+  },
+  {
+   "id": "C02",
+   "desc": "13轴闸门人写通过率",
+   "src": "results/gate_gameability.json",
+   "path": "r26.human.pass_pct",
+   "expected": 77.4,
+   "tol": 0.5
+  },
+  {
+   "id": "C03",
+   "desc": "免费轴数量（p10=0）",
+   "src": "results/gate_gameability.json",
+   "path": "r28.robust",
+   "expected": null,
+   "tol": null
+  },
+  {
+   "id": "C04",
+   "desc": "距离口径 AUC（均值|z|）",
+   "src": "results/gate_score.json",
+   "path": "r31.variants.A.auc",
+   "expected": 0.791,
+   "tol": 0.01
+  },
+  {
+   "id": "C05",
+   "desc": "带内计数 AUC",
+   "src": "results/gate_score.json",
+   "path": "r31.gate13_count.auc",
+   "expected": 0.711,
+   "tol": 0.01
+  },
+  {
+   "id": "C06",
+   "desc": "O3long 单轴 AUC",
+   "src": "results/gate_final.json",
+   "path": "r36.auc",
+   "expected": 0.967,
+   "tol": 0.01
+  },
+  {
+   "id": "C07",
+   "desc": "人写 O3long 中位",
+   "src": "results/gate_final.json",
+   "path": "r36.human.median",
+   "expected": 640,
+   "tol": 30
+  },
+  {
+   "id": "C08",
+   "desc": "机器 O3long 中位",
+   "src": "results/gate_final.json",
+   "path": "r36.machine.median",
+   "expected": 905,
+   "tol": 30
+  },
+  {
+   "id": "C09",
+   "desc": "复合闸门人写通过",
+   "src": "results/gate_final.json",
+   "path": "r37.human_pass",
+   "expected": 80.5,
+   "tol": 0.5
+  },
+  {
+   "id": "C10",
+   "desc": "复合闸门机器通过",
+   "src": "results/gate_final.json",
+   "path": "r37.machine_pass",
+   "expected": 11.5,
+   "tol": 0.5
+  },
+  {
+   "id": "C11",
+   "desc": "打乱后通过率",
+   "src": "results/gate_final.json",
+   "path": "r39.句子打乱",
+   "expected": 39.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C12",
+   "desc": "Δ 单特征 AUC",
+   "src": "results/order_score.json",
+   "path": "r41.auc",
+   "expected": 0.93,
+   "tol": 0.01
+  },
+  {
+   "id": "C13",
+   "desc": "人写 Δ 中位",
+   "src": "results/order_score.json",
+   "path": "r41.human.median",
+   "expected": -117,
+   "tol": 20
+  },
+  {
+   "id": "C14",
+   "desc": "机器 Δ 中位",
+   "src": "results/order_score.json",
+   "path": "r41.machine.median",
+   "expected": 87,
+   "tol": 20
+  },
+  {
+   "id": "C15",
+   "desc": "c18b 衔接断占比",
+   "src": "results/failure_modes.json",
+   "path": "r52.c18b.pct.衔接断",
+   "expected": 33.3,
+   "tol": 0.5
+  },
+  {
+   "id": "C16",
+   "desc": "c18b 平均犯条数",
+   "src": "results/failure_modes.json",
+   "path": "r52.c18b.mean_modes",
+   "expected": 1.5,
+   "tol": 0.2
+  },
+  {
+   "id": "C17",
+   "desc": "wave3 平均犯条数",
+   "src": "results/failure_modes.json",
+   "path": "r52.wave3机器稿.mean_modes",
+   "expected": 2.8,
+   "tol": 0.2
+  },
+  {
+   "id": "C18",
+   "desc": "c18b 四条全过基线",
+   "src": "results/rewrite_spec.json",
+   "path": "r56.pct.all",
+   "expected": 8.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C19",
+   "desc": "靶向8对后全过",
+   "src": "results/rewrite_spec.json",
+   "path": "r57.8.pct.all",
+   "expected": 25.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C20",
+   "desc": "局部合并b=4全过",
+   "src": "results/short_merge.json",
+   "path": "r62.4.pct.all",
+   "expected": 33.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C21",
+   "desc": "靶向8+b=4全过",
+   "src": "results/short_merge.json",
+   "path": "r63.4.all",
+   "expected": 50.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C22",
+   "desc": "造长句 n=3 全过",
+   "src": "results/long_forge.json",
+   "path": "r67.3.pct.all",
+   "expected": 25.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C23",
+   "desc": "三件套全过（n=0）",
+   "src": "results/long_forge.json",
+   "path": "r68.0.all",
+   "expected": 50.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C24",
+   "desc": "作弊上界（换3段）全过",
+   "src": "results/para_rewrite.json",
+   "path": "r74.3.all",
+   "expected": 67.0,
+   "tol": 0.5
+  },
+  {
+   "id": "C25",
+   "desc": "wave3 配方迁移后全过",
+   "src": "results/recipe_migrate.json",
+   "path": "r77.all.pct.all",
+   "expected": 1.7,
+   "tol": 0.5
+  },
+  {
+   "id": "C26",
+   "desc": "xauth_v01 配方后全过",
+   "src": "results/recipe_migrate.json",
+   "path": "r78.xauth_v01.after.all",
+   "expected": 40.0,
+   "tol": 0.5
+  }
+ ]
+}
