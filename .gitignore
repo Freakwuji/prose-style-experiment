@@ -50,3 +50,6 @@ Desktop.ini
 /results/_fixtures/*_check.json
 
 /results/h6_report_check.json
+
+# 670 带重建缓存（485KB，可用 verdict_levels --fresh 重建）
+/results/human670_rows.json

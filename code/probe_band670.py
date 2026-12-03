@@ -52,7 +52,8 @@ def slice_windows(text: str, need: int = NEED, size: int = CHUNK, cap: int = CAP
     return out
 
 
-def load_peer_texts() -> dict[str, str]:
+def load_peer_texts() -> dict[str, list[str]]:
+    """按**作品**返回文本列表（`cap=6` 必须按单部作品算，不能按作者拼接后的整段算）。"""
     out = {}
     for nm, cands in HB.PEERS.items():
         works = []
@@ -60,8 +61,16 @@ def load_peer_texts() -> dict[str, str]:
             raw = HB.load_files(d) if mode == "files" else HB.load_sections(d)
             works.extend(raw)
         works, _ = HB.dedupe(works)
-        out[nm] = "\n".join(t for _, t in works)
+        out[nm] = [t for _, t in works]
     return out
+
+
+def windows_of(texts: list[str]) -> list[str]:
+    """每部作品各自切窗（每部上限 CAP），再汇总。"""
+    wins = []
+    for t in texts:
+        wins.extend(slice_windows(t))
+    return wins
 
 
 def band_of(rows: list[dict]) -> dict[str, dict[str, float]]:
@@ -108,13 +117,13 @@ def slide(text: str, step: int = 120) -> list[str]:
 def main() -> int:
     print("== 1) 在 670 字上重标 H 带（三位同行作者）")
     rows, per = [], {}
-    for nm, txt in load_peer_texts().items():
-        ws = slice_windows(txt)
+    for nm, texts in load_peer_texts().items():
+        ws = windows_of(texts)
         cs = [G.axes(w) for w in ws]
         cs = [c for c in cs if c]
         per[nm] = len(cs)
         rows.extend(cs)
-        print("  %-4s %3d 窗" % (nm, len(cs)))
+        print("  %-4s %3d 部作品 → %3d 窗" % (nm, len(texts), len(cs)))
     band = band_of(rows)
     print("  合计 %d 窗 → results/band670.json（候选，未登记）" % len(rows))
     (ROOT / "results" / "band670.json").write_text(
