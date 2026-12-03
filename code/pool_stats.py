@@ -3,6 +3,7 @@
 
 用途：plans/136 §3.2——用「整池中位」代替「选 25 份的中位」，因为后者在小候选池上不稳。
 """
+import argparse
 import random
 import statistics as st
 import sys
@@ -18,7 +19,11 @@ import defect_axes as D         # noqa: E402
 from check_rounds import ci_rate   # noqa: E402
 from defect_axes import hz      # noqa: E402
 
-DIRS = ("v4", "v4b", "v4c")
+ap = argparse.ArgumentParser()
+ap.add_argument("--dirs", default="v4,v4b,v4c", help="逗号分隔的 results/pool_n19 子目录")
+ap.add_argument("--label", default="")
+DIRS = tuple(x for x in ap.parse_args().dirs.split(",") if x)
+LABEL = ap.parse_args().label
 H = {"O3c": 55.9, "O3": 636.2, "S1": 40.0, "C2": 128.1, "C": 1.39, "Bc": 1.99, "ci": 58.3}
 
 
