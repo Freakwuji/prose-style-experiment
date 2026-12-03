@@ -73,6 +73,7 @@ def pct(vals, q):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", default="results/anad_vf.json")
+    ap.add_argument("--pools", action="store_true", help="额外跑四位作家池的分布")
     a = ap.parse_args()
 
     # ① 人类池：三口径分布
@@ -128,6 +129,33 @@ def main() -> int:
     out = {"human_pool": {"n": len(hw), "vf": {"p50": pct(hw, .5), "p90": pct(hw, .9), "p95": pct(hw, .95)},
                           "strict": {"p95": pct(hs, .95)}, "wide": {"p95": pct(hwd, .95)}},
            "cases": rows}
+
+    # ⑤ 四池分布 + >3.0 计数（登记前必做）
+    if a.pools:
+        import h_band as HB
+        import probe_anad_axis as AX
+        print("\n各作家池（词级口径，各 120 窗口）：")
+        print("%-8s %6s %8s %8s %8s %6s" % ("池", "窗口", "P50", "P90", "P95", ">3.0"))
+        pools = {}
+        for nm, d, loader in (("刘慈欣", None, None), ("何夕", AX.HEXI, HB.load_files),
+                              ("王晋康", AX.WANG, None), ("韩松", AX.HAN, None)):
+            if d is None:
+                vals = hw[:120]
+            else:
+                works = loader(d) if loader else HB.load_sections(d)
+                works, _ = HB.dedupe(works)
+                txt = "\n".join(t for _, t in works)
+                vals = [rate_vf(w) for w in window_texts(txt, 120)]
+            if not vals:
+                continue
+            pools[nm] = {"n": len(vals), "p50": round(pct(vals, .5), 2), "p90": round(pct(vals, .9), 2),
+                         "p95": round(pct(vals, .95), 2), "over3": sum(1 for x in vals if x > 3.0)}
+            print("%-8s %6d %8.2f %8.2f %8.2f %6d" % (
+                nm, len(vals), pct(vals, .5), pct(vals, .9), pct(vals, .95), pools[nm]["over3"]))
+        tot = sum(p["n"] for p in pools.values())
+        over = sum(p["over3"] for p in pools.values())
+        print("  合计 %d 窗口，>3.0 共 %d 个（%.1f%%）" % (tot, over, 100.0 * over / max(tot, 1)))
+        out["pools"] = pools
     (ROOT / a.json).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n→ %s" % a.json)
     return 0

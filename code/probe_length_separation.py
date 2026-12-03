@@ -37,16 +37,26 @@ H_STATS = GATE["bands"]["H"]["stats"]
 LENGTHS = [450, 670, 1000, 1500]
 
 
-def inband(text: str, with_anad: bool = False) -> int | None:
+def inband(text: str, axis: str = "strict") -> int | None:
+    """13 轴在带根数；axis 指定第 14 根用哪种顶针口径（strict / word / wide / none）。"""
     ax = G.axes(text)
     if not ax:
         return None
     n = sum(1 for k in G.ALL_AXES if H_STATS[k]["p10"] <= ax[k] <= H_STATS[k]["p90"])
-    if with_anad:
-        # 第 14 根轴：严格顶针（v3.15-e），单侧上界 3.0
+    if axis == "none":
+        return n
+    if axis == "strict":
         from probe_anad_strict import rate_strict
-        n += 1 if rate_strict(text) <= 3.0 else 0
-    return n
+        v = rate_strict(text)
+    elif axis == "word":
+        from probe_anad_vf import rate_vf
+        v = rate_vf(text)
+    elif axis == "wide":
+        from probe_defects import rate_of_text
+        v = rate_of_text(text)
+    else:
+        raise SystemExit("未知口径 %s" % axis)
+    return n + (1 if v <= 3.0 else 0)
 
 
 def auc(pos, neg) -> float:
@@ -70,28 +80,34 @@ def pct(vals, q):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--per", type=int, default=100)
-    ap.add_argument("--with-anad", action="store_true", help="只报 14 轴口径（默认两种都给）")
+    ap.add_argument("--axis", default="all", choices=["all", "none", "strict", "word", "wide"],
+                    help="第 14 根轴用哪种顶针口径；all = 同时报 13 轴 / 严格 / 词级")
     a = ap.parse_args()
+    variants = ["none", "strict", "word"] if a.axis == "all" else ["none", a.axis]
 
-    # 机器样本一次性算完：13 轴与 14 轴（+严格顶针）两种口径一起算，省一遍全量遍历
+    # 机器样本一次性算完：多种口径一起算，省一遍全量遍历
     mach = []
     for f in sorted(ROOT.glob("results/samples_*/*.md")):
         t = f.read_text(encoding="utf-8", errors="replace")
         n = len(CJK.findall(t))
         if n < 300:
             continue
-        i13 = inband(t, False)
-        if i13 is None:
+        base = inband(t, "none")
+        if base is None:
             continue
-        mach.append({"file": f.name, "n": n, "in": i13, "in14": inband(t, True)})
-    print("机器样本 %d 份（≥300 汉字）" % len(mach))
+        row = {"file": f.name, "n": n}
+        for v in variants:
+            row[v] = inband(t, v)
+        mach.append(row)
+    print("机器样本 %d 份（≥300 汉字）；口径 %s" % (len(mach), "/".join(variants)))
 
     corps = corpora()
     rnd = random.Random(31)
     rows = []
-    print("\n%-6s %5s %6s %10s %10s %10s" % ("长度", "真人n", "机器n", "13轴分离", "14轴分离", "提升"))
+    print("\n%-6s %5s %6s %s" % ("长度", "真人n", "机器n",
+                                 "  ".join("%8s" % v for v in variants)))
     for L in LENGTHS:
-        hum, hum14 = [], []
+        hum = {v: [] for v in variants}
         for name, text in corps:
             got = 0
             tries = 0
@@ -100,42 +116,38 @@ def main() -> int:
                 e = excerpt(text, L, rnd)
                 if not e:
                     continue
-                ib = inband(e, False)
-                if ib is None:
+                vals = {v: inband(e, v) for v in variants}
+                if any(x is None for x in vals.values()):
                     continue
-                hum.append(ib)
-                hum14.append(inband(e, True))
+                for v in variants:
+                    hum[v].append(vals[v])
                 got += 1
         lo, hi = L * 0.8, L * 1.25
-        m13 = [x["in"] for x in mach if lo <= x["n"] <= hi]
-        m14 = [x["in14"] for x in mach if lo <= x["n"] <= hi]
-        if not hum or not m13:
-            print("%-6d （样本不足：真人 %d / 机器 %d）" % (L, len(hum), len(m13)))
+        sel = [x for x in mach if lo <= x["n"] <= hi]
+        if not sel or not hum["none"]:
+            print("%-6d （样本不足：真人 %d / 机器 %d）" % (L, len(hum["none"]), len(sel)))
             continue
-        s13 = max(auc(m13, hum), 1 - auc(m13, hum))
-        s14 = max(auc(m14, hum14), 1 - auc(m14, hum14))
-        rows.append({"len": L, "n_human": len(hum), "n_machine": len(m13),
-                     "human_median_13": st.median(hum), "machine_median_13": st.median(m13),
-                     "human_median_14": st.median(hum14), "machine_median_14": st.median(m14),
-                     "sep13": round(s13, 3), "sep14": round(s14, 3),
-                     "higher_13": "机器" if auc(m13, hum) > .5 else "真人",
-                     "higher_14": "机器" if auc(m14, hum14) > .5 else "真人"})
-        print("%-6d %5d %6d %10.3f %10.3f %+10.3f  %s / %s" % (
-            L, len(hum), len(m13), s13, s14, s14 - s13,
-            rows[-1]["higher_13"], rows[-1]["higher_14"]))
+        rec = {"len": L, "n_human": len(hum["none"]), "n_machine": len(sel)}
+        cells = []
+        for v in variants:
+            m = [x[v] for x in sel]
+            s = max(auc(m, hum[v]), 1 - auc(m, hum[v]))
+            rec["sep_" + v] = round(s, 3)
+            rec["higher_" + v] = "机器" if auc(m, hum[v]) > .5 else "真人"
+            cells.append("%8.3f" % s)
+        rows.append(rec)
+        print("%-6d %5d %6d %s" % (L, len(hum["none"]), len(sel), "  ".join(cells)))
 
-    print("\n读法：分离度 = max(AUC, 1−AUC)，0.5 = 完全分不开。最后两列是「谁分更高」。")
-    if rows:
-        print("13 轴基线：1000 字 sep=%.3f，670 字 sep=%.3f" % (
-            next(r["sep13"] for r in rows if r["len"] == 1000),
-            next(r["sep13"] for r in rows if r["len"] == 670)))
-        print("加入严格顶针后：1000 字 sep=%.3f，670 字 sep=%.3f" % (
-            next(r["sep14"] for r in rows if r["len"] == 1000),
-            next(r["sep14"] for r in rows if r["len"] == 670)))
+    print("\n读法：分离度 = max(AUC, 1−AUC)；0.5 = 分不开。")
+    for L in (670, 1000):
+        rec = next((r for r in rows if r["len"] == L), None)
+        if rec:
+            print("  %d 字：" % L + "；".join(
+                "%s %.3f（%s更高）" % (v, rec["sep_" + v], rec["higher_" + v]) for v in variants))
 
     (ROOT / "results" / "length_separation.json").write_text(
-        json.dumps({"rows": rows, "n_machine": len(mach),
-                    "note": "sep = max(AUC, 1-AUC)；13 轴 vs 加严格顶针的 14 轴，同批样本同参照"},
+        json.dumps({"rows": rows, "n_machine": len(mach), "variants": variants,
+                    "note": "sep = max(AUC, 1-AUC)；第 14 根轴分别用 none/strict/word 三种口径"},
                    ensure_ascii=False, indent=1),
         encoding="utf-8")
     print("→ results/length_separation.json")
