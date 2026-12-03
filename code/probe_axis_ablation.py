@@ -117,7 +117,37 @@ def main() -> int:
     else:
         print("  无")
 
+    # ② 子集：少几根轴能保住多少分离度
+    def sep_sub(keys) -> float:
+        def cnt(x, ks):
+            n = 0
+            for k in ks:
+                if k == "anad":
+                    n += 1 if x.get("anad", 1e9) <= ANAD_THR else 0
+                elif k in H and H[k]["p10"] <= x.get(k, -1e9) <= H[k]["p90"]:
+                    n += 1
+            return n
+        m = [cnt(x, keys) for x in mach]
+        h = [cnt(x, keys) for x in hum]
+        v = auc(m, h)
+        return max(v, 1 - v)
+
+    rhythm = ["sent_cv", "para_end_cv", "para_end_pron%"]
+    subs = [("节奏三根", rhythm),
+            ("节奏+短句五根", rhythm + ["short4_pct", "three_short"]),
+            ("节奏+短句+逗号六根", rhythm + ["short4_pct", "three_short", "comma_per_sent"]),
+            ("13 根（不含顶针）", list(G.ALL_AXES)),
+            ("全 14 根", list(G.ALL_AXES) + ["anad"])]
+    print("\n只用几根轴能保住多少分离度：")
+    print("%-22s %6s %8s %8s" % ("轴集", "根数", "分离度", "相对全轴"))
+    sub_rows = []
+    for nm, ks in subs:
+        s = sep_sub(ks)
+        sub_rows.append({"set": nm, "n_axes": len(ks), "sep": round(s, 3), "rel": round(s - full, 3)})
+        print("%-22s %6d %8.3f %+8.3f" % (nm, len(ks), s, s - full))
+
     (ROOT / a.json).write_text(json.dumps({"len": L, "full": round(full, 3), "rows": rows,
+                                           "subsets": sub_rows,
                                            "n_machine": len(mach), "n_human": len(hum)},
                                           ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n→ %s" % a.json)
