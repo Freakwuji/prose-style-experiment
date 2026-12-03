@@ -1,0 +1,78 @@
+{
+ "len": 1000,
+ "full": 0.692,
+ "rows": [
+  {
+   "drop": "sent_cv",
+   "sep": 0.609,
+   "delta": -0.084
+  },
+  {
+   "drop": "para_end_cv",
+   "sep": 0.616,
+   "delta": -0.077
+  },
+  {
+   "drop": "para_end_pron%",
+   "sep": 0.63,
+   "delta": -0.062
+  },
+  {
+   "drop": "short4_pct",
+   "sep": 0.632,
+   "delta": -0.061
+  },
+  {
+   "drop": "three_short",
+   "sep": 0.632,
+   "delta": -0.06
+  },
+  {
+   "drop": "comma_per_sent",
+   "sep": 0.64,
+   "delta": -0.053
+  },
+  {
+   "drop": "anad",
+   "sep": 0.649,
+   "delta": -0.044
+  },
+  {
+   "drop": "sim_per1k",
+   "sep": 0.65,
+   "delta": -0.042
+  },
+  {
+   "drop": "para_mean",
+   "sep": 0.656,
+   "delta": -0.037
+  },
+  {
+   "drop": "para_end_short10%",
+   "sep": 0.661,
+   "delta": -0.031
+  },
+  {
+   "drop": "para_end_ratio",
+   "sep": 0.662,
+   "delta": -0.03
+  },
+  {
+   "drop": "n_para",
+   "sep": 0.664,
+   "delta": -0.029
+  },
+  {
+   "drop": "quote_pct",
+   "sep": 0.667,
+   "delta": -0.026
+  },
+  {
+   "drop": "quote_len",
+   "sep": 0.667,
+   "delta": -0.025
+  }
+ ],
+ "n_machine": 573,
+ "n_human": 100
+}
