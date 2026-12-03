@@ -23,8 +23,8 @@ sys.path.insert(0, str(ROOT / "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 OUT = ROOT / "results" / "claims.json"
-BATCHES = 15   # R26–R100
-ROUNDS = 75
+BATCHES = 33   # R26–R190
+ROUNDS = 165
 
 
 def load(rel: str):
@@ -72,6 +72,23 @@ CLAIMS = [
     ("C33", "300 字窗口人写全过", "results/metric_sensitivity.json", "r97.pass_by_len.300", 21.0, 0.5),
     ("C34", "配方 bootstrap 观测值", "results/metric_sensitivity.json", "r98.pct", 42.0, 0.5),
     ("C35", "配方 bootstrap CI 下限", "results/metric_sensitivity.json", "r98.ci.0", 17.0, 1.5),
+    ("C37", "单项 z：O3long 单向 AUC", "results/z_axis.json", "r131.o3.one_sided", 0.966, 0.005),
+    ("C38", "单项 z：S1 单向 AUC（机器更低，方向反）", "results/z_axis.json", "r131.s1.one_sided", 0.213, 0.005),
+    ("C39", "单项 z：句长双侧 AUC", "results/z_axis.json", "r131.sp.two_sided", 0.902, 0.005),
+    ("C40", "复合去句长后掉多少", "results/z_axis.json", "r133.sp.delta", 0.066, 0.003),
+    ("C41", "S1 下界 Youden 最优（会判死七成人写）", "results/s1_floor.json", "r137.best.floor", 20.0, 0.01),
+    ("C42", "S1 每句占比口径 AUC（≈随机）", "results/s1_redefine.json", "r142.auc", 0.461, 0.005),
+    ("C43", "句内承接 AUC（反向）", "results/conn_split.json", "r147.mid_pct", 0.153, 0.005),
+    ("C44", "句中承接人写中位（%）", "results/conn_split.json", "r146.6书.mid_pct", 10.91, 0.02),
+    ("C45", "句中承接机器中位（%）", "results/conn_split.json", "r146.机器.mid_pct", 1.49, 0.02),
+    ("C46", "换人写句 k=4 双闸门（作弊）", "results/mid_repair.json", "r153.4.both", 58.3, 0.2),
+    ("C47", "插词后 mid 中位（过冲）", "results/mid_insert.json", "r162.after", 22.34, 0.02),
+    ("C48", "U=18 时插词稿在带内（上界生效）", "results/mid_band.json", "r167.grid.2.insert", 16.7, 0.2),
+    ("C49", "插词稿在 [5,18] 通过率（上界挡住）", "results/mid_band.json", "r168.插词稿", 8.3, 0.2),
+    ("C50", "配方 v1 定稿闸门通过率", "results/recipe_v34.json", "r173.both", 66.7, 0.2),
+    ("C51", "同一闸门下人写通过率", "results/human_why.json", "r176.过", 30.0, 0.2),
+    ("C52", "人写失败主因 mid 高占比", "results/human_why.json", "r176.mid高", 21.7, 0.2),
+    ("C53", "分层带人写通过率", "results/mid_scaled.json", "r184.人写.scaled", 52.5, 0.2),
     ("C36", "配方 bootstrap CI 上限", "results/metric_sensitivity.json", "r98.ci.1", 67.0, 1.5),
 ]
 

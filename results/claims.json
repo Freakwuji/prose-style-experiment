@@ -1,6 +1,6 @@
 {
  "r81": {
-  "n": 36
+  "n": 53
  },
  "r82": {
   "rows": [
@@ -319,6 +319,159 @@
     "src": "results/metric_sensitivity.json"
    },
    {
+    "id": "C37",
+    "desc": "单项 z：O3long 单向 AUC",
+    "status": "ok",
+    "value": 0.966,
+    "expected": 0.966,
+    "drift": 0.0,
+    "src": "results/z_axis.json"
+   },
+   {
+    "id": "C38",
+    "desc": "单项 z：S1 单向 AUC（机器更低，方向反）",
+    "status": "ok",
+    "value": 0.213,
+    "expected": 0.213,
+    "drift": 0.0,
+    "src": "results/z_axis.json"
+   },
+   {
+    "id": "C39",
+    "desc": "单项 z：句长双侧 AUC",
+    "status": "ok",
+    "value": 0.902,
+    "expected": 0.902,
+    "drift": 0.0,
+    "src": "results/z_axis.json"
+   },
+   {
+    "id": "C40",
+    "desc": "复合去句长后掉多少",
+    "status": "ok",
+    "value": 0.066,
+    "expected": 0.066,
+    "drift": 0.0,
+    "src": "results/z_axis.json"
+   },
+   {
+    "id": "C41",
+    "desc": "S1 下界 Youden 最优（会判死七成人写）",
+    "status": "ok",
+    "value": 20.0,
+    "expected": 20.0,
+    "drift": 0.0,
+    "src": "results/s1_floor.json"
+   },
+   {
+    "id": "C42",
+    "desc": "S1 每句占比口径 AUC（≈随机）",
+    "status": "ok",
+    "value": 0.461,
+    "expected": 0.461,
+    "drift": 0.0,
+    "src": "results/s1_redefine.json"
+   },
+   {
+    "id": "C43",
+    "desc": "句内承接 AUC（反向）",
+    "status": "ok",
+    "value": 0.153,
+    "expected": 0.153,
+    "drift": 0.0,
+    "src": "results/conn_split.json"
+   },
+   {
+    "id": "C44",
+    "desc": "句中承接人写中位（%）",
+    "status": "ok",
+    "value": 10.91,
+    "expected": 10.91,
+    "drift": 0.0,
+    "src": "results/conn_split.json"
+   },
+   {
+    "id": "C45",
+    "desc": "句中承接机器中位（%）",
+    "status": "ok",
+    "value": 1.49,
+    "expected": 1.49,
+    "drift": 0.0,
+    "src": "results/conn_split.json"
+   },
+   {
+    "id": "C46",
+    "desc": "换人写句 k=4 双闸门（作弊）",
+    "status": "ok",
+    "value": 58.3,
+    "expected": 58.3,
+    "drift": 0.0,
+    "src": "results/mid_repair.json"
+   },
+   {
+    "id": "C47",
+    "desc": "插词后 mid 中位（过冲）",
+    "status": "ok",
+    "value": 22.34,
+    "expected": 22.34,
+    "drift": 0.0,
+    "src": "results/mid_insert.json"
+   },
+   {
+    "id": "C48",
+    "desc": "U=18 时插词稿在带内（上界生效）",
+    "status": "ok",
+    "value": 16.7,
+    "expected": 16.7,
+    "drift": 0.0,
+    "src": "results/mid_band.json"
+   },
+   {
+    "id": "C49",
+    "desc": "插词稿在 [5,18] 通过率（上界挡住）",
+    "status": "ok",
+    "value": 8.3,
+    "expected": 8.3,
+    "drift": 0.0,
+    "src": "results/mid_band.json"
+   },
+   {
+    "id": "C50",
+    "desc": "配方 v1 定稿闸门通过率",
+    "status": "ok",
+    "value": 66.7,
+    "expected": 66.7,
+    "drift": 0.0,
+    "src": "results/recipe_v34.json"
+   },
+   {
+    "id": "C51",
+    "desc": "同一闸门下人写通过率",
+    "status": "ok",
+    "value": 30.0,
+    "expected": 30.0,
+    "drift": 0.0,
+    "src": "results/human_why.json"
+   },
+   {
+    "id": "C52",
+    "desc": "人写失败主因 mid 高占比",
+    "status": "ok",
+    "value": 21.7,
+    "expected": 21.7,
+    "drift": 0.0,
+    "src": "results/human_why.json"
+   },
+   {
+    "id": "C53",
+    "desc": "分层带人写通过率",
+    "status": "ok",
+    "value": 52.5,
+    "expected": 52.5,
+    "drift": 0.0,
+    "src": "results/mid_scaled.json"
+   },
+   {
     "id": "C36",
     "desc": "配方 bootstrap CI 上限",
     "status": "ok",
@@ -334,13 +487,13 @@
   "note": "640 vs 625 = 195 段 vs 200 段；引用时报样本量"
  },
  "r84": {
-  "batches": 15,
-  "rounds": 75,
-  "claims": 36,
+  "batches": 33,
+  "rounds": 165,
+  "claims": 53,
   "n_bad": 0
  },
  "r85": {
-  "claims": 36,
+  "claims": 53,
   "n_bad": 0
  },
  "claims": [
@@ -623,6 +776,142 @@
    "path": "r98.ci.0",
    "expected": 17.0,
    "tol": 1.5
+  },
+  {
+   "id": "C37",
+   "desc": "单项 z：O3long 单向 AUC",
+   "src": "results/z_axis.json",
+   "path": "r131.o3.one_sided",
+   "expected": 0.966,
+   "tol": 0.005
+  },
+  {
+   "id": "C38",
+   "desc": "单项 z：S1 单向 AUC（机器更低，方向反）",
+   "src": "results/z_axis.json",
+   "path": "r131.s1.one_sided",
+   "expected": 0.213,
+   "tol": 0.005
+  },
+  {
+   "id": "C39",
+   "desc": "单项 z：句长双侧 AUC",
+   "src": "results/z_axis.json",
+   "path": "r131.sp.two_sided",
+   "expected": 0.902,
+   "tol": 0.005
+  },
+  {
+   "id": "C40",
+   "desc": "复合去句长后掉多少",
+   "src": "results/z_axis.json",
+   "path": "r133.sp.delta",
+   "expected": 0.066,
+   "tol": 0.003
+  },
+  {
+   "id": "C41",
+   "desc": "S1 下界 Youden 最优（会判死七成人写）",
+   "src": "results/s1_floor.json",
+   "path": "r137.best.floor",
+   "expected": 20.0,
+   "tol": 0.01
+  },
+  {
+   "id": "C42",
+   "desc": "S1 每句占比口径 AUC（≈随机）",
+   "src": "results/s1_redefine.json",
+   "path": "r142.auc",
+   "expected": 0.461,
+   "tol": 0.005
+  },
+  {
+   "id": "C43",
+   "desc": "句内承接 AUC（反向）",
+   "src": "results/conn_split.json",
+   "path": "r147.mid_pct",
+   "expected": 0.153,
+   "tol": 0.005
+  },
+  {
+   "id": "C44",
+   "desc": "句中承接人写中位（%）",
+   "src": "results/conn_split.json",
+   "path": "r146.6书.mid_pct",
+   "expected": 10.91,
+   "tol": 0.02
+  },
+  {
+   "id": "C45",
+   "desc": "句中承接机器中位（%）",
+   "src": "results/conn_split.json",
+   "path": "r146.机器.mid_pct",
+   "expected": 1.49,
+   "tol": 0.02
+  },
+  {
+   "id": "C46",
+   "desc": "换人写句 k=4 双闸门（作弊）",
+   "src": "results/mid_repair.json",
+   "path": "r153.4.both",
+   "expected": 58.3,
+   "tol": 0.2
+  },
+  {
+   "id": "C47",
+   "desc": "插词后 mid 中位（过冲）",
+   "src": "results/mid_insert.json",
+   "path": "r162.after",
+   "expected": 22.34,
+   "tol": 0.02
+  },
+  {
+   "id": "C48",
+   "desc": "U=18 时插词稿在带内（上界生效）",
+   "src": "results/mid_band.json",
+   "path": "r167.grid.2.insert",
+   "expected": 16.7,
+   "tol": 0.2
+  },
+  {
+   "id": "C49",
+   "desc": "插词稿在 [5,18] 通过率（上界挡住）",
+   "src": "results/mid_band.json",
+   "path": "r168.插词稿",
+   "expected": 8.3,
+   "tol": 0.2
+  },
+  {
+   "id": "C50",
+   "desc": "配方 v1 定稿闸门通过率",
+   "src": "results/recipe_v34.json",
+   "path": "r173.both",
+   "expected": 66.7,
+   "tol": 0.2
+  },
+  {
+   "id": "C51",
+   "desc": "同一闸门下人写通过率",
+   "src": "results/human_why.json",
+   "path": "r176.过",
+   "expected": 30.0,
+   "tol": 0.2
+  },
+  {
+   "id": "C52",
+   "desc": "人写失败主因 mid 高占比",
+   "src": "results/human_why.json",
+   "path": "r176.mid高",
+   "expected": 21.7,
+   "tol": 0.2
+  },
+  {
+   "id": "C53",
+   "desc": "分层带人写通过率",
+   "src": "results/mid_scaled.json",
+   "path": "r184.人写.scaled",
+   "expected": 52.5,
+   "tol": 0.2
   },
   {
    "id": "C36",
