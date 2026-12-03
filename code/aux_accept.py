@@ -1,21 +1,19 @@
 # -*- coding: utf-8 -*-
-"""辅助侧 R196：验收规程 v2——直接跑配对，跳过噪声大的绝对分前置筛。
+"""辅助侧 R197：验收规程 v3——加 --strict（两次同向才采信）。
 
-依据（本会话已测）：
-  · 配对判定**零方差**：有信号案例 4/4 区块全 6/6（R195）；零翻案例 2/2 区块全零翻（R195b）。
-  · 绝对分在中间质量文本上**极不稳**：s3 六次 6,7,7,5,5,5（极差 2），跨会话覆盖 5.0–7.0（R194）。
-  · ⇒ 用绝对分估缺口会给规程引入它本来没有的误差；而配对本身会通过「零翻」自报无信息。
+依据：
+  · 配对判定零方差（有信号 4/4 区块 6/6；无信息 2/2 区块零翻，R195/R195b）；
+  · 绝对分在中间档 ±2 不可信，v2 已删掉绝对分前置筛（§45.4）。
+v3 新增 --strict：跑两个区块（各 8 次 = 2 序 × 4），**两次同向才采信**，堵住 §45.6 的已知弱点。
 
-v2 流程（默认 8 次调用，2 序 × 4 重复）：
-  ① 直接 L 帧成对比较，左臂 A 文本、右臂 B 文本，正反各 4 次；
-  ② 报 @A / @B(翻默认) / 合计；
-  ③ 判定：@B==0 或 @A==0 ⇒ 无信息（默认锁定，≠ 相当）；两侧>0 且 ≥7/8 ⇒ 有内容偏好；
-  ④ 缺陷闸门拦截（A>2.5 / Dc>3），只作硬异常提示。
-可选 --gate：额外做绝对分（各 4 次）并打印缺口估计，仅供研究/解释，不参与判定。
+默认（非 strict）：单区块 8 次，成本 8。
+--strict：双区块 16 次，规则：
+  两次都「无信息」            ⇒ 无信息
+  两次都「有偏好」且方向相同    ⇒ 有偏好（采信）
+  一次无信息 + 一次有偏好      ⇒ 不确定（请人评）
+  两次有偏好但方向相反          ⇒ 冲突（请人评）
 
-与 v1 的成本对比：v1 = 8 次绝对分 + 6 次配对 = 14 次；v2 = 8 次配对。**更便宜且更稳。**
-
-禁令（运行即打印）：H 帧禁判「像不像人写」；L 帧禁作「像不像刘慈欣」的验收；零翻 ≠ 相当；过闸门 ≠ 写得好。
+禁令：H 帧禁判「像不像人写」；L 帧禁作「像不像刘慈欣」验收；零翻 ≠ 相当；过闸门 ≠ 写得好。
 """
 from __future__ import annotations
 
@@ -60,12 +58,36 @@ def gate_of(text: str) -> dict:
     return {"dens": d, "fired": [k for k in GATE if d[k] > GATE[k]]}
 
 
+def classify(doc, blk: int) -> dict:
+    pre = f"b{blk}|"
+    rows = {k: v for k, v in doc["data"].get("ACC3", {}).items() if isinstance(v, dict) and k.startswith(pre)}
+    x = [v for v in rows.values() if v.get("left_is_A") and v.get("pick") in ("A", "B")]
+    y = [v for v in rows.values() if not v.get("left_is_A") and v.get("pick") in ("A", "B")]
+    wa, wb = sum(1 for v in x if v["pick"] == "A"), sum(1 for v in y if v["pick"] == "B")
+    n = len(x) + len(y)
+    if wb == 0 or wa == 0:
+        kind, winner = "无信息", None
+    elif wa + wb >= n - 1:
+        kind, winner = "有偏好", ("A" if wa + wb > n / 2 else "B")
+    elif wa + wb >= round(n * 0.67):
+        kind, winner = "倾向", ("A" if wa + wb > n / 2 else "B")
+    else:
+        kind, winner = "证据不足", None
+    return {"kind": kind, "winner": winner, "wa": wa, "nx": len(x), "wb": wb, "ny": len(y), "n": n}
+
+
+def show(blk: int, r: dict) -> None:
+    print(f"  区块{blk}: @A {r['wa']}/{r['nx']}、@B {r['wb']}/{r['ny']} ⇒ {r['wa'] + r['wb']}/{r['n']}"
+          f"  判定 {r['kind']}" + (f"（{r['winner']} 更好）" if r["winner"] else ""))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("a")
     ap.add_argument("b")
-    ap.add_argument("--reps", type=int, default=4, help="每序重复次数（默认 4 ⇒ 共 8 次）")
-    ap.add_argument("--gate", action="store_true", help="额外做绝对分估计缺口（仅研究用，不参与判定）")
+    ap.add_argument("--reps", type=int, default=4, help="每序重复次数（每区块 2 倍于它）")
+    ap.add_argument("--strict", action="store_true", help="跑两个区块，两次同向才采信")
+    ap.add_argument("--gate", action="store_true", help="额外做绝对分（仅研究，不参与判定）")
     args = ap.parse_args()
 
     ta = Path(args.a).read_text(encoding="utf-8")
@@ -80,27 +102,34 @@ def main() -> None:
     print("        零翻 ≠ 两者相当｜过缺陷闸门 ≠ 写得好")
     print("=" * 70)
 
-    pairs = [(f"p|r{rep}", ta, tb) for rep in range(args.reps)]
-    P.run(doc, "ACC2", pairs, {"L": L}, "deepseek-flash", "左臂=A 文本")
-    rows = {k: v for k, v in doc["data"].get("ACC2", {}).items() if isinstance(v, dict)}
-    x = [v for v in rows.values() if v.get("left_is_A") and v.get("pick") in ("A", "B")]
-    y = [v for v in rows.values() if not v.get("left_is_A") and v.get("pick") in ("A", "B")]
-    wa, wb = sum(1 for v in x if v["pick"] == "A"), sum(1 for v in y if v["pick"] == "B")
-    n = len(x) + len(y)
+    blocks = 2 if args.strict else 1
+    for blk in range(blocks):
+        pairs = [(f"b{blk}|r{rep}", ta, tb) for rep in range(args.reps)]
+        P.run(doc, "ACC3", pairs, {"L": L}, "deepseek-flash", "左臂=A 文本")
+    res = [classify(doc, b) for b in range(blocks)]
+    print(f"\n① 配对比较（L 帧，每区块 2 序 × {args.reps}）：")
+    for i, r in enumerate(res):
+        show(i, r)
 
-    print(f"\n① 配对比较（L 帧，{n} 次 = 2 序 × {args.reps}）：")
-    print(f"    A 文本胜：@A {wa}/{len(x)}（A 位）；@B {wb}/{len(y)}（B 位，即翻默认胜）")
-    print(f"    合计 A 文本胜 {wa + wb}/{n}")
-
-    if wb == 0 or wa == 0:
-        verdict = ("**无信息**：出现默认锁定（一侧全胜/全败），L 帧未能克服位置默认 ⇒ 请人评"
-                   "（注意：这不是「两者相当」）")
-    elif wa + wb >= n - 1:
-        verdict = f"**有内容偏好**：{'A' if wa + wb > n / 2 else 'B'} 文本质量更高（两侧一致，{wa + wb}/{n}）"
-    elif wa + wb >= round(n * 0.67):
-        verdict = f"**倾向有偏好但未达一致**（{wa + wb}/{n}），倾向 {'A' if wa + wb > n / 2 else 'B'}"
+    if blocks == 1:
+        r = res[0]
+        verdict = {"无信息": "**无信息**：出现默认锁定 ⇒ 请人评（≠ 两者相当）",
+                   "有偏好": f"**有内容偏好**：{r['winner']} 文本质量更高（{r['wa'] + r['wb']}/{r['n']}）",
+                   "倾向": f"**倾向有偏好但未达一致**：{r['winner']}（{r['wa'] + r['wb']}/{r['n']}）",
+                   "证据不足": "**证据不足** ⇒ 请人评"}[r["kind"]]
     else:
-        verdict = f"**证据不足**（{wa + wb}/{n}）⇒ 请人评"
+        k0, k1 = res[0]["kind"], res[1]["kind"]
+        w0, w1 = res[0]["winner"], res[1]["winner"]
+        if k0 == "无信息" and k1 == "无信息":
+            verdict = "**无信息**（两区块一致零翻）⇒ 请人评（≠ 两者相当）"
+        elif k0 in ("有偏好", "倾向") and k1 in ("有偏好", "倾向") and w0 == w1:
+            verdict = f"**采信：{w0} 文本质量更高**（两区块同向：{res[0]['kind']}/{res[1]['kind']}）"
+        elif k0 == "无信息" or k1 == "无信息":
+            verdict = "**不确定**（一区块无信息、另一区块有信号）⇒ 请人评"
+        elif w0 != w1:
+            verdict = "**结论冲突**（两区块方向相反）⇒ 请人评"
+        else:
+            verdict = "**证据不足** ⇒ 请人评"
     print(f"\n② 判定：{verdict}")
 
     for nm, t in (("A", ta), ("B", tb)):
@@ -112,10 +141,8 @@ def main() -> None:
     if args.gate:
         va, vb = abs_vals(doc, "A", ta, 4), abs_vals(doc, "B", tb, 4)
         if va and vb:
-            print(f"\n④ 附：绝对分估计（不参与判定）A {sorted(va)}、B {sorted(vb)}"
-                  f"，均值 {sum(va) / len(va):.2f} vs {sum(vb) / len(vb):.2f}"
-                  f"，缺口 {abs(sum(va) / len(va) - sum(vb) / len(vb)):.2f}")
-
+            print(f"\n④ 附：绝对分（不参与判定）A {sorted(va)}、B {sorted(vb)}，"
+                  f"均值 {sum(va) / len(va):.2f} vs {sum(vb) / len(vb):.2f}")
     print(f"\n（结果存于 results/aux_accept/{tag}.json）")
 
 
