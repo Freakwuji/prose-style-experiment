@@ -1,0 +1,78 @@
+{
+ "named": {
+  "detail": {
+   "human": 2.5,
+   "machine": 4.25,
+   "diff": 1.75,
+   "auc": 0.969
+  },
+  "selection": {
+   "human": 2.58,
+   "machine": 3.75,
+   "diff": 1.17,
+   "auc": 0.927
+  },
+  "voice": {
+   "human": 2.67,
+   "machine": 4.0,
+   "diff": 1.33,
+   "auc": 0.917
+  },
+  "intent": {
+   "human": 3.08,
+   "machine": 4.0,
+   "diff": 0.92,
+   "auc": 0.854
+  },
+  "natural": {
+   "human": 2.58,
+   "machine": 3.67,
+   "diff": 1.08,
+   "auc": 0.903
+  },
+  "overall": {
+   "human": 5.25,
+   "machine": 7.08,
+   "diff": 1.83,
+   "auc": 0.972
+  }
+ },
+ "anon": {
+  "detail": {
+   "human": 2.75,
+   "machine": 4.17,
+   "diff": 1.42,
+   "auc": 0.906
+  },
+  "selection": {
+   "human": 2.25,
+   "machine": 3.25,
+   "diff": 1.0,
+   "auc": 0.812
+  },
+  "voice": {
+   "human": 2.5,
+   "machine": 3.5,
+   "diff": 1.0,
+   "auc": 0.806
+  },
+  "intent": {
+   "human": 2.67,
+   "machine": 4.0,
+   "diff": 1.33,
+   "auc": 0.875
+  },
+  "natural": {
+   "human": 2.33,
+   "machine": 3.5,
+   "diff": 1.17,
+   "auc": 0.889
+  },
+  "overall": {
+   "human": 4.83,
+   "machine": 6.11,
+   "diff": 1.28,
+   "auc": 0.833
+  }
+ }
+}

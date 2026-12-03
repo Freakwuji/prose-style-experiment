@@ -1,0 +1,112 @@
+{
+ "items": [
+  {
+   "aid": "P13",
+   "detail": 4,
+   "selection": 4,
+   "voice": 5,
+   "intent": 4,
+   "natural": 4,
+   "overall": 7.5
+  },
+  {
+   "aid": "P14",
+   "detail": 5,
+   "selection": 4,
+   "voice": 4,
+   "intent": 5,
+   "natural": 4,
+   "overall": 8.0
+  },
+  {
+   "aid": "P15",
+   "detail": 5,
+   "selection": 4,
+   "voice": 5,
+   "intent": 4,
+   "natural": 4,
+   "overall": 7.8
+  },
+  {
+   "aid": "P16",
+   "detail": 5,
+   "selection": 4,
+   "voice": 4,
+   "intent": 4,
+   "natural": 4,
+   "overall": 7.5
+  },
+  {
+   "aid": "P17",
+   "detail": 4,
+   "selection": 3,
+   "voice": 4,
+   "intent": 4,
+   "natural": 3,
+   "overall": 6.4
+  },
+  {
+   "aid": "P18",
+   "detail": 4,
+   "selection": 3,
+   "voice": 3,
+   "intent": 3,
+   "natural": 3,
+   "overall": 6.0
+  },
+  {
+   "aid": "P19",
+   "detail": 4,
+   "selection": 3,
+   "voice": 3,
+   "intent": 4,
+   "natural": 3,
+   "overall": 6.3
+  },
+  {
+   "aid": "P20",
+   "detail": 4,
+   "selection": 4,
+   "voice": 4,
+   "intent": 4,
+   "natural": 4,
+   "overall": 7.2
+  },
+  {
+   "aid": "P21",
+   "detail": 4,
+   "selection": 4,
+   "voice": 4,
+   "intent": 3,
+   "natural": 3,
+   "overall": 6.7
+  },
+  {
+   "aid": "P22",
+   "detail": 4,
+   "selection": 4,
+   "voice": 4,
+   "intent": 4,
+   "natural": 4,
+   "overall": 7.0
+  },
+  {
+   "aid": "P23",
+   "detail": 4,
+   "selection": 4,
+   "voice": 4,
+   "intent": 5,
+   "natural": 4,
+   "overall": 7.4
+  },
+  {
+   "aid": "P24",
+   "detail": 4,
+   "selection": 4,
+   "voice": 4,
+   "intent": 4,
+   "natural": 4,
+   "overall": 7.1
+  }
+ ]
+}

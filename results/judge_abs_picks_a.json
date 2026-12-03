@@ -1,0 +1,112 @@
+{
+ "items": [
+  {
+   "aid": "P01",
+   "detail": 3,
+   "selection": 3,
+   "voice": 2,
+   "intent": 3,
+   "natural": 3,
+   "overall": 5.5
+  },
+  {
+   "aid": "P02",
+   "detail": 4,
+   "selection": 3,
+   "voice": 3,
+   "intent": 3,
+   "natural": 3,
+   "overall": 6.0
+  },
+  {
+   "aid": "P03",
+   "detail": 3,
+   "selection": 2,
+   "voice": 3,
+   "intent": 3,
+   "natural": 3,
+   "overall": 5.5
+  },
+  {
+   "aid": "P04",
+   "detail": 2,
+   "selection": 2,
+   "voice": 4,
+   "intent": 4,
+   "natural": 3,
+   "overall": 6.5
+  },
+  {
+   "aid": "P05",
+   "detail": 2,
+   "selection": 2,
+   "voice": 2,
+   "intent": 2,
+   "natural": 2,
+   "overall": 3.5
+  },
+  {
+   "aid": "P06",
+   "detail": 3,
+   "selection": 3,
+   "voice": 3,
+   "intent": 3,
+   "natural": 2,
+   "overall": 5.0
+  },
+  {
+   "aid": "P07",
+   "detail": 1,
+   "selection": 2,
+   "voice": 2,
+   "intent": 3,
+   "natural": 2,
+   "overall": 4.5
+  },
+  {
+   "aid": "P08",
+   "detail": 2,
+   "selection": 3,
+   "voice": 2,
+   "intent": 3,
+   "natural": 3,
+   "overall": 5.0
+  },
+  {
+   "aid": "P09",
+   "detail": 3,
+   "selection": 2,
+   "voice": 2,
+   "intent": 3,
+   "natural": 2,
+   "overall": 4.5
+  },
+  {
+   "aid": "P10",
+   "detail": 2,
+   "selection": 3,
+   "voice": 3,
+   "intent": 3,
+   "natural": 3,
+   "overall": 5.5
+  },
+  {
+   "aid": "P11",
+   "detail": 2,
+   "selection": 3,
+   "voice": 3,
+   "intent": 4,
+   "natural": 3,
+   "overall": 6.0
+  },
+  {
+   "aid": "P12",
+   "detail": 3,
+   "selection": 3,
+   "voice": 3,
+   "intent": 3,
+   "natural": 2,
+   "overall": 5.5
+  }
+ ]
+}
