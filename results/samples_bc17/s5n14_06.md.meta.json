@@ -1,0 +1,11 @@
+{
+ "file": "s5n14_06.md",
+ "src": "pool_200/s5n14_06.md",
+ "n_cjk_old": 1390,
+ "n_cjk_new": 1419,
+ "ratio": 0.991,
+ "seconds": 6.3,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:11:35+0800"
+}

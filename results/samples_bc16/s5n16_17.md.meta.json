@@ -1,0 +1,11 @@
+{
+ "file": "s5n16_17.md",
+ "prompt": "prompts_pool/s5n16.txt",
+ "seed": 105177,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 844,
+ "seconds": 6.3,
+ "generated_at": "2026-12-03T19:07:32+0800",
+ "blind": "提示词只含定性规则，不含任何指标数值"
+}

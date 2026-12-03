@@ -1,0 +1,11 @@
+{
+ "file": "s4n14_14.md",
+ "src": "pool_200/s4n14_14.md",
+ "n_cjk_old": 1401,
+ "n_cjk_new": 1401,
+ "ratio": 1.0,
+ "seconds": 7.0,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:11:25+0800"
+}
