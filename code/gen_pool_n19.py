@@ -444,12 +444,27 @@ FILL_EXTRA = {
 }
 
 
+# R71：plans/131 §5——全局提示词里那句「同一个对象用他／她／它接着写」与骨架的零形式要求
+#   互相抵消（r70 用规则覆盖失败，ci 仍 112.8）。这一版直接改本体，不改骨架。
+FILL_HEAD2 = FILL_HEAD.replace(
+    "人、物在连续几句里是同一个对象时，用「他／她／它／这／那」接着写；但第一次提到它要先写出名字。",
+    "人、物在连续几句里是同一个对象时，**不重复写主语**，直接从动作接（「伸手去够杯子。」）；"
+    "换人、换物、隔了段才点明；第一次提到它要先写出名字。")
+
+HEAD = FILL_HEAD
+
+
+def set_head(name: str) -> None:
+    global HEAD
+    HEAD = FILL_HEAD2 if name == "v2" else FILL_HEAD
+
+
 def prompt_pair(scene: int, skel: str, fill: str) -> tuple[str, str]:
     parts = [f for f in fill.split(",") if f]
     extra = "".join(FILL_EXTRA[f] for f in parts if f != "terms")
     if "terms" in parts:
         extra += TERMS[scene]
-    return SKEL[skel] % brief(scene), (FILL_HEAD % (extra, brief(scene)))
+    return SKEL[skel] % brief(scene), (HEAD % (extra, brief(scene)))
 
 
 def one(tag: str, scene: int, k: int, skel: str, fill: str, skel_cache: Path | None) -> dict:
@@ -556,10 +571,13 @@ def main() -> int:
     ap.add_argument("--fill", default="base",
                     help="可叠加，逗号分隔，如 dense,nosim；合法项：%s" % ",".join(FILL_EXTRA))
     ap.add_argument("--n", type=int, default=6)
+    ap.add_argument("--head", default="v1", choices=("v1", "v2"),
+                    help="v1=原 FILL_HEAD；v2=把「用他接着写」改写成零形式（plans/131 §5）")
     ap.add_argument("--scenes", default="1,2")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--score", action="store_true")
     a = ap.parse_args()
+    set_head(a.head)
     scenes = [int(x) for x in a.scenes.split(",") if x.strip()]
     bad = [f for f in a.fill.split(",") if f not in FILL_EXTRA and f != "terms"]
     if bad:
