@@ -1,0 +1,11 @@
+{
+ "file": "s5c14.md",
+ "tag": "r60c",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 579,
+ "seconds": 6.1,
+ "generated_at": "2026-12-04T05:12:07+0800"
+}
