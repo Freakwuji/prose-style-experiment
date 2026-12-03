@@ -48,3 +48,5 @@ Desktop.ini
 /code/*.bak
 /code/*.bak-route
 /results/_fixtures/*_check.json
+
+/results/h6_report_check.json
