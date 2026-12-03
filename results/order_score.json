@@ -1,0 +1,121 @@
+{
+ "r41": {
+  "human": {
+   "median": -117,
+   "p10": -286,
+   "p90": 46
+  },
+  "machine": {
+   "median": 87,
+   "p10": 0,
+   "p90": 184
+  },
+  "auc": 0.93
+ },
+ "r42": {
+  "rows": [
+   {
+    "q": 0.8,
+    "thr_delta": -19,
+    "thr_o3": 765,
+    "human_pass": 73.0,
+    "machine_pass": 1.5
+   },
+   {
+    "q": 0.9,
+    "thr_delta": 46,
+    "thr_o3": 800,
+    "human_pass": 88.0,
+    "machine_pass": 5.0
+   },
+   {
+    "q": 0.95,
+    "thr_delta": 62,
+    "thr_o3": 824,
+    "human_pass": 92.5,
+    "machine_pass": 9.5
+   },
+   {
+    "q": 0.99,
+    "thr_delta": 179,
+    "thr_o3": 857,
+    "human_pass": 100.0,
+    "machine_pass": 24.0
+   }
+  ],
+  "auc_delta": 0.93,
+  "auc_o3": 0.968,
+  "auc_combo": 0.959,
+  "scale": {
+   "delta": [
+    -116.7,
+    113.6
+   ],
+   "o3": [
+    625.0,
+    185.3
+   ]
+  }
+ },
+ "r43": {
+  "hard_v01": {
+   "mix_median": -77,
+   "hum_median": -227
+  },
+  "hard_v02": {
+   "mix_median": -66,
+   "hum_median": -124
+  },
+  "hard_v03": {
+   "mix_median": -148,
+   "hum_median": -144
+  },
+  "hard_v04": {
+   "mix_median": -153,
+   "hum_median": -158
+  },
+  "xauth_v01": {
+   "mix_median": -6,
+   "hum_median": -156
+  },
+  "xauth_v02": {
+   "mix_median": -25,
+   "hum_median": -193
+  },
+  "xauth_v03": {
+   "mix_median": -80,
+   "hum_median": -91
+  },
+  "xauth_v04": {
+   "mix_median": -65,
+   "hum_median": -106
+  },
+  "c18b": {
+   "mix_median": 24
+  }
+ },
+ "r44": {
+  "by_transform": {
+   "原稿": 83,
+   "合并句对": -183,
+   "句首加连接": 78,
+   "长句拆两半": 86
+  },
+  "spread": 269
+ },
+ "r45": {
+  "delta_def": "O3long(orig) - median O3long(shuffled x5)",
+  "auc_delta": 0.93,
+  "auc_o3long": 0.968,
+  "auc_combo": 0.959,
+  "human_median": -117,
+  "machine_median": 87,
+  "adversarial_spread": 269
+ },
+ "meta": {
+  "seed": 20261203,
+  "k_shuffle": 5,
+  "n_human": 200,
+  "n_machine": 200
+ }
+}
