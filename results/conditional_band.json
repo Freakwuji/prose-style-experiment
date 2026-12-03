@@ -1,0 +1,1483 @@
+{
+ "n_ref_windows": 359,
+ "human": [
+  {
+   "author": "刘慈欣",
+   "quote": 1.5,
+   "free": 7,
+   "cond": 8,
+   "n_ref": 150
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 11.9,
+   "free": 11,
+   "cond": 8,
+   "n_ref": 85
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 13.7,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 79
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 50.1,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 32
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 79.8,
+   "free": 7,
+   "cond": 7,
+   "n_ref": 359
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 35.8,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 66
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 7.3,
+   "free": 9,
+   "cond": 8,
+   "n_ref": 181
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 26.4,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 72
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 7,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 44.0,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 60
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 22.7,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 71
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.3,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.5,
+   "free": 10,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 2.6,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 158
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 52.6,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 37
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 8,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 7,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 8.2,
+   "free": 7,
+   "cond": 7,
+   "n_ref": 123
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 51.8,
+   "free": 8,
+   "cond": 8,
+   "n_ref": 38
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 2.0,
+   "free": 12,
+   "cond": 10,
+   "n_ref": 156
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 25.9,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 71
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 33.4,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 71
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 19.5,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 77
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 40.6,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 65
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 57.3,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 49
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 10.9,
+   "free": 10,
+   "cond": 8,
+   "n_ref": 87
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 9.5,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 95
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 66.3,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 27
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 48.0,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 42
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 1.7,
+   "free": 7,
+   "cond": 8,
+   "n_ref": 153
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 61.8,
+   "free": 8,
+   "cond": 9,
+   "n_ref": 44
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 9.3,
+   "free": 8,
+   "cond": 10,
+   "n_ref": 95
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 5.1,
+   "free": 9,
+   "cond": 9,
+   "n_ref": 172
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 21.9,
+   "free": 9,
+   "cond": 9,
+   "n_ref": 71
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 1.5,
+   "free": 9,
+   "cond": 10,
+   "n_ref": 150
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 56.1,
+   "free": 9,
+   "cond": 13,
+   "n_ref": 56
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 12.1,
+   "free": 8,
+   "cond": 7,
+   "n_ref": 84
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 6.7,
+   "free": 9,
+   "cond": 7,
+   "n_ref": 179
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 38.5,
+   "free": 11,
+   "cond": 7,
+   "n_ref": 64
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 29.6,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 67
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 24.8,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 73
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 8,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "刘慈欣",
+   "quote": 5.9,
+   "free": 7,
+   "cond": 8,
+   "n_ref": 176
+  },
+  {
+   "author": "何夕",
+   "quote": 53.6,
+   "free": 12,
+   "cond": 13,
+   "n_ref": 36
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 45.1,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 59
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 25.4,
+   "free": 8,
+   "cond": 9,
+   "n_ref": 72
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 14.7,
+   "free": 12,
+   "cond": 8,
+   "n_ref": 77
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 42.3,
+   "free": 11,
+   "cond": 12,
+   "n_ref": 61
+  },
+  {
+   "author": "何夕",
+   "quote": 1.6,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 151
+  },
+  {
+   "author": "何夕",
+   "quote": 18.1,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 77
+  },
+  {
+   "author": "何夕",
+   "quote": 58.5,
+   "free": 12,
+   "cond": 10,
+   "n_ref": 48
+  },
+  {
+   "author": "何夕",
+   "quote": 27.4,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 70
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 7,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 70.7,
+   "free": 9,
+   "cond": 9,
+   "n_ref": 21
+  },
+  {
+   "author": "何夕",
+   "quote": 8.4,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 113
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 11.7,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 85
+  },
+  {
+   "author": "何夕",
+   "quote": 27.3,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 70
+  },
+  {
+   "author": "何夕",
+   "quote": 5.6,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 174
+  },
+  {
+   "author": "何夕",
+   "quote": 29.0,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 67
+  },
+  {
+   "author": "何夕",
+   "quote": 35.8,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 66
+  },
+  {
+   "author": "何夕",
+   "quote": 51.9,
+   "free": 8,
+   "cond": 9,
+   "n_ref": 39
+  },
+  {
+   "author": "何夕",
+   "quote": 17.0,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 81
+  },
+  {
+   "author": "何夕",
+   "quote": 37.3,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 65
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 9,
+   "cond": 6,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 32.8,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 68
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 20.0,
+   "free": 13,
+   "cond": 11,
+   "n_ref": 76
+  },
+  {
+   "author": "何夕",
+   "quote": 27.5,
+   "free": 13,
+   "cond": 11,
+   "n_ref": 68
+  },
+  {
+   "author": "何夕",
+   "quote": 38.6,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 64
+  },
+  {
+   "author": "何夕",
+   "quote": 68.7,
+   "free": 8,
+   "cond": 9,
+   "n_ref": 21
+  },
+  {
+   "author": "何夕",
+   "quote": 1.9,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 154
+  },
+  {
+   "author": "何夕",
+   "quote": 39.1,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 62
+  },
+  {
+   "author": "何夕",
+   "quote": 7.3,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 181
+  },
+  {
+   "author": "何夕",
+   "quote": 46.6,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 49
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 11,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 17.2,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 81
+  },
+  {
+   "author": "何夕",
+   "quote": 23.2,
+   "free": 11,
+   "cond": 9,
+   "n_ref": 74
+  },
+  {
+   "author": "何夕",
+   "quote": 55.7,
+   "free": 9,
+   "cond": 12,
+   "n_ref": 59
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 37.5,
+   "free": 10,
+   "cond": 12,
+   "n_ref": 65
+  },
+  {
+   "author": "何夕",
+   "quote": 1.4,
+   "free": 8,
+   "cond": 9,
+   "n_ref": 150
+  },
+  {
+   "author": "何夕",
+   "quote": 6.8,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 179
+  },
+  {
+   "author": "何夕",
+   "quote": 29.2,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 67
+  },
+  {
+   "author": "何夕",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "何夕",
+   "quote": 52.5,
+   "free": 9,
+   "cond": 8,
+   "n_ref": 37
+  },
+  {
+   "author": "何夕",
+   "quote": 40.9,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 65
+  },
+  {
+   "author": "何夕",
+   "quote": 24.1,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 71
+  },
+  {
+   "author": "王晋康",
+   "quote": 53.3,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 37
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 31.0,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 70
+  },
+  {
+   "author": "王晋康",
+   "quote": 23.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 73
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 75.3,
+   "free": 7,
+   "cond": 7,
+   "n_ref": 359
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 45.3,
+   "free": 11,
+   "cond": 12,
+   "n_ref": 58
+  },
+  {
+   "author": "王晋康",
+   "quote": 22.5,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 72
+  },
+  {
+   "author": "王晋康",
+   "quote": 50.1,
+   "free": 10,
+   "cond": 13,
+   "n_ref": 32
+  },
+  {
+   "author": "王晋康",
+   "quote": 3.9,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 166
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 37.1,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 66
+  },
+  {
+   "author": "王晋康",
+   "quote": 48.1,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 42
+  },
+  {
+   "author": "王晋康",
+   "quote": 33.0,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 70
+  },
+  {
+   "author": "王晋康",
+   "quote": 40.2,
+   "free": 13,
+   "cond": 11,
+   "n_ref": 65
+  },
+  {
+   "author": "王晋康",
+   "quote": 23.0,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 74
+  },
+  {
+   "author": "王晋康",
+   "quote": 24.1,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 71
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 2.3,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 157
+  },
+  {
+   "author": "王晋康",
+   "quote": 59.0,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 48
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 8,
+   "cond": 9,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 62.8,
+   "free": 8,
+   "cond": 10,
+   "n_ref": 36
+  },
+  {
+   "author": "王晋康",
+   "quote": 36.4,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 67
+  },
+  {
+   "author": "王晋康",
+   "quote": 2.6,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 158
+  },
+  {
+   "author": "王晋康",
+   "quote": 63.0,
+   "free": 9,
+   "cond": 10,
+   "n_ref": 36
+  },
+  {
+   "author": "王晋康",
+   "quote": 27.7,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 66
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 38.8,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 63
+  },
+  {
+   "author": "王晋康",
+   "quote": 19.8,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 76
+  },
+  {
+   "author": "王晋康",
+   "quote": 3.1,
+   "free": 9,
+   "cond": 10,
+   "n_ref": 161
+  },
+  {
+   "author": "王晋康",
+   "quote": 39.5,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 65
+  },
+  {
+   "author": "王晋康",
+   "quote": 44.1,
+   "free": 12,
+   "cond": 9,
+   "n_ref": 60
+  },
+  {
+   "author": "王晋康",
+   "quote": 31.2,
+   "free": 13,
+   "cond": 11,
+   "n_ref": 71
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 69.3,
+   "free": 9,
+   "cond": 10,
+   "n_ref": 21
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.8,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 8,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 55.4,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 30
+  },
+  {
+   "author": "王晋康",
+   "quote": 65.7,
+   "free": 8,
+   "cond": 12,
+   "n_ref": 29
+  },
+  {
+   "author": "王晋康",
+   "quote": 0.0,
+   "free": 11,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "王晋康",
+   "quote": 49.2,
+   "free": 9,
+   "cond": 7,
+   "n_ref": 38
+  },
+  {
+   "author": "王晋康",
+   "quote": 3.8,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 166
+  },
+  {
+   "author": "王晋康",
+   "quote": 23.6,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 73
+  },
+  {
+   "author": "王晋康",
+   "quote": 40.9,
+   "free": 11,
+   "cond": 8,
+   "n_ref": 65
+  },
+  {
+   "author": "韩松",
+   "quote": 36.4,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 67
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 8,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 0.3,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 8.5,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 106
+  },
+  {
+   "author": "韩松",
+   "quote": 15.7,
+   "free": 9,
+   "cond": 8,
+   "n_ref": 79
+  },
+  {
+   "author": "韩松",
+   "quote": 0.5,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 1.9,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 153
+  },
+  {
+   "author": "韩松",
+   "quote": 15.4,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 79
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 26.8,
+   "free": 9,
+   "cond": 8,
+   "n_ref": 71
+  },
+  {
+   "author": "韩松",
+   "quote": 4.2,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 167
+  },
+  {
+   "author": "韩松",
+   "quote": 3.2,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 163
+  },
+  {
+   "author": "韩松",
+   "quote": 18.6,
+   "free": 12,
+   "cond": 13,
+   "n_ref": 78
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 9,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 0.5,
+   "free": 11,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 22.7,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 72
+  },
+  {
+   "author": "韩松",
+   "quote": 28.1,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 68
+  },
+  {
+   "author": "韩松",
+   "quote": 3.8,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 166
+  },
+  {
+   "author": "韩松",
+   "quote": 0.5,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 14.5,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 77
+  },
+  {
+   "author": "韩松",
+   "quote": 2.3,
+   "free": 9,
+   "cond": 9,
+   "n_ref": 157
+  },
+  {
+   "author": "韩松",
+   "quote": 22.4,
+   "free": 12,
+   "cond": 11,
+   "n_ref": 71
+  },
+  {
+   "author": "韩松",
+   "quote": 0.4,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 9,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 4.8,
+   "free": 11,
+   "cond": 11,
+   "n_ref": 171
+  },
+  {
+   "author": "韩松",
+   "quote": 3.8,
+   "free": 9,
+   "cond": 9,
+   "n_ref": 166
+  },
+  {
+   "author": "韩松",
+   "quote": 52.8,
+   "free": 11,
+   "cond": 9,
+   "n_ref": 38
+  },
+  {
+   "author": "韩松",
+   "quote": 0.9,
+   "free": 9,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 20.6,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 75
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 8,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 0.5,
+   "free": 8,
+   "cond": 8,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 19.4,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 76
+  },
+  {
+   "author": "韩松",
+   "quote": 31.5,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 70
+  },
+  {
+   "author": "韩松",
+   "quote": 15.3,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 80
+  },
+  {
+   "author": "韩松",
+   "quote": 1.3,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 150
+  },
+  {
+   "author": "韩松",
+   "quote": 6.5,
+   "free": 11,
+   "cond": 10,
+   "n_ref": 178
+  },
+  {
+   "author": "韩松",
+   "quote": 5.2,
+   "free": 9,
+   "cond": 12,
+   "n_ref": 173
+  },
+  {
+   "author": "韩松",
+   "quote": 56.7,
+   "free": 10,
+   "cond": 12,
+   "n_ref": 52
+  },
+  {
+   "author": "韩松",
+   "quote": 3.5,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 164
+  },
+  {
+   "author": "韩松",
+   "quote": 29.9,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 68
+  },
+  {
+   "author": "韩松",
+   "quote": 21.1,
+   "free": 13,
+   "cond": 13,
+   "n_ref": 74
+  },
+  {
+   "author": "韩松",
+   "quote": 0.0,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 7.5,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 182
+  },
+  {
+   "author": "韩松",
+   "quote": 6.8,
+   "free": 10,
+   "cond": 9,
+   "n_ref": 179
+  },
+  {
+   "author": "韩松",
+   "quote": 0.3,
+   "free": 10,
+   "cond": 11,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 0.4,
+   "free": 10,
+   "cond": 10,
+   "n_ref": 149
+  },
+  {
+   "author": "韩松",
+   "quote": 37.1,
+   "free": 13,
+   "cond": 12,
+   "n_ref": 66
+  },
+  {
+   "author": "韩松",
+   "quote": 20.1,
+   "free": 12,
+   "cond": 12,
+   "n_ref": 77
+  },
+  {
+   "author": "韩松",
+   "quote": 3.6,
+   "free": 10,
+   "cond": 6,
+   "n_ref": 164
+  }
+ ],
+ "machine": [
+  {
+   "id": "p1a",
+   "quote": 34.5,
+   "free": 12,
+   "cond": 11
+  },
+  {
+   "id": "p1b",
+   "quote": 9.2,
+   "free": 11,
+   "cond": 10
+  },
+  {
+   "id": "p2a",
+   "quote": 12.6,
+   "free": 13,
+   "cond": 12
+  },
+  {
+   "id": "p2b",
+   "quote": 64.1,
+   "free": 8,
+   "cond": 13
+  },
+  {
+   "id": "p3a",
+   "quote": 12.5,
+   "free": 12,
+   "cond": 12
+  },
+  {
+   "id": "p3b",
+   "quote": 12.2,
+   "free": 11,
+   "cond": 10
+  },
+  {
+   "id": "p4a",
+   "quote": 18.1,
+   "free": 10,
+   "cond": 10
+  },
+  {
+   "id": "p4b",
+   "quote": 12.2,
+   "free": 12,
+   "cond": 12
+  },
+  {
+   "id": "s1n13",
+   "quote": 41.6,
+   "free": 12,
+   "cond": 11
+  },
+  {
+   "id": "s2n13",
+   "quote": 10.7,
+   "free": 13,
+   "cond": 13
+  },
+  {
+   "id": "s1n14b",
+   "quote": 17.9,
+   "free": 13,
+   "cond": 12
+  },
+  {
+   "id": "s2n14",
+   "quote": 19.5,
+   "free": 10,
+   "cond": 8
+  }
+ ],
+ "human_median": {
+  "free": 11.0,
+  "cond": 11.0
+ }
+}
