@@ -1,0 +1,207 @@
+{
+"tag": "r53",
+"data": {
+"R152AA": {
+"aa_rep0": {
+"pick": "A"
+},
+"aa_rep1": {
+"pick": "A"
+}
+},
+"R152C": {
+"s1|A原_vs_dz|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a62d5e6e9b15",
+"plen": 1718
+},
+"s1|A原_vs_dz|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "81fa47729249",
+"plen": 1718
+},
+"s1|B原_vs_neu|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "3c4a0b04e33f",
+"plen": 1722
+},
+"s1|B原_vs_neu|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "c239ff926bad",
+"plen": 1722
+},
+"s1|A原_vs_dz|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a62d5e6e9b15",
+"plen": 1718
+},
+"s1|A原_vs_dz|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "81fa47729249",
+"plen": 1718
+},
+"s1|B原_vs_neu|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "3c4a0b04e33f",
+"plen": 1722
+},
+"s1|B原_vs_neu|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "c239ff926bad",
+"plen": 1722
+},
+"s1|A原_vs_dz|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a62d5e6e9b15",
+"plen": 1718
+},
+"s1|A原_vs_dz|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "81fa47729249",
+"plen": 1718
+},
+"s1|B原_vs_neu|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "3c4a0b04e33f",
+"plen": 1722
+},
+"s1|B原_vs_neu|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "c239ff926bad",
+"plen": 1722
+},
+"s1|C_dz_vs_neu|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "1beabefa26b4",
+"plen": 1717
+},
+"s1|C_dz_vs_neu|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "6c56fccf18b4",
+"plen": 1717
+},
+"s1|C_dz_vs_neu|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "1beabefa26b4",
+"plen": 1717
+},
+"s1|C_dz_vs_neu|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "6c56fccf18b4",
+"plen": 1717
+},
+"s2|A原_vs_dz|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "8fbe320c9d92",
+"plen": 1770
+},
+"s2|A原_vs_dz|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "6b4008998252",
+"plen": 1770
+},
+"s2|B原_vs_neu|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "8d6e60a006db",
+"plen": 1783
+},
+"s2|B原_vs_neu|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "62803fcc3b2d",
+"plen": 1783
+},
+"s2|A原_vs_dz|r1|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "8fbe320c9d92",
+"plen": 1770
+},
+"s2|A原_vs_dz|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "6b4008998252",
+"plen": 1770
+},
+"s2|B原_vs_neu|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "8d6e60a006db",
+"plen": 1783
+},
+"s2|B原_vs_neu|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "62803fcc3b2d",
+"plen": 1783
+},
+"s2|A原_vs_dz|r2|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "8fbe320c9d92",
+"plen": 1770
+},
+"s2|A原_vs_dz|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "6b4008998252",
+"plen": 1770
+},
+"s2|B原_vs_neu|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "8d6e60a006db",
+"plen": 1783
+},
+"s2|B原_vs_neu|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "62803fcc3b2d",
+"plen": 1783
+},
+"s2|C_dz_vs_neu|r0|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "314fcebbaf91",
+"plen": 1772
+},
+"s2|C_dz_vs_neu|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "81620049b5af",
+"plen": 1772
+},
+"s2|C_dz_vs_neu|r1|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "314fcebbaf91",
+"plen": 1772
+},
+"s2|C_dz_vs_neu|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "81620049b5af",
+"plen": 1772
+}
+}
+}
+}
