@@ -1,0 +1,18 @@
+{
+ "file": "s1n14_17.md",
+ "scenario": "1",
+ "device": "N14",
+ "card": {
+  "role": "抄表的收费员",
+  "prop": "火柴",
+  "rel": "债主与欠债人",
+  "view": "旁观者视角（不进人物内心）",
+  "act": "从推门进来开始",
+  "wx": "潮得厉害"
+ },
+ "n_cjk": 1137,
+ "seconds": 8.9,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:36:07+0800"
+}

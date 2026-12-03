@@ -1,0 +1,18 @@
+{
+ "file": "s5n13_13.md",
+ "scenario": "5",
+ "device": "N13",
+ "card": {
+  "role": "来暗访的上级",
+  "prop": "卷尺",
+  "rel": "医患",
+  "view": "冷视角只写动作不写心理",
+  "act": "从写一行字开始",
+  "wx": "天快亮时最黑"
+ },
+ "n_cjk": 1002,
+ "seconds": 8.2,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:39:22+0800"
+}

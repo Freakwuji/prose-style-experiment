@@ -90,7 +90,11 @@ def main() -> int:
     ap.add_argument("--strata", action="store_true", help="按 场景×装置 分层切变体")
     ap.add_argument("--id-prefix", default="", help="组 id 前缀（默认 v；分层版建议 w）")
     ap.add_argument("--waves-note", default="", help="写进 index 的说明")
+    ap.add_argument("--pool", default="results/pool_200", help="机器稿目录")
     a = ap.parse_args()
+
+    global POOL
+    POOL = ROOT / a.pool
 
     suffix = "" if a.wave == 1 else "_v%d" % a.wave
     specs = SPECS if a.wave == 1 else ROOT / "results" / ("eval_specs" + suffix)

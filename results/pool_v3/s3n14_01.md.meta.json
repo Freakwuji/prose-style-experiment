@@ -1,0 +1,18 @@
+{
+ "file": "s3n14_01.md",
+ "scenario": "3",
+ "device": "N14",
+ "card": {
+  "role": "值夜班的技工",
+  "prop": "手电筒",
+  "rel": "夫妻",
+  "view": "第三人称跟男主",
+  "act": "从手上的一处小伤开始",
+  "wx": "连阴雨"
+ },
+ "n_cjk": 922,
+ "seconds": 6.7,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:37:38+0800"
+}

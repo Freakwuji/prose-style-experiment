@@ -1,0 +1,18 @@
+{
+ "file": "s4n14_02.md",
+ "scenario": "4",
+ "device": "N14",
+ "card": {
+  "role": "刚调来的学徒",
+  "prop": "铅笔头",
+  "rel": "陌生人",
+  "view": "第三人称跟女主",
+  "act": "从听错一个声音开始",
+  "wx": "闷热无风"
+ },
+ "n_cjk": 1388,
+ "seconds": 9.8,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:38:37+0800"
+}

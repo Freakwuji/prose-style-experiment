@@ -1,0 +1,18 @@
+{
+ "file": "s1n13_08.md",
+ "scenario": "1",
+ "device": "N13",
+ "card": {
+  "role": "临时顶班的司机",
+  "prop": "铁丝",
+  "rel": "父女",
+  "view": "第三人称跟男主",
+  "act": "从数东西开始",
+  "wx": "刮大风"
+ },
+ "n_cjk": 947,
+ "seconds": 6.6,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:35:26+0800"
+}

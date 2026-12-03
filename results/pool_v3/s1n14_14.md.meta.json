@@ -1,0 +1,18 @@
+{
+ "file": "s1n14_14.md",
+ "scenario": "1",
+ "device": "N14",
+ "card": {
+  "role": "退伍转业的门卫",
+  "prop": "卷烟纸",
+  "rel": "师徒",
+  "view": "第三人称跟外来者",
+  "act": "从一句没头没尾的问话开始",
+  "wx": "干冷"
+ },
+ "n_cjk": 1094,
+ "seconds": 8.8,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:36:03+0800"
+}

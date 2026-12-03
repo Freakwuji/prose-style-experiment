@@ -26,7 +26,8 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import gate_axes as G                    # noqa: E402
 from make_h7_spec import clip            # noqa: E402
 
-POOL = ROOT / "results" / "pool_200"
+POOL = ROOT / (sys.argv[sys.argv.index("--pool") + 1] if "--pool" in sys.argv
+               else "results/pool_200")
 
 
 def grams(t: str, k: int = 3) -> set:

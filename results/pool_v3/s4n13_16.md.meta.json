@@ -1,0 +1,18 @@
+{
+ "file": "s4n13_16.md",
+ "scenario": "4",
+ "device": "N13",
+ "card": {
+  "role": "跑运输的表哥",
+  "prop": "雨衣",
+  "rel": "兄妹",
+  "view": "第一人称「我」",
+  "act": "从换灯泡开始",
+  "wx": "下小雨"
+ },
+ "n_cjk": 981,
+ "seconds": 7.1,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:38:26+0800"
+}

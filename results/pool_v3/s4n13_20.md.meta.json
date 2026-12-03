@@ -1,0 +1,18 @@
+{
+ "file": "s4n13_20.md",
+ "scenario": "4",
+ "device": "N13",
+ "card": {
+  "role": "口吃的电话员",
+  "prop": "棉袄",
+  "rel": "房东与租客",
+  "view": "冷视角只写动作不写心理",
+  "act": "从关掉一样东西开始",
+  "wx": "雷声远"
+ },
+ "n_cjk": 844,
+ "seconds": 6.0,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:38:30+0800"
+}

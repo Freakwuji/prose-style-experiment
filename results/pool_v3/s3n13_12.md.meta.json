@@ -1,0 +1,18 @@
+{
+ "file": "s3n13_12.md",
+ "scenario": "3",
+ "device": "N13",
+ "card": {
+  "role": "隔壁岗位的老同事",
+  "prop": "搪瓷缸子",
+  "rel": "叔侄",
+  "view": "第三人称跟老人",
+  "act": "从听错一个声音开始",
+  "wx": "闷热无风"
+ },
+ "n_cjk": 904,
+ "seconds": 6.5,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:37:23+0800"
+}

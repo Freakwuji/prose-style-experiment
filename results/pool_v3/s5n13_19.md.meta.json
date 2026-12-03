@@ -1,0 +1,18 @@
+{
+ "file": "s5n13_19.md",
+ "scenario": "5",
+ "device": "N13",
+ "card": {
+  "role": "带着孩子的年轻母亲",
+  "prop": "暖水瓶",
+  "rel": "前夫与前妻",
+  "view": "全知但不评价",
+  "act": "从等一个人开始",
+  "wx": "大雪刚停"
+ },
+ "n_cjk": 1157,
+ "seconds": 8.7,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:39:32+0800"
+}

@@ -44,6 +44,8 @@ def main() -> int:
     ap.add_argument("--tag-fmt", default="pool_v%02d")
     ap.add_argument("--min-scenes", type=int, default=0,
                     help="每个变体至少要几个不同场景（0=不检查；分层版应为 5）")
+    ap.add_argument("--max-scene-sim", type=float, default=0.02,
+                    help="同场景机器稿两两 3-gram Jaccard 中位的上限（0=不检查；plans/93 定 0.02）")
     a = ap.parse_args()
 
     idx = json.loads((ROOT / a.index).read_text(encoding="utf-8"))
@@ -103,6 +105,27 @@ def main() -> int:
              100 * sorted(x[3] for x in lens)[len(lens) // 2]))
     if worst[0][3] > 0.15:
         fail("有组两段长度差 >15%%：%s" % (worst[0],))
+
+    if a.max_scene_sim > 0:
+        from probe_pool_redundancy import grams
+        import itertools
+        import statistics as st
+        per_scene = {}
+        seen_txt = {}
+        for v in range(1, idx["variants"] + 1):
+            spec = json.loads((specs_dir / ((a.tag_fmt % v) + ".json")).read_text(encoding="utf-8"))
+            for p in spec["pairs"]:
+                meta = items.get(p["id"], {})
+                sc = meta.get("scene", "?")
+                seen_txt.setdefault(sc, []).append(grams(p["a"]["text"]))
+        print("⑤ 同场景同质度（两两 3-gram 中位，上限 %.3f）" % a.max_scene_sim)
+        for sc, sets in sorted(seen_txt.items()):
+            vals = [len(x & y) / len(x | y) for x, y in itertools.combinations(sets, 2)]
+            med = st.median(vals) if vals else 0.0
+            flag = "  ✗ 超标" if med > a.max_scene_sim else ""
+            print("   %-8s n=%-3d 中位 %.3f%s" % (sc, len(sets), med, flag))
+            if med > a.max_scene_sim:
+                fail("场景 %s 同质度 %.3f > %.3f" % (sc, med, a.max_scene_sim))
 
     # 入口页分配：模拟 5000 个 uid
     def h(s: str) -> int:

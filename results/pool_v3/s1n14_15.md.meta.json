@@ -1,0 +1,18 @@
+{
+ "file": "s1n14_15.md",
+ "scenario": "1",
+ "device": "N14",
+ "card": {
+  "role": "刚下夜班的护士",
+  "prop": "铝饭盒",
+  "rel": "同事",
+  "view": "第三人称跟女主",
+  "act": "从找一样丢了的东西开始",
+  "wx": "起雾"
+ },
+ "n_cjk": 1082,
+ "seconds": 8.1,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:36:03+0800"
+}

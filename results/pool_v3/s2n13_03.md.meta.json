@@ -1,0 +1,18 @@
+{
+ "file": "s2n13_03.md",
+ "scenario": "2",
+ "device": "N13",
+ "card": {
+  "role": "送饭来的家属",
+  "prop": "塑料桶",
+  "rel": "邻居",
+  "view": "第三人称双人交替",
+  "act": "从写一行字开始",
+  "wx": "天快亮时最黑"
+ },
+ "n_cjk": 746,
+ "seconds": 7.1,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:36:13+0800"
+}

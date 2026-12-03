@@ -1,0 +1,18 @@
+{
+ "file": "s5n13_09.md",
+ "scenario": "5",
+ "device": "N13",
+ "card": {
+  "role": "检修队的老班长",
+  "prop": "半张旧报纸",
+  "rel": "上下级",
+  "view": "第一人称「我」",
+  "act": "从等一个人开始",
+  "wx": "大雪刚停"
+ },
+ "n_cjk": 1260,
+ "seconds": 10.1,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:39:17+0800"
+}

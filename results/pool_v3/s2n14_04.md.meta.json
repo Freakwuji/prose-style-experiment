@@ -1,0 +1,18 @@
+{
+ "file": "s2n14_04.md",
+ "scenario": "2",
+ "device": "N14",
+ "card": {
+  "role": "实习的大学生",
+  "prop": "旧收音机",
+  "rel": "病友",
+  "view": "旁观者视角（不进人物内心）",
+  "act": "从一句没头没尾的问话开始",
+  "wx": "干冷"
+ },
+ "n_cjk": 980,
+ "seconds": 7.7,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:36:44+0800"
+}

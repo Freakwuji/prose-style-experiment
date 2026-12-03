@@ -1,0 +1,18 @@
+{
+ "file": "s1n14_11.md",
+ "scenario": "1",
+ "device": "N14",
+ "card": {
+  "role": "打扫卫生的临时工",
+  "prop": "麻绳",
+  "rel": "同乡",
+  "view": "第三人称跟孩子",
+  "act": "从手上的一处小伤开始",
+  "wx": "连阴雨"
+ },
+ "n_cjk": 887,
+ "seconds": 7.6,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:35:56+0800"
+}

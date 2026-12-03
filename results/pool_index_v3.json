@@ -1,0 +1,1812 @@
+{
+ "n_items": 200,
+ "n_anchors": 40,
+ "variants": 20,
+ "per_variant": 10,
+ "strata": true,
+ "wave": 3,
+ "id_prefix": "x",
+ "note": "T7 去同质化：每场景 4 个场景版本 + 子前提卡；同场景 3-gram 中位 0.007-0.011",
+ "index": {
+  "x01p01": {
+   "variant": 1,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_01.md",
+   "n_cjk_a": 654,
+   "n_cjk_b": 652
+  },
+  "x01p02": {
+   "variant": 1,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_01.md",
+   "n_cjk_a": 611,
+   "n_cjk_b": 611
+  },
+  "x01p03": {
+   "variant": 1,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_01.md",
+   "n_cjk_a": 657,
+   "n_cjk_b": 663
+  },
+  "x01p04": {
+   "variant": 1,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_01.md",
+   "n_cjk_a": 704,
+   "n_cjk_b": 696
+  },
+  "x01p05": {
+   "variant": 1,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_01.md",
+   "n_cjk_a": 696,
+   "n_cjk_b": 702
+  },
+  "x01p06": {
+   "variant": 1,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_01.md",
+   "n_cjk_a": 618,
+   "n_cjk_b": 629
+  },
+  "x01p07": {
+   "variant": 1,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_01.md",
+   "n_cjk_a": 658,
+   "n_cjk_b": 656
+  },
+  "x01p08": {
+   "variant": 1,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_01.md",
+   "n_cjk_a": 650,
+   "n_cjk_b": 637
+  },
+  "x01p09": {
+   "variant": 1,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_01.md",
+   "n_cjk_a": 660,
+   "n_cjk_b": 671
+  },
+  "x01p10": {
+   "variant": 1,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_01.md",
+   "n_cjk_a": 625,
+   "n_cjk_b": 636
+  },
+  "x02p01": {
+   "variant": 2,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_02.md",
+   "n_cjk_a": 680,
+   "n_cjk_b": 676
+  },
+  "x02p02": {
+   "variant": 2,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_02.md",
+   "n_cjk_a": 611,
+   "n_cjk_b": 622
+  },
+  "x02p03": {
+   "variant": 2,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_02.md",
+   "n_cjk_a": 683,
+   "n_cjk_b": 686
+  },
+  "x02p04": {
+   "variant": 2,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_02.md",
+   "n_cjk_a": 675,
+   "n_cjk_b": 669
+  },
+  "x02p05": {
+   "variant": 2,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_02.md",
+   "n_cjk_a": 715,
+   "n_cjk_b": 728
+  },
+  "x02p06": {
+   "variant": 2,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_02.md",
+   "n_cjk_a": 612,
+   "n_cjk_b": 620
+  },
+  "x02p07": {
+   "variant": 2,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_02.md",
+   "n_cjk_a": 695,
+   "n_cjk_b": 692
+  },
+  "x02p08": {
+   "variant": 2,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_02.md",
+   "n_cjk_a": 608,
+   "n_cjk_b": 608
+  },
+  "x02p09": {
+   "variant": 2,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_02.md",
+   "n_cjk_a": 689,
+   "n_cjk_b": 683
+  },
+  "x02p10": {
+   "variant": 2,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_02.md",
+   "n_cjk_a": 699,
+   "n_cjk_b": 712
+  },
+  "x03p01": {
+   "variant": 3,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_03.md",
+   "n_cjk_a": 609,
+   "n_cjk_b": 608
+  },
+  "x03p02": {
+   "variant": 3,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_03.md",
+   "n_cjk_a": 671,
+   "n_cjk_b": 678
+  },
+  "x03p03": {
+   "variant": 3,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_03.md",
+   "n_cjk_a": 701,
+   "n_cjk_b": 692
+  },
+  "x03p04": {
+   "variant": 3,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_03.md",
+   "n_cjk_a": 663,
+   "n_cjk_b": 666
+  },
+  "x03p05": {
+   "variant": 3,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_03.md",
+   "n_cjk_a": 670,
+   "n_cjk_b": 661
+  },
+  "x03p06": {
+   "variant": 3,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_03.md",
+   "n_cjk_a": 658,
+   "n_cjk_b": 656
+  },
+  "x03p07": {
+   "variant": 3,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_03.md",
+   "n_cjk_a": 692,
+   "n_cjk_b": 683
+  },
+  "x03p08": {
+   "variant": 3,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_03.md",
+   "n_cjk_a": 600,
+   "n_cjk_b": 600
+  },
+  "x03p09": {
+   "variant": 3,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_03.md",
+   "n_cjk_a": 687,
+   "n_cjk_b": 683
+  },
+  "x03p10": {
+   "variant": 3,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_03.md",
+   "n_cjk_a": 612,
+   "n_cjk_b": 606
+  },
+  "x04p01": {
+   "variant": 4,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_04.md",
+   "n_cjk_a": 616,
+   "n_cjk_b": 622
+  },
+  "x04p02": {
+   "variant": 4,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_04.md",
+   "n_cjk_a": 668,
+   "n_cjk_b": 667
+  },
+  "x04p03": {
+   "variant": 4,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_04.md",
+   "n_cjk_a": 775,
+   "n_cjk_b": 775
+  },
+  "x04p04": {
+   "variant": 4,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_04.md",
+   "n_cjk_a": 693,
+   "n_cjk_b": 684
+  },
+  "x04p05": {
+   "variant": 4,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_04.md",
+   "n_cjk_a": 654,
+   "n_cjk_b": 655
+  },
+  "x04p06": {
+   "variant": 4,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_04.md",
+   "n_cjk_a": 663,
+   "n_cjk_b": 673
+  },
+  "x04p07": {
+   "variant": 4,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_04.md",
+   "n_cjk_a": 726,
+   "n_cjk_b": 733
+  },
+  "x04p08": {
+   "variant": 4,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_04.md",
+   "n_cjk_a": 694,
+   "n_cjk_b": 690
+  },
+  "x04p09": {
+   "variant": 4,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_04.md",
+   "n_cjk_a": 619,
+   "n_cjk_b": 619
+  },
+  "x04p10": {
+   "variant": 4,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_04.md",
+   "n_cjk_a": 690,
+   "n_cjk_b": 688
+  },
+  "x05p01": {
+   "variant": 5,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_05.md",
+   "n_cjk_a": 651,
+   "n_cjk_b": 652
+  },
+  "x05p02": {
+   "variant": 5,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_05.md",
+   "n_cjk_a": 620,
+   "n_cjk_b": 611
+  },
+  "x05p03": {
+   "variant": 5,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_05.md",
+   "n_cjk_a": 660,
+   "n_cjk_b": 654
+  },
+  "x05p04": {
+   "variant": 5,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_05.md",
+   "n_cjk_a": 655,
+   "n_cjk_b": 662
+  },
+  "x05p05": {
+   "variant": 5,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_05.md",
+   "n_cjk_a": 613,
+   "n_cjk_b": 613
+  },
+  "x05p06": {
+   "variant": 5,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_05.md",
+   "n_cjk_a": 615,
+   "n_cjk_b": 615
+  },
+  "x05p07": {
+   "variant": 5,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_05.md",
+   "n_cjk_a": 666,
+   "n_cjk_b": 656
+  },
+  "x05p08": {
+   "variant": 5,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_05.md",
+   "n_cjk_a": 671,
+   "n_cjk_b": 662
+  },
+  "x05p09": {
+   "variant": 5,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_05.md",
+   "n_cjk_a": 714,
+   "n_cjk_b": 723
+  },
+  "x05p10": {
+   "variant": 5,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_05.md",
+   "n_cjk_a": 691,
+   "n_cjk_b": 680
+  },
+  "x06p01": {
+   "variant": 6,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_06.md",
+   "n_cjk_a": 734,
+   "n_cjk_b": 736
+  },
+  "x06p02": {
+   "variant": 6,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_06.md",
+   "n_cjk_a": 677,
+   "n_cjk_b": 668
+  },
+  "x06p03": {
+   "variant": 6,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_06.md",
+   "n_cjk_a": 600,
+   "n_cjk_b": 600
+  },
+  "x06p04": {
+   "variant": 6,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_06.md",
+   "n_cjk_a": 675,
+   "n_cjk_b": 669
+  },
+  "x06p05": {
+   "variant": 6,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_06.md",
+   "n_cjk_a": 732,
+   "n_cjk_b": 728
+  },
+  "x06p06": {
+   "variant": 6,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_06.md",
+   "n_cjk_a": 645,
+   "n_cjk_b": 649
+  },
+  "x06p07": {
+   "variant": 6,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_06.md",
+   "n_cjk_a": 685,
+   "n_cjk_b": 692
+  },
+  "x06p08": {
+   "variant": 6,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_06.md",
+   "n_cjk_a": 693,
+   "n_cjk_b": 699
+  },
+  "x06p09": {
+   "variant": 6,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_06.md",
+   "n_cjk_a": 665,
+   "n_cjk_b": 672
+  },
+  "x06p10": {
+   "variant": 6,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_06.md",
+   "n_cjk_a": 710,
+   "n_cjk_b": 712
+  },
+  "x07p01": {
+   "variant": 7,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_07.md",
+   "n_cjk_a": 672,
+   "n_cjk_b": 670
+  },
+  "x07p02": {
+   "variant": 7,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_07.md",
+   "n_cjk_a": 600,
+   "n_cjk_b": 600
+  },
+  "x07p03": {
+   "variant": 7,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_07.md",
+   "n_cjk_a": 682,
+   "n_cjk_b": 677
+  },
+  "x07p04": {
+   "variant": 7,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_07.md",
+   "n_cjk_a": 690,
+   "n_cjk_b": 682
+  },
+  "x07p05": {
+   "variant": 7,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_07.md",
+   "n_cjk_a": 652,
+   "n_cjk_b": 661
+  },
+  "x07p06": {
+   "variant": 7,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_07.md",
+   "n_cjk_a": 624,
+   "n_cjk_b": 630
+  },
+  "x07p07": {
+   "variant": 7,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_07.md",
+   "n_cjk_a": 682,
+   "n_cjk_b": 683
+  },
+  "x07p08": {
+   "variant": 7,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_07.md",
+   "n_cjk_a": 704,
+   "n_cjk_b": 696
+  },
+  "x07p09": {
+   "variant": 7,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_07.md",
+   "n_cjk_a": 681,
+   "n_cjk_b": 683
+  },
+  "x07p10": {
+   "variant": 7,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_07.md",
+   "n_cjk_a": 606,
+   "n_cjk_b": 606
+  },
+  "x08p01": {
+   "variant": 8,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_08.md",
+   "n_cjk_a": 690,
+   "n_cjk_b": 703
+  },
+  "x08p02": {
+   "variant": 8,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_08.md",
+   "n_cjk_a": 668,
+   "n_cjk_b": 667
+  },
+  "x08p03": {
+   "variant": 8,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_08.md",
+   "n_cjk_a": 604,
+   "n_cjk_b": 604
+  },
+  "x08p04": {
+   "variant": 8,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_08.md",
+   "n_cjk_a": 651,
+   "n_cjk_b": 662
+  },
+  "x08p05": {
+   "variant": 8,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_08.md",
+   "n_cjk_a": 663,
+   "n_cjk_b": 655
+  },
+  "x08p06": {
+   "variant": 8,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_08.md",
+   "n_cjk_a": 660,
+   "n_cjk_b": 673
+  },
+  "x08p07": {
+   "variant": 8,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_08.md",
+   "n_cjk_a": 741,
+   "n_cjk_b": 733
+  },
+  "x08p08": {
+   "variant": 8,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_08.md",
+   "n_cjk_a": 642,
+   "n_cjk_b": 630
+  },
+  "x08p09": {
+   "variant": 8,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_08.md",
+   "n_cjk_a": 618,
+   "n_cjk_b": 619
+  },
+  "x08p10": {
+   "variant": 8,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_08.md",
+   "n_cjk_a": 696,
+   "n_cjk_b": 688
+  },
+  "x09p01": {
+   "variant": 9,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_09.md",
+   "n_cjk_a": 638,
+   "n_cjk_b": 640
+  },
+  "x09p02": {
+   "variant": 9,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_09.md",
+   "n_cjk_a": 752,
+   "n_cjk_b": 757
+  },
+  "x09p03": {
+   "variant": 9,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_09.md",
+   "n_cjk_a": 694,
+   "n_cjk_b": 681
+  },
+  "x09p04": {
+   "variant": 9,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_09.md",
+   "n_cjk_a": 696,
+   "n_cjk_b": 707
+  },
+  "x09p05": {
+   "variant": 9,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_09.md",
+   "n_cjk_a": 610,
+   "n_cjk_b": 613
+  },
+  "x09p06": {
+   "variant": 9,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_09.md",
+   "n_cjk_a": 603,
+   "n_cjk_b": 603
+  },
+  "x09p07": {
+   "variant": 9,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_09.md",
+   "n_cjk_a": 646,
+   "n_cjk_b": 646
+  },
+  "x09p08": {
+   "variant": 9,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_09.md",
+   "n_cjk_a": 671,
+   "n_cjk_b": 662
+  },
+  "x09p09": {
+   "variant": 9,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_09.md",
+   "n_cjk_a": 658,
+   "n_cjk_b": 671
+  },
+  "x09p10": {
+   "variant": 9,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_09.md",
+   "n_cjk_a": 607,
+   "n_cjk_b": 618
+  },
+  "x10p01": {
+   "variant": 10,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_10.md",
+   "n_cjk_a": 744,
+   "n_cjk_b": 758
+  },
+  "x10p02": {
+   "variant": 10,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_10.md",
+   "n_cjk_a": 740,
+   "n_cjk_b": 744
+  },
+  "x10p03": {
+   "variant": 10,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_10.md",
+   "n_cjk_a": 657,
+   "n_cjk_b": 651
+  },
+  "x10p04": {
+   "variant": 10,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_10.md",
+   "n_cjk_a": 689,
+   "n_cjk_b": 688
+  },
+  "x10p05": {
+   "variant": 10,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_10.md",
+   "n_cjk_a": 635,
+   "n_cjk_b": 634
+  },
+  "x10p06": {
+   "variant": 10,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_10.md",
+   "n_cjk_a": 645,
+   "n_cjk_b": 649
+  },
+  "x10p07": {
+   "variant": 10,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_10.md",
+   "n_cjk_a": 705,
+   "n_cjk_b": 692
+  },
+  "x10p08": {
+   "variant": 10,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_10.md",
+   "n_cjk_a": 628,
+   "n_cjk_b": 631
+  },
+  "x10p09": {
+   "variant": 10,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_10.md",
+   "n_cjk_a": 664,
+   "n_cjk_b": 672
+  },
+  "x10p10": {
+   "variant": 10,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_10.md",
+   "n_cjk_a": 713,
+   "n_cjk_b": 712
+  },
+  "x11p01": {
+   "variant": 11,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_11.md",
+   "n_cjk_a": 613,
+   "n_cjk_b": 608
+  },
+  "x11p02": {
+   "variant": 11,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_11.md",
+   "n_cjk_a": 623,
+   "n_cjk_b": 628
+  },
+  "x11p03": {
+   "variant": 11,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_11.md",
+   "n_cjk_a": 703,
+   "n_cjk_b": 692
+  },
+  "x11p04": {
+   "variant": 11,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_11.md",
+   "n_cjk_a": 686,
+   "n_cjk_b": 682
+  },
+  "x11p05": {
+   "variant": 11,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_11.md",
+   "n_cjk_a": 652,
+   "n_cjk_b": 661
+  },
+  "x11p06": {
+   "variant": 11,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_11.md",
+   "n_cjk_a": 629,
+   "n_cjk_b": 636
+  },
+  "x11p07": {
+   "variant": 11,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_11.md",
+   "n_cjk_a": 680,
+   "n_cjk_b": 683
+  },
+  "x11p08": {
+   "variant": 11,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_11.md",
+   "n_cjk_a": 688,
+   "n_cjk_b": 696
+  },
+  "x11p09": {
+   "variant": 11,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_11.md",
+   "n_cjk_a": 679,
+   "n_cjk_b": 667
+  },
+  "x11p10": {
+   "variant": 11,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_11.md",
+   "n_cjk_a": 606,
+   "n_cjk_b": 606
+  },
+  "x12p01": {
+   "variant": 12,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_12.md",
+   "n_cjk_a": 676,
+   "n_cjk_b": 672
+  },
+  "x12p02": {
+   "variant": 12,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_12.md",
+   "n_cjk_a": 670,
+   "n_cjk_b": 667
+  },
+  "x12p03": {
+   "variant": 12,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_12.md",
+   "n_cjk_a": 768,
+   "n_cjk_b": 775
+  },
+  "x12p04": {
+   "variant": 12,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_12.md",
+   "n_cjk_a": 730,
+   "n_cjk_b": 740
+  },
+  "x12p05": {
+   "variant": 12,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_12.md",
+   "n_cjk_a": 657,
+   "n_cjk_b": 655
+  },
+  "x12p06": {
+   "variant": 12,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_12.md",
+   "n_cjk_a": 642,
+   "n_cjk_b": 633
+  },
+  "x12p07": {
+   "variant": 12,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_12.md",
+   "n_cjk_a": 732,
+   "n_cjk_b": 729
+  },
+  "x12p08": {
+   "variant": 12,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_12.md",
+   "n_cjk_a": 681,
+   "n_cjk_b": 690
+  },
+  "x12p09": {
+   "variant": 12,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_12.md",
+   "n_cjk_a": 691,
+   "n_cjk_b": 697
+  },
+  "x12p10": {
+   "variant": 12,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_12.md",
+   "n_cjk_a": 697,
+   "n_cjk_b": 688
+  },
+  "x13p01": {
+   "variant": 13,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_13.md",
+   "n_cjk_a": 657,
+   "n_cjk_b": 652
+  },
+  "x13p02": {
+   "variant": 13,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_13.md",
+   "n_cjk_a": 754,
+   "n_cjk_b": 757
+  },
+  "x13p03": {
+   "variant": 13,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_13.md",
+   "n_cjk_a": 685,
+   "n_cjk_b": 681
+  },
+  "x13p04": {
+   "variant": 13,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_13.md",
+   "n_cjk_a": 750,
+   "n_cjk_b": 738
+  },
+  "x13p05": {
+   "variant": 13,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_13.md",
+   "n_cjk_a": 622,
+   "n_cjk_b": 613
+  },
+  "x13p06": {
+   "variant": 13,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_13.md",
+   "n_cjk_a": 629,
+   "n_cjk_b": 629
+  },
+  "x13p07": {
+   "variant": 13,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_13.md",
+   "n_cjk_a": 652,
+   "n_cjk_b": 646
+  },
+  "x13p08": {
+   "variant": 13,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_13.md",
+   "n_cjk_a": 643,
+   "n_cjk_b": 637
+  },
+  "x13p09": {
+   "variant": 13,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_13.md",
+   "n_cjk_a": 627,
+   "n_cjk_b": 627
+  },
+  "x13p10": {
+   "variant": 13,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_13.md",
+   "n_cjk_a": 611,
+   "n_cjk_b": 620
+  },
+  "x14p01": {
+   "variant": 14,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_14.md",
+   "n_cjk_a": 663,
+   "n_cjk_b": 676
+  },
+  "x14p02": {
+   "variant": 14,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_14.md",
+   "n_cjk_a": 639,
+   "n_cjk_b": 645
+  },
+  "x14p03": {
+   "variant": 14,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_14.md",
+   "n_cjk_a": 687,
+   "n_cjk_b": 686
+  },
+  "x14p04": {
+   "variant": 14,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_14.md",
+   "n_cjk_a": 695,
+   "n_cjk_b": 688
+  },
+  "x14p05": {
+   "variant": 14,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_14.md",
+   "n_cjk_a": 635,
+   "n_cjk_b": 634
+  },
+  "x14p06": {
+   "variant": 14,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_14.md",
+   "n_cjk_a": 659,
+   "n_cjk_b": 649
+  },
+  "x14p07": {
+   "variant": 14,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_14.md",
+   "n_cjk_a": 680,
+   "n_cjk_b": 692
+  },
+  "x14p08": {
+   "variant": 14,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_14.md",
+   "n_cjk_a": 625,
+   "n_cjk_b": 631
+  },
+  "x14p09": {
+   "variant": 14,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_14.md",
+   "n_cjk_a": 682,
+   "n_cjk_b": 672
+  },
+  "x14p10": {
+   "variant": 14,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_14.md",
+   "n_cjk_a": 721,
+   "n_cjk_b": 712
+  },
+  "x15p01": {
+   "variant": 15,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_15.md",
+   "n_cjk_a": 605,
+   "n_cjk_b": 608
+  },
+  "x15p02": {
+   "variant": 15,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_15.md",
+   "n_cjk_a": 689,
+   "n_cjk_b": 684
+  },
+  "x15p03": {
+   "variant": 15,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_15.md",
+   "n_cjk_a": 685,
+   "n_cjk_b": 677
+  },
+  "x15p04": {
+   "variant": 15,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_15.md",
+   "n_cjk_a": 687,
+   "n_cjk_b": 682
+  },
+  "x15p05": {
+   "variant": 15,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_15.md",
+   "n_cjk_a": 673,
+   "n_cjk_b": 661
+  },
+  "x15p06": {
+   "variant": 15,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_15.md",
+   "n_cjk_a": 653,
+   "n_cjk_b": 656
+  },
+  "x15p07": {
+   "variant": 15,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_15.md",
+   "n_cjk_a": 600,
+   "n_cjk_b": 600
+  },
+  "x15p08": {
+   "variant": 15,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_15.md",
+   "n_cjk_a": 611,
+   "n_cjk_b": 600
+  },
+  "x15p09": {
+   "variant": 15,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_15.md",
+   "n_cjk_a": 664,
+   "n_cjk_b": 667
+  },
+  "x15p10": {
+   "variant": 15,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_15.md",
+   "n_cjk_a": 608,
+   "n_cjk_b": 606
+  },
+  "x16p01": {
+   "variant": 16,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_16.md",
+   "n_cjk_a": 669,
+   "n_cjk_b": 672
+  },
+  "x16p02": {
+   "variant": 16,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_16.md",
+   "n_cjk_a": 665,
+   "n_cjk_b": 655
+  },
+  "x16p03": {
+   "variant": 16,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_16.md",
+   "n_cjk_a": 600,
+   "n_cjk_b": 604
+  },
+  "x16p04": {
+   "variant": 16,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_16.md",
+   "n_cjk_a": 650,
+   "n_cjk_b": 662
+  },
+  "x16p05": {
+   "variant": 16,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_16.md",
+   "n_cjk_a": 711,
+   "n_cjk_b": 704
+  },
+  "x16p06": {
+   "variant": 16,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_16.md",
+   "n_cjk_a": 672,
+   "n_cjk_b": 673
+  },
+  "x16p07": {
+   "variant": 16,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_16.md",
+   "n_cjk_a": 688,
+   "n_cjk_b": 685
+  },
+  "x16p08": {
+   "variant": 16,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_16.md",
+   "n_cjk_a": 631,
+   "n_cjk_b": 630
+  },
+  "x16p09": {
+   "variant": 16,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_16.md",
+   "n_cjk_a": 619,
+   "n_cjk_b": 619
+  },
+  "x16p10": {
+   "variant": 16,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_16.md",
+   "n_cjk_a": 602,
+   "n_cjk_b": 602
+  },
+  "x17p01": {
+   "variant": 17,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_17.md",
+   "n_cjk_a": 647,
+   "n_cjk_b": 640
+  },
+  "x17p02": {
+   "variant": 17,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_17.md",
+   "n_cjk_a": 758,
+   "n_cjk_b": 757
+  },
+  "x17p03": {
+   "variant": 17,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_17.md",
+   "n_cjk_a": 675,
+   "n_cjk_b": 663
+  },
+  "x17p04": {
+   "variant": 17,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_17.md",
+   "n_cjk_a": 690,
+   "n_cjk_b": 696
+  },
+  "x17p05": {
+   "variant": 17,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_17.md",
+   "n_cjk_a": 695,
+   "n_cjk_b": 702
+  },
+  "x17p06": {
+   "variant": 17,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_17.md",
+   "n_cjk_a": 609,
+   "n_cjk_b": 609
+  },
+  "x17p07": {
+   "variant": 17,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_17.md",
+   "n_cjk_a": 669,
+   "n_cjk_b": 656
+  },
+  "x17p08": {
+   "variant": 17,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_17.md",
+   "n_cjk_a": 649,
+   "n_cjk_b": 637
+  },
+  "x17p09": {
+   "variant": 17,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_17.md",
+   "n_cjk_a": 631,
+   "n_cjk_b": 631
+  },
+  "x17p10": {
+   "variant": 17,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_17.md",
+   "n_cjk_a": 631,
+   "n_cjk_b": 636
+  },
+  "x18p01": {
+   "variant": 18,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_18.md",
+   "n_cjk_a": 695,
+   "n_cjk_b": 707
+  },
+  "x18p02": {
+   "variant": 18,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_18.md",
+   "n_cjk_a": 640,
+   "n_cjk_b": 645
+  },
+  "x18p03": {
+   "variant": 18,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_18.md",
+   "n_cjk_a": 662,
+   "n_cjk_b": 651
+  },
+  "x18p04": {
+   "variant": 18,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_18.md",
+   "n_cjk_a": 665,
+   "n_cjk_b": 669
+  },
+  "x18p05": {
+   "variant": 18,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_18.md",
+   "n_cjk_a": 611,
+   "n_cjk_b": 611
+  },
+  "x18p06": {
+   "variant": 18,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_18.md",
+   "n_cjk_a": 638,
+   "n_cjk_b": 649
+  },
+  "x18p07": {
+   "variant": 18,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_18.md",
+   "n_cjk_a": 699,
+   "n_cjk_b": 692
+  },
+  "x18p08": {
+   "variant": 18,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_18.md",
+   "n_cjk_a": 625,
+   "n_cjk_b": 631
+  },
+  "x18p09": {
+   "variant": 18,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_18.md",
+   "n_cjk_a": 673,
+   "n_cjk_b": 672
+  },
+  "x18p10": {
+   "variant": 18,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_18.md",
+   "n_cjk_a": 600,
+   "n_cjk_b": 600
+  },
+  "x19p01": {
+   "variant": 19,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_19.md",
+   "n_cjk_a": 609,
+   "n_cjk_b": 608
+  },
+  "x19p02": {
+   "variant": 19,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_19.md",
+   "n_cjk_a": 680,
+   "n_cjk_b": 684
+  },
+  "x19p03": {
+   "variant": 19,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_19.md",
+   "n_cjk_a": 680,
+   "n_cjk_b": 692
+  },
+  "x19p04": {
+   "variant": 19,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_19.md",
+   "n_cjk_a": 655,
+   "n_cjk_b": 666
+  },
+  "x19p05": {
+   "variant": 19,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_19.md",
+   "n_cjk_a": 641,
+   "n_cjk_b": 640
+  },
+  "x19p06": {
+   "variant": 19,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_19.md",
+   "n_cjk_a": 651,
+   "n_cjk_b": 656
+  },
+  "x19p07": {
+   "variant": 19,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_19.md",
+   "n_cjk_a": 684,
+   "n_cjk_b": 683
+  },
+  "x19p08": {
+   "variant": 19,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_19.md",
+   "n_cjk_a": 687,
+   "n_cjk_b": 696
+  },
+  "x19p09": {
+   "variant": 19,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_19.md",
+   "n_cjk_a": 679,
+   "n_cjk_b": 667
+  },
+  "x19p10": {
+   "variant": 19,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_19.md",
+   "n_cjk_a": 608,
+   "n_cjk_b": 606
+  },
+  "x20p01": {
+   "variant": 20,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N14",
+   "file": "results/pool_200/s1n14_20.md",
+   "n_cjk_a": 678,
+   "n_cjk_b": 672
+  },
+  "x20p02": {
+   "variant": 20,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N13",
+   "file": "results/pool_200/s2n13_20.md",
+   "n_cjk_a": 682,
+   "n_cjk_b": 683
+  },
+  "x20p03": {
+   "variant": 20,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N14",
+   "file": "results/pool_200/s3n14_20.md",
+   "n_cjk_a": 604,
+   "n_cjk_b": 604
+  },
+  "x20p04": {
+   "variant": 20,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N13",
+   "file": "results/pool_200/s4n13_20.md",
+   "n_cjk_a": 657,
+   "n_cjk_b": 662
+  },
+  "x20p05": {
+   "variant": 20,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N14",
+   "file": "results/pool_200/s5n14_20.md",
+   "n_cjk_a": 649,
+   "n_cjk_b": 655
+  },
+  "x20p06": {
+   "variant": 20,
+   "scenario": "1",
+   "scene": "研究所机房",
+   "device": "N13",
+   "file": "results/pool_200/s1n13_20.md",
+   "n_cjk_a": 673,
+   "n_cjk_b": 673
+  },
+  "x20p07": {
+   "variant": 20,
+   "scenario": "2",
+   "scene": "夜班水厂",
+   "device": "N14",
+   "file": "results/pool_200/s2n14_20.md",
+   "n_cjk_a": 719,
+   "n_cjk_b": 733
+  },
+  "x20p08": {
+   "variant": 20,
+   "scenario": "3",
+   "scene": "暴雨中继站",
+   "device": "N13",
+   "file": "results/pool_200/s3n13_20.md",
+   "n_cjk_a": 700,
+   "n_cjk_b": 690
+  },
+  "x20p09": {
+   "variant": 20,
+   "scenario": "4",
+   "scene": "病房夜谈",
+   "device": "N14",
+   "file": "results/pool_200/s4n14_20.md",
+   "n_cjk_a": 615,
+   "n_cjk_b": 619
+  },
+  "x20p10": {
+   "variant": 20,
+   "scenario": "5",
+   "scene": "末班车厢",
+   "device": "N13",
+   "file": "results/pool_200/s5n13_20.md",
+   "n_cjk_a": 602,
+   "n_cjk_b": 602
+  }
+ }
+}

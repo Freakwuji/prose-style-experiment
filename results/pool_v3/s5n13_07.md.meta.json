@@ -1,0 +1,18 @@
+{
+ "file": "s5n13_07.md",
+ "scenario": "5",
+ "device": "N13",
+ "card": {
+  "role": "管台账的女干事",
+  "prop": "胶鞋",
+  "rel": "两个互不相识的值班人",
+  "view": "第三人称跟外来者",
+  "act": "从推门进来开始",
+  "wx": "潮得厉害"
+ },
+ "n_cjk": 1369,
+ "seconds": 11.1,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:39:14+0800"
+}

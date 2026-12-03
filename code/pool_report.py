@@ -53,8 +53,8 @@ def run_sql(sql: str) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="pool")
-    ap.add_argument("--wave", default="both", choices=["1", "2", "both"],
-                    help="池的版本：1=首版（顺序切块，单次访问全同场景）；2=分层版；both=合并读数")
+    ap.add_argument("--wave", default="both", choices=["1", "2", "3", "both"],
+                    help="池的版本：1=首版（顺序切块）；2=分层版；3=去同质化版；both=合并读数")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--band", action="store_true")
     ap.add_argument("--per-item", dest="per_item", action="store_true",
@@ -68,7 +68,8 @@ def main() -> int:
     keys, idx = {}, {}
     if a.tag == "pool":
         waves = {"1": ("eval_keys", "pool_index.json", "pool_v*.json"),
-                 "2": ("eval_keys_v2", "pool_index_v2.json", "pool2_v*.json")}
+                 "2": ("eval_keys_v2", "pool_index_v2.json", "pool2_v*.json"),
+                 "3": ("eval_keys_v3", "pool_index_v3.json", "pool3_v*.json")}
         use = list(waves) if a.wave == "both" else [a.wave]
         for w in use:
             kdir, ifile, pat = waves[w]

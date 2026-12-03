@@ -1,0 +1,18 @@
+{
+ "file": "s3n14_06.md",
+ "scenario": "3",
+ "device": "N14",
+ "card": {
+  "role": "接班迟到的青工",
+  "prop": "螺丝刀",
+  "rel": "工友",
+  "view": "全知但不评价",
+  "act": "从换灯泡开始",
+  "wx": "下小雨"
+ },
+ "n_cjk": 1097,
+ "seconds": 8.2,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:37:46+0800"
+}

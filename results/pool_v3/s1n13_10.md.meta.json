@@ -1,0 +1,18 @@
+{
+ "file": "s1n13_10.md",
+ "scenario": "1",
+ "device": "N13",
+ "card": {
+  "role": "新来的安全员",
+  "prop": "钥匙串",
+  "rel": "旧情人",
+  "view": "第三人称双人交替",
+  "act": "从关掉一样东西开始",
+  "wx": "雷声远"
+ },
+ "n_cjk": 900,
+ "seconds": 7.3,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:35:28+0800"
+}

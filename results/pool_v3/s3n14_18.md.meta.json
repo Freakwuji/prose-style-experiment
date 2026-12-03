@@ -1,0 +1,18 @@
+{
+ "file": "s3n14_18.md",
+ "scenario": "3",
+ "device": "N14",
+ "card": {
+  "role": "守配电室的老头",
+  "prop": "登记簿",
+  "rel": "对手",
+  "view": "第三人称跟孩子",
+  "act": "从数东西开始",
+  "wx": "刮大风"
+ },
+ "n_cjk": 889,
+ "seconds": 6.8,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:38:02+0800"
+}

@@ -1,0 +1,18 @@
+{
+ "file": "s4n14_12.md",
+ "scenario": "4",
+ "device": "N14",
+ "card": {
+  "role": "隔壁岗位的老同事",
+  "prop": "搪瓷缸子",
+  "rel": "叔侄",
+  "view": "第三人称跟老人",
+  "act": "从听错一个声音开始",
+  "wx": "闷热无风"
+ },
+ "n_cjk": 1096,
+ "seconds": 8.6,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:38:51+0800"
+}

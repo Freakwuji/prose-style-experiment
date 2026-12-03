@@ -1,0 +1,18 @@
+{
+ "file": "s4n13_05.md",
+ "scenario": "4",
+ "device": "N13",
+ "card": {
+  "role": "返聘的老师傅",
+  "prop": "两节电池",
+  "rel": "搭班的两个人",
+  "view": "第三人称跟老人",
+  "act": "从找一样丢了的东西开始",
+  "wx": "起雾"
+ },
+ "n_cjk": 941,
+ "seconds": 6.9,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "generated_at": "2026-12-03T19:38:10+0800"
+}
