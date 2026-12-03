@@ -613,14 +613,14 @@ function done(){
   app.innerHTML=`<h1 class="ok">你已经完成了</h1><div class="card">
   <p>谢谢，可以关闭页面。</p>
   <div class="btns"><button class="btn primary" id="again">重新测评</button></div>
-  <p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p></div>`;
+  <p class="muted">重测会生成新的匿名编号，不影响之前的测评结果。</p></div>`;
   document.getElementById('again').onclick=redo;
 }
 if(st.done){
   app.innerHTML='<h1 class="ok">你已经完成了</h1><div class="card">'+
     '<p>谢谢，可以关闭页面。</p>'+
     '<div class="btns"><button class="btn primary" id="again">重新测评</button></div>'+
-    '<p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p></div>';
+    '<p class="muted">重测会生成新的匿名编号，不影响之前的测评结果。</p></div>';
   document.getElementById('again').onclick=redo;
 }
 else if(st.idx>0 && st.idx<ITEMS.length) item(); else intro();
