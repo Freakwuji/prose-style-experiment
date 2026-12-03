@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CJK = re.compile(r"[\u4e00-\u9fff]")
 SENT = re.compile(r"[^。！？!?]*[。！？!?]?")
 
-VERBS_A = "挂贴摆摊罩蒙垂悬搁钉铺拴系绑围架摞隔压"
+VERBS_A = "挂贴摆摊罩蒙垂悬搁钉铺拴系绑围架摞隔压装卸立插塞垫支搭盖扣套封围圈镶夹"
 QUANT = "张条块幅片根道层扇排个只把手面"
 VERBS_B = set("查填走记抄拧摇滴取开放关拉推抹敲数量算画写看听站坐蹲起停换接拆修洗擦搬抬拎扛递提单按翻")
 SUBJ = re.compile(r"(她|他|我|你|您|它|咱|小[\u4e00-\u9fff]|[\u4e00-\u9fff]{2}师傅|老师傅)")
