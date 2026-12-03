@@ -1,0 +1,67 @@
+{
+"tag": "r53",
+"data": {
+"AA_H": {
+"real_s1|r0": {
+"pick": "A",
+"frame": "H",
+"chars": 973
+},
+"real_s1|r1": {
+"pick": "A",
+"frame": "H",
+"chars": 973
+},
+"real_s2|r0": {
+"pick": "A",
+"frame": "H",
+"chars": 1042
+},
+"real_s2|r1": {
+"pick": "A",
+"frame": "H",
+"chars": 1042
+},
+"r101_s1|r0": {
+"pick": "A",
+"frame": "H",
+"chars": 838
+},
+"r101_s1|r1": {
+"pick": "A",
+"frame": "H",
+"chars": 838
+},
+"r101_s2|r0": {
+"pick": "A",
+"frame": "H",
+"chars": 867
+},
+"r101_s2|r1": {
+"pick": "A",
+"frame": "H",
+"chars": 867
+},
+"n4_s1|r0": {
+"pick": "A",
+"frame": "H",
+"chars": 783
+},
+"n4_s1|r1": {
+"pick": "A",
+"frame": "H",
+"chars": 783
+},
+"n4_s2|r0": {
+"pick": "A",
+"frame": "H",
+"chars": 781
+},
+"n4_s2|r1": {
+"pick": "A",
+"frame": "H",
+"chars": 781
+}
+}
+}
+}
