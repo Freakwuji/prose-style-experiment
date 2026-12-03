@@ -1,0 +1,252 @@
+{
+ "r191": {
+  "rows": [
+   {
+    "batch": "R26–R30",
+    "topic": "13 轴闸门可游戏性",
+    "label": "机器原稿通过%",
+    "value": 51.5,
+    "src": "gate_gameability.json",
+    "path": "r26.transforms.原稿.pass_pct"
+   },
+   {
+    "batch": "R31–R35",
+    "topic": "距离口径 AUC",
+    "label": "AUC",
+    "value": 0.791,
+    "src": "gate_score.json",
+    "path": "r31.variants.A.auc"
+   },
+   {
+    "batch": "R36–R40",
+    "topic": "O3long 单轴",
+    "label": "AUC",
+    "value": 0.967,
+    "src": "gate_final.json",
+    "path": "r36.auc"
+   },
+   {
+    "batch": "R41–R45",
+    "topic": "Δ（承接连贯）",
+    "label": "AUC",
+    "value": 0.93,
+    "src": "order_score.json",
+    "path": "r41.auc"
+   },
+   {
+    "batch": "R56–R60",
+    "topic": "四条件全过率",
+    "label": "人写通过%",
+    "value": 80.5,
+    "src": "gate_final.json",
+    "path": "r37.human_pass"
+   },
+   {
+    "batch": "R66–R70",
+    "topic": "造长句伤人写",
+    "label": "全过%",
+    "value": 50.0,
+    "src": "long_forge.json",
+    "path": "r68.0.all"
+   },
+   {
+    "batch": "R71–R75",
+    "topic": "作弊上界（换3段）",
+    "label": "全过%",
+    "value": 66.7,
+    "src": "para_rewrite.json",
+    "path": "r74.3.all"
+   },
+   {
+    "batch": "R86–R90",
+    "topic": "自适应循环 c18b",
+    "label": "通过篇数",
+    "value": 4,
+    "src": "adaptive_loop.json",
+    "path": "r87.passed"
+   },
+   {
+    "batch": "R91–R95",
+    "topic": "作者严格度重拟",
+    "label": "机器平均%",
+    "value": 4.2,
+    "src": "author_strictness.json",
+    "path": "r94.avg"
+   },
+   {
+    "batch": "R96–R100",
+    "topic": "窗长敏感性",
+    "label": "配方通过%",
+    "value": 41.7,
+    "src": "metric_sensitivity.json",
+    "path": "r98.pct"
+   },
+   {
+    "batch": "R131–R135",
+    "topic": "单项 z 贡献",
+    "label": "O3long AUC",
+    "value": 0.966,
+    "src": "z_axis.json",
+    "path": "r131.o3.one_sided"
+   },
+   {
+    "batch": "R136–R140",
+    "topic": "S1 下界标定",
+    "label": "人写通过%",
+    "value": 27.5,
+    "src": "s1_floor.json",
+    "path": "r138.人写120段"
+   },
+   {
+    "batch": "R141–R145",
+    "topic": "S1 每句口径",
+    "label": "AUC",
+    "value": 0.461,
+    "src": "s1_redefine.json",
+    "path": "r142.auc"
+   },
+   {
+    "batch": "R146–R150",
+    "topic": "连接词位置",
+    "label": "句中 AUC",
+    "value": 0.153,
+    "src": "conn_split.json",
+    "path": "r147.mid_pct"
+   },
+   {
+    "batch": "R151–R155",
+    "topic": "补句内承接（换句）",
+    "label": "双闸门%",
+    "value": 58.3,
+    "src": "mid_repair.json",
+    "path": "r154.recipe_plus_mid"
+   },
+   {
+    "batch": "R156–R160",
+    "topic": "句首挪位",
+    "label": "双闸门%",
+    "value": 25.0,
+    "src": "mid_shift.json",
+    "path": "r158.挪位后.both"
+   },
+   {
+    "batch": "R161–R165",
+    "topic": "句中插词（过冲）",
+    "label": "mid 中位%",
+    "value": 22.34,
+    "src": "mid_insert.json",
+    "path": "r162.after"
+   },
+   {
+    "batch": "R166–R170",
+    "topic": "mid 双边带",
+    "label": "插词通过%",
+    "value": 8.3,
+    "src": "mid_band.json",
+    "path": "r168.插词稿"
+   },
+   {
+    "batch": "R171–R175",
+    "topic": "配方 v1 总装",
+    "label": "定稿闸门%",
+    "value": 66.7,
+    "src": "recipe_v34.json",
+    "path": "r175.pass"
+   },
+   {
+    "batch": "R176–R180",
+    "topic": "人写失败归因",
+    "label": "mid高占比%",
+    "value": 21.7,
+    "src": "human_why.json",
+    "path": "r176.mid高"
+   },
+   {
+    "batch": "R181–R185",
+    "topic": "分层 mid 带",
+    "label": "人写通过%",
+    "value": 52.5,
+    "src": "mid_scaled.json",
+    "path": "r184.人写.scaled"
+   },
+   {
+    "batch": "R186–R190",
+    "topic": "claims v3",
+    "label": "漂移条数",
+    "value": 0,
+    "src": "claims.json",
+    "path": "r82.n_bad"
+   }
+  ],
+  "n": 22
+ },
+ "r192": {
+  "pairs": [
+   {
+    "name": "人写 O3long 中位",
+    "old": "625（全 200 段）",
+    "new": "640（195 段，gate_final）",
+    "note": "样本过滤差异，非数据错"
+   },
+   {
+    "name": "c18b 基线（v1 绝对口径）",
+    "old": "8.3%",
+    "new": "58.3%（z 口径）",
+    "note": "plans/134：一半是阈值伪影"
+   },
+   {
+    "name": "配方增益",
+    "old": "+42 点（8.3→50）",
+    "new": "+17 点（58.3→75）",
+    "note": "plans/134"
+   },
+   {
+    "name": "连接词 12 倍差距",
+    "old": "人写 8.9 / 机器 0.7",
+    "new": "中位两边都是 0（双峰）",
+    "note": "plans/138：均值假象"
+   },
+   {
+    "name": "S1 作守卫",
+    "old": "z 上界",
+    "new": "绝对值下界 20",
+    "note": "plans/139：下界判死七成人写，最终弃用"
+   },
+   {
+    "name": "合并4 增益",
+    "old": "+25 点（v1）",
+    "new": "+0 点（z 口径）",
+    "note": "plans/135：阈值伪影"
+   },
+   {
+    "name": "句长「免费轴」",
+    "old": "p10=0 可绕过",
+    "new": "z 口径双侧 0.902",
+    "note": "plans/132/137：只是单向无判别"
+   }
+  ]
+ },
+ "r193": {
+  "walls": [
+   {
+    "name": "墙 1：单一表面指标必被游戏化",
+    "evidence": "作弊上界 87.5%（plans/135）、插词过冲 100%（plans/143）、插词回潮 50%（plans/146）"
+   },
+   {
+    "name": "墙 2：绝对阈值＝长度检测器",
+    "evidence": "双闸门长度极差 33.3 点 vs z 口径 8.4 点（plans/134）"
+   },
+   {
+    "name": "墙 3：防作弊上界与容纳人写不可兼得",
+    "evidence": "mid 上界 18 → 人写 30%；放宽 26.67 → 人写 45% 但插词 50%（plans/146）"
+   }
+  ]
+ },
+ "r194": {
+  "rows": 22
+ },
+ "r195": {
+  "claims_bad": 0,
+  "missing": 0
+ }
+}
