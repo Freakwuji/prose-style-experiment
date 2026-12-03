@@ -30,6 +30,9 @@ import gate_axes as G              # noqa: E402
 from probe_anad_vf import rate_vf  # noqa: E402
 
 
+MIN_VOTES = 6      # 判者侧实测：同一配对 6 次读数才稳定（收件箱 Q4 依据 R195）
+
+
 def wilson(k: int, n: int) -> tuple[float, float]:
     if n == 0:
         return (0.0, 0.0)
@@ -51,6 +54,8 @@ def main() -> int:
     ap.add_argument("--tag", default="pool")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--band", action="store_true")
+    ap.add_argument("--per-item", dest="per_item", action="store_true",
+                    help="附逐组登记表（默认只出装置级；单组 n<6 一律标 insufficient）")
     a = ap.parse_args()
 
     idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))["index"]
@@ -103,6 +108,24 @@ def main() -> int:
 
     once = [it for it, c in per_item.items() if sum(c.values()) == 1]
     print("\n组覆盖：被抽中过 %d 组，其中只被看到 1 次的有 %d 组" % (len(per_item), len(once)))
+    print("单组默认不下结论（收件箱 Q4）：每组需 ≥%d 票才给方向，否则标 insufficient。" % MIN_VOTES)
+
+    if a.per_item:
+        print("\n== 逐组（只作登记，不作结论）")
+        print("%-9s %4s %4s %4s  %s" % ("组", "机器", "人类", "n", "状态"))
+        for it, c in sorted(per_item.items(), key=lambda kv: -sum(kv[1].values())):
+            n = c["机器"] + c["人类"]
+            if n < MIN_VOTES:
+                state = "insufficient"
+            elif c["机器"] == c["人类"]:
+                state = "持平"
+            else:
+                state = "机器占优" if c["机器"] > c["人类"] else "人类占优"
+            meta = idx.get(it, {})
+            print("%-9s %4d %4d %4d  %s（%s/%s）"
+                  % (it, c["机器"], c["人类"], n, state,
+                     meta.get("device", "?"), meta.get("scene", "?")))
+
 
     if a.band:
         band = {k: {"p10": v["p10"], "p90": v["p90"]}
