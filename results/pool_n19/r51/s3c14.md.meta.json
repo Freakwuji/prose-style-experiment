@@ -1,0 +1,11 @@
+{
+ "file": "s3c14.md",
+ "tag": "r51",
+ "skel": "conn1f",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 720,
+ "seconds": 6.4,
+ "generated_at": "2026-12-04T02:08:04+0800"
+}
