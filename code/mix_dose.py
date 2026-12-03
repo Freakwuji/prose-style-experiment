@@ -231,7 +231,8 @@ def r1(humans, machines, rng) -> dict:
 
 
 def r2(humans, machines, rng, ori) -> dict:
-    print("\n== R2 剂量-反应：向人写稿注入机器句（同场景），p = 注入句占比")
+    print("\n== R2 剂量-反应：向人写稿注入机器句（供体句池是**全局**的，不是同场景；"
+          "本脚本的人写侧没有真场景标签，场景匹配在 plans/113 用真场景重验过，差 +0.003）")
     by_scene = defaultdict(list)
     for m in machines:
         by_scene[m["scene"]].append(m["text"])
@@ -487,7 +488,8 @@ def main() -> int:
     print("底稿：人写 %d 段（用 %d）、机器稿 %d 份\n" % (len(humans), N_BASE, len(machines)))
 
     cur = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    todo = ["r1", "r2", "r3", "r4", "r5"] if a.round == "all" else [a.round]
+    todo = (["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10"]
+            if a.round == "all" else [a.round])
     r2res = cur.get("r2")
     for r in todo:
         if r == "r1":

@@ -21,6 +21,7 @@ R15 交付：格式与 build 步骤写成交接文档
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import random
 import re
@@ -170,24 +171,42 @@ def r12(sp: list[dict]) -> dict:
 
 
 # ---------- R13/R14 造题包 + 自检 ----------
-def pick_bases(sp: list[dict], per_scene: int = 4) -> list[dict]:
-    """每场景取 per_scene 段人写底稿，优先取在题包里只出现过一次的（降低复用）。"""
+def pick_bases(sp: list[dict], per_scene: int = 16) -> dict:
+    """每场景取 per_scene 段人写底稿，**按场景对半分给 M50 / M20**。
+
+    复盘（plans/113）两处修正：
+    1) 旧版按 src_item 去重，但同一段人写原文会挂在多个 src_item 下 → 仍会重复；
+       改为**按原文去重**（全局 used 集合）。
+    2) 旧版让同一段原文同时出现在 M50 与 M20 的题里，同一评者两组都看到就被提前告知答案
+       → 两档底稿**不相交**。
+    """
     seen = defaultdict(int)
     for s in sp:
         seen[s["human"]] += 1
     by = defaultdict(list)
     for s in sp:
         by[s["scene"]].append(s)
-    out = []
+    out = {"M50": [], "M20": []}
+    global_used: set[str] = set()
     for sc in sorted(by):
-        used, uniq = set(), []
+        cand, local = [], set()
         for s in by[sc]:
-            if s["id"] in used:
+            if s["id"] in local or s["human"] in global_used:
                 continue
-            used.add(s["id"])
-            uniq.append((seen[s["human"]], s))
-        uniq.sort(key=lambda x: x[0])
-        out.extend([s for _, s in uniq[:per_scene]])
+            local.add(s["id"])
+            cand.append((seen[s["human"]], s))
+        cand.sort(key=lambda x: x[0])
+        picked = []
+        for _, s in cand:
+            if len(picked) >= per_scene:
+                break
+            if s["human"] in global_used:
+                continue
+            global_used.add(s["human"])
+            picked.append(s)
+        half = len(picked) // 2
+        out["M50"].extend(picked[:half])
+        out["M20"].extend(picked[half:])
     return out
 
 
@@ -201,15 +220,11 @@ def replace_sentences(text: str, p: float, donor: list[str], rng: random.Random)
     n_all = len(split_sents(text))
     k = max(1, int(round(p * n_all)))
     per = [split_sents(x) for x in paras]
-    idx = []
-    for i, ss in enumerate(per):
-        for j in range(len(ss)):
-            idx.append((i, j))
+    idx = [(i, j) for i, ss in enumerate(per) for j in range(len(ss))]
     if not idx or not donor:
         return text
     rng.shuffle(idx)
-    chosen = idx[:k]
-    for i, j in chosen:
+    for i, j in idx[:k]:
         cur = per[i][j]
         want = len(hz(cur))
         cand = [d for d in donor if abs(len(hz(d)) - want) <= max(4, 0.5 * want)] or donor
@@ -217,9 +232,9 @@ def replace_sentences(text: str, p: float, donor: list[str], rng: random.Random)
     return "\n".join("".join(ss) for ss in per)
 
 
-def build(per_scene: int = 4) -> dict:
+def build(per_scene: int = 16) -> dict:
     sp = specs()
-    bases = pick_bases(sp, per_scene)
+    pool = pick_bases(sp, per_scene)
     donors = defaultdict(list)
     for s in sp:
         for x in split_sents(s["machine"]):
@@ -227,16 +242,19 @@ def build(per_scene: int = 4) -> dict:
                 donors[s["scene"]].append(x)
     rng = random.Random(SEED)
     OUTDIR.mkdir(parents=True, exist_ok=True)
-    (ROOT / "results" / "eval_specs_hard").mkdir(parents=True, exist_ok=True)
-    (ROOT / "results" / "eval_keys_hard").mkdir(parents=True, exist_ok=True)
+    for d in ("eval_specs_hard", "eval_keys_hard"):
+        for old in (ROOT / "results" / d).glob("*.json"):
+            old.unlink()
 
-    doses = [("M50", 0.5), ("M20", 0.2)]
+    doses = [("M50", 0.5, 2), ("M20", 0.2, 4)]      # 装置, 剂量, 变体数（每变体 10 组）
     PER_VARIANT = 10
-    index, report = {}, {"build": {}, "mode": "replace(等长替换，段首不明显)"}
+    index, report = {}, {"build": {}, "mode": "replace(等长替换)",
+                         "power_target": {"M50": "AUC≈.84 → 需 17 组", "M20": "AUC≈.73 → 需 38 组"}}
     vno = 0
-    for dev, p in doses:
-        for vi in range(0, len(bases), PER_VARIANT):
-            chunk = bases[vi:vi + PER_VARIANT]
+    for dev, p, nvar in doses:
+        bases = pool[dev]
+        for vi in range(nvar):
+            chunk = bases[vi * PER_VARIANT:(vi + 1) * PER_VARIANT]
             if not chunk:
                 continue
             vno += 1
@@ -244,7 +262,7 @@ def build(per_scene: int = 4) -> dict:
             for i, b in enumerate(chunk):
                 mixed = replace_sentences(b["human"], p, donors[b["scene"]], rng)
                 pid = "%sp%02d%d" % ("h9" if dev == "M50" else "h2", vno, i + 1)
-                side = "a" if i % 2 else "b"          # 甲乙位对调，两侧各半
+                side = "a" if i % 2 else "b"
                 a = {"arm": dev, "text": mixed} if side == "a" else {"arm": "人类", "text": b["human"]}
                 bb = {"arm": "人类", "text": b["human"]} if side == "a" else {"arm": dev, "text": mixed}
                 pairs.append({"id": pid, "a": a, "b": bb})
@@ -267,11 +285,10 @@ def build(per_scene: int = 4) -> dict:
 
     (ROOT / "results" / "pool_index_hard.json").write_text(
         json.dumps({"index": index}, ensure_ascii=False, indent=1), encoding="utf-8", newline="")
-    print("\n== R13 题包已生成：results/eval_specs_hard/（等长替换，长度比 ~1.0）")
+    print("\n== R13 题包已生成：results/eval_specs_hard/（等长替换，两档底稿不相交）")
     for tag, v in report["build"].items():
         print("   %s  %s p=%.1f  %d 组 → %s" % (tag, v["device"], v["dose"], v["n_pairs"], v["spec"]))
 
-    # ---- R14 自检 ----
     print("\n== R14 题包自检")
     chk = {}
     for tag, v in report["build"].items():
@@ -298,9 +315,12 @@ def build(per_scene: int = 4) -> dict:
     print("   -> 自检 %s" % ("通过（无重复、长度比 0.85-1.15、甲位对半）" if ok else "未通过"))
     report["check"] = chk
     report["ok"] = ok
+    report["n_by_device"] = {d: sum(c["n"] for c in chk.values() if c["device"] == d)
+                             for d in ("M50", "M20")}
     (ROOT / "results" / "hard_pack_report.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8", newline="")
-    print("   -> results/hard_pack_report.json")
+    print("   -> results/hard_pack_report.json（M50 %d 组 / M20 %d 组）"
+          % (report["n_by_device"]["M50"], report["n_by_device"]["M20"]))
     return report
 
 
@@ -340,11 +360,144 @@ def auc(pos: list[float], neg: list[float]) -> float:
     return (r1 - n1 * (n1 + 1) / 2) / (n1 * n2)
 
 
+# ---------- 复盘修正：未用过的原文窗口 ----------
+CORPUS = ROOT / "作品" / "刘慈欣小说全合集-50篇短中长.txt"
+
+
+def _shingles(t: str, k: int = 18) -> set[str]:
+    t = re.sub(r"\s+", "", t)
+    return {t[i:i + k] for i in range(0, max(len(t) - k + 1, 1), 4)}
+
+
+def fresh_windows(n: int, lo: int = 600, hi: int = 820) -> list[str]:
+    """从语料里取 n 段未进入主池的窗口（按段落对齐，长度 lo-hi 汉字）。"""
+    if not CORPUS.exists():
+        raise SystemExit("找不到语料：%s" % CORPUS)
+    used = set()
+    for x in specs():
+        used |= _shingles(x["human"])
+        used |= _shingles(x["machine"])
+    raw = io.open(CORPUS, encoding="utf-8", errors="replace").read()
+    paras = [re.sub(r"[ \t　]+", "", ln).strip() for ln in raw.split("\n")]
+    paras = [x for x in paras if len(hz(x)) >= 30]
+    out, buf, seen = [], [], set()
+    for para in paras:
+        cand = "\n".join(buf + [para])
+        if len(hz(cand)) < lo:
+            buf.append(para)
+            continue
+        if len(hz(cand)) <= hi:
+            key = re.sub(r"\s+", "", cand)
+            if key not in seen and not (_shingles(cand) & used):
+                seen.add(key)
+                out.append(cand)
+            buf = []
+            if len(out) >= n:
+                break
+        else:
+            buf = [para]
+    return out[:n]
+
+
+def build_fresh(n_m50: int = 20, n_m20: int = 20, per_variant: int = 10) -> dict:
+    """与 build() 同结构，但底稿与对照都取未用窗口（无泄露）。"""
+    need = n_m50 + n_m20
+    wins = fresh_windows(2 * need + 20)
+    if len(wins) < 2 * need:
+        raise SystemExit("未用窗口不够：%d < %d" % (len(wins), 2 * need))
+    donors, seen_d = [], set()
+    for x in specs():
+        for t in split_sents(x["machine"]):
+            if 8 <= len(hz(t)) <= 60 and "「" not in t and t not in seen_d:
+                seen_d.add(t)
+                donors.append(t)
+    rng = random.Random(SEED)
+    OUTDIR.mkdir(parents=True, exist_ok=True)
+    for d in ("eval_specs_hard", "eval_keys_hard"):
+        for old in (ROOT / "results" / d).glob("*.json"):
+            old.unlink()
+
+    plan = [("M50", 0.5, n_m50)] * 1 + [("M20", 0.2, n_m20)]
+    index, report = {}, {"build": {}, "mode": "fresh-window + replace(等长替换)",
+                         "corpus": str(CORPUS.relative_to(ROOT)),
+                         "note": "底稿与对照均为未进入主池的原文窗口，泄露=0"}
+    vno, pos_i = 0, 0
+    for dev, dose, cnt in plan:
+        nvar = cnt // per_variant
+        for vi in range(nvar):
+            pairs, keys = [], {}
+            vno += 1
+            for i in range(per_variant):
+                base = wins[pos_i]
+                partner = wins[need + pos_i]
+                pos_i += 1
+                mixed = replace_sentences(base, dose, donors, rng)
+                pid = "%sp%02d%d" % ("h8" if dev == "M50" else "h3", vno, i + 1)
+                side = "a" if i % 2 else "b"
+                a = {"arm": dev, "text": mixed} if side == "a" else {"arm": "人类", "text": partner}
+                bb = {"arm": "人类", "text": partner} if side == "a" else {"arm": dev, "text": mixed}
+                pairs.append({"id": pid, "a": a, "b": bb})
+                keys[pid] = {"a": a["arm"], "b": bb["arm"]}
+                o3m, o3h = o3long(mixed), o3long(partner)
+                index[pid] = {"variant": vno, "scenario": "刘慈欣合集(未用窗口)", "scene": "未用窗口",
+                              "device": dev, "dose": dose, "file": None, "src_item": None,
+                              "n_cjk_a": len(hz(a["text"])), "n_cjk_b": len(hz(bb["text"])),
+                              "o3long_mixed": round(o3m, 1), "o3long_human": round(o3h, 1),
+                              "o3long_delta": round(o3m - o3h, 1)}
+            tag = "hard_v%02d" % vno
+            spec = ROOT / "results" / "eval_specs_hard" / ("%s.json" % tag)
+            spec.write_text(json.dumps({"tag": tag, "title": "难例集：%s 混合稿 vs 人写原文" % dev,
+                                        "question": "哪一段更像人写的？", "pairs": pairs},
+                                       ensure_ascii=False, indent=1), encoding="utf-8", newline="")
+            kp = ROOT / "results" / "eval_keys_hard" / ("%s.json" % tag)
+            kp.write_text(json.dumps(keys, ensure_ascii=False, indent=1), encoding="utf-8", newline="")
+            report["build"][tag] = {"device": dev, "dose": dose, "n_pairs": len(pairs),
+                                    "spec": str(spec.relative_to(ROOT)),
+                                    "keys": str(kp.relative_to(ROOT))}
+    (ROOT / "results" / "pool_index_hard.json").write_text(
+        json.dumps({"index": index}, ensure_ascii=False, indent=1), encoding="utf-8", newline="")
+
+    print("\n== 新题包（未用窗口）已生成：%d 组" % len(index))
+    chk = {}
+    for tag, v in report["build"].items():
+        spec = json.loads((ROOT / v["spec"]).read_text(encoding="utf-8"))
+        keys = json.loads((ROOT / v["keys"]).read_text(encoding="utf-8"))
+        assert set(keys) == {x["id"] for x in spec["pairs"]}
+        dev = v["device"]
+        mix, hum = [], []
+        for pr in spec["pairs"]:
+            mix.append((pr["a"] if pr["a"]["arm"] == dev else pr["b"])["text"])
+            hum.append((pr["b"] if pr["a"]["arm"] == dev else pr["a"])["text"])
+        a_auc = auc([o3long(t) for t in mix], [o3long(t) for t in hum])
+        ratio = st.median([len(hz(m)) / max(len(hz(h)), 1) for m, h in zip(mix, hum)])
+        print("   %s(%s): O3long AUC %.2f｜长度比 %.3f｜重复 %d｜甲位 %d/%d"
+              % (tag, dev, a_auc, ratio, len(mix) - len(set(mix)),
+                 sum(1 for pr in spec["pairs"] if pr["a"]["arm"] == dev), len(spec["pairs"])))
+        chk[tag] = {"device": dev, "o3long_auc": round(a_auc, 3), "cjk_ratio": round(ratio, 3),
+                    "duplicates": len(mix) - len(set(mix)), "n": len(spec["pairs"]),
+                    "a_side_count": sum(1 for pr in spec["pairs"] if pr["a"]["arm"] == dev)}
+    pool_h = {x["human"] for x in specs()}
+    all_h = []
+    for tag, v in report["build"].items():
+        spec = json.loads((ROOT / v["spec"]).read_text(encoding="utf-8"))
+        all_h += [(pr["b"] if pr["a"]["arm"] == v["device"] else pr["a"])["text"] for pr in spec["pairs"]]
+    leak = sum(1 for t in all_h if t in pool_h)
+    print("   泄露检查：人侧与主池逐字相同 %d/%d；人侧去重 %d 段" % (leak, len(all_h), len(set(all_h))))
+    report["check"] = chk
+    report["leak"] = {"same_as_main_pool": leak, "n": len(all_h)}
+    report["n_by_device"] = {d: sum(c["n"] for c in chk.values() if c["device"] == d) for d in ("M50", "M20")}
+    report["ok"] = leak == 0 and all(c["duplicates"] == 0 for c in chk.values())
+    (ROOT / "results" / "hard_pack_report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8", newline="")
+    return report
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--round", default="")
     ap.add_argument("--build", action="store_true")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--fresh", action="store_true", help="用未用过的原文窗口造题包（消泄露）")
     a = ap.parse_args()
 
     sp = specs()
@@ -356,6 +509,8 @@ def main() -> int:
         cur["r11"] = r11(sp)
     elif a.round == "r12":
         cur["r12"] = r12(sp)
+    elif a.build and a.fresh:
+        cur.update(build_fresh())
     elif a.build:
         cur.update(build())
     else:

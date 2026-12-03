@@ -29,40 +29,50 @@
    "keys": "results\\eval_keys_hard\\hard_v04.json"
   }
  },
- "mode": "replace(等长替换，段首不明显)",
+ "mode": "fresh-window + replace(等长替换)",
+ "corpus": "作品\\刘慈欣小说全合集-50篇短中长.txt",
+ "note": "底稿与对照均为未进入主池的原文窗口，泄露=0",
  "check": {
   "hard_v01": {
    "device": "M50",
-   "o3long_auc": 0.87,
-   "cjk_ratio": 0.933,
+   "o3long_auc": 0.97,
+   "cjk_ratio": 0.906,
    "duplicates": 0,
-   "a_side_count": 5,
-   "n": 10
+   "n": 10,
+   "a_side_count": 5
   },
   "hard_v02": {
    "device": "M50",
-   "o3long_auc": 0.815,
-   "cjk_ratio": 0.955,
+   "o3long_auc": 0.87,
+   "cjk_ratio": 0.881,
    "duplicates": 0,
-   "a_side_count": 5,
-   "n": 10
+   "n": 10,
+   "a_side_count": 5
   },
   "hard_v03": {
    "device": "M20",
-   "o3long_auc": 0.75,
-   "cjk_ratio": 0.955,
+   "o3long_auc": 0.665,
+   "cjk_ratio": 0.959,
    "duplicates": 0,
-   "a_side_count": 5,
-   "n": 10
+   "n": 10,
+   "a_side_count": 5
   },
   "hard_v04": {
    "device": "M20",
-   "o3long_auc": 0.705,
-   "cjk_ratio": 1.0,
+   "o3long_auc": 0.61,
+   "cjk_ratio": 0.918,
    "duplicates": 0,
-   "a_side_count": 5,
-   "n": 10
+   "n": 10,
+   "a_side_count": 5
   }
+ },
+ "leak": {
+  "same_as_main_pool": 0,
+  "n": 40
+ },
+ "n_by_device": {
+  "M50": 20,
+  "M20": 20
  },
  "ok": true
 }
