@@ -1,0 +1,11 @@
+{
+ "file": "s4c04.md",
+ "tag": "a_nonb2",
+ "skel": "conn1",
+ "fill": "dense,charhook,nosim,nobare,oneclause,short2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 861,
+ "seconds": 7.7,
+ "generated_at": "2026-12-04T00:06:03+0800"
+}

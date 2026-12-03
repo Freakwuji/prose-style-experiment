@@ -1,0 +1,11 @@
+{
+ "file": "s2c05.md",
+ "tag": "r33",
+ "skel": "conn1s",
+ "fill": "dense,charhook,nosim,oneclause,short2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 600,
+ "seconds": 6.9,
+ "generated_at": "2026-12-04T00:02:09+0800"
+}

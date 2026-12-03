@@ -1,0 +1,11 @@
+{
+ "file": "s3c02.md",
+ "tag": "a_noone",
+ "skel": "conn1",
+ "fill": "dense,charhook,nosim,nobare,nb2,short2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 788,
+ "seconds": 7.3,
+ "generated_at": "2026-12-04T00:09:04+0800"
+}
