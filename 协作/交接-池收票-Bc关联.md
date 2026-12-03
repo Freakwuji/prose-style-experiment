@@ -70,3 +70,28 @@ cmd /c "tcb db execute --sql \"select count(*) from eval_answers where tag='pool
 Bc（无主小句，每千汉字）在本项目装置上是刘慈欣的 2.4–2.7 倍（`plans/90` §3），但它当判据会误伤真人 3.3%、
 压到不误伤时又对最差装置 R101 失效——所以它被定为**诊断轴**，不参与判决。
 这个关联检验要回答的正是：这条诊断轴到底指不指示「人味」。
+
+## 7 接力范式（2026-12-03 19:1x 起生效）
+
+本仓库新增**会话接力板** `协作/接力.md`：两个会话之间不再靠口头交接，任务只在看板流转。
+你是任务板上的 **T1（@s31）**。
+
+**开工先做两件事**：
+
+```
+python -X utf8 code/relay.py list --who s31
+```
+
+- 有指派给你、状态「待领取」、触发条件满足的任务 → `python -X utf8 code/relay.py claim T1` → 干活 → `done T1 --commit <短sha>`。
+- 触发条件不满足（票不够）→ 只回一行说明，不要提前开工。
+
+**给自己挂巡检**（DSH 根会话之间不能互发消息，「自动读文件」靠定时唤醒）：
+在你的会话里建一个 scheduled 任务，目标 `this_session`，节奏建议每天 09:07 / 12:07 / 15:07 / 18:07 / 21:07，
+提示词：
+
+> 接力巡检：读 `D:\My World\Study\项目\文风\协作\接力.md`，跑 `python -X utf8 code/relay.py list --who s31`。
+> 有可做任务就 claim → 执行 → done → push（只 add 任务写范围内的路径）；触发条件不满足就只回一行卡在哪里；
+> 没有待办就只回一行「s31 无待办」。不要碰 `plans/00-goal.md`、`code/gate_axes.py`、`results/gate.json`、`code/aux_*.py`。
+
+**给 lead 派活**：`python -X utf8 code/relay.py add "标题" --who lead --trigger "…" --accept "…" --write "…"`。
+写范围务必写清，两个会话同时写同一文件没有冲突检测。
