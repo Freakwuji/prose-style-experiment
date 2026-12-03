@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import statistics as st
 import sys
 from pathlib import Path
@@ -32,6 +33,16 @@ def head_o3c(t: str) -> float | None:
     return K.char_overlap("".join(ss[:N_HEAD]))["O3c"] if len(ss) >= N_HEAD else None
 
 
+CLAUSE = re.compile(r"[，、；：。！？]")
+
+
+def ci_rate(text: str) -> float:
+    """分句首代词率（每千分句）。人锚 58.3 —— Bc 的修法必然抬高它（plans/124），
+    所以任何 Bc 读数都必须带着这一列，否则等于报了一个作弊项。"""
+    cl = [c for c in CLAUSE.split(text) if D.hz(c)]
+    return 1000.0 * sum(1 for c in cl if c.strip().startswith(("他", "她", "它"))) / max(len(cl), 1)
+
+
 def metrics(texts: list[str]) -> dict:
     o3c = [x for x in (head_o3c(t) for t in texts) if x is not None]
     g = lambda t, k: float(((C.score(t) or {}).get(k) or {}).get("rate", 0) or 0)  # noqa: E731
@@ -48,6 +59,7 @@ def metrics(texts: list[str]) -> dict:
         "C6": st.median([g(t, "C6") for t in texts]),
         "C": st.median([D.rates(t)["C"] for t in texts]),
         "Bc": st.median([D.rates(t)["Bc"] for t in texts]),
+        "ci": st.median([ci_rate(t) for t in texts]),
         "n": len(texts), "n_head": len(o3c),
     }
     return rows
@@ -67,7 +79,7 @@ def main() -> int:
     base_o3c = [x for x in (head_o3c(t) for t in n13) if x is not None]
     hum_o3c = [x for x in (head_o3c(t) for t in hum) if x is not None]
 
-    cols = ("o3c_head", "o3c_all", "O3", "S1", "C3", "C3pos", "C2", "C6", "C", "Bc")
+    cols = ("o3c_head", "o3c_all", "O3", "S1", "C3", "C3pos", "C2", "C6", "C", "Bc", "ci")
     print("场景 %s" % (scenes,))
     print("%-8s %4s" % ("组", "n") + "".join("%9s" % c for c in cols))
     out = {}
