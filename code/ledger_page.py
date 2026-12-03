@@ -126,12 +126,13 @@ def main() -> int:
     txt = build()
     print(txt)
     if "--write" in sys.argv:
+        from ledger_tail import TAIL
         p = ROOT / "plans" / "172-总账与不可伪造清单-2026-12-04.md"
         head = ("# 总账（R301–R305）：195+ 轮的一句话结论与数字索引\n\n"
                 "> 2026-12-04 08:00–08:40，s31。**本文表格由 `code/ledger_page.py` 从 results/*.json 生成**，\n"
-                "> 不经手抄；`code/ledger_verify.py` 会逐条回读校验。\n\n")
-        p.write_text(head + txt, encoding="utf-8", newline="")
-        print("\n→ %s" % p)
+                "> 不经手抄；`code/ledger_verify.py` 会逐条回读校验。定性章节见 `code/ledger_tail.py`。\n\n")
+        p.write_text(head + txt + TAIL, encoding="utf-8", newline="")
+        print("\n→ %s (%d 字)" % (p, len(head + txt + TAIL)))
     return 0
 
 

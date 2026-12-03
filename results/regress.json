@@ -1,0 +1,147 @@
+{
+ "checks": [
+  {
+   "group": "指纹",
+   "key": "sent_mean.human",
+   "got": 37.2168,
+   "want": 37.2168,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "sent_mean.machine",
+   "got": 19.0803,
+   "want": 19.0803,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "punct_dens.human",
+   "got": 0.1257,
+   "want": 0.1257,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "punct_dens.machine",
+   "got": 0.1703,
+   "want": 0.1703,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "para_len.human",
+   "got": 54.4993,
+   "want": 54.4993,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "para_len.machine",
+   "got": 84.1914,
+   "want": 84.1914,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "four_gram.human",
+   "got": 0.0135,
+   "want": 0.0135,
+   "ok": true
+  },
+  {
+   "group": "指纹",
+   "key": "four_gram.machine",
+   "got": 0.0021,
+   "want": 0.0021,
+   "ok": true
+  },
+  {
+   "group": "v3",
+   "key": "sent_mean",
+   "got": 32.3192,
+   "want": 32.319,
+   "ok": true
+  },
+  {
+   "group": "v3",
+   "key": "punct_dens",
+   "got": 0.167,
+   "want": 0.167,
+   "ok": true
+  },
+  {
+   "group": "v3",
+   "key": "para_len",
+   "got": 68.8551,
+   "want": 68.855,
+   "ok": true
+  },
+  {
+   "group": "v3",
+   "key": "four_gram",
+   "got": 0.0021,
+   "want": 0.002,
+   "ok": true
+  },
+  {
+   "group": "v4",
+   "key": "sent_mean",
+   "got": 30.6893,
+   "want": 30.689,
+   "ok": true
+  },
+  {
+   "group": "v4",
+   "key": "punct_dens",
+   "got": 0.1651,
+   "want": 0.165,
+   "ok": true
+  },
+  {
+   "group": "v4",
+   "key": "para_len",
+   "got": 54.7786,
+   "want": 54.779,
+   "ok": true
+  },
+  {
+   "group": "v4",
+   "key": "four_gram",
+   "got": 0.0022,
+   "want": 0.002,
+   "ok": true
+  },
+  {
+   "group": "v2",
+   "key": "sent_mean",
+   "got": 37.4821,
+   "want": 37.482,
+   "ok": true
+  },
+  {
+   "group": "v2",
+   "key": "punct_dens",
+   "got": 0.1337,
+   "want": 0.134,
+   "ok": true
+  },
+  {
+   "group": "v2",
+   "key": "para_len",
+   "got": 67.1627,
+   "want": 67.163,
+   "ok": true
+  },
+  {
+   "group": "v2",
+   "key": "four_gram",
+   "got": 0.0033,
+   "want": 0.003,
+   "ok": true
+  }
+ ],
+ "tol": 0.002,
+ "pass": 20,
+ "total": 20
+}
