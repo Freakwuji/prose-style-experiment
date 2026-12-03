@@ -1,0 +1,32 @@
+{
+ "n": 24,
+ "rho": {
+  "overall": {
+   "burstiness": -0.048,
+   "mattr": 0.54,
+   "para_len": 0.547,
+   "dial_ratio": 0.056,
+   "punct_dens": 0.521,
+   "sent_mean": -0.614,
+   "four_gram": -0.694
+  },
+  "natural": {
+   "burstiness": -0.168,
+   "mattr": 0.572,
+   "para_len": 0.418,
+   "dial_ratio": 0.086,
+   "punct_dens": 0.495,
+   "sent_mean": -0.599,
+   "four_gram": -0.621
+  },
+  "detail": {
+   "burstiness": -0.157,
+   "mattr": 0.478,
+   "para_len": 0.441,
+   "dial_ratio": -0.292,
+   "punct_dens": 0.453,
+   "sent_mean": -0.791,
+   "four_gram": -0.818
+  }
+ }
+}
