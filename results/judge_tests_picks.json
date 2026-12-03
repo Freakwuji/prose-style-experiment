@@ -1,0 +1,229 @@
+{
+ "picks": [
+  {
+   "pid": "Q01",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q02",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q03",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q04",
+   "choice": "B",
+   "conf": 1
+  },
+  {
+   "pid": "Q05",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q06",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q07",
+   "choice": "tie",
+   "conf": 1
+  },
+  {
+   "pid": "Q08",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q09",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q10",
+   "choice": "A",
+   "conf": 1
+  },
+  {
+   "pid": "Q11",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q12",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q13",
+   "choice": "A",
+   "conf": 1
+  },
+  {
+   "pid": "Q14",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q15",
+   "choice": "B",
+   "conf": 1
+  },
+  {
+   "pid": "Q16",
+   "choice": "tie",
+   "conf": 1
+  },
+  {
+   "pid": "Q17",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q18",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q19",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q20",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q21",
+   "choice": "B",
+   "conf": 1
+  },
+  {
+   "pid": "Q22",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q23",
+   "choice": "A",
+   "conf": 1
+  },
+  {
+   "pid": "Q24",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q25",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q26",
+   "choice": "A",
+   "conf": 1
+  },
+  {
+   "pid": "Q27",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q28",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q29",
+   "choice": "tie",
+   "conf": 1
+  },
+  {
+   "pid": "Q30",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q31",
+   "choice": "B",
+   "conf": 1
+  },
+  {
+   "pid": "Q32",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q33",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q34",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q35",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q36",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q37",
+   "choice": "tie",
+   "conf": 2
+  },
+  {
+   "pid": "Q38",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q39",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q46",
+   "choice": "tie",
+   "conf": 3
+  },
+  {
+   "pid": "Q47",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q48",
+   "choice": "tie",
+   "conf": 3
+  },
+  {
+   "pid": "Q49",
+   "choice": "B",
+   "conf": 2
+  },
+  {
+   "pid": "Q50",
+   "choice": "A",
+   "conf": 2
+  },
+  {
+   "pid": "Q51",
+   "choice": "tie",
+   "conf": 3
+  }
+ ]
+}

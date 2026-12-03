@@ -1,0 +1,64 @@
+{
+ "picks": [
+  {
+   "pid": "Q52",
+   "choice": "B",
+   "conf": 3
+  },
+  {
+   "pid": "Q53",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q54",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q55",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q56",
+   "choice": "B",
+   "conf": 3
+  },
+  {
+   "pid": "Q57",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q58",
+   "choice": "B",
+   "conf": 3
+  },
+  {
+   "pid": "Q59",
+   "choice": "B",
+   "conf": 3
+  },
+  {
+   "pid": "Q60",
+   "choice": "B",
+   "conf": 3
+  },
+  {
+   "pid": "Q61",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q62",
+   "choice": "A",
+   "conf": 3
+  },
+  {
+   "pid": "Q63",
+   "choice": "A",
+   "conf": 3
+  }
+ ]
+}
