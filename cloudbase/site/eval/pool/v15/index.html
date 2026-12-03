@@ -614,7 +614,10 @@ async function copyText(t){
 // codeOf()/payloadOf() 保留——dbsync 与调试仍用它序列化数据。
 function redo(){
   st=fresh(); save(st);
-  location.replace(location.pathname);   // 去掉 ?again=1，重新开始
+  // 池页：重测要回到「先选题量」那一屏，而不是沿用上次的档位
+  // （用户 2026-12-03 21:1x：开始选了「少」，重新测评还是「少」）
+  try{ localStorage.removeItem('wf_pool_n'); }catch(e){}
+  location.replace(location.pathname.indexOf('/eval/pool/') >= 0 ? '../' : location.pathname);
 }
 function done(){
   const anno = ANNO.dump();
