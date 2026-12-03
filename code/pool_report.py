@@ -26,8 +26,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-import gate_axes as G              # noqa: E402
-from probe_anad_vf import rate_vf  # noqa: E402
+import gate_axes as G                        # noqa: E402
+from probe_anad_vf import rate_vf            # noqa: E402
+from h6_summary import resolve as resolve_arm  # noqa: E402  「甲/乙 + ord → 臂名」的唯一权威实现
 
 
 MIN_VOTES = 6      # 判者侧实测：同一配对 6 次读数才稳定（收件箱 Q4 依据 R195）
@@ -62,8 +63,15 @@ def main() -> int:
 
     idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))["index"]
     keys = {}
-    for f in (ROOT / "results" / "eval_keys").glob("pool_v*.json"):
-        keys.update(json.loads(f.read_text(encoding="utf-8")))
+    if a.tag == "pool":
+        for f in (ROOT / "results" / "eval_keys").glob("pool_v*.json"):
+            keys.update(json.loads(f.read_text(encoding="utf-8")))
+    else:
+        # 别的 tag（h6/h7…）答案键是单文件；留这个分支是为了能拿真票做回归
+        single = ROOT / "results" / "eval_keys" / (a.tag + ".json")
+        if not single.exists():
+            raise SystemExit("!! 没有 %s 的答案键：%s" % (a.tag, single))
+        keys = json.loads(single.read_text(encoding="utf-8"))
 
     rows = run_sql("select uid,item,pick,ord from eval_answers where tag='%s' order by id" % a.tag)
     print("原始判断 %d 条，评者 %d 人" % (len(rows), len({r["uid"] for r in rows})))
@@ -71,18 +79,23 @@ def main() -> int:
         print("还没有票。分享链接：…/eval/pool/")
 
     per_item = defaultdict(lambda: Counter())
+    bad = 0
     for r in rows:
         it = r["item"]
         k = keys.get(it)
         if not k:
             continue
-        # pick 是页面上的甲/乙；ord 决定甲乙是否翻转（'0'/'1' 字符串）
-        ordv = int(r.get("ord") or 0)
-        a_arm, b_arm = k["a"], k["b"]
-        side = "a" if ordv == 0 else "b"
-        mach_side = "a" if a_arm != "人类" else "b"
-        pick = (r.get("pick") or "").strip().lower()
-        per_item[it][("机器" if pick == mach_side else "人类")] += 1
+        # 库里 pick 存的是**页面位置**「甲/乙」，不是边名；ord（'0'/'1' 字符串）决定该次展示甲乙是否对调。
+        # 还原统一走 h6_summary.resolve（h7_report.py 用的同一条权威实现），别在本文件自己拼：
+        # 2026-12-03 的真实缺陷是这里曾把原始 pick 直接与 'a'/'b' 比，等于把每一票都判成「人类」。
+        try:
+            arm = resolve_arm(keys, it, (r.get("pick") or "").strip(), int(r.get("ord") or 0))
+        except (KeyError, ValueError):
+            bad += 1
+            continue
+        per_item[it]["机器" if arm != "人类" else "人类"] += 1
+    if bad:
+        print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)
 
     by_dev = defaultdict(lambda: Counter())
     by_scene = defaultdict(lambda: Counter())
@@ -154,21 +167,31 @@ def main() -> int:
 
     if a.defects:
         from defect_axes import rates as d_rates
+        from probe_bc_split import split_bc
         print("\n== 缺陷谱诊断（不参与判决；每千汉字）")
-        print("%-6s %4s %13s %13s %s" % ("装置", "n", "Bc P50/max", "Dc P50/max", "A max"))
+        print("Bc_verb = 只算「动词开头」的真·无主动作；tail% = 命中里「以了结尾的状态句」占比")
+        print("%-6s %4s %13s %13s %10s %13s %s"
+              % ("装置", "n", "Bc 全口径", "Bc_verb", "tail%", "Dc P50/max", "A max"))
         per = defaultdict(list)
         for it, meta in idx.items():
             f = ROOT / meta["file"]
             if not f.exists():
                 continue
-            per[meta["device"]].append(d_rates(f.read_text(encoding="utf-8", errors="replace")))
+            t = f.read_text(encoding="utf-8", errors="replace")
+            row = d_rates(t)
+            row.update(split_bc(t))
+            per[meta["device"]].append(row)
         for dev, rs in sorted(per.items()):
             def col(k):
                 v = sorted(r[k] for r in rs)
                 return "%.2f/%.2f" % (v[len(v) // 2], v[-1]) if v else "—"
-            print("%-6s %4d %-13s %-13s %.2f"
-                  % (dev, len(rs), col("Bc"), col("Dc"), max((r["A"] for r in rs), default=0)))
-        print("（Bc 只是诊断：>10 会误伤刘慈欣 3.3% 窗口、>14 对 R101 失效，见 plans/90）")
+            tot = sum(r["n_all"] for r in rs) or 1
+            tail = 100.0 * sum(r["n_tail_only"] for r in rs) / tot
+            print("%-6s %4d %-13s %-13s %9.0f%% %-13s %.2f"
+                  % (dev, len(rs), col("Bc"), col("bc_verb"), tail, col("Dc"),
+                     max((r["A"] for r in rs), default=0)))
+        print("（Bc 只是诊断：>10 会误伤刘慈欣 3.3% 窗口、>14 对 R101 失效，见 plans/90；"
+              "口径拆分见 plans/92 §3）")
 
     if a.json:
         (ROOT / "results" / "pool_report.json").write_text(json.dumps(
