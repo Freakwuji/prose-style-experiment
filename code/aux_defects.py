@@ -47,6 +47,16 @@ def no_subject(h: str) -> bool:
     return h[0] in VERBS_B or h.endswith(("了", "满", "完", "掉"))
 
 
+def overlap(a: str, b: str, lo: int = 2) -> int:
+    """顶针口径：前小句的后缀与后小句的前缀最长公共长度（≥lo 才算顶针）。
+    固定 2 字的旧口径会漏掉「平衡度，平衡度」这种 3 字衔接。"""
+    m = min(len(a), len(b))
+    for k in range(m, lo - 1, -1):
+        if a[-k:] == b[:k]:
+            return k
+    return 0
+
+
 def detect(text: str) -> dict:
     total = len(hz(text))
     hit = {"A": [], "Bs": [], "Bc": [], "C": [], "Ds": [], "Dc": []}
@@ -73,14 +83,16 @@ def detect(text: str) -> dict:
             # 句级顶针
             ss = [hz(x) for x in sents_of(par)]
         for a, b in zip(ss, ss[1:]):
-            if len(a) >= 2 and len(b) >= 2 and a[-2:] == b[:2]:
-                hit["Ds"].append(a[-6:] + " ‖ " + b[:6])
+            k = overlap(a, b)
+            if k:
+                hit["Ds"].append(f"{a[-(k + 4):]} ‖{k}字‖ {b[:k + 4]}")
         # 小句级顶针
         for s in sents_of(par):
             cls = [hz(c) for c in re.split(r"[，、；]", s)]
             for a, b in zip(cls, cls[1:]):
-                if len(a) >= 2 and len(b) >= 2 and a[-2:] == b[:2]:
-                    hit["Dc"].append(a[-6:] + " ‖ " + b[:6])
+                k = overlap(a, b)
+                if k:
+                    hit["Dc"].append(f"{a[-(k + 4):]} ‖{k}字‖ {b[:k + 4]}")
 
     for m in re.finditer(r"(?:好像|如同|仿佛|宛如|像)", text):
         seg = re.split(r"[，。！？；、“”「」（）\n]", text[m.end():m.end() + 18])[0]
