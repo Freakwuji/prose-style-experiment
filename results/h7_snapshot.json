@@ -1,0 +1,175 @@
+{
+ "spec": "results\\eval_specs\\h7.json",
+ "rows": [
+  {
+   "n_cjk": 672,
+   "anad_strict": 0.0,
+   "anad_wide": 0.0,
+   "H": {
+    "in": 12,
+    "out": [
+     "short4_pct"
+    ]
+   },
+   "L": {
+    "in": 10,
+    "out": [
+     "comma_per_sent",
+     "short4_pct",
+     "three_short"
+    ]
+   },
+   "pair": "p1",
+   "side": "a",
+   "arm": "R102"
+  },
+  {
+   "n_cjk": 669,
+   "anad_strict": 0.0,
+   "anad_wide": 1.49,
+   "H": {
+    "in": 12,
+    "out": [
+     "sim_per1k"
+    ]
+   },
+   "L": {
+    "in": 13,
+    "out": []
+   },
+   "pair": "p1",
+   "side": "b",
+   "arm": "人类"
+  },
+  {
+   "n_cjk": 674,
+   "anad_strict": 2.97,
+   "anad_wide": 2.97,
+   "H": {
+    "in": 13,
+    "out": []
+   },
+   "L": {
+    "in": 12,
+    "out": [
+     "comma_per_sent"
+    ]
+   },
+   "pair": "p2",
+   "side": "a",
+   "arm": "R103"
+  },
+  {
+   "n_cjk": 675,
+   "anad_strict": 1.48,
+   "anad_wide": 1.48,
+   "H": {
+    "in": 8,
+    "out": [
+     "quote_pct",
+     "quote_len",
+     "para_end_ratio",
+     "para_end_cv",
+     "para_end_short10%"
+    ]
+   },
+   "L": {
+    "in": 8,
+    "out": [
+     "comma_per_sent",
+     "quote_pct",
+     "para_end_ratio",
+     "para_end_cv",
+     "para_end_short10%"
+    ]
+   },
+   "pair": "p2",
+   "side": "b",
+   "arm": "人类"
+  },
+  {
+   "n_cjk": 667,
+   "anad_strict": 0.0,
+   "anad_wide": 0.0,
+   "H": {
+    "in": 13,
+    "out": []
+   },
+   "L": {
+    "in": 9,
+    "out": [
+     "para_mean",
+     "comma_per_sent",
+     "sent_cv",
+     "para_end_pron%"
+    ]
+   },
+   "pair": "p3",
+   "side": "a",
+   "arm": "R102"
+  },
+  {
+   "n_cjk": 676,
+   "anad_strict": 4.44,
+   "anad_wide": 10.36,
+   "H": {
+    "in": 11,
+    "out": [
+     "sent_cv",
+     "short4_pct"
+    ]
+   },
+   "L": {
+    "in": 13,
+    "out": []
+   },
+   "pair": "p3",
+   "side": "b",
+   "arm": "R101"
+  },
+  {
+   "n_cjk": 661,
+   "anad_strict": 3.03,
+   "anad_wide": 3.03,
+   "H": {
+    "in": 10,
+    "out": [
+     "n_para",
+     "para_mean",
+     "para_end_ratio"
+    ]
+   },
+   "L": {
+    "in": 8,
+    "out": [
+     "n_para",
+     "para_mean",
+     "comma_per_sent",
+     "sent_cv",
+     "para_end_ratio"
+    ]
+   },
+   "pair": "p4",
+   "side": "a",
+   "arm": "R103"
+  },
+  {
+   "n_cjk": 667,
+   "anad_strict": 10.49,
+   "anad_wide": 20.99,
+   "H": {
+    "in": 12,
+    "out": [
+     "comma_per_sent"
+    ]
+   },
+   "L": {
+    "in": 13,
+    "out": []
+   },
+   "pair": "p4",
+   "side": "b",
+   "arm": "R101"
+  }
+ ]
+}
