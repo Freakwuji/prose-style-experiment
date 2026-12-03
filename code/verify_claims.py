@@ -23,8 +23,8 @@ sys.path.insert(0, str(ROOT / "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 OUT = ROOT / "results" / "claims.json"
-BATCHES = 33   # R26–R190
-ROUNDS = 165
+BATCHES = 38   # R26–R210
+ROUNDS = 190
 
 
 def load(rel: str):
