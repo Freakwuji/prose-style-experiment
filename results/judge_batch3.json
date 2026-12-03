@@ -1,0 +1,32 @@
+{
+ "attrib": {
+  "human_n": 6,
+  "human_hit": 5,
+  "machine_n": 10,
+  "machine_hit": 0
+ },
+ "tourn": {
+  "machine": {
+   "mean": 0.344,
+   "n": 8
+  },
+  "human": {
+   "mean": 0.667,
+   "n": 6
+  }
+ },
+ "op": {
+  "ins20": {
+   "rate": 0.0,
+   "n": 12
+  },
+  "mrg8": {
+   "rate": 0.0,
+   "n": 12
+  },
+  "swp4": {
+   "rate": 0.0,
+   "n": 12
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "aid": "A01",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A02",
+   "book": "深海余烬",
+   "author": "远瞳",
+   "confidence": 2,
+   "evidence": ""
+  },
+  {
+   "aid": "A03",
+   "book": null,
+   "author": null,
+   "confidence": 1,
+   "evidence": ""
+  },
+  {
+   "aid": "A04",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A05",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A06",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A07",
+   "book": "梦之海",
+   "author": "刘慈欣",
+   "confidence": 3,
+   "evidence": ""
+  },
+  {
+   "aid": "A08",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  }
+ ]
+}

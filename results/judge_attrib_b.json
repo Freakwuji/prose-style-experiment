@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "aid": "A09",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A10",
+   "book": "诡秘之主",
+   "author": "爱潜水的乌贼",
+   "confidence": 3,
+   "evidence": ""
+  },
+  {
+   "aid": "A11",
+   "book": "道诡异仙",
+   "author": "狐尾的笔",
+   "confidence": 3,
+   "evidence": ""
+  },
+  {
+   "aid": "A12",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A13",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A14",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A15",
+   "book": null,
+   "author": null,
+   "confidence": 0,
+   "evidence": ""
+  },
+  {
+   "aid": "A16",
+   "book": "走进修仙",
+   "author": "卧牛真人",
+   "confidence": 3,
+   "evidence": ""
+  }
+ ]
+}
