@@ -51,6 +51,70 @@ def run_sql(sql: str) -> list[dict]:
     return _r(sql)
 
 
+def _rate_line(label: str, sub: list[dict], pad: int = 18) -> tuple[str, dict]:
+    """一层读数：机器票 k / n + 胜率 + Wilson 95% CI；n<MIN_VOTES 标 pilot。"""
+    n = len(sub)
+    k = sum(1 for x in sub if x["side"] == "机器")
+    p = (k / n) if n else 0.0
+    lo, hi = wilson(k, n)
+    pilot = "" if n >= MIN_VOTES else "   ← pilot（n<%d）" % MIN_VOTES
+    txt = "%-*s %4d %4d %6.1f%%  %5.1f–%5.1f%%%s" % (
+        pad, label, k, n, 100 * p, 100 * lo, 100 * hi, pilot)
+    return txt, {"k": k, "n": n, "rate": (round(p, 4) if n else None),
+                 "ci": [round(lo, 4), round(hi, 4)], "pilot": n < MIN_VOTES}
+
+
+def sensitivity(dec: list[dict], idx: dict) -> dict:
+    """P1 分层回放：位置(ord) / 用时(ms) / A-B 字数差 / 是否勾选 → 机器胜率。
+
+    wave1（首版）与 wave3（去同质化版）**分开报，绝不合并**：两批票来自不同页面与不同评者。
+    字数差取自 pool_index 的 n_cjk_a/n_cjk_b（同一组两侧的汉字数），与展示位置无关。
+    """
+    def cjk_diff(it: str):
+        m = idx.get(it) or {}
+        a, b = m.get("n_cjk_a"), m.get("n_cjk_b")
+        if not a or not b:
+            return None
+        return abs(a - b) / max(a, b)
+
+    out = {}
+    for wave, label in (("wave1", "wave1（首版，20 票）"),
+                        ("wave2", "wave2（分层版）"),
+                        ("wave3", "wave3（去同质化版，14 票）")):
+        sub = [x for x in dec if x.get("wave") == wave]
+        if not sub:
+            print("\n== 分层回放 · %s：没有票" % label)
+            continue
+        print("\n== 分层回放 · %s（机器胜率；n<%d 只作 pilot，不作结论）"
+              % (label, MIN_VOTES))
+        print("   %-18s %4s %4s %7s  %s" % ("层", "机器", "n", "胜率", "95% CI"))
+        j = {}
+
+        def emit(name: str, s: list[dict]) -> None:
+            txt, d = _rate_line(name, s)
+            print("   " + txt)
+            j[name] = d
+
+        emit("位置=甲位(ord0)", [x for x in sub if x["ord"] == "0"])
+        emit("位置=乙位(ord1)", [x for x in sub if x["ord"] == "1"])
+        emit("用时<3s", [x for x in sub if 0 < x["ms"] < 3000])
+        emit("用时3–10s", [x for x in sub if 3000 <= x["ms"] < 10000])
+        emit("用时≥10s", [x for x in sub if x["ms"] >= 10000])
+        emit("用时未知", [x for x in sub if x["ms"] <= 0])
+
+        def in_band(x, lo, hi):
+            d = cjk_diff(x["item"])
+            return d is not None and lo <= d < hi
+
+        emit("字数差<5%", [x for x in sub if in_band(x, 0.0, 0.05)])
+        emit("字数差5–15%", [x for x in sub if in_band(x, 0.05, 0.15)])
+        emit("字数差≥15%", [x for x in sub if in_band(x, 0.15, 9.0)])
+        emit("勾了原因", [x for x in sub if x["why"]])
+        emit("没勾原因", [x for x in sub if not x["why"]])
+        out[wave] = j
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="pool")
@@ -66,6 +130,8 @@ def main() -> int:
                     help="附缺陷谱诊断（Bc/Dc/A），只看装置侧、不参与判决")
     ap.add_argument("--why", action="store_true",
                     help="附「为什么觉得不像人」勾选统计（C1–C10，按被判为人的一侧对齐）")
+    ap.add_argument("--sensitivity", action="store_true",
+                    help="P1 分层回放：位置(ord)/用时(ms)/A-B 字数差/是否勾选 四张表，wave 分开不合并")
     a = ap.parse_args()
 
     keys, idx = {}, {}
@@ -81,7 +147,7 @@ def main() -> int:
                 idx.update(json.loads(f.read_text(encoding="utf-8"))["index"])
             for kf in (ROOT / "results" / kdir).glob(pat):
                 keys.update(json.loads(kf.read_text(encoding="utf-8")))
-        rows = run_sql("select uid,item,pick,ord,tag,why from eval_answers "
+        rows = run_sql("select uid,item,pick,ord,tag,why,ms from eval_answers "
                        "where tag like 'pool%' order by id")
         # 只保留本 wave 答案键里有的条目：wave=3 时旧 wave1/2 的票不该混进来
         # （早先这里没过滤，reads 出「34 条票」但按装置只有 14 条，看着像矛盾）
@@ -97,7 +163,7 @@ def main() -> int:
         if not single.exists():
             raise SystemExit("!! 没有 %s 的答案键：%s" % (a.tag, single))
         keys = json.loads(single.read_text(encoding="utf-8"))
-        rows = run_sql("select uid,item,pick,ord,tag,why from eval_answers "
+        rows = run_sql("select uid,item,pick,ord,tag,why,ms from eval_answers "
                        "where tag='%s' order by id" % a.tag)
     n_h7 = sum(1 for r in rows if idx.get(r["item"], {}).get("instrument") == "h7")
     print("原始判断 %d 条（其中 h7 固定题 %d 条），评者 %d 人"
@@ -113,6 +179,7 @@ def main() -> int:
     h7_votes = 0
     why_counts = defaultdict(Counter)   # 被拒一侧（机器/人类）→ cue code 计数
     why_rows = 0
+    dec = []                            # P1 分层回放用的逐票记录（已还原边名）
     for r in rows:
         it = r["item"]
         k = keys.get(it)
@@ -143,6 +210,10 @@ def main() -> int:
             why_rows += 1
         for c in codes:
             why_counts[rej][c] += 1
+        dec.append({"item": it, "uid": u, "side": side,
+                    "ord": str(int(r.get("ord") or 0)), "ms": int(r.get("ms") or 0),
+                    "why": codes, "tag": r.get("tag") or "",
+                    "wave": {"v": "wave1", "w": "wave2", "x": "wave3"}.get(it[:1], "other")})
     if bad:
         print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)
     if h7_votes:
@@ -300,6 +371,15 @@ def main() -> int:
                      max((r["A"] for r in rs), default=0)))
         print("（Bc 只是诊断：>10 会误伤刘慈欣 3.3% 窗口、>14 对 R101 失效，见 plans/90；"
               "口径拆分见 plans/92 §3）")
+
+    if a.sensitivity:
+        sens = sensitivity(dec, idx)
+        p = ROOT / "results" / "pool_sensitivity.json"
+        cur = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+        cur["sensitivity"] = sens
+        cur["sensitivity_rows"] = len(dec)
+        p.write_text(json.dumps(cur, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("\n→ results/pool_sensitivity.json（sensitivity 段；已合并写，不动 length/ngram）")
 
     if a.json:
         (ROOT / "results" / "pool_report.json").write_text(json.dumps(

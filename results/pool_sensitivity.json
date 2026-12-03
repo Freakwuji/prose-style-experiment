@@ -1,0 +1,313 @@
+{
+ "sensitivity": {
+  "wave1": {
+   "位置=甲位(ord0)": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.2775
+    ],
+    "pilot": false
+   },
+   "位置=乙位(ord1)": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.2775
+    ],
+    "pilot": false
+   },
+   "用时<3s": {
+    "k": 0,
+    "n": 15,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.2039
+    ],
+    "pilot": false
+   },
+   "用时3–10s": {
+    "k": 0,
+    "n": 3,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.5615
+    ],
+    "pilot": true
+   },
+   "用时≥10s": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.6576
+    ],
+    "pilot": true
+   },
+   "用时未知": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "字数差<5%": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1611
+    ],
+    "pilot": false
+   },
+   "字数差5–15%": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "字数差≥15%": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "勾了原因": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "没勾原因": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1611
+    ],
+    "pilot": false
+   }
+  },
+  "wave3": {
+   "位置=甲位(ord0)": {
+    "k": 0,
+    "n": 17,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1843
+    ],
+    "pilot": false
+   },
+   "位置=乙位(ord1)": {
+    "k": 1,
+    "n": 17,
+    "rate": 0.0588,
+    "ci": [
+     0.0105,
+     0.2698
+    ],
+    "pilot": false
+   },
+   "用时<3s": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.3903
+    ],
+    "pilot": false
+   },
+   "用时3–10s": {
+    "k": 1,
+    "n": 8,
+    "rate": 0.125,
+    "ci": [
+     0.0224,
+     0.4709
+    ],
+    "pilot": false
+   },
+   "用时≥10s": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1611
+    ],
+    "pilot": false
+   },
+   "用时未知": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "字数差<5%": {
+    "k": 1,
+    "n": 34,
+    "rate": 0.0294,
+    "ci": [
+     0.0052,
+     0.1492
+    ],
+    "pilot": false
+   },
+   "字数差5–15%": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "字数差≥15%": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "pilot": true
+   },
+   "勾了原因": {
+    "k": 1,
+    "n": 15,
+    "rate": 0.0667,
+    "ci": [
+     0.0119,
+     0.2982
+    ],
+    "pilot": false
+   },
+   "没勾原因": {
+    "k": 0,
+    "n": 19,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.1682
+    ],
+    "pilot": false
+   }
+  }
+ },
+ "sensitivity_rows": 54,
+ "length": {
+  "human_anchor": {
+   "n": 40,
+   "median": 607.5,
+   "q1": 604.0,
+   "q3": 612.5
+  },
+  "wave": {
+   "wave1": {
+    "n": 200,
+    "machine_median": 671.0,
+    "human_median": 667.0,
+    "ks_vs_anchor": 0.75,
+    "cliff_delta": -0.7532,
+    "median_gap_vs_anchor_pct": 10.45,
+    "machine_q1": 627.75,
+    "machine_q3": 688.25
+   },
+   "wave2": {
+    "n": 200,
+    "machine_median": 666.0,
+    "human_median": 666.5,
+    "ks_vs_anchor": 0.71,
+    "cliff_delta": -0.687,
+    "median_gap_vs_anchor_pct": 9.63,
+    "machine_q1": 624.5,
+    "machine_q3": 681.0
+   },
+   "wave3": {
+    "n": 200,
+    "machine_median": 664.5,
+    "human_median": 666.0,
+    "ks_vs_anchor": 0.755,
+    "cliff_delta": -0.8014,
+    "median_gap_vs_anchor_pct": 9.38,
+    "machine_q1": 631.0,
+    "machine_q3": 689.0
+   }
+  },
+  "pair_gap": {
+   "wave1": {
+    "n": 200,
+    "median_gap_pct": 0.73,
+    "p90_gap_pct": 1.74,
+    "human_longer_frac": 0.36
+   },
+   "wave2": {
+    "n": 200,
+    "median_gap_pct": 0.73,
+    "p90_gap_pct": 1.7,
+    "human_longer_frac": 0.36
+   },
+   "wave3": {
+    "n": 200,
+    "median_gap_pct": 0.86,
+    "p90_gap_pct": 1.77,
+    "human_longer_frac": 0.42
+   }
+  },
+  "human_texts_distinct": 172,
+  "pairs_total": 600,
+  "verdict": {
+   "length_aligned": false,
+   "length_confound": true
+  }
+ },
+ "ngram": {
+  "human_anchor_median": 0.0026,
+  "machine_same_scene_median": 0.0069,
+  "machine_cross_scene_median": 0.006,
+  "by_scene_device": {
+   "1/N13": 0.0067,
+   "1/N14": 0.0064,
+   "2/N13": 0.0056,
+   "2/N14": 0.0068,
+   "3/N13": 0.0066,
+   "3/N14": 0.008,
+   "4/N13": 0.0071,
+   "4/N14": 0.0084,
+   "5/N13": 0.0113,
+   "5/N14": 0.0112
+  },
+  "caveat": "人锚无场景标签；同场景口径不可直接比，跨场景才是同尺"
+ }
+}

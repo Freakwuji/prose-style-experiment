@@ -89,6 +89,26 @@ def main() -> int:
     print("\n真人锚段（刘慈欣 40 段两两）：中位 %.3f，最近邻中位 %.3f" % (hm, hnn))
     mm, mnn = pair_stats(all_sets[:40])
     print("机器稿（同 40 份规模）：中位 %.3f，最近邻中位 %.3f" % (mm, mnn))
+
+    # 同口径对比：人锚 40 段是**跨场景**滑动切窗，机器的「同场景」对里共享同一个场景前提，
+    # 两者不是同一把尺。公平的读法是拿「机器跨场景」与人锚比，同场景只作为上界参考。
+    print("\n同口径（都跨场景）：人锚 %.3f  vs  机器跨场景 %.3f  vs  机器同场景 %.3f–%.3f"
+          % (hm, st.median(cross), min(v[0] for v in [pair_stats(s) for s in by.values()]),
+             max(v[0] for v in [pair_stats(s) for s in by.values()])))
+
+    if "--json" in sys.argv:
+        import json as _j
+        scene_med = {("%s/%s" % (sc, dev.upper())): round(pair_stats(sets)[0], 4)
+                     for (sc, dev), sets in sorted(by.items())}
+        p = ROOT / "results" / "pool_sensitivity.json"
+        cur = _j.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+        cur["ngram"] = {"human_anchor_median": round(hm, 4),
+                        "machine_same_scene_median": round(st.median(list(scene_med.values())), 4),
+                        "machine_cross_scene_median": round(st.median(cross), 4),
+                        "by_scene_device": scene_med,
+                        "caveat": "人锚无场景标签；同场景口径不可直接比，跨场景才是同尺"}
+        p.write_text(_j.dumps(cur, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("→ results/pool_sensitivity.json（ngram 段）")
     return 0
 
 
