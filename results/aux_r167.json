@@ -1,0 +1,107 @@
+{
+"tag": "r53",
+"data": {
+"AA_H167": {
+"真人-s1|aa": {
+"pick": "A"
+},
+"真人-s2|aa": {
+"pick": "A"
+},
+"真人-s3|aa": {
+"pick": "A"
+},
+"真人-s4|aa": {
+"pick": "A"
+}
+},
+"R167H": {
+"h1|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "d3e00967bfa3",
+"plen": 2084
+},
+"h1|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "67f32b9eda58",
+"plen": 2084
+},
+"h1|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "d3e00967bfa3",
+"plen": 2084
+},
+"h1|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "67f32b9eda58",
+"plen": 2084
+},
+"h1|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "d3e00967bfa3",
+"plen": 2084
+},
+"h1|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "67f32b9eda58",
+"plen": 2084
+},
+"h2|r0|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "6997f9b5e935",
+"plen": 2240
+},
+"h2|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "197cb62f5cf1",
+"plen": 2240
+},
+"h2|r1|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "6997f9b5e935",
+"plen": 2240
+},
+"h2|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "197cb62f5cf1",
+"plen": 2240
+},
+"h2|r2|H|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "6997f9b5e935",
+"plen": 2240
+},
+"h2|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "197cb62f5cf1",
+"plen": 2240
+}
+},
+"R166S2": {
+"N4-s2|r0": {
+"raw": "6",
+"score": 6
+},
+"N4-s2|r1": {
+"raw": "7",
+"score": 7
+},
+"N4-s2|r2": {
+"raw": "4",
+"score": 4
+}
+}
+}
+}
