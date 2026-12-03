@@ -6,11 +6,14 @@
   · 判读口径：配对结果必须报 @A / @B（翻默认）/ 合计；零翻默认 = 无信息 ≠ 相当（§27.5、§33.3）。
   · H 帧禁止用于「像不像人写」的判断（方向与人评相反，§27.9、§38）。
   · 缺陷闸门 A>2.5、Dc>3 仅作硬异常拦截，不是质量分（§28）。
+  · 【R194 新增】绝对分本身在「中间质量」文本上有 ±1 的请求级噪声（s3 六次得 6,7,7,5,5,5，极差 2），
+    而「明显好」的文本极稳（s1 六次全 9，极差 0）。因此缺口判定不能只看均值，必须看两篇的分数区间：
+    区间重叠 ⇒ 不确定，直接人评。
 
 用法：
   python -X utf8 code/aux_accept.py <文本A> <文本B> [--reps 3] [--gap 2.0]
 
-流程（共 6 + 6 = 12 次判者调用）：
+流程（默认 8 + 6 = 14 次判者调用）：
   1) 绝对 L 打分：每篇 reps 次取均值；
   2) 缺口 = |均分A - 均分B|；若 < gap 阈值 → 直接判「分辨率不足，请人评」，**不花配对调用的钱**；
   3) 否则 L 帧成对比较：2 序 × 3 重复 = 6 次，报 @A / @B / 合计；
@@ -40,7 +43,7 @@ def parse_int(t: str):
     return int(m.group(1)) if m else None
 
 
-def abs_score(doc, key: str, text: str, reps: int) -> float | None:
+def abs_vals(doc, key: str, text: str, reps: int) -> list[int]:
     vals = []
     for i in range(reps):
         k = f"{key}|abs|{i}"
@@ -50,6 +53,11 @@ def abs_score(doc, key: str, text: str, reps: int) -> float | None:
         v = P.get(doc, "ABS", k).get("v")
         if isinstance(v, int):
             vals.append(v)
+    return vals
+
+
+def abs_score(doc, key: str, text: str, reps: int) -> float | None:
+    vals = abs_vals(doc, key, text, reps)
     return sum(vals) / len(vals) if vals else None
 
 
@@ -63,7 +71,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("a")
     ap.add_argument("b")
-    ap.add_argument("--reps", type=int, default=3)
+    ap.add_argument("--reps", type=int, default=4)
     ap.add_argument("--gap", type=float, default=2.0)
     args = ap.parse_args()
 
@@ -78,18 +86,33 @@ def main() -> None:
     print("【发现】H 帧禁止用于「像不像人写」的判断（方向与人评相反：§27.9/§38）")
     print("=" * 68)
 
-    sa, sb = abs_score(doc, "A", ta, args.reps), abs_score(doc, "B", tb, args.reps)
-    if sa is None or sb is None:
+    va, vb = abs_vals(doc, "A", ta, args.reps), abs_vals(doc, "B", tb, args.reps)
+    if not va or not vb:
         print("❌ 绝对打分解析失败，终止。")
         return
+    sa, sb = sum(va) / len(va), sum(vb) / len(vb)
     gap = abs(sa - sb)
-    print(f"\n① 绝对 L 打分：A = {sa:.2f}、B = {sb:.2f}（各 {args.reps} 次）⇒ 缺口 {gap:.2f}")
+    ra, rb = max(va) - min(va), max(vb) - min(vb)
+    hi_a = sa > sb
+    top = (min(va), max(va)) if hi_a else (min(vb), max(vb))
+    low = (min(vb), max(vb)) if hi_a else (min(va), max(va))
+    print(f"\n① 绝对 L 打分（各 {args.reps} 次）：")
+    print(f"   A = {sa:.2f} {sorted(va)} 极差 {ra}")
+    print(f"   B = {sb:.2f} {sorted(vb)} 极差 {rb}")
+    print(f"   缺口 {gap:.2f}")
 
     if gap < args.gap:
         print(f"② 缺口 {gap:.2f} < 阈值 {args.gap} ⇒ **分辨率不足**：L 帧在此缺口上必给零翻（§36），")
         print("   不做成对比较（省下配对调用）。结论：**无法用 L 帧判定这两篇，请人评。**")
         return
-    print(f"② 缺口 {gap:.2f} ≥ 阈值 {args.gap} ⇒ 进入成对比较")
+
+    overlap = top[0] <= low[1]
+    print(f"② 区间检验：高分组 {top} 与低分组 {low} {'**重叠**' if overlap else '不重叠'}")
+    if overlap:
+        print("   ⇒ **边界不确定**（R194：中间质量文本的绝对分极差可达 2），")
+        print("   缺口可能被噪声造出。不做成对比较，结论：**请人评**。")
+        return
+    print(f"   缺口 {gap:.2f} ≥ 阈值 {args.gap} 且区间不重叠 ⇒ 进入成对比较")
 
     pairs = [(f"p|r{rep}", ta, tb) for rep in range(3)]
     P.run(doc, "ACC", pairs, {"L": L}, "deepseek-flash", "左臂=A 文本")
