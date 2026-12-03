@@ -1,0 +1,11 @@
+{
+ "file": "s1c02.md",
+ "tag": "r27",
+ "skel": "conn1",
+ "fill": "dense,charhook,nosim,nobare,nb2,oneclause,figquota2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 511,
+ "seconds": 5.5,
+ "generated_at": "2026-12-03T23:46:42+0800"
+}

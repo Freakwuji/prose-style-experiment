@@ -1,0 +1,11 @@
+{
+ "file": "s1c05.md",
+ "tag": "r29",
+ "skel": "conn1",
+ "fill": "dense,charhook,nosim,nobare,nb2,oneclause,short2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 565,
+ "seconds": 5.1,
+ "generated_at": "2026-12-03T23:49:28+0800"
+}

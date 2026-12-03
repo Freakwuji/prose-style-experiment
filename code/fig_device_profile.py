@@ -45,7 +45,9 @@ def m8(texts):
 
 hum = m8([t if isinstance(t, str) else t[1] for t in human_anchors()])
 n13 = m8([read(f) for f in sorted(Path("results/pool_200").glob("s*n13_*.md"))])
-pool = [read(f) for t in ("r23", "r25") for f in sorted(Path("results/pool_n19", t).glob("s*c*.md"))]
+import sys as _sys
+_tags = _sys.argv[1:] or ["r26", "r29", "r30"]
+pool = [read(f) for t in _tags for f in sorted(Path("results/pool_n19", t).glob("s*c*.md"))]
 dev = m8(pool)
 
 KEYS = ["O3c", "O3", "S1", "C3", "C2", "C6", "C", "Bc"]
@@ -97,7 +99,7 @@ sd = [sim(dev[k], hum[k]) for k in KEYS]
 ax.barh([y + .21 for y in ys], s13, height=.36, color="#c2c2c2", edgecolor="#8a8a8a",
         label="N13 baseline (100 drafts)")
 ax.barh([y - .21 for y in ys], sd, height=.36, color="#2f6fb2", edgecolor="#1b4b7d",
-        label="N19 device r23+r25 (70 drafts)")
+        label="N19 device %s (%d drafts)" % ("+".join(_tags), len(pool)))
 ax.axvline(100, color="#1f4e9c", ls="--", lw=1.1)
 ax.text(101, ys[0] + .05, "human", fontsize=7, color="#1f4e9c", va="center", rotation=90)
 
@@ -116,7 +118,7 @@ ax.legend(fontsize=7.5, loc="center right", bbox_to_anchor=(1.0, 0.30), framealp
 ax.grid(axis="x", alpha=.25, linestyle=":")
 fig.tight_layout()
 fig.savefig("results/fig_device_profile.png")
-json.dump({"human": hum, "n13": n13, "device_r23_r25": dev,
+json.dump({"human": hum, "n13": n13, "device": dev, "tags": _tags, "n": len(pool),
            "similarity": {k: {"n13": round(sim(n13[k], hum[k]), 1), "device": round(sim(dev[k], hum[k]), 1),
                               "tag": tag(dev[k], hum[k])} for k in KEYS}},
           open("results/device_profile.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
