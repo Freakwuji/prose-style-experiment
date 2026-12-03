@@ -1,0 +1,359 @@
+{
+ "r26": {
+  "human": {
+   "n": 195,
+   "median_inband": 11,
+   "pass_pct": 77.4
+  },
+  "transforms": {
+   "原稿": {
+    "n": 200,
+    "median_inband": 10.0,
+    "pass_pct": 51.5,
+    "reach_human_median_pct": 24.0
+   },
+   "合并句对": {
+    "n": 199,
+    "median_inband": 8,
+    "pass_pct": 11.1,
+    "reach_human_median_pct": 2.0
+   },
+   "句首加连接": {
+    "n": 200,
+    "median_inband": 9.0,
+    "pass_pct": 45.0,
+    "reach_human_median_pct": 21.0
+   },
+   "句子打乱": {
+    "n": 200,
+    "median_inband": 9.0,
+    "pass_pct": 49.5,
+    "reach_human_median_pct": 21.0
+   },
+   "长句拆两半": {
+    "n": 200,
+    "median_inband": 9.0,
+    "pass_pct": 45.0,
+    "reach_human_median_pct": 16.0
+   },
+   "改换行(4句/段)": {
+    "n": 200,
+    "median_inband": 8.5,
+    "pass_pct": 22.0,
+    "reach_human_median_pct": 6.5
+   },
+   "删引号": {
+    "n": 200,
+    "median_inband": 9.0,
+    "pass_pct": 37.0,
+    "reach_human_median_pct": 10.0
+   }
+  },
+  "worst": "句子打乱"
+ },
+ "r27": {
+  "matrix": {
+   "合并句对": {
+    "n_para": 0.0,
+    "para_mean": 0.0,
+    "comma_per_sent": 1.95,
+    "sent_cv": 1.63,
+    "short4_pct": 0.87,
+    "quote_pct": -0.0,
+    "quote_len": 0.02,
+    "sim_per1k": -0.0,
+    "three_short": -0.1,
+    "para_end_ratio": 0.23,
+    "para_end_cv": -0.1,
+    "para_end_pron%": 0.35,
+    "para_end_short10%": -0.3
+   },
+   "句首加连接": {
+    "n_para": 0.0,
+    "para_mean": 0.02,
+    "comma_per_sent": -0.05,
+    "sent_cv": -0.0,
+    "short4_pct": 0.0,
+    "quote_pct": -0.01,
+    "quote_len": 0.0,
+    "sim_per1k": -0.01,
+    "three_short": 0.55,
+    "para_end_ratio": 0.15,
+    "para_end_cv": 0.4,
+    "para_end_pron%": 0.35,
+    "para_end_short10%": 0.35
+   },
+   "句子打乱": {
+    "n_para": -0.22,
+    "para_mean": 0.05,
+    "comma_per_sent": -0.01,
+    "sent_cv": -0.0,
+    "short4_pct": -0.03,
+    "quote_pct": 0.34,
+    "quote_len": 0.13,
+    "sim_per1k": 0.0,
+    "three_short": -0.04,
+    "para_end_ratio": 0.09,
+    "para_end_cv": 0.06,
+    "para_end_pron%": 0.35,
+    "para_end_short10%": 0.1
+   },
+   "长句拆两半": {
+    "n_para": 0.0,
+    "para_mean": 0.0,
+    "comma_per_sent": 0.03,
+    "sent_cv": 0.08,
+    "short4_pct": -0.02,
+    "quote_pct": 0.0,
+    "quote_len": -0.0,
+    "sim_per1k": 0.0,
+    "three_short": -0.04,
+    "para_end_ratio": 0.01,
+    "para_end_cv": -0.05,
+    "para_end_pron%": 0.0,
+    "para_end_short10%": -0.01
+   },
+   "改换行(4句/段)": {
+    "n_para": 1.22,
+    "para_mean": 0.16,
+    "comma_per_sent": -0.01,
+    "sent_cv": 0.0,
+    "short4_pct": 0.0,
+    "quote_pct": 0.0,
+    "quote_len": 0.0,
+    "sim_per1k": 0.0,
+    "three_short": 0.0,
+    "para_end_ratio": -0.35,
+    "para_end_cv": -0.06,
+    "para_end_pron%": 0.0,
+    "para_end_short10%": -0.29
+   },
+   "删引号": {
+    "n_para": 0.0,
+    "para_mean": -0.02,
+    "comma_per_sent": -0.01,
+    "sent_cv": 0.0,
+    "short4_pct": 0.0,
+    "quote_pct": -0.27,
+    "quote_len": 0.0,
+    "sim_per1k": 0.01,
+    "three_short": 0.05,
+    "para_end_ratio": -0.26,
+    "para_end_cv": 0.14,
+    "para_end_pron%": 0.57,
+    "para_end_short10%": -0.3
+   }
+  },
+  "mobility": {
+   "n_para": 1.22,
+   "para_mean": 0.16,
+   "comma_per_sent": 1.95,
+   "sent_cv": 1.63,
+   "short4_pct": 0.87,
+   "quote_pct": 0.34,
+   "quote_len": 0.13,
+   "sim_per1k": 0.01,
+   "three_short": 0.55,
+   "para_end_ratio": 0.35,
+   "para_end_cv": 0.4,
+   "para_end_pron%": 0.57,
+   "para_end_short10%": 0.35
+  },
+  "top_movers": [
+   "comma_per_sent",
+   "sent_cv",
+   "n_para",
+   "short4_pct",
+   "para_end_pron%"
+  ],
+  "most_stable": [
+   "para_end_short10%",
+   "quote_pct",
+   "para_mean",
+   "quote_len",
+   "sim_per1k"
+  ]
+ },
+ "r28": {
+  "ranked": [
+   {
+    "axis": "quote_len",
+    "auc": 0.744,
+    "mobility": 0.13
+   },
+   {
+    "axis": "para_end_ratio",
+    "auc": 0.845,
+    "mobility": 0.35
+   },
+   {
+    "axis": "quote_pct",
+    "auc": 0.795,
+    "mobility": 0.34
+   },
+   {
+    "axis": "sim_per1k",
+    "auc": 0.596,
+    "mobility": 0.01
+   },
+   {
+    "axis": "three_short",
+    "auc": 0.859,
+    "mobility": 0.55
+   },
+   {
+    "axis": "para_mean",
+    "auc": 0.586,
+    "mobility": 0.16
+   },
+   {
+    "axis": "para_end_short10%",
+    "auc": 0.679,
+    "mobility": 0.35
+   },
+   {
+    "axis": "para_end_cv",
+    "auc": 0.587,
+    "mobility": 0.4
+   },
+   {
+    "axis": "short4_pct",
+    "auc": 0.783,
+    "mobility": 0.87
+   },
+   {
+    "axis": "para_end_pron%",
+    "auc": 0.537,
+    "mobility": 0.57
+   },
+   {
+    "axis": "n_para",
+    "auc": 0.785,
+    "mobility": 1.22
+   },
+   {
+    "axis": "sent_cv",
+    "auc": 0.571,
+    "mobility": 1.63
+   },
+   {
+    "axis": "comma_per_sent",
+    "auc": 0.592,
+    "mobility": 1.95
+   }
+  ],
+  "robust": [
+   "para_end_ratio",
+   "para_mean",
+   "para_end_cv",
+   "n_para"
+  ]
+ },
+ "r29": {
+  "human": {
+   "gate13": 77.4,
+   "paid": 51.8,
+   "robust": 41.5
+  },
+  "robust": [
+   "para_end_ratio",
+   "para_mean",
+   "para_end_cv",
+   "n_para"
+  ],
+  "free_axes": [
+   "short4_pct",
+   "quote_pct",
+   "quote_len",
+   "sim_per1k",
+   "three_short",
+   "para_end_pron%",
+   "para_end_short10%"
+  ],
+  "transforms": {
+   "原稿": {
+    "gate13": 51.5,
+    "paid": 23.0,
+    "robust": 24.0,
+    "robust+guard": 24.0,
+    "guard_only": 100.0
+   },
+   "合并句对": {
+    "gate13": 11.0,
+    "paid": 6.5,
+    "robust": 19.5,
+    "robust+guard": 11.0,
+    "guard_only": 45.0
+   },
+   "句首加连接": {
+    "gate13": 45.0,
+    "paid": 27.0,
+    "robust": 20.0,
+    "robust+guard": 3.0,
+    "guard_only": 24.0
+   },
+   "句子打乱": {
+    "gate13": 49.5,
+    "paid": 19.0,
+    "robust": 18.0,
+    "robust+guard": 18.0,
+    "guard_only": 100.0
+   },
+   "长句拆两半": {
+    "gate13": 45.0,
+    "paid": 15.0,
+    "robust": 22.0,
+    "robust+guard": 22.0,
+    "guard_only": 100.0
+   },
+   "改换行(4句/段)": {
+    "gate13": 22.0,
+    "paid": 5.0,
+    "robust": 0.5,
+    "robust+guard": 0.5,
+    "guard_only": 100.0
+   },
+   "删引号": {
+    "gate13": 37.0,
+    "paid": 16.5,
+    "robust": 9.0,
+    "robust+guard": 9.0,
+    "guard_only": 100.0
+   }
+  }
+ },
+ "r30": {
+  "most_gameable_transform": "句子打乱",
+  "pass_pct_original": 51.5,
+  "pass_pct_worst": 49.5,
+  "robust_set": [
+   "para_end_ratio",
+   "para_mean",
+   "para_end_cv",
+   "n_para"
+  ],
+  "human_gate13": 77.4,
+  "human_robust": 41.5
+ },
+ "meta": {
+  "seed": 20261203,
+  "pass_count": 10,
+  "axes": [
+   "n_para",
+   "para_mean",
+   "comma_per_sent",
+   "sent_cv",
+   "short4_pct",
+   "quote_pct",
+   "quote_len",
+   "sim_per1k",
+   "three_short",
+   "para_end_ratio",
+   "para_end_cv",
+   "para_end_pron%",
+   "para_end_short10%"
+  ],
+  "n_human": 200,
+  "n_machine": 200
+ }
+}
