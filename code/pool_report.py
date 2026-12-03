@@ -80,6 +80,12 @@ def main() -> int:
                 keys.update(json.loads(kf.read_text(encoding="utf-8")))
         rows = run_sql("select uid,item,pick,ord,tag from eval_answers "
                        "where tag like 'pool%' order by id")
+        # 只保留本 wave 答案键里有的条目：wave=3 时旧 wave1/2 的票不该混进来
+        # （早先这里没过滤，reads 出「34 条票」但按装置只有 14 条，看着像矛盾）
+        n_all = len(rows)
+        rows = [r for r in rows if r["item"] in keys]
+        if n_all != len(rows):
+            print("（库里另有 %d 条旧 wave 的票，不属于本次 wave，已排除）" % (n_all - len(rows)))
         print("池：变体 %s，组 %d，答案键 %d（wave=%s）"
               % ("/".join(use), len(idx), len(keys), a.wave))
     else:
@@ -90,7 +96,9 @@ def main() -> int:
         keys = json.loads(single.read_text(encoding="utf-8"))
         rows = run_sql("select uid,item,pick,ord,tag from eval_answers "
                        "where tag='%s' order by id" % a.tag)
-    print("原始判断 %d 条，评者 %d 人" % (len(rows), len({r["uid"] for r in rows})))
+    n_h7 = sum(1 for r in rows if idx.get(r["item"], {}).get("instrument") == "h7")
+    print("原始判断 %d 条（其中 h7 固定题 %d 条），评者 %d 人"
+          % (len(rows), n_h7, len({r["uid"] for r in rows})))
     if not rows:
         print("还没有票。分享链接：…/eval/pool/")
 
@@ -99,10 +107,14 @@ def main() -> int:
     dev_u = defaultdict(set)
     uid_pick = defaultdict(lambda: Counter())      # uid → 该人的机器/人类 票数（按人聚合用）
     bad = 0
+    h7_votes = 0
     for r in rows:
         it = r["item"]
         k = keys.get(it)
         if not k:
+            continue
+        if idx.get(it, {}).get("instrument") == "h7":   # h7 固定题不混进池的装置表
+            h7_votes += 1
             continue
         # 库里 pick 存的是**页面位置**「甲/乙」，不是边名；ord（'0'/'1' 字符串）决定该次展示甲乙是否对调。
         # 还原统一走 h6_summary.resolve（h7_report.py 用的同一条权威实现），别在本文件自己拼：
@@ -120,6 +132,8 @@ def main() -> int:
         uid_pick[u][side] += 1
     if bad:
         print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)
+    if h7_votes:
+        print("另有 %d 票落在 h7 嵌入组（4 组固定题），读数见 `code/h7_from_pool.py`" % h7_votes)
 
     by_dev = defaultdict(lambda: Counter())
     by_scene = defaultdict(lambda: Counter())
