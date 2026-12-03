@@ -1,0 +1,201 @@
+{
+"tag": "r53",
+"data": {
+"AA_H189": {
+"刘|r0": {
+"pick": "A"
+},
+"刘|r1": {
+"pick": "B"
+},
+"何|r0": {
+"pick": "A"
+},
+"何|r1": {
+"pick": "A"
+}
+},
+"R189H": {
+"何|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a75749a1d669",
+"plen": 1647
+},
+"何|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "32f7a92b2c1c",
+"plen": 1647
+},
+"何|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a75749a1d669",
+"plen": 1647
+},
+"何|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "32f7a92b2c1c",
+"plen": 1647
+},
+"何|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "a75749a1d669",
+"plen": 1647
+},
+"何|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "32f7a92b2c1c",
+"plen": 1647
+},
+"王|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "10a0e946d558",
+"plen": 1647
+},
+"王|r0|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "62ca41a4ba19",
+"plen": 1647
+},
+"王|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "10a0e946d558",
+"plen": 1647
+},
+"王|r1|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "62ca41a4ba19",
+"plen": 1647
+},
+"王|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "10a0e946d558",
+"plen": 1647
+},
+"王|r2|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "62ca41a4ba19",
+"plen": 1647
+},
+"韩|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "9170dc105319",
+"plen": 1647
+},
+"韩|r0|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "5e2ab19f224c",
+"plen": 1647
+},
+"韩|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "9170dc105319",
+"plen": 1647
+},
+"韩|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "5e2ab19f224c",
+"plen": 1647
+},
+"韩|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "9170dc105319",
+"plen": 1647
+},
+"韩|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "5e2ab19f224c",
+"plen": 1647
+},
+"王2|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "12d94dfbe84c",
+"plen": 1647
+},
+"王2|r0|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "f9874fabbdfc",
+"plen": 1647
+},
+"王2|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "12d94dfbe84c",
+"plen": 1647
+},
+"王2|r1|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "f9874fabbdfc",
+"plen": 1647
+},
+"王2|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "12d94dfbe84c",
+"plen": 1647
+},
+"王2|r2|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "f9874fabbdfc",
+"plen": 1647
+},
+"韩2|r0|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "504edbbbec64",
+"plen": 1647
+},
+"韩2|r0|H|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7ddc9835afe6",
+"plen": 1647
+},
+"韩2|r1|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "504edbbbec64",
+"plen": 1647
+},
+"韩2|r1|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "7ddc9835afe6",
+"plen": 1647
+},
+"韩2|r2|H|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "504edbbbec64",
+"plen": 1647
+},
+"韩2|r2|H|BA": {
+"pick": "A",
+"left_is_A": false,
+"sha": "7ddc9835afe6",
+"plen": 1647
+}
+}
+}
+}
