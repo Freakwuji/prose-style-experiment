@@ -1,0 +1,92 @@
+{
+ "device": "results/prompts_r106/s1n17.txt",
+ "variant": "broad",
+ "rows": [
+  {
+   "file": "s1_r1701.md",
+   "n_cjk": 1560,
+   "anad": 4.49,
+   "e_per1k": 0.0,
+   "s_ratio": 0.0963,
+   "m_per1k": 1.92,
+   "h_inband": 10,
+   "seconds": 14.4
+  },
+  {
+   "file": "s1_r1702.md",
+   "n_cjk": 1375,
+   "anad": 1.45,
+   "e_per1k": 0.0,
+   "s_ratio": 0.0769,
+   "m_per1k": 0.73,
+   "h_inband": 10,
+   "seconds": 13.2
+  },
+  {
+   "file": "s1_r1703.md",
+   "n_cjk": 1085,
+   "anad": 2.76,
+   "e_per1k": 0.0,
+   "s_ratio": 0.0615,
+   "m_per1k": 0.92,
+   "h_inband": 11,
+   "seconds": 15.7
+  },
+  {
+   "file": "s1_r1704.md",
+   "n_cjk": 1289,
+   "anad": 3.1,
+   "e_per1k": 0.0,
+   "s_ratio": 0.0581,
+   "m_per1k": 3.1,
+   "h_inband": 13,
+   "seconds": 12.1
+  }
+ ],
+ "stamp": [
+  {
+   "file": "s1_r1701.md",
+   "model": "deepseek-flash",
+   "temperature": 0.85,
+   "seed": 1701,
+   "device": "results/prompts_r106/s1n17.txt",
+   "prompt_sha16": "6fd7e2d1d45ea28f"
+  },
+  {
+   "file": "s1_r1702.md",
+   "model": "deepseek-flash",
+   "temperature": 0.85,
+   "seed": 1702,
+   "device": "results/prompts_r106/s1n17.txt",
+   "prompt_sha16": "6fd7e2d1d45ea28f"
+  },
+  {
+   "file": "s1_r1703.md",
+   "model": "deepseek-flash",
+   "temperature": 0.85,
+   "seed": 1703,
+   "device": "results/prompts_r106/s1n17.txt",
+   "prompt_sha16": "6fd7e2d1d45ea28f"
+  },
+  {
+   "file": "s1_r1704.md",
+   "model": "deepseek-flash",
+   "temperature": 0.85,
+   "seed": 1704,
+   "device": "results/prompts_r106/s1n17.txt",
+   "prompt_sha16": "6fd7e2d1d45ea28f"
+  }
+ ],
+ "baseline_r103": {
+  "mean": 3.27,
+  "min": 0.0,
+  "max": 9.36,
+  "over": "2/7"
+ },
+ "r106": {
+  "mean": 2.95,
+  "min": 1.45,
+  "max": 4.49,
+  "over": "1/4"
+ }
+}
