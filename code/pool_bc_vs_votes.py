@@ -88,10 +88,15 @@ def main() -> int:
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
 
-    idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))["index"]
+    idx = {}
+    for f in ("pool_index.json", "pool_index_v2.json", "pool_index_v3.json"):
+        p = ROOT / "results" / f
+        if p.exists():
+            idx.update(json.loads(p.read_text(encoding="utf-8"))["index"])
     keys = {}
-    for f in (ROOT / "results" / "eval_keys").glob("pool_v*.json"):
-        keys.update(json.loads(f.read_text(encoding="utf-8")))
+    for d in ("eval_keys", "eval_keys_v2", "eval_keys_v3"):
+        for f in (ROOT / "results" / d).glob("pool*_v*.json"):
+            keys.update(json.loads(f.read_text(encoding="utf-8")))
 
     rows = rows_of("select uid,item,pick,ord from eval_answers where tag like 'pool%'")
     per, bad = count_by_item(rows, keys)

@@ -1,7 +1,17 @@
 {
- "rows": 0,
- "by_device": {},
- "by_scene": {},
- "items_seen": 0,
+ "rows": 20,
+ "by_device": {
+  "N14": {
+   "机器": 0,
+   "人类": 20
+  }
+ },
+ "by_scene": {
+  "末班车厢": {
+   "机器": 0,
+   "人类": 20
+  }
+ },
+ "items_seen": 10,
  "items_once": 0
 }

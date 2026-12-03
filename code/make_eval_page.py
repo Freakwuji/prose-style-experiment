@@ -59,6 +59,14 @@ border:1px solid var(--line);border-radius:10px;background:#fcfcfd;
 padding:14px 10px;font-size:16px;font-weight:600;cursor:pointer}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn:disabled{opacity:.45}
+.why{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0;padding:10px 12px;
+background:#f4f7ff;border:1px solid #d8e2f8;border-radius:10px}
+.why[hidden]{display:none}
+.why .whylab{flex:0 0 100%;font-size:13px;color:#3b4a66}
+.why button{appearance:none;border:1px solid #c9d6f0;background:#fff;border-radius:999px;
+padding:7px 12px;font-size:14px;cursor:pointer;color:#1b1b1f}
+.why button:disabled{opacity:.45}
+.why button:active{background:#e8efff}
 .bar{height:4px;background:#eee;border-radius:2px;overflow:hidden;margin:10px 0 18px}
 .bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
 .muted{color:var(--muted);font-size:14px}
@@ -129,7 +137,8 @@ function item(){
   <div class="lbl">乙</div><div class="box" data-side="乙"></div>
   <textarea class="sidenote" data-side="乙" placeholder="乙段：整体印象或哪里不像人写的（选填）"></textarea>
   <div class="btns"><button class="btn primary" data-p="甲">选 甲</button>
-  <button class="btn" data-p="乙">选 乙</button></div>`;
+  <button class="btn" data-p="乙">选 乙</button></div>
+  <div class="why" data-why hidden><span class="whylab">哪里露馅的？（点一下就下一组，不点也行）</span><button data-w="排比堆叠">排比堆叠</button><button data-w="无主语">无主语</button><button data-w="省虚词（着/了）">省虚词</button><button data-w="比喻怪">比喻怪</button><button data-w="逻辑断">逻辑断</button><button data-w="说不清">说不清</button><button data-w="跳过">跳过</button></div>`;
   ANNO.mount(app.querySelector('.box[data-side="甲"]'), it.id+'|甲', '第'+(st.idx+1)+'组 · 甲', left.text);
   ANNO.mount(app.querySelector('.box[data-side="乙"]'), it.id+'|乙', '第'+(st.idx+1)+'组 · 乙', right.text);
   // 每段一个段评框：输入即存草稿（换题/刷新都不丢）
@@ -141,16 +150,28 @@ function item(){
   });
   tick = Date.now();
   app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{
+    const pick = b.dataset.p;
     const noteOf = side => ((st.notes||{})[it.id+'|'+side]||'').trim();
-    const ms = Date.now()-tick;
-    const ans = {pid:it.id, pick:b.dataset.p, order:f, ms:ms,
-                 notes:{甲:noteOf('甲').slice(0,300), 乙:noteOf('乙').slice(0,300)}};
-    st.ans.push(ans);
-    if (window.WFDB) WFDB.pushAnswers([{item:it.id, pick:b.dataset.p, ord:f, ms:ms,
-                                        note_a:ans.notes['甲'], note_b:ans.notes['乙']}]);
-    st.idx++;save(st);
+    const ms = Date.now()-tick;              // 判断用时：只算「读到点选」，不含勾标签
+    const whyEl = app.querySelector('[data-why]');
+    let done = false;
+    const finish = (why) => {
+      if (done) return; done = true;
+      const w = (why && why !== '跳过') ? String(why).slice(0,40) : '';
+      const ans = {pid:it.id, pick:pick, order:f, ms:ms, why:w,
+                   notes:{甲:noteOf('甲').slice(0,300), 乙:noteOf('乙').slice(0,300)}};
+      st.ans.push(ans);
+      if (window.WFDB) WFDB.pushAnswers([{item:it.id, pick:pick, ord:f, ms:ms, why:w,
+                                          note_a:ans.notes['甲'], note_b:ans.notes['乙']}]);
+      st.idx++;save(st);
+      app.querySelectorAll('[data-p],[data-w]').forEach(x=>x.disabled=true);
+      setTimeout(item,160);
+    };
     app.querySelectorAll('[data-p]').forEach(x=>x.disabled=true);
-    setTimeout(item,160);
+    if (!whyEl) { finish(''); return; }
+    whyEl.hidden = false;                    // 选完再露标签，不干扰判断
+    whyEl.querySelectorAll('[data-w]').forEach(c=>c.onclick=()=>finish(c.dataset.w));
+    setTimeout(()=>finish(''), 6000);        // 不勾也自动往下走，绝不卡住评者
   });
   window.scrollTo(0,0);
 }

@@ -139,7 +139,8 @@
         ms: (a.ms === 0 || a.ms) ? Math.round(a.ms) : null,
         note: String(a.note || '').slice(0, 200),
         note_a: String(a.note_a || '').slice(0, 300),
-        note_b: String(a.note_b || '').slice(0, 300)
+        note_b: String(a.note_b || '').slice(0, 300),
+        why: String(a.why || '').slice(0, 40)
       })) added++;
     });
     if (!added) return;

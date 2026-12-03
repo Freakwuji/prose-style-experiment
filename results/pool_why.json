@@ -1,0 +1,22 @@
+{
+ "rows": 20,
+ "people": 2,
+ "groups": 10,
+ "bad": 0,
+ "machine": 0,
+ "human": 20,
+ "saturated_groups": 10,
+ "comparable_groups": 10,
+ "by_tag": {
+  "pool_v19": {
+   "票": 20
+  }
+ },
+ "by_variant": {
+  "v19": {
+   "票": 20
+  }
+ },
+ "why": {},
+ "ms_median": 2230
+}
