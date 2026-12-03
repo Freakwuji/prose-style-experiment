@@ -487,8 +487,8 @@
   "note": "640 vs 625 = 195 段 vs 200 段；引用时报样本量"
  },
  "r84": {
-  "batches": 38,
-  "rounds": 190,
+  "batches": 39,
+  "rounds": 195,
   "claims": 53,
   "n_bad": 0
  },
