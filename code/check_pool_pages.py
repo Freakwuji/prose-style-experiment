@@ -63,15 +63,21 @@ def main() -> int:
         if len(spec["pairs"]) != idx["per_variant"]:
             fail("v%02d 组数 %d" % (v, len(spec["pairs"])))
         metas = [items.get(p["id"], {}) for p in spec["pairs"]]
-        scenes = {m.get("scene", "?") for m in metas}
-        devs = {m.get("device", "?") for m in metas}
+        scenes = {m.get("scene", "?") for m in metas if m.get("instrument") != "h7"}
+        devs = {m.get("device", "?") for m in metas if m.get("instrument") != "h7"}
         scene_spread.append((v, len(scenes), len(devs)))
         if a.min_scenes and len(scenes) < a.min_scenes:
             fail("v%02d 只有 %d 个场景（要求 ≥%d）" % (v, len(scenes), a.min_scenes))
         if a.min_scenes and len(devs) < 2:
             fail("v%02d 只含单一装置 %s" % (v, devs))
+        if idx.get("with_h7"):
+            hp = [m.get("h7_pair") for m in metas if m.get("instrument") == "h7"]
+            if sorted(hp) != ["p1", "p2", "p3", "p4"]:
+                fail("v%02d 的 h7 组不齐：%s" % (v, hp))
         for p in spec["pairs"]:
-            seen[p["id"]] += 1
+            meta = items.get(p["id"], {})
+            if meta.get("instrument") != "h7":      # h7 组是每变体重复的固定题，不参与唯一性
+                seen[p["id"]] += 1
             na = len(CJK.findall(p["a"]["text"]))
             nb = len(CJK.findall(p["b"]["text"]))
             lens.append((p["id"], na, nb, abs(na - nb) / max(na, nb)))
@@ -92,7 +98,7 @@ def main() -> int:
                 fail("v%02d 页面泄漏臂名 %s" % (v, real))
 
     dup = [k for k, c in seen.items() if c > 1]
-    miss = set(items) - set(seen)
+    miss = {k for k, m in items.items() if m.get("instrument") != "h7"} - set(seen)
     print("② 重复 %d 个、遗漏 %d 个" % (len(dup), len(miss)))
     if dup:
         fail("重复：%s" % dup[:5])
@@ -116,6 +122,8 @@ def main() -> int:
             spec = json.loads((specs_dir / ((a.tag_fmt % v) + ".json")).read_text(encoding="utf-8"))
             for p in spec["pairs"]:
                 meta = items.get(p["id"], {})
+                if meta.get("instrument") == "h7":
+                    continue
                 sc = meta.get("scene", "?")
                 seen_txt.setdefault(sc, []).append(grams(p["a"]["text"]))
         print("⑤ 同场景同质度（两两 3-gram 中位，上限 %.3f）" % a.max_scene_sim)

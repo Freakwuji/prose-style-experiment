@@ -15,6 +15,7 @@
 from __future__ import annotations
 
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -91,6 +92,7 @@ def main() -> int:
     ap.add_argument("--id-prefix", default="", help="组 id 前缀（默认 v；分层版建议 w）")
     ap.add_argument("--waves-note", default="", help="写进 index 的说明")
     ap.add_argument("--pool", default="results/pool_200", help="机器稿目录")
+    ap.add_argument("--with-h7", default="", help="把 h7 的 4 组固定题嵌进每个变体（给 spec 路径）")
     a = ap.parse_args()
 
     global POOL
@@ -180,6 +182,33 @@ def main() -> int:
                           "device": it["device"], "file": it["file"],
                           "n_cjk_a": len(G.CJK.findall(ma)),
                           "n_cjk_b": len(G.CJK.findall(hu))}
+        # 可选：把 h7 的 4 组固定题嵌进每个变体（一次访问 = 10 池组 + 4 h7 组）
+        if a.with_h7:
+            hs = json.loads((ROOT / a.with_h7).read_text(encoding="utf-8"))
+            hk = json.loads((ROOT / "results" / "eval_keys" / "h7.json").read_text(encoding="utf-8"))
+            extra = []
+            for i, hp in enumerate(hs["pairs"], 1):
+                hid = "h%02dp%d" % (v, i)
+                extra.append({"id": hid,
+                              "a": {"arm": hk[hp["id"]]["a"], "text": hp["a"]["text"]},
+                              "b": {"arm": hk[hp["id"]]["b"], "text": hp["b"]["text"]}})
+                key[hid] = {"a": hk[hp["id"]]["a"], "b": hk[hp["id"]]["b"]}
+                index[hid] = {"variant": v, "instrument": "h7", "h7_pair": hp["id"],
+                              "scene": "h7对照", "device": hk[hp["id"]]["a"],
+                              "b_arm": hk[hp["id"]]["b"],
+                              "n_cjk_a": len(G.CJK.findall(hp["a"]["text"])),
+                              "n_cjk_b": len(G.CJK.findall(hp["b"]["text"]))}
+            # 交错插入，避免 4 组 h7 全挤在末尾
+            pos = sorted(random.Random(v).sample(range(PER_VARIANT + len(extra)), len(extra)))
+            merged, src = [], list(pairs)
+            it_extra = list(extra)
+            for k in range(PER_VARIANT + len(extra)):
+                if k in pos:
+                    merged.append(it_extra.pop(0))
+                else:
+                    merged.append(src.pop(0))
+            pairs = merged
+
         tag = tag_fmt % v
         spec = {"tag": tag,
                 "title": "文字评读（第 %d 组）" % v,
@@ -191,7 +220,10 @@ def main() -> int:
                                            encoding="utf-8")
     index_path.write_text(
         json.dumps({"n_items": len(items), "n_anchors": len(anchors),
-                    "variants": N_VARIANTS, "per_variant": PER_VARIANT,
+                    "variants": N_VARIANTS,
+                    "per_variant": PER_VARIANT + (4 if a.with_h7 else 0),
+                    "n_pool_items": PER_VARIANT,
+                    "with_h7": bool(a.with_h7),
                     "strata": bool(a.strata), "wave": a.wave, "id_prefix": pref,
                     "note": a.waves_note, "index": index},
                    ensure_ascii=False, indent=1), encoding="utf-8")

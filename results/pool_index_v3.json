@@ -2,11 +2,13 @@
  "n_items": 200,
  "n_anchors": 40,
  "variants": 20,
- "per_variant": 10,
+ "per_variant": 14,
+ "n_pool_items": 10,
+ "with_h7": true,
  "strata": true,
  "wave": 3,
  "id_prefix": "x",
- "note": "T7 去同质化：每场景 4 个场景版本 + 子前提卡；同场景 3-gram 中位 0.007-0.011",
+ "note": "T7 去同质化 + h7 四组嵌入",
  "index": {
   "x01p01": {
    "variant": 1,
@@ -98,6 +100,46 @@
    "n_cjk_a": 625,
    "n_cjk_b": 636
   },
+  "h01p1": {
+   "variant": 1,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h01p2": {
+   "variant": 1,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h01p3": {
+   "variant": 1,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h01p4": {
+   "variant": 1,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x02p01": {
    "variant": 2,
    "scenario": "1",
@@ -187,6 +229,46 @@
    "file": "results/pool_200/s5n13_02.md",
    "n_cjk_a": 699,
    "n_cjk_b": 712
+  },
+  "h02p1": {
+   "variant": 2,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h02p2": {
+   "variant": 2,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h02p3": {
+   "variant": 2,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h02p4": {
+   "variant": 2,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x03p01": {
    "variant": 3,
@@ -278,6 +360,46 @@
    "n_cjk_a": 612,
    "n_cjk_b": 606
   },
+  "h03p1": {
+   "variant": 3,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h03p2": {
+   "variant": 3,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h03p3": {
+   "variant": 3,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h03p4": {
+   "variant": 3,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x04p01": {
    "variant": 4,
    "scenario": "1",
@@ -367,6 +489,46 @@
    "file": "results/pool_200/s5n13_04.md",
    "n_cjk_a": 690,
    "n_cjk_b": 688
+  },
+  "h04p1": {
+   "variant": 4,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h04p2": {
+   "variant": 4,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h04p3": {
+   "variant": 4,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h04p4": {
+   "variant": 4,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x05p01": {
    "variant": 5,
@@ -458,6 +620,46 @@
    "n_cjk_a": 691,
    "n_cjk_b": 680
   },
+  "h05p1": {
+   "variant": 5,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h05p2": {
+   "variant": 5,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h05p3": {
+   "variant": 5,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h05p4": {
+   "variant": 5,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x06p01": {
    "variant": 6,
    "scenario": "1",
@@ -547,6 +749,46 @@
    "file": "results/pool_200/s5n13_06.md",
    "n_cjk_a": 710,
    "n_cjk_b": 712
+  },
+  "h06p1": {
+   "variant": 6,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h06p2": {
+   "variant": 6,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h06p3": {
+   "variant": 6,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h06p4": {
+   "variant": 6,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x07p01": {
    "variant": 7,
@@ -638,6 +880,46 @@
    "n_cjk_a": 606,
    "n_cjk_b": 606
   },
+  "h07p1": {
+   "variant": 7,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h07p2": {
+   "variant": 7,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h07p3": {
+   "variant": 7,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h07p4": {
+   "variant": 7,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x08p01": {
    "variant": 8,
    "scenario": "1",
@@ -727,6 +1009,46 @@
    "file": "results/pool_200/s5n13_08.md",
    "n_cjk_a": 696,
    "n_cjk_b": 688
+  },
+  "h08p1": {
+   "variant": 8,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h08p2": {
+   "variant": 8,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h08p3": {
+   "variant": 8,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h08p4": {
+   "variant": 8,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x09p01": {
    "variant": 9,
@@ -818,6 +1140,46 @@
    "n_cjk_a": 607,
    "n_cjk_b": 618
   },
+  "h09p1": {
+   "variant": 9,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h09p2": {
+   "variant": 9,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h09p3": {
+   "variant": 9,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h09p4": {
+   "variant": 9,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x10p01": {
    "variant": 10,
    "scenario": "1",
@@ -907,6 +1269,46 @@
    "file": "results/pool_200/s5n13_10.md",
    "n_cjk_a": 713,
    "n_cjk_b": 712
+  },
+  "h10p1": {
+   "variant": 10,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h10p2": {
+   "variant": 10,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h10p3": {
+   "variant": 10,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h10p4": {
+   "variant": 10,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x11p01": {
    "variant": 11,
@@ -998,6 +1400,46 @@
    "n_cjk_a": 606,
    "n_cjk_b": 606
   },
+  "h11p1": {
+   "variant": 11,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h11p2": {
+   "variant": 11,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h11p3": {
+   "variant": 11,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h11p4": {
+   "variant": 11,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x12p01": {
    "variant": 12,
    "scenario": "1",
@@ -1087,6 +1529,46 @@
    "file": "results/pool_200/s5n13_12.md",
    "n_cjk_a": 697,
    "n_cjk_b": 688
+  },
+  "h12p1": {
+   "variant": 12,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h12p2": {
+   "variant": 12,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h12p3": {
+   "variant": 12,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h12p4": {
+   "variant": 12,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x13p01": {
    "variant": 13,
@@ -1178,6 +1660,46 @@
    "n_cjk_a": 611,
    "n_cjk_b": 620
   },
+  "h13p1": {
+   "variant": 13,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h13p2": {
+   "variant": 13,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h13p3": {
+   "variant": 13,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h13p4": {
+   "variant": 13,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x14p01": {
    "variant": 14,
    "scenario": "1",
@@ -1267,6 +1789,46 @@
    "file": "results/pool_200/s5n13_14.md",
    "n_cjk_a": 721,
    "n_cjk_b": 712
+  },
+  "h14p1": {
+   "variant": 14,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h14p2": {
+   "variant": 14,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h14p3": {
+   "variant": 14,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h14p4": {
+   "variant": 14,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x15p01": {
    "variant": 15,
@@ -1358,6 +1920,46 @@
    "n_cjk_a": 608,
    "n_cjk_b": 606
   },
+  "h15p1": {
+   "variant": 15,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h15p2": {
+   "variant": 15,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h15p3": {
+   "variant": 15,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h15p4": {
+   "variant": 15,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x16p01": {
    "variant": 16,
    "scenario": "1",
@@ -1447,6 +2049,46 @@
    "file": "results/pool_200/s5n13_16.md",
    "n_cjk_a": 602,
    "n_cjk_b": 602
+  },
+  "h16p1": {
+   "variant": 16,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h16p2": {
+   "variant": 16,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h16p3": {
+   "variant": 16,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h16p4": {
+   "variant": 16,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x17p01": {
    "variant": 17,
@@ -1538,6 +2180,46 @@
    "n_cjk_a": 631,
    "n_cjk_b": 636
   },
+  "h17p1": {
+   "variant": 17,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h17p2": {
+   "variant": 17,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h17p3": {
+   "variant": 17,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h17p4": {
+   "variant": 17,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x18p01": {
    "variant": 18,
    "scenario": "1",
@@ -1627,6 +2309,46 @@
    "file": "results/pool_200/s5n13_18.md",
    "n_cjk_a": 600,
    "n_cjk_b": 600
+  },
+  "h18p1": {
+   "variant": 18,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h18p2": {
+   "variant": 18,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h18p3": {
+   "variant": 18,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h18p4": {
+   "variant": 18,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   },
   "x19p01": {
    "variant": 19,
@@ -1718,6 +2440,46 @@
    "n_cjk_a": 608,
    "n_cjk_b": 606
   },
+  "h19p1": {
+   "variant": 19,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h19p2": {
+   "variant": 19,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h19p3": {
+   "variant": 19,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h19p4": {
+   "variant": 19,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
+  },
   "x20p01": {
    "variant": 20,
    "scenario": "1",
@@ -1807,6 +2569,46 @@
    "file": "results/pool_200/s5n13_20.md",
    "n_cjk_a": 602,
    "n_cjk_b": 602
+  },
+  "h20p1": {
+   "variant": 20,
+   "instrument": "h7",
+   "h7_pair": "p1",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "人类",
+   "n_cjk_a": 672,
+   "n_cjk_b": 669
+  },
+  "h20p2": {
+   "variant": 20,
+   "instrument": "h7",
+   "h7_pair": "p2",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "人类",
+   "n_cjk_a": 674,
+   "n_cjk_b": 675
+  },
+  "h20p3": {
+   "variant": 20,
+   "instrument": "h7",
+   "h7_pair": "p3",
+   "scene": "h7对照",
+   "device": "R102",
+   "b_arm": "R101",
+   "n_cjk_a": 667,
+   "n_cjk_b": 676
+  },
+  "h20p4": {
+   "variant": 20,
+   "instrument": "h7",
+   "h7_pair": "p4",
+   "scene": "h7对照",
+   "device": "R103",
+   "b_arm": "R101",
+   "n_cjk_a": 661,
+   "n_cjk_b": 667
   }
  }
 }

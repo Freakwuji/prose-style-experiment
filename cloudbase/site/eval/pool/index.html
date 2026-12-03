@@ -7,10 +7,10 @@ font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",s
 h1{font-size:20px;margin:0 0 10px}.m{color:#6b6b73;font-size:14px}
 </style></head><body><div class="w"><h1>文字评读</h1>
 <p class="m" id="s">正在为你分配题目…</p>
-<p class="m">共 20 套题，每套 10 组；系统会为你随机分配一套。同一设备重进还是同一套。</p>
+<p class="m">共 20 套题，每套 14 组；系统会为你随机分配一套。同一设备重进还是同一套。</p>
 <p class="m">不收集个人信息；只保存你的选择、划线点评与用时。</p>
 </div><script>
-const NV = 20, NP = 10;
+const NV = 20, NP = 14;
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
 const K='wf_pool_uid';
 const again=/[?&]again=1/.test(location.search);
