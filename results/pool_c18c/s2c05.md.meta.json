@@ -1,0 +1,10 @@
+{
+ "file": "s2c05.md",
+ "patch": "方案C/c：骨架重写（衔接优先）",
+ "seed": 610205,
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1197,
+ "seconds": 8.5,
+ "generated_at": "2026-12-03T21:59:39+0800"
+}

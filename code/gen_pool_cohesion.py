@@ -39,8 +39,22 @@ PROMPTS = ROOT / "results" / "prompts_pool"
 OUT = ROOT / "results" / "pool_c18"
 CJK = lambda t: sum(1 for ch in t if "\u4e00" <= ch <= "\u9fff")  # noqa: E731
 
-# v2：第一轮 S1 冲到 131.5/千句（人锚 40），过度；O3 仍 918（没动）。
-# 调参方向：承接词降到「每五六句一句」，复现要求改成「两字实词」并给出反例。
+# v3：v2 的「必须共享两字实词」把 C3 顶针推到 30.4（人 4.5）。人靠**换说法**衔接而不复读，
+# 所以 v3 只改一处：共享的是「意思」，禁止把同一个词原样写两遍。
+COHESION_C = """【第一优先：句子之间要接得上，但不能靠复读】
+
+这是全篇最要紧的一条，其余规则都要为它让路。
+
+1. 每五六句里，有一句用承接词开头就够：于是、所以、但是、然后、后来、因此、不过。
+   不要每段都用，也不要连续两句都用。
+2. 相邻的两句必须**在意思上咬合**：把上一句提到的那个东西、那件事，用**另一个说法**接下去。
+   例：上一句说「机柜」，下一句写「那台铁柜」「柜门上的灰」；上一句说「拧紧」，下一句写「拧到头」。
+   简言之：**接着写，不重复写**。
+3. 同一个词（同一串两三个字）**不许原样连写两遍**，尤其是紧挨着的两句里。
+   原样重复是毛病；换个说法不是。
+4. 人或物在连续几句里是同一个对象时，用「他／她／它／这／那」接着写，不必每句都叫全名。
+   但第一次提到它的时候，要先把名字或称呼写出来。
+"""
 COHESION_B = """【第一优先：句子之间要接得上】
 
 这是全篇最要紧的一条，其余规则都要为它让路。
@@ -90,8 +104,8 @@ def brief(scene: int) -> str:
     return "\n\n".join(head)
 
 
-VARIANT = {"a": COHESION, "b": COHESION_B}
-OUTDIR = {"a": OUT, "b": ROOT / "results" / "pool_c18b"}
+VARIANT = {"a": COHESION, "b": COHESION_B, "c": COHESION_C}
+OUTDIR = {"a": OUT, "b": ROOT / "results" / "pool_c18b", "c": ROOT / "results" / "pool_c18c"}
 
 
 def prompt(scene: int, variant: str = "a") -> str:
@@ -169,7 +183,7 @@ def main() -> int:
     ap.add_argument("--n", type=int, default=6)
     ap.add_argument("--scenes", default="1,2")
     ap.add_argument("--workers", type=int, default=4)
-    ap.add_argument("--variant", default="a", choices=("a", "b"))
+    ap.add_argument("--variant", default="a", choices=("a", "b", "c"))
     ap.add_argument("--show-prompt", action="store_true")
     ap.add_argument("--score", action="store_true")
     a = ap.parse_args()

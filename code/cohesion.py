@@ -111,6 +111,27 @@ def rates(text: str) -> dict:
     return base
 
 
+def char_overlap(text: str) -> dict:
+    """字面之外的衔接：相邻句的**实字**重合（不要求连续两字相同，同义替换也能部分捕到）。
+
+    O3 只认「两字实词原样复现」，所以「机柜 → 那台柜子」这种换说法在 O3 里等于零重叠。
+    本函数用「实字集合的交集/并集」（Jaccard）补这个盲区：中位值越高，说明相邻句越咬合。
+    它是**诊断量**，不进闸门；与 O3 一起看，才能分清「没有衔接」与「换说法衔接」。
+    """
+    ss = split_sents(text)
+    n = len(ss)
+    if n < 3:
+        return {"O3c": 0.0, "n_sents": n}
+    vals = []
+    for i in range(1, n):
+        a, b = set(content(ss[i])), set(content(ss[i - 1]))
+        if a and b:
+            vals.append(len(a & b) / len(a | b))
+    if not vals:
+        return {"O3c": 0.0, "n_sents": n}
+    return {"O3c": round(1000.0 * sum(vals) / len(vals), 1), "n_sents": n}
+
+
 KEYS = ("S1", "O3", "O3long", "O1")
 
 
