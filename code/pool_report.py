@@ -347,18 +347,26 @@ def main() -> int:
     if a.defects:
         from defect_axes import rates as d_rates
         from probe_bc_split import split_bc
+        from cohesion import rates as coh_rates      # T19：承接词密度 S1（每千句，越大越像人）
         print("\n== 缺陷谱诊断（不参与判决；每千汉字）")
         print("Bc_verb = 只算「动词开头」的真·无主动作；tail% = 命中里「以了结尾的状态句」占比")
-        print("%-6s %4s %13s %13s %10s %13s %s"
-              % ("装置", "n", "Bc 全口径", "Bc_verb", "tail%", "Dc P50/max", "A max"))
+        print("%-6s %4s %13s %13s %10s %13s %10s %s"
+              % ("装置", "n", "Bc 全口径", "Bc_verb", "tail%", "Dc P50/max", "S1↑像人", "A max"))
         per = defaultdict(list)
         for it, meta in idx.items():
-            f = ROOT / meta["file"]
+            rel = meta.get("file") or ""
+            if not rel or meta.get("instrument"):   # h7 固定题没有池正文文件，跳过
+                continue
+            f = ROOT / rel
             if not f.exists():
                 continue
             t = f.read_text(encoding="utf-8", errors="replace")
             row = d_rates(t)
             row.update(split_bc(t))
+            try:
+                row["S1"] = float(coh_rates(t).get("S1", 0.0))
+            except Exception:
+                row["S1"] = 0.0
             per[meta["device"]].append(row)
         for dev, rs in sorted(per.items()):
             def col(k):
@@ -366,11 +374,14 @@ def main() -> int:
                 return "%.2f/%.2f" % (v[len(v) // 2], v[-1]) if v else "—"
             tot = sum(r["n_all"] for r in rs) or 1
             tail = 100.0 * sum(r["n_tail_only"] for r in rs) / tot
-            print("%-6s %4d %-13s %-13s %9.0f%% %-13s %.2f"
+            s1 = sorted(r["S1"] for r in rs)[len(rs) // 2] if rs else 0.0
+            print("%-6s %4d %-13s %-13s %9.0f%% %-13s %10.1f %.2f"
                   % (dev, len(rs), col("Bc"), col("bc_verb"), tail, col("Dc"),
-                     max((r["A"] for r in rs), default=0)))
+                     s1, max((r["A"] for r in rs), default=0)))
         print("（Bc 只是诊断：>10 会误伤刘慈欣 3.3% 窗口、>14 对 R101 失效，见 plans/90；"
               "口径拆分见 plans/92 §3）")
+        print("（S1 = 承接词密度，每千句；**越大越像人**。人锚 40.0、池机器稿 0.0（cohesion_profile.json）；"
+              "只作诊断，不进判决，见 plans/107）")
 
     if a.sensitivity:
         sens = sensitivity(dec, idx)
