@@ -37,20 +37,29 @@ font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",s
 h1{font-size:20px;margin:0 0 10px}.m{color:#6b6b73;font-size:14px}
 </style></head><body><div class="w"><h1>文字评读</h1>
 <p class="m" id="s">正在为你分配题目…</p>
-<p class="m">共 __NV__ 套题，每套 __NP__ 组；系统会为你随机分配一套。同一设备重进还是同一套。</p>
+<p class="m">共 __NV__ 套题，每套 __NP__ 组。做完一套可以点「再来一套」，会换新的一套题；
+同一设备重进还是当前这一套（没做完可以接着做）。</p>
 <p class="m">不收集个人信息；只保存你的选择、划线点评与用时。</p>
 </div><script>
 const NV = __NV__, NP = __NP__;
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
-const K='wf_pool_uid';
-const again=/[?&]again=1/.test(location.search);
+const K='wf_pool_uid', RK='wf_pool_round';
+const q=new URLSearchParams(location.search);
 let uid=localStorage.getItem(K);
-if(!uid||again){uid='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+if(!uid||q.get('new')==='1'){uid='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
   try{localStorage.setItem(K,uid)}catch(e){}}
-const v=(hash(uid)%NV)+1;
-const nn=String(v).padStart(2,'0');
-document.getElementById('s').textContent='第 '+v+' 套题（共 '+NP+' 组），正在进入…';
-location.replace('v'+nn+'/'+(again?'?again=1':''));
+let round=parseInt(localStorage.getItem(RK)||'0',10)||0;
+if(q.get('again')==='1'){round+=1;try{localStorage.setItem(RK,String(round))}catch(e){}}
+if(q.get('reset')==='1'){round=0;try{localStorage.setItem(RK,'0')}catch(e){}}
+if(round>=NV){
+  document.getElementById('s').innerHTML='你已经把 '+NV+' 套题都做完了，谢谢你。<br>'+
+    '<a href="?new=1&reset=1">以新身份再来一轮</a>（换一个设备身份，用于重测）';
+}else{
+  const v=(hash(uid)+round)%NV+1;
+  const nn=String(v).padStart(2,'0');
+  document.getElementById('s').textContent='第 '+(round+1)+' / '+NV+' 套题（本套 '+NP+' 组），正在进入…';
+  location.replace('v'+nn+'/?again='+round);
+}
 </script></body></html>"""
 
 
@@ -81,6 +90,8 @@ def main() -> int:
                     .replace("__ANNO_JS__", ANNO_JS)
                     .replace("__DATA__", json.dumps(data, ensure_ascii=False))
                     .replace("__TITLE__", spec["title"]))
+        # 池页专属：完成页挂「再来一套」，让同一评者能连续做多套（人少时的补数据办法）
+        html = html.replace("</body>", '<script src="again.js"></script></body>')
         out = root / ("v" + tag[-2:])
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(html, encoding="utf-8")

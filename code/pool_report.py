@@ -95,6 +95,9 @@ def main() -> int:
         print("还没有票。分享链接：…/eval/pool/")
 
     per_item = defaultdict(lambda: Counter())
+    per_item_u = defaultdict(set)
+    dev_u = defaultdict(set)
+    uid_pick = defaultdict(lambda: Counter())      # uid → 该人的机器/人类 票数（按人聚合用）
     bad = 0
     for r in rows:
         it = r["item"]
@@ -109,7 +112,12 @@ def main() -> int:
         except (KeyError, ValueError):
             bad += 1
             continue
-        per_item[it]["机器" if arm != "人类" else "人类"] += 1
+        side = "机器" if arm != "人类" else "人类"
+        u = r.get("uid") or "?"
+        per_item[it][side] += 1
+        per_item_u[it].add(u)
+        dev_u[idx.get(it, {}).get("device", "?")].add(u)
+        uid_pick[u][side] += 1
     if bad:
         print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)
 
@@ -123,14 +131,31 @@ def main() -> int:
         by_scene[meta.get("scene", "?")]["机器"] += c["机器"]
         by_scene[meta.get("scene", "?")]["人类"] += c["人类"]
 
+    # 同人重复（人少时的常态）：票级胜率会把重复的人放大，所以再给一列「按人聚合」——
+    # 每个评者先算自己的机器胜率，再对评者取中位/区间，避免一个人投 30 票等于 30 个人。
+    per_uid_rate = {}
+    for u, c in uid_pick.items():
+        n = c["机器"] + c["人类"]
+        if n:
+            per_uid_rate[u] = c["机器"] / n
+    rates = sorted(per_uid_rate.values())
+    agg = ("按人聚合 %.1f%%（%d 人；区间 %.0f–%.0f%%）"
+           % (100 * sum(rates) / len(rates), len(rates), 100 * rates[0], 100 * rates[-1])
+           ) if rates else "按人聚合 —"
+
     print("\n== 按装置（机器被选 = 更像人？）")
-    print("%-6s %5s %5s %8s %s" % ("装置", "机器", "人类", "机器胜率", "95% CI"))
+    print("%-6s %5s %5s %7s %6s %14s %s" % ("装置", "机器", "人类", "机器胜率", "评者", "同人重复", "95% CI"))
     for dev, c in sorted(by_dev.items()):
         n = c["机器"] + c["人类"]
         k = c["机器"]
+        u = len(dev_u.get(dev, ()))
         lo, hi = wilson(k, n)
-        print("%-6s %5d %5d %7.1f%% %s" % (dev, k, c["人类"], 100.0 * k / max(n, 1),
-                                           "%.1f–%.1f%%" % (100 * lo, 100 * hi) if n else "—"))
+        print("%-6s %5d %5d %6.1f%% %6d %14s %s"
+              % (dev, k, c["人类"], 100.0 * k / max(n, 1), u,
+                 "%.1f 票/人" % (n / u) if u else "—",
+                 "%.1f–%.1f%%" % (100 * lo, 100 * hi) if n else "—"))
+    if len(rates) > 1:
+        print("   " + agg + "（票级胜率被同人重复放大时，以这一行为准）")
     print("\n== 按场景")
     for sc, c in sorted(by_scene.items()):
         n = c["机器"] + c["人类"]
@@ -158,9 +183,10 @@ def main() -> int:
 
     if a.per_item:
         print("\n== 逐组（只作登记，不作结论）")
-        print("%-9s %4s %4s %4s  %s" % ("组", "机器", "人类", "n", "状态"))
+        print("%-9s %4s %4s %4s %4s  %s" % ("组", "机器", "人类", "n", "评者", "状态"))
         for it, c in sorted(per_item.items(), key=lambda kv: -sum(kv[1].values())):
             n = c["机器"] + c["人类"]
+            u = len(per_item_u.get(it, ()))
             if n < MIN_VOTES:
                 state = "insufficient"
             elif c["机器"] == c["人类"]:
@@ -168,8 +194,8 @@ def main() -> int:
             else:
                 state = "机器占优" if c["机器"] > c["人类"] else "人类占优"
             meta = idx.get(it, {})
-            print("%-9s %4d %4d %4d  %s（%s/%s）"
-                  % (it, c["机器"], c["人类"], n, state,
+            print("%-9s %4d %4d %4d %4d  %s（%s/%s）"
+                  % (it, c["机器"], c["人类"], n, u, state,
                      meta.get("device", "?"), meta.get("scene", "?")))
 
 
