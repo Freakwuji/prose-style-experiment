@@ -56,6 +56,8 @@ def main() -> int:
     ap.add_argument("--band", action="store_true")
     ap.add_argument("--per-item", dest="per_item", action="store_true",
                     help="附逐组登记表（默认只出装置级；单组 n<6 一律标 insufficient）")
+    ap.add_argument("--defects", action="store_true",
+                    help="附缺陷谱诊断（Bc/Dc/A），只看装置侧、不参与判决")
     a = ap.parse_args()
 
     idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))["index"]
@@ -149,6 +151,24 @@ def main() -> int:
             print("%-6s 全过 H 带 %d/%d 份" % (dev, c["全过"], tot))
             print("       在带数分布：%s" % " ".join(
                 "%s:%d" % (k.split(":")[1], v) for k, v in sorted(c.items()) if k.startswith("n13:")))
+
+    if a.defects:
+        from defect_axes import rates as d_rates
+        print("\n== 缺陷谱诊断（不参与判决；每千汉字）")
+        print("%-6s %4s %13s %13s %s" % ("装置", "n", "Bc P50/max", "Dc P50/max", "A max"))
+        per = defaultdict(list)
+        for it, meta in idx.items():
+            f = ROOT / meta["file"]
+            if not f.exists():
+                continue
+            per[meta["device"]].append(d_rates(f.read_text(encoding="utf-8", errors="replace")))
+        for dev, rs in sorted(per.items()):
+            def col(k):
+                v = sorted(r[k] for r in rs)
+                return "%.2f/%.2f" % (v[len(v) // 2], v[-1]) if v else "—"
+            print("%-6s %4d %-13s %-13s %.2f"
+                  % (dev, len(rs), col("Bc"), col("Dc"), max((r["A"] for r in rs), default=0)))
+        print("（Bc 只是诊断：>10 会误伤刘慈欣 3.3% 窗口、>14 对 R101 失效，见 plans/90）")
 
     if a.json:
         (ROOT / "results" / "pool_report.json").write_text(json.dumps(
