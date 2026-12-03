@@ -156,6 +156,20 @@ def cmd_add(a) -> int:
     return 0
 
 
+def cmd_release(a) -> int:
+    lines = load()
+    head, k, m = find(lines, a.tid)
+    if head != H_DOING:
+        print("%s 不在进行中（%s），无需释放" % (a.tid, head.strip("# ")))
+        return 0
+    body = re.sub(r" \| 领取: [^|]+", "", m.group(3))
+    drop(lines, k)
+    insert(lines, H_PENDING, "- [ ] %s @%s %s" % (m.group(1), m.group(2), body))
+    save(lines)
+    print("已释放 %s → 待领取（@%s）" % (a.tid, m.group(2)))
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -174,6 +188,10 @@ def main() -> int:
     p.add_argument("--note", default="")
     p.add_argument("--commit", default="")
     p.set_defaults(fn=cmd_done)
+
+    p = sub.add_parser("release", help="放回待领取（接了做不了/条件未满足）")
+    p.add_argument("tid")
+    p.set_defaults(fn=cmd_release)
 
     p = sub.add_parser("add", help="新建")
     p.add_argument("title")

@@ -84,6 +84,22 @@ def human_anchors(n: int = N_ANCHORS) -> list[str]:
 
 
 def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--wave", type=int, default=1, help="1=首版（顺序切块）；2=分层版（每变体五场景×两装置）")
+    ap.add_argument("--strata", action="store_true", help="按 场景×装置 分层切变体")
+    ap.add_argument("--id-prefix", default="", help="组 id 前缀（默认 v；分层版建议 w）")
+    ap.add_argument("--waves-note", default="", help="写进 index 的说明")
+    a = ap.parse_args()
+
+    suffix = "" if a.wave == 1 else "_v%d" % a.wave
+    specs = SPECS if a.wave == 1 else ROOT / "results" / ("eval_specs" + suffix)
+    keys = KEYS if a.wave == 1 else ROOT / "results" / ("eval_keys" + suffix)
+    index_path = ROOT / "results" / ("pool_index%s.json" % suffix)
+    pref = a.id_prefix or ("v" if a.wave == 1 else "w")
+    pid_fmt = pref + "%02dp%02d"
+    tag_fmt = "pool_v%02d" if a.wave == 1 else "pool%d_v%%02d" % a.wave
+
     files = sorted(POOL.glob("s*n1[34]_*.md"))
     if len(files) < N_VARIANTS * PER_VARIANT:
         raise SystemExit("!! 池里只有 %d 份，需要 %d 份；先跑 gen_pool.py"
@@ -103,19 +119,34 @@ def main() -> int:
         raise SystemExit("!! 裁后可用只有 %d 份" % len(items))
     items = items[:N_VARIANTS * PER_VARIANT]
 
+    slots = []                       # 每个变体的 10 个槽位：(场景, 装置)
+    if a.strata:
+        from collections import defaultdict
+        by = defaultdict(list)
+        for it in items:
+            by[(it["scenario"], it["device"])].append(it)
+        for k in range(PER_VARIANT):
+            sc = str(k % 5 + 1)
+            dev = "N13" if (k // 5 + int(sc)) % 2 == 0 else "N14"
+            slots.append((sc, dev))
+        lack = [s for s in slots if len(by[s]) < N_VARIANTS]
+        if lack:
+            raise SystemExit("!! 分层槽位不足：%s" % lack[:3])
+
     anchors = human_anchors()
     print("池 %d 份；真人锚段 %d 段（等长 %d 汉字档）" % (len(items), len(anchors), TARGET))
     if len(anchors) < PER_VARIANT:
         raise SystemExit("!! 锚段不足")
 
-    SPECS.mkdir(parents=True, exist_ok=True)
-    KEYS.mkdir(parents=True, exist_ok=True)
+    specs.mkdir(parents=True, exist_ok=True)
+    keys.mkdir(parents=True, exist_ok=True)
     index = {}
     for v in range(1, N_VARIANTS + 1):
         pairs, key = [], {}
         for j in range(PER_VARIANT):
-            it = items[(v - 1) * PER_VARIANT + j]
-            pid = "v%02dp%02d" % (v, j + 1)
+            it = (by[slots[j]][v - 1] if a.strata
+                  else items[(v - 1) * PER_VARIANT + j])
+            pid = pid_fmt % (v, j + 1)
             # 等长：以较短者为目标反复对齐（句末回退会让一边多丢一点，迭代收住）
             anchor = anchors[(v * PER_VARIANT + j) % len(anchors)]
             ma, hu = it["text"], anchor
@@ -145,21 +176,24 @@ def main() -> int:
                           "device": it["device"], "file": it["file"],
                           "n_cjk_a": len(G.CJK.findall(ma)),
                           "n_cjk_b": len(G.CJK.findall(hu))}
-        tag = "pool_v%02d" % v
+        tag = tag_fmt % v
         spec = {"tag": tag,
                 "title": "文字评读（第 %d 组）" % v,
                 "question": "这两段里，哪一段更像是真人作家写的？",
                 "pairs": pairs}
-        (SPECS / (tag + ".json")).write_text(json.dumps(spec, ensure_ascii=False, indent=1),
+        (specs / (tag + ".json")).write_text(json.dumps(spec, ensure_ascii=False, indent=1),
                                             encoding="utf-8")
-        (KEYS / (tag + ".json")).write_text(json.dumps(key, ensure_ascii=False, indent=1),
+        (keys / (tag + ".json")).write_text(json.dumps(key, ensure_ascii=False, indent=1),
                                            encoding="utf-8")
-    (ROOT / "results" / "pool_index.json").write_text(
+    index_path.write_text(
         json.dumps({"n_items": len(items), "n_anchors": len(anchors),
-                    "variants": N_VARIANTS, "per_variant": PER_VARIANT, "index": index},
+                    "variants": N_VARIANTS, "per_variant": PER_VARIANT,
+                    "strata": bool(a.strata), "wave": a.wave, "id_prefix": pref,
+                    "note": a.waves_note, "index": index},
                    ensure_ascii=False, indent=1), encoding="utf-8")
-    print("→ %d 个变体 × %d 组 = %d 组；results/pool_index.json"
-          % (N_VARIANTS, PER_VARIANT, N_VARIANTS * PER_VARIANT))
+    print("→ %d 个变体 × %d 组 = %d 组；%s"
+          % (N_VARIANTS, PER_VARIANT, N_VARIANTS * PER_VARIANT,
+             index_path.relative_to(ROOT)))
     return 0
 
 

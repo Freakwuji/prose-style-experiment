@@ -93,7 +93,7 @@ def main() -> int:
     for f in (ROOT / "results" / "eval_keys").glob("pool_v*.json"):
         keys.update(json.loads(f.read_text(encoding="utf-8")))
 
-    rows = rows_of("select uid,item,pick,ord from eval_answers where tag='%s'" % TAG)
+    rows = rows_of("select uid,item,pick,ord from eval_answers where tag like 'pool%'")
     per, bad = count_by_item(rows, keys)
     if bad:
         print("⚠ %d 条票的 item/pick 与答案键对不上，已跳过（不静默吞掉）" % bad)

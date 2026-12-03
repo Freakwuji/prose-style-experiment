@@ -55,14 +55,22 @@ location.replace('v'+nn+'/'+(again?'?again=1':''));
 
 
 def main() -> int:
-    tags = sorted(p.stem for p in SPECS.glob("pool_v*.json"))
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--specs", default="results/eval_specs", help="spec 目录")
+    ap.add_argument("--glob", default="pool_v*.json", help="spec 文件名通配")
+    ap.add_argument("--out", default="cloudbase/site/eval/pool", help="页面输出目录")
+    a = ap.parse_args()
+
+    specs_dir = ROOT / a.specs
+    tags = sorted(p.stem for p in specs_dir.glob(a.glob))
     if not tags:
-        raise SystemExit("!! 没有 pool_v*.json，先跑 build_pool_specs.py")
-    root = SITE / "eval" / "pool"
+        raise SystemExit("!! 没有 %s，先跑 build_pool_specs.py" % a.glob)
+    root = ROOT / a.out
     root.mkdir(parents=True, exist_ok=True)
     n_items = 0
     for tag in tags:
-        spec = json.loads((SPECS / (tag + ".json")).read_text(encoding="utf-8-sig"))
+        spec = json.loads((specs_dir / (tag + ".json")).read_text(encoding="utf-8-sig"))
         pairs = []
         for p in spec["pairs"]:
             pairs.append({"id": p["id"],

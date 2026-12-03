@@ -36,24 +36,45 @@ BAD = 0
 
 
 def main() -> int:
-    idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--index", default="results/pool_index.json")
+    ap.add_argument("--specs", default="results/eval_specs")
+    ap.add_argument("--site", default="cloudbase/site/eval/pool")
+    ap.add_argument("--tag-fmt", default="pool_v%02d")
+    ap.add_argument("--min-scenes", type=int, default=0,
+                    help="每个变体至少要几个不同场景（0=不检查；分层版应为 5）")
+    a = ap.parse_args()
+
+    idx = json.loads((ROOT / a.index).read_text(encoding="utf-8"))
     items = idx["index"]
+    specs_dir = ROOT / a.specs
+    site_dir = ROOT / a.site
     print("① 覆盖：池条目 %d，变体 %d，每变体 %d"
           % (idx["n_items"], idx["variants"], idx["per_variant"]))
     seen = Counter()
     lens = []
+    scene_spread = []
     for v in range(1, idx["variants"] + 1):
-        spec = json.loads((ROOT / "results" / "eval_specs" / ("pool_v%02d.json" % v))
-                          .read_text(encoding="utf-8"))
+        tag = a.tag_fmt % v
+        spec = json.loads((specs_dir / (tag + ".json")).read_text(encoding="utf-8"))
         if len(spec["pairs"]) != idx["per_variant"]:
             fail("v%02d 组数 %d" % (v, len(spec["pairs"])))
+        metas = [items.get(p["id"], {}) for p in spec["pairs"]]
+        scenes = {m.get("scene", "?") for m in metas}
+        devs = {m.get("device", "?") for m in metas}
+        scene_spread.append((v, len(scenes), len(devs)))
+        if a.min_scenes and len(scenes) < a.min_scenes:
+            fail("v%02d 只有 %d 个场景（要求 ≥%d）" % (v, len(scenes), a.min_scenes))
+        if a.min_scenes and len(devs) < 2:
+            fail("v%02d 只含单一装置 %s" % (v, devs))
         for p in spec["pairs"]:
             seen[p["id"]] += 1
             na = len(CJK.findall(p["a"]["text"]))
             nb = len(CJK.findall(p["b"]["text"]))
             lens.append((p["id"], na, nb, abs(na - nb) / max(na, nb)))
         # 页面里的 ITEMS
-        html = (SITE / ("v%02d" % v) / "index.html").read_text(encoding="utf-8")
+        html = (site_dir / ("v%02d" % v) / "index.html").read_text(encoding="utf-8")
         m = re.search(r"const D = (\{.*?\});\nconst LS", html, re.S)
         if not m:
             fail("v%02d 页面找不到 D" % v)

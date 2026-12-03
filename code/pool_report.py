@@ -53,27 +53,42 @@ def run_sql(sql: str) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="pool")
+    ap.add_argument("--wave", default="both", choices=["1", "2", "both"],
+                    help="池的版本：1=首版（顺序切块，单次访问全同场景）；2=分层版；both=合并读数")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--band", action="store_true")
     ap.add_argument("--per-item", dest="per_item", action="store_true",
                     help="附逐组登记表（默认只出装置级；单组 n<6 一律标 insufficient）")
+    ap.add_argument("--by-scene-device", dest="by_scene_device", action="store_true",
+                    help="附 场景×装置 表：机器胜率越低=越容易被一眼认出")
     ap.add_argument("--defects", action="store_true",
                     help="附缺陷谱诊断（Bc/Dc/A），只看装置侧、不参与判决")
     a = ap.parse_args()
 
-    idx = json.loads((ROOT / "results" / "pool_index.json").read_text(encoding="utf-8"))["index"]
-    keys = {}
+    keys, idx = {}, {}
     if a.tag == "pool":
-        for f in (ROOT / "results" / "eval_keys").glob("pool_v*.json"):
-            keys.update(json.loads(f.read_text(encoding="utf-8")))
+        waves = {"1": ("eval_keys", "pool_index.json", "pool_v*.json"),
+                 "2": ("eval_keys_v2", "pool_index_v2.json", "pool2_v*.json")}
+        use = list(waves) if a.wave == "both" else [a.wave]
+        for w in use:
+            kdir, ifile, pat = waves[w]
+            f = ROOT / "results" / ifile
+            if f.exists():
+                idx.update(json.loads(f.read_text(encoding="utf-8"))["index"])
+            for kf in (ROOT / "results" / kdir).glob(pat):
+                keys.update(json.loads(kf.read_text(encoding="utf-8")))
+        rows = run_sql("select uid,item,pick,ord,tag from eval_answers "
+                       "where tag like 'pool%' order by id")
+        print("池：变体 %s，组 %d，答案键 %d（wave=%s）"
+              % ("/".join(use), len(idx), len(keys), a.wave))
     else:
         # 别的 tag（h6/h7…）答案键是单文件；留这个分支是为了能拿真票做回归
         single = ROOT / "results" / "eval_keys" / (a.tag + ".json")
         if not single.exists():
             raise SystemExit("!! 没有 %s 的答案键：%s" % (a.tag, single))
         keys = json.loads(single.read_text(encoding="utf-8"))
-
-    rows = run_sql("select uid,item,pick,ord from eval_answers where tag='%s' order by id" % a.tag)
+        rows = run_sql("select uid,item,pick,ord,tag from eval_answers "
+                       "where tag='%s' order by id" % a.tag)
     print("原始判断 %d 条，评者 %d 人" % (len(rows), len({r["uid"] for r in rows})))
     if not rows:
         print("还没有票。分享链接：…/eval/pool/")
@@ -120,6 +135,21 @@ def main() -> int:
         n = c["机器"] + c["人类"]
         print("%-8s 机器 %3d / 人类 %3d（机器胜率 %.0f%%）"
               % (sc, c["机器"], c["人类"], 100.0 * c["机器"] / max(n, 1)))
+
+    if a.by_scene_device:
+        by_sd = defaultdict(lambda: Counter())
+        for it, c in per_item.items():
+            meta = idx.get(it, {})
+            key = (meta.get("scene", "?"), meta.get("device", "?"))
+            by_sd[key]["机器"] += c["机器"]
+            by_sd[key]["人类"] += c["人类"]
+        print("\n== 场景 × 装置（定位「一眼就假」：机器胜率越低越容易被识别）")
+        print("%-10s %-5s %5s %5s %8s %s" % ("场景", "装置", "机器", "人类", "机器胜率", "n"))
+        for (sc, dev), c in sorted(by_sd.items(), key=lambda kv: (kv[0][0], kv[0][1])):
+            n = c["机器"] + c["人类"]
+            print("%-10s %-5s %5d %5d %7.1f%% %s"
+                  % (sc, dev, c["机器"], c["人类"], 100.0 * c["机器"] / max(n, 1),
+                     "（n<%d，仅供参考）" % MIN_VOTES if n < MIN_VOTES else ""))
 
     once = [it for it, c in per_item.items() if sum(c.values()) == 1]
     print("\n组覆盖：被抽中过 %d 组，其中只被看到 1 次的有 %d 组" % (len(per_item), len(once)))
