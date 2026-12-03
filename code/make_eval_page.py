@@ -225,19 +225,8 @@ async function copyText(t){
     document.body.appendChild(a); a.select(); try{document.execCommand('copy')}catch(e2){} a.remove();
   }
 }
-// 「查看我的结果码」：老用户回来也能拿到，不必重做
-function showCode(){
-  const box=document.getElementById('codebox');
-  const code=codeOf(), rep=ANNO.report(), n=ANNO.dump().length;
-  box.innerHTML=`<textarea id="ta" readonly>${esc(code)}</textarea>
-    <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
-    ${rep?'<div class="btns"><button class="btn" id="cpr">复制点评清单（'+n+' 处）</button></div>':''}`;
-  const ta=document.getElementById('ta');
-  document.getElementById('cp').onclick=async()=>{ ta.select(); await copyText(code);
-    document.getElementById('cp').textContent='已复制 ✓'; };
-  const cpr=document.getElementById('cpr');
-  if(cpr) cpr.onclick=async()=>{ await copyText(rep); cpr.textContent='已复制 ✓'; };
-}
+// 结果码界面 2026-12-03 按用户要求下线：完成页只留「重新测评」。
+// codeOf()/payloadOf() 保留——dbsync 与调试仍用它序列化数据。
 function redo(){
   st=fresh(); save(st);
   location.replace(location.pathname);   // 去掉 ?again=1，重新开始
@@ -251,34 +240,18 @@ function done(){
   }
   const code=codeOf();
   st.done=true;save(st);
-  const rep = ANNO.report();
-  app.innerHTML=`<h1>已完成</h1><div class="card">
-  <p>请点下面按钮复制结果码，发回给邀请你的人。</p>
-  <div class="btns"><button class="btn primary" id="cp">复制结果码</button></div>
-  <textarea id="ta" readonly>${esc(code)}</textarea>
-  ${rep?'<div class="btns"><button class="btn" id="cpr">复制点评清单（'+anno.length+' 处）</button></div>':''}
-  <p class="muted">按钮没反应就长按上面方框，全选复制。</p></div>`;
-  const ta=document.getElementById('ta');
-  document.getElementById('cp').onclick=async()=>{ta.select();
-    try{await navigator.clipboard.writeText(code)}catch(e){document.execCommand('copy')}
-    document.getElementById('cp').textContent='已复制 ✓';};
-  const cpr=document.getElementById('cpr');
-  if(cpr) cpr.onclick=async()=>{
-    try{await navigator.clipboard.writeText(rep)}catch(e){
-      const t=document.createElement('textarea'); t.value=rep; document.body.appendChild(t);
-      t.select(); try{document.execCommand('copy')}catch(e2){} t.remove();
-    }
-    cpr.textContent='已复制 ✓';
-  };
+  // 完成页保持极简：不要求复制结果码（数据已由 dbsync 逐题入库），只留「重新测评」
+  app.innerHTML=`<h1 class="ok">你已经完成了</h1><div class="card">
+  <p>谢谢，可以关闭页面。</p>
+  <div class="btns"><button class="btn primary" id="again">重新测评</button></div>
+  <p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p></div>`;
+  document.getElementById('again').onclick=redo;
 }
 if(st.done){
   app.innerHTML='<h1 class="ok">你已经完成了</h1><div class="card">'+
     '<p>谢谢，可以关闭页面。</p>'+
-    '<div class="btns"><button class="btn" id="show">查看我的结果码</button></div>'+
-    '<div class="btns"><button class="btn" id="again">重新测评</button></div>'+
-    '<p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p>'+
-    '<div id="codebox"></div></div>';
-  document.getElementById('show').onclick=showCode;
+    '<div class="btns"><button class="btn primary" id="again">重新测评</button></div>'+
+    '<p class="muted">重测会生成新的匿名编号，之前那次仍留在记录里。</p></div>';
   document.getElementById('again').onclick=redo;
 }
 else if(st.idx>0 && st.idx<ITEMS.length) item(); else intro();
