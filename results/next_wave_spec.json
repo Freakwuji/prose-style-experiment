@@ -1,0 +1,46 @@
+{
+ "source": "plans/110 R5-R9",
+ "design": {
+  "M50": {
+   "n": 10,
+   "mix": "人写稿 + 50% 机器句（段首优先注入）",
+   "expected_auc_O3long": 0.9,
+   "machine_frac_of_gap": 0.7,
+   "expectation": "人可能仍多半选人类（70% 机器度）"
+  },
+  "M20": {
+   "n": 10,
+   "mix": "人写稿 + 20% 机器句（段首优先注入）",
+   "expected_auc_O3long": 0.75,
+   "machine_frac_of_gap": 0.32,
+   "expectation": "最可能出现人评分裂的一档"
+  }
+ },
+ "power": {
+  "n_pairs_80pct_at_50pct": 12,
+  "n_pairs_80pct_at_20pct": 32
+ },
+ "instruments": {
+  "primary": [
+   "O3long",
+   "O3",
+   "O3c"
+  ],
+  "secondary": [
+   "C12",
+   "C2"
+  ],
+  "diagnostic_only": [
+   "S1",
+   "D6",
+   "C6",
+   "C3",
+   "O1"
+  ]
+ },
+ "prereg": {
+  "split_rule": "M50 上人类多数≠人类 ≥3 组即「人评开始分裂」；M20 ≥3 更强",
+  "falsify": "两档都 0 组 ⇒ 人的观感不共享这些维度，转 W 装置（换生成源），不再加票"
+ },
+ "no_change": "plans/91 §4 的预注册口径不变；本规格只影响难例集，不改主池判决"
+}

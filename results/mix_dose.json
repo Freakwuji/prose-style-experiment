@@ -273,5 +273,133 @@
    "auc": 0.983,
    "n_pairs_80pct": 8
   }
+ },
+ "r6": {
+  "0.2": {
+   "composite_auc": 0.693,
+   "best_single": "O3long",
+   "best_single_auc": 0.7,
+   "singles": {
+    "O3long": 0.7,
+    "O3": 0.665,
+    "O3c": 0.69,
+    "C12": 0.59,
+    "C2": 0.622
+   }
+  },
+  "0.3": {
+   "composite_auc": 0.766,
+   "best_single": "O3long",
+   "best_single_auc": 0.804,
+   "singles": {
+    "O3long": 0.804,
+    "O3": 0.749,
+    "O3c": 0.726,
+    "C12": 0.634,
+    "C2": 0.679
+   }
+  },
+  "0.5": {
+   "composite_auc": 0.882,
+   "best_single": "O3long",
+   "best_single_auc": 0.916,
+   "singles": {
+    "O3long": 0.916,
+    "O3": 0.855,
+    "O3c": 0.842,
+    "C12": 0.847,
+    "C2": 0.703
+   }
+  }
+ },
+ "r7": {
+  "C2 碎句": {
+   "recall": 0.128,
+   "native_rate": 0.059,
+   "precision": 0.31,
+   "f1": 0.181
+  },
+  "C3 无主句": {
+   "recall": 0.066,
+   "native_rate": 0.013,
+   "precision": 0.519,
+   "f1": 0.118
+  },
+  "C6 动词结尾": {
+   "recall": 0.024,
+   "native_rate": 0.004,
+   "precision": 0.556,
+   "f1": 0.045
+  },
+  "C12 对话怪": {
+   "recall": 0.0,
+   "native_rate": 0.0,
+   "precision": 0.0,
+   "f1": 0.0
+  }
+ },
+ "r8": {
+  "O3long": 0.899,
+  "O3": 0.886,
+  "O3c": 0.155,
+  "C12": 0.536
+ },
+ "r9": {
+  "human_median": -0.132,
+  "real_machine_median": 1.719,
+  "M20": {
+   "median": 0.463,
+   "machine_frac": 0.322
+  },
+  "M50": {
+   "median": 1.155,
+   "machine_frac": 0.696
+  }
+ },
+ "r10": {
+  "source": "plans/110 R5-R9",
+  "design": {
+   "M50": {
+    "n": 10,
+    "mix": "人写稿 + 50% 机器句（段首优先注入）",
+    "expected_auc_O3long": 0.9,
+    "machine_frac_of_gap": 0.7,
+    "expectation": "人可能仍多半选人类（70% 机器度）"
+   },
+   "M20": {
+    "n": 10,
+    "mix": "人写稿 + 20% 机器句（段首优先注入）",
+    "expected_auc_O3long": 0.75,
+    "machine_frac_of_gap": 0.32,
+    "expectation": "最可能出现人评分裂的一档"
+   }
+  },
+  "power": {
+   "n_pairs_80pct_at_50pct": 12,
+   "n_pairs_80pct_at_20pct": 32
+  },
+  "instruments": {
+   "primary": [
+    "O3long",
+    "O3",
+    "O3c"
+   ],
+   "secondary": [
+    "C12",
+    "C2"
+   ],
+   "diagnostic_only": [
+    "S1",
+    "D6",
+    "C6",
+    "C3",
+    "O1"
+   ]
+  },
+  "prereg": {
+   "split_rule": "M50 上人类多数≠人类 ≥3 组即「人评开始分裂」；M20 ≥3 更强",
+   "falsify": "两档都 0 组 ⇒ 人的观感不共享这些维度，转 W 装置（换生成源），不再加票"
+  },
+  "no_change": "plans/91 §4 的预注册口径不变；本规格只影响难例集，不改主池判决"
  }
 }

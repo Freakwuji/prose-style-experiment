@@ -320,6 +320,154 @@ def r5(r2res) -> dict:
     return out
 
 
+# ================= 第二轮五轮（R6–R10）=================
+COMBO = ["O3long", "O3", "O3c", "C12", "C2"]   # R2 里唯一对中间态有反应的家族
+
+
+def _zscores(clean: list[dict], ori: dict) -> dict:
+    mu, sd = {}, {}
+    for k in COMBO:
+        v = [r[k] * ori[k] for r in clean]
+        mu[k], sd[k] = st.mean(v), (st.pstdev(v) or 1.0)
+    return {"mu": mu, "sd": sd}
+
+
+def composite(scores: list[dict], z: dict, ori: dict) -> list[float]:
+    return [st.mean((r[k] * ori[k] - z["mu"][k]) / z["sd"][k] for k in COMBO) for r in scores]
+
+
+def r6(humans, machines, rng, ori, cur) -> dict:
+    print("\n== R6 组合仪器有增量吗（等权 z 分：O3long/O3/O3c/C12/C2）")
+    base = humans[:N_BASE]
+    clean = [instruments(b["text"]) for b in base]
+    z = _zscores(clean, ori)
+    donor = sentence_pool([m["text"] for m in machines])
+    print("   %-6s %10s %10s %10s" % ("p", "组合AUC", "最佳单体", "最佳单体AUC"))
+    res = {}
+    for p in (0.2, 0.3, 0.5):
+        rng2 = random.Random(SEED + 21 + int(p * 100))
+        mixed = [instruments(insert_sentences(b["text"], max(1, int(round(p * len(split_sents(b["text"]))))),
+                                              donor, rng2)) for b in base]
+        cn = composite(clean, z, ori)
+        cm = composite(mixed, z, ori)
+        a_comp = auc(cm, cn)
+        single = {k: auc([r[k] * ori[k] for r in mixed], [r[k] * ori[k] for r in clean]) for k in COMBO}
+        kb, vb = max(single.items(), key=lambda kv: kv[1])
+        print("   %-6.1f %10.3f %10s %10.3f" % (p, a_comp, kb, vb))
+        res[str(p)] = {"composite_auc": round(a_comp, 3), "best_single": kb, "best_single_auc": round(vb, 3),
+                       "singles": {k: round(v, 3) for k, v in single.items()}}
+    print("   → 组合 %s" % ("有增量：比最佳单体高 ≥0.03" if any(v["composite_auc"] > v["best_single_auc"] + 0.03 for v in res.values())
+                          else "无实质增量：单体 O3long 已够用"))
+    return res
+
+
+def r7(humans, machines, rng, ori) -> dict:
+    print("\n== R7 句级指认：注入的机器句能不能被逐句抓到（p=0.3）")
+    base = humans[:N_BASE]
+    donor = sentence_pool([m["text"] for m in machines])
+    donor_set = set(donor)
+    rng2 = random.Random(SEED + 31)
+    inj, nat = [], []
+    for b in base:
+        mixed = insert_sentences(b["text"], max(1, int(round(0.3 * len(split_sents(b["text"]))))), donor, rng2)
+        for s in split_sents(mixed):
+            (inj if s in donor_set else nat).append(s)
+    print("   注入句 %d 条，原生句 %d 条" % (len(inj), len(nat)))
+    fns = {"C2 碎句": C.cue_c2, "C3 无主句": C.cue_c3, "C6 动词结尾": C.cue_c6, "C12 对话怪": C.cue_c12}
+    res = {}
+    print("   %-10s %8s %8s %8s %8s" % ("线索", "注入命中率", "原生命中率", "精确率", "F1"))
+    for name, fn in fns.items():
+        def hit(s):
+            try:
+                n = fn(s)[0]
+                return bool(n and n > 0)
+            except Exception:
+                return False
+        hi = sum(1 for s in inj if hit(s))
+        hn = sum(1 for s in nat if hit(s))
+        rec = hi / len(inj) if inj else 0.0
+        prec = hi / (hi + hn) if (hi + hn) else 0.0
+        f1 = 2 * prec * rec / (prec + rec) if prec + rec else 0.0
+        print("   %-10s %7.1f%% %7.1f%% %7.1f%% %8.3f" % (name, 100 * rec, 100 * (hn / len(nat) if nat else 0),
+                                                         100 * prec, f1))
+        res[name] = {"recall": round(rec, 3), "native_rate": round(hn / len(nat) if nat else 0, 3),
+                     "precision": round(prec, 3), "f1": round(f1, 3)}
+    return res
+
+
+def r8(humans, machines, rng, ori) -> dict:
+    print("\n== R8 段级定位：破绽所在的段落能不能被单独指出来（p=0.3）")
+    base = humans[:N_BASE]
+    donor = sentence_pool([m["text"] for m in machines])
+    donor_set = set(donor)
+    rng2 = random.Random(SEED + 41)
+    hitp, cleanp = [], []
+    for b in base:
+        mixed = insert_sentences(b["text"], max(1, int(round(0.3 * len(split_sents(b["text"]))))), donor, rng2)
+        for para in [x for x in mixed.split("\n") if x.strip()]:
+            ss = split_sents(para)
+            sc = instruments(para)
+            if any(s in donor_set for s in ss):
+                hitp.append(sc)
+            else:
+                cleanp.append(sc)
+    print("   含注入的段落 %d，纯净段落 %d" % (len(hitp), len(cleanp)))
+    res = {}
+    for k in ("O3long", "O3", "O3c", "C12"):
+        a = auc([r[k] * ori[k] for r in hitp], [r[k] * ori[k] for r in cleanp])
+        print("   %-8s 段级 AUC %.3f" % (k, a))
+        res[k] = round(a, 3)
+    print("   参考：R2 的整体文本 p=0.3 时 O3long = 0.80；段级若更高说明能定位到段。")
+    return res
+
+
+def r9(humans, machines, rng, ori) -> dict:
+    print("\n== R9 难度定位：M20/M50 在「人 → 真机器稿」这条线上站在哪")
+    base = humans[:N_BASE]
+    clean = [instruments(b["text"]) for b in base]
+    real = [instruments(m["text"]) for m in machines[:120]]
+    z = _zscores(clean, ori)
+    cn = st.median(composite(clean, z, ori))
+    rn = st.median(composite(real, z, ori))
+    donor = sentence_pool([m["text"] for m in machines])
+    out = {"human_median": round(cn, 3), "real_machine_median": round(rn, 3)}
+    print("   改口径：人写 %.3f · 真机器稿 %.3f（差 %.3f 个 z）" % (cn, rn, rn - cn))
+    for p in (0.2, 0.5):
+        rng2 = random.Random(SEED + 51 + int(p * 100))
+        mixed = [instruments(insert_sentences(b["text"], max(1, int(round(p * len(split_sents(b["text"]))))),
+                                              donor, rng2)) for b in base]
+        mn = st.median(composite(mixed, z, ori))
+        frac = (mn - cn) / (rn - cn) if rn != cn else 0.0
+        print("   M%02d 中位 %.3f ⇒ 机器度 = 人→真机器差距的 %.0f%%（越小越难）"
+              % (int(p * 100), mn, 100 * frac))
+        out["M%02d" % int(p * 100)] = {"median": round(mn, 3), "machine_frac": round(frac, 3)}
+    return out
+
+
+def r10(cur) -> dict:
+    print("\n== R10 下一波题包规格（由 R5–R9 反推，写进 results/next_wave_spec.json）")
+    spec = {
+        "source": "plans/110 R5-R9",
+        "design": {
+            "M50": {"n": 10, "mix": "人写稿 + 50% 机器句（段首优先注入）", "expected_auc_O3long": 0.90,
+                    "machine_frac_of_gap": 0.70, "expectation": "人可能仍多半选人类（70% 机器度）"},
+            "M20": {"n": 10, "mix": "人写稿 + 20% 机器句（段首优先注入）", "expected_auc_O3long": 0.75,
+                    "machine_frac_of_gap": 0.32, "expectation": "最可能出现人评分裂的一档"},
+        },
+        "power": {"n_pairs_80pct_at_50pct": 12, "n_pairs_80pct_at_20pct": 32},
+        "instruments": {"primary": ["O3long", "O3", "O3c"],
+                        "secondary": ["C12", "C2"],
+                        "diagnostic_only": ["S1", "D6", "C6", "C3", "O1"]},
+        "prereg": {"split_rule": "M50 上人类多数≠人类 ≥3 组即「人评开始分裂」；M20 ≥3 更强",
+                   "falsify": "两档都 0 组 ⇒ 人的观感不共享这些维度，转 W 装置（换生成源），不再加票"},
+        "no_change": "plans/91 §4 的预注册口径不变；本规格只影响难例集，不改主池判决",
+    }
+    print("   M50 10 组 + M20 10 组；主仪器 O3long/O3/O3c；诊断量 S1/D6/C6/C3/O1 不进判决")
+    print("   预注册：M50 分裂 ≥3 组即成立；两档都 0 ⇒ 转 W 装置")
+    return spec
+
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--round", default="all")
@@ -353,6 +501,19 @@ def main() -> int:
             cur["r4"] = r4(humans, machines, rng, ori)
         elif r == "r5":
             cur["r5"] = r5(r2res or cur.get("r2") or {"auc_by_dose": {}})
+        elif r == "r6":
+            cur["r6"] = r6(humans, machines, rng, ori, cur)
+        elif r == "r7":
+            cur["r7"] = r7(humans, machines, rng, ori)
+        elif r == "r8":
+            cur["r8"] = r8(humans, machines, rng, ori)
+        elif r == "r9":
+            cur["r9"] = r9(humans, machines, rng, ori)
+        elif r == "r10":
+            cur["r10"] = r10(cur)
+            (ROOT / "results" / "next_wave_spec.json").write_text(
+                json.dumps(cur["r10"], ensure_ascii=False, indent=1), encoding="utf-8")
+            print("   → results/next_wave_spec.json")
 
     cur["meta"] = {"seed": SEED, "n_base": N_BASE, "doses": DOSES,
                    "note": "人造混合稿标定；插入不删除人写句子；AUC 已按人/机方向校正"}
