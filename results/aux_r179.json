@@ -1,0 +1,165 @@
+{
+"tag": "r53",
+"data": {
+"AA_L179": {
+"real1": {
+"pick": "A"
+},
+"real2": {
+"pick": "A"
+},
+"n41": {
+"pick": "B"
+},
+"n42": {
+"pick": "A"
+},
+"real1|r0": {
+"pick": "A"
+},
+"real1|r1": {
+"pick": "A"
+},
+"real1|r2": {
+"pick": "A"
+},
+"real2|r0": {
+"pick": "A"
+},
+"real2|r1": {
+"pick": "A"
+},
+"real2|r2": {
+"pick": "A"
+},
+"n41|r0": {
+"pick": "A"
+},
+"n41|r1": {
+"pick": "A"
+},
+"n41|r2": {
+"pick": "A"
+},
+"n42|r0": {
+"pick": "A"
+},
+"n42|r1": {
+"pick": "A"
+},
+"n42|r2": {
+"pick": "A"
+}
+},
+"R179C": {
+"p1|r0|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "6988a14cac76",
+"plen": 1806
+},
+"p1|r0|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "859981356180",
+"plen": 1806
+},
+"p1|r1|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "6988a14cac76",
+"plen": 1806
+},
+"p1|r1|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "859981356180",
+"plen": 1806
+},
+"p1|r2|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "6988a14cac76",
+"plen": 1806
+},
+"p1|r2|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "859981356180",
+"plen": 1806
+},
+"p2|r0|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "18b56a317624",
+"plen": 1873
+},
+"p2|r0|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7b0074fbdde8",
+"plen": 1873
+},
+"p2|r1|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "18b56a317624",
+"plen": 1873
+},
+"p2|r1|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7b0074fbdde8",
+"plen": 1873
+},
+"p2|r2|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "18b56a317624",
+"plen": 1873
+},
+"p2|r2|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7b0074fbdde8",
+"plen": 1873
+},
+"p2|r3|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "18b56a317624",
+"plen": 1873
+},
+"p2|r3|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7b0074fbdde8",
+"plen": 1873
+},
+"p2|r4|L|AB": {
+"pick": "A",
+"left_is_A": true,
+"sha": "18b56a317624",
+"plen": 1873
+},
+"p2|r4|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7b0074fbdde8",
+"plen": 1873
+},
+"p2|r5|L|AB": {
+"pick": "B",
+"left_is_A": true,
+"sha": "18b56a317624",
+"plen": 1873
+},
+"p2|r5|L|BA": {
+"pick": "B",
+"left_is_A": false,
+"sha": "7b0074fbdde8",
+"plen": 1873
+}
+}
+}
+}
