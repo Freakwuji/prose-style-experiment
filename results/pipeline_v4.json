@@ -1,0 +1,77 @@
+{
+ "metric": {
+  "sent_mean": {
+   "human": 37.217,
+   "before": 19.08,
+   "content": 28.78,
+   "v4": 30.689,
+   "auc_before": 0.062,
+   "auc_content": 0.316,
+   "auc_v4": 0.403
+  },
+  "punct_dens": {
+   "human": 0.126,
+   "before": 0.17,
+   "content": 0.17,
+   "v4": 0.165,
+   "auc_before": 0.889,
+   "auc_content": 0.882,
+   "auc_v4": 0.875
+  },
+  "para_len": {
+   "human": 54.499,
+   "before": 84.191,
+   "content": 54.779,
+   "v4": 54.779,
+   "auc_before": 0.854,
+   "auc_content": 0.635,
+   "auc_v4": 0.635
+  },
+  "four_gram": {
+   "human": 0.014,
+   "before": 0.002,
+   "content": 0.002,
+   "v4": 0.002,
+   "auc_before": 0.094,
+   "auc_content": 0.094,
+   "auc_v4": 0.094
+  },
+  "subj_rep": {
+   "human": 0.167,
+   "before": 0.375,
+   "content": 0.319,
+   "v4": 0.25,
+   "auc_before": 0.646,
+   "auc_content": 0.611,
+   "auc_v4": 0.569
+  },
+  "pron_share": {
+   "human": 0.016,
+   "before": 0.076,
+   "content": 0.061,
+   "v4": 0.08,
+   "auc_before": 0.858,
+   "auc_content": 0.75,
+   "auc_v4": 0.757
+  }
+ },
+ "dev_before": 0.349,
+ "dev_content": 0.245,
+ "dev_v4": 0.223,
+ "dist": {
+  "human": 1.846,
+  "before": 3.273,
+  "content": 2.06,
+  "v4": 1.937
+ },
+ "cost": {
+  "人类": {
+   "long_share": 0.084,
+   "longest_run": 79
+  },
+  "v4": {
+   "long_share": 0.007,
+   "longest_run": 60.5
+  }
+ }
+}
