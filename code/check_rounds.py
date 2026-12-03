@@ -52,19 +52,27 @@ def metrics(texts: list[str]) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("tags", nargs="+")
+    ap.add_argument("--scenes", default="1,2,3,4,5",
+                    help="只统计这些场景（N13 与各轮都按此过滤）")
     a = ap.parse_args()
+    scenes = tuple(int(x) for x in a.scenes.split(",") if x.strip())
+    keep = lambda p: p.name[1] in tuple(str(x) for x in scenes)  # noqa: E731
 
     hum = [t if isinstance(t, str) else t[1] for t in human_anchors()]
-    n13 = [read(f) for f in sorted((ROOT / "results" / "pool_200").glob("s*n13_*.md"))]
+    n13 = [read(f) for f in sorted((ROOT / "results" / "pool_200").glob("s*n13_*.md")) if keep(f)]
     base_o3c = [x for x in (head_o3c(t) for t in n13) if x is not None]
     hum_o3c = [x for x in (head_o3c(t) for t in hum) if x is not None]
 
     cols = ("o3c_head", "o3c_all", "O3", "S1", "C3", "C2", "C6", "C", "Bc")
+    print("场景 %s" % (scenes,))
     print("%-8s %4s" % ("组", "n") + "".join("%9s" % c for c in cols))
     out = {}
     for name, texts in [("人锚", hum), ("N13", n13)] + [
-            (t, [read(f) for f in sorted((ROOT / "results" / "pool_n19" / t).glob("s*c*.md"))])
+            (t, [read(f) for f in sorted((ROOT / "results" / "pool_n19" / t).glob("s*c*.md")) if keep(f)])
             for t in a.tags]:
+        if not texts:
+            print("%-8s %4d  （该场景集下无稿）" % (name, 0))
+            continue
         m = metrics(texts)
         out[name] = {k: (round(v, 1) if isinstance(v, float) else v) for k, v in m.items()}
         print("%-8s %4d" % (name, m["n"]) + "".join(
@@ -72,7 +80,8 @@ def main() -> int:
 
     print("\n等长校正 O3c 的判别力（%d 句口径）" % N_HEAD)
     for t in a.tags:
-        g = [x for x in (head_o3c(read(f)) for f in sorted((ROOT / "results" / "pool_n19" / t).glob("s*c*.md")))
+        g = [x for x in (head_o3c(read(f)) for f in sorted((ROOT / "results" / "pool_n19" / t).glob("s*c*.md"))
+                         if keep(f))
              if x is not None]
         if len(g) < 4:
             continue

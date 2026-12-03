@@ -1,0 +1,11 @@
+{
+ "file": "s5c03.md",
+ "tag": "r20",
+ "skel": "conn2",
+ "fill": "dense,charhook,nosim,nobare",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 590,
+ "seconds": 7.1,
+ "generated_at": "2026-12-03T23:05:51+0800"
+}
