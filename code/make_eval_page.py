@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """按需生成「两段二选一」人评页（含划线点评）。
 
 用法：
@@ -98,7 +98,7 @@ __ANNO_CSS__
 <script>
 const D = __DATA__;
 const LS = 'wf_eval2_' + D.tag;
-const ITEMS = D.pairs;
+let ITEMS = D.pairs;
 const app = document.getElementById('app');
 function save(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
 function load(){try{return JSON.parse(localStorage.getItem(LS)||'null')}catch(e){return null}}
@@ -113,6 +113,22 @@ let st = AGAIN ? fresh() : load();
 if(!st){ st=fresh(); }
 save(st);
 if(!st.anno) st.anno={};
+// 题量档位（入口页选择，存在 wf_pool_n）：少 6 / 中 10 / 多 14。
+// 不是「截断前 N 组」——那样会按题面顺序偏向某些场景/装置，改成按 uid 确定性抽，
+// 并保证短档也带上固定的 h7 对照（少 2 组 / 中 3 组 / 多 4 组）。
+function pickItems(pairs){
+  const want = Math.min(parseInt(localStorage.getItem('wf_pool_n') || '14', 10) || 14, pairs.length);
+  if (want >= pairs.length) return pairs;
+  const isH = p => /^h\d/.test(p.id);
+  const hs = pairs.filter(isH), ps = pairs.filter(p => !isH(p));
+  const kh = Math.min(want >= 10 ? 3 : 2, hs.length);
+  const selH = hs.filter((_, i) => i % Math.max(1, Math.round(hs.length / kh)) === 0).slice(0, kh);
+  const need = Math.max(want - selH.length, 0);
+  const pool = ps.slice().sort((a, b) => hash(st.uid + 'q' + a.id) - hash(st.uid + 'q' + b.id));
+  const sel = selH.concat(pool.slice(0, need));
+  return sel.sort((a, b) => hash(st.uid + 'w' + a.id) - hash(st.uid + 'w' + b.id));
+}
+ITEMS = pickItems(D.pairs);
 // 确定性题序与甲乙侧（同一 uid 重进结果一致）
 const ord = ITEMS.map((_,i)=>i).sort((x,y)=>hash(st.uid+'o'+x)-hash(st.uid+'o'+y));
 const flip = {}; ITEMS.forEach((it,i)=>{ flip[it.id] = hash(st.uid+'s'+i)%2; });

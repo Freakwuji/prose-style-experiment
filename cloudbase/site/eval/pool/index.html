@@ -5,15 +5,24 @@ html,body{margin:0;height:100%;background:#fafafa;color:#1b1b1f;
 font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
 .w{max-width:560px;margin:0 auto;padding:56px 20px;text-align:center}
 h1{font-size:20px;margin:0 0 10px}.m{color:#6b6b73;font-size:14px}
+.btn{appearance:none;font:inherit;font-size:15px;padding:10px 18px;border-radius:10px;
+border:1px solid #c9d6f0;background:#fff;cursor:pointer}
+.btn:active{background:#e8efff}
 </style></head><body><div class="w"><h1>文字评读</h1>
 <p class="m" id="s">正在为你分配题目…</p>
-<p class="m">共 20 套题，每套 14 组。做完一套可以点「再来一套」，会换新的一套题；
+<div id="pick" hidden>
+  <p class="m">这次想做多少组？（挑一个就行，题目内容与难度一样）</p>
+  <p><button class="btn" data-n="6">少 · 6 组（约 8 分钟）</button></p>
+  <p><button class="btn" data-n="10">中 · 10 组（约 13 分钟）</button></p>
+  <p><button class="btn" data-n="14">多 · 14 组（约 18 分钟）</button></p>
+</div>
+<p class="m">共 20 套题，每套最多 14 组。做完一套可以点「再来一套」，会换新的一套题；
 同一设备重进还是当前这一套（没做完可以接着做）。</p>
 <p class="m">不收集个人信息；只保存你的选择、划线点评与用时。</p>
 </div><script>
 const NV = 20, NP = 14;
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)}
-const K='wf_pool_uid', RK='wf_pool_round';
+const K='wf_pool_uid', RK='wf_pool_round', NK='wf_pool_n';
 const q=new URLSearchParams(location.search);
 let uid=localStorage.getItem(K);
 if(!uid||q.get('new')==='1'){uid='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
@@ -21,13 +30,25 @@ if(!uid||q.get('new')==='1'){uid='p'+Date.now().toString(36)+Math.random().toStr
 let round=parseInt(localStorage.getItem(RK)||'0',10)||0;
 if(q.get('again')==='1'){round+=1;try{localStorage.setItem(RK,String(round))}catch(e){}}
 if(q.get('reset')==='1'){round=0;try{localStorage.setItem(RK,'0')}catch(e){}}
-if(round>=NV){
-  document.getElementById('s').innerHTML='你已经把 '+NV+' 套题都做完了，谢谢你。<br>'+
-    '<a href="?new=1&reset=1">以新身份再来一轮</a>（换一个设备身份，用于重测）';
-}else{
+const chosen=parseInt(localStorage.getItem(NK)||'0',10)||0;
+function go(){
+  if(round>=NV){
+    document.getElementById('s').innerHTML='你已经把 '+NV+' 套题都做完了，谢谢你。<br>'+
+      '<a href="?new=1&reset=1">以新身份再来一轮</a>（换一个设备身份，用于重测）· '+
+      '<a href="?choose=1">改做题量</a>';
+    return;
+  }
   const v=(hash(uid)+round)%NV+1;
   const nn=String(v).padStart(2,'0');
-  document.getElementById('s').textContent='第 '+(round+1)+' / '+NV+' 套题（本套 '+NP+' 组），正在进入…';
+  document.getElementById('s').textContent='第 '+(round+1)+' / '+NV+' 套题（本次 '+chosen+' 组），正在进入…';
   location.replace('v'+nn+'/?again='+round);
 }
+if(q.get('choose')==='1' || !chosen){
+  document.getElementById('s').textContent='答题前先挑个题量。';
+  const box=document.getElementById('pick'); box.hidden=false;
+  box.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{
+    try{localStorage.setItem(NK, b.dataset.n)}catch(e){}
+    location.replace('?again=0');       // 选完进当前这一套
+  });
+}else{ go(); }
 </script></body></html>
