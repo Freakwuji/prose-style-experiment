@@ -103,6 +103,7 @@ def main() -> int:
     ap.add_argument("--src", default="r43")
     ap.add_argument("--out", default="bc_sent")
     ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--skip-existing", action="store_true", help="输出已存在的稿子直接跳过（增量修复）")
     ap.add_argument("--passes", type=int, default=1, help="最多迭代几遍（每遍只改新命中）")
     ap.add_argument("--target", type=float, default=0.0, help="本篇 Bc 降到这个值就提前停（0=不限）")
     ap.add_argument("--mode", default="subj", choices=["subj", "merge"],
@@ -111,6 +112,9 @@ def main() -> int:
     a = ap.parse_args()
 
     files = sorted((ROOT / "results" / "pool_n19" / a.src).glob("s*c*.md"))[: a.limit]
+    if a.skip_existing:
+        files = [f for f in files
+                 if not (ROOT / "results" / "pool_n19" / a.out / f.name).exists()]
     od = ROOT / "results" / "pool_n19" / a.out
     od.mkdir(parents=True, exist_ok=True)
 
