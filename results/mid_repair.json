@@ -1,0 +1,53 @@
+{
+ "r151": {
+  "mean_sents": 53.3,
+  "mean_missing": 51.1,
+  "pool": 205
+ },
+ "r152": {
+  "0": {
+   "mid_median": 2.7,
+   "mid_pass": 33.3
+  },
+  "4": {
+   "mid_median": 10.18,
+   "mid_pass": 66.7
+  },
+  "8": {
+   "mid_median": 16.74,
+   "mid_pass": 100.0
+  }
+ },
+ "r153": {
+  "0": {
+   "z": 58.3,
+   "mid": 33.3,
+   "both": 16.7
+  },
+  "4": {
+   "z": 66.7,
+   "mid": 66.7,
+   "both": 58.3
+  },
+  "8": {
+   "z": 50.0,
+   "mid": 100.0,
+   "both": 50.0
+  }
+ },
+ "r154": {
+  "recipe_only": 16.7,
+  "recipe_plus_mid": 58.3,
+  "mid_before": 1.9,
+  "mid_after": 14.88
+ },
+ "r155": {
+  "gain_alone": 33.3,
+  "gain_on_recipe": 41.6
+ },
+ "meta": {
+  "seed": 20261203,
+  "z": 1.645,
+  "floor": 5.0
+ }
+}
