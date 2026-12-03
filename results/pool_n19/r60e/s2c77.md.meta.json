@@ -1,0 +1,11 @@
+{
+ "file": "s2c77.md",
+ "tag": "r60e",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 567,
+ "seconds": 5.8,
+ "generated_at": "2026-12-04T06:22:52+0800"
+}
