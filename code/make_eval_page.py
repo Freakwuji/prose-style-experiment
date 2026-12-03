@@ -189,7 +189,8 @@ function done(){
   const anno = ANNO.dump();
   if (window.WFDB) {   // 交卷时把判断与点评一起补发一次，堵住中途关页漏掉的
     WFDB.push(anno);
-    WFDB.pushAnswers(st.ans.map(a => ({item:a.pid, pick:a.pick, ord:a.order, ms:a.ms, note:a.note})));
+    WFDB.pushAnswers(st.ans.map(a => ({item:a.pid, pick:a.pick, ord:a.order, ms:a.ms,
+      note:a.note, note_a:((a.notes||{})['甲']||''), note_b:((a.notes||{})['乙']||'')})));
   }
   const code=codeOf();
   st.done=true;save(st);
@@ -233,12 +234,17 @@ def main() -> int:
     tag = spec["tag"]
     pairs, key = [], {}
     for p in spec["pairs"]:
-        # utf-8-sig：样本文件里有的带 BOM，直接 utf-8 读会在正文开头留一个
-        # 隐形 U+FEFF，页面看起来像首行缩进，且偏移量整体错一位。
+        # 两种给文方式：file（跑盘上文件，默认）或 text（已裁剪好的正文，h7 用这种）
+        def side(s: dict) -> str:
+            if "text" in s:
+                return str(s["text"]).strip()
+            # utf-8-sig：样本文件里有的带 BOM，直接 utf-8 读会在正文开头留一个
+            # 隐形 U+FEFF，页面看起来像首行缩进，且偏移量整体错一位。
+            return (ROOT / s["file"]).read_text(encoding="utf-8-sig", errors="replace").strip()
         pairs.append({
             "id": p["id"],
-            "a": {"text": (ROOT / p["a"]["file"]).read_text(encoding="utf-8-sig", errors="replace").strip()},
-            "b": {"text": (ROOT / p["b"]["file"]).read_text(encoding="utf-8-sig", errors="replace").strip()},
+            "a": {"text": side(p["a"])},
+            "b": {"text": side(p["b"])},
         })
         key[p["id"]] = {"a": p["a"]["arm"], "b": p["b"]["arm"]}
     data = {"tag": tag, "question": spec.get("question", "这两段里，哪一段更像是真人作家写的？"),
