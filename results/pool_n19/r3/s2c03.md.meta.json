@@ -1,0 +1,11 @@
+{
+ "file": "s2c03.md",
+ "tag": "r3",
+ "skel": "chain",
+ "fill": "tight",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 764,
+ "seconds": 6.4,
+ "generated_at": "2026-12-03T22:05:29+0800"
+}

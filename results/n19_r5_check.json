@@ -1,0 +1,12 @@
+{
+ "r5_o3c_median": 38.0,
+ "n13_o3c_median": 22.9,
+ "human_o3c_median": 52.6,
+ "auc_r5_vs_n13": 0.84,
+ "ci": [
+  0.733,
+  0.927
+ ],
+ "auc_human_vs_r5": 0.629,
+ "r5_above_n13_p90": 6
+}

@@ -1,0 +1,11 @@
+{
+ "file": "s2c04.md",
+ "tag": "r5",
+ "skel": "state",
+ "fill": "dense",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 614,
+ "seconds": 5.9,
+ "generated_at": "2026-12-03T22:06:44+0800"
+}
