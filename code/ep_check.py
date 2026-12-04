@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import statistics as st
 import sys
@@ -24,11 +25,11 @@ PS = (0.10, 0.25, 0.50, 0.75, 0.90)
 MARKS = ("！", "？", "…", "—")
 
 
+CJK = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
+
+
 def emp(texts: list[str]) -> float:
-    cjk = sum(len(P.CJK.findall(t)) for t in texts) if hasattr(P, "CJK") else 0
-    if not cjk:
-        import re
-        cjk = sum(len(re.findall(r"[\u4e00-\u9fff]", t)) for t in texts)
+    cjk = sum(len(CJK.findall(t)) for t in texts)
     return sum(sum(t.count(m) for m in MARKS) for t in texts) / max(1, cjk) * 1000
 
 
@@ -59,7 +60,7 @@ def main() -> int:
             continue
         tq = qf.read_text(encoding="utf-8")
         te = f.read_text(encoding="utf-8")
-        cjk = len(P.CJK.findall(te)) if hasattr(P, "CJK") else 1
+        cjk = len(CJK.findall(te))
         per = [te.count(m) / max(1, cjk) * 1000 for m in MARKS]
         n0, n1 = len(lens(tq)), len(lens(te))
         p0 = len([x for x in tq.split("\n") if x.strip()])
