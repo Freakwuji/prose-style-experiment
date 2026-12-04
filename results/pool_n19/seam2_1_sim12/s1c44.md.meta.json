@@ -1,0 +1,11 @@
+{
+ "file": "s1c44.md",
+ "tag": "seam2_1_sim12",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,sim12",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 596,
+ "seconds": 4.7,
+ "generated_at": "2026-12-05T03:23:31+0800"
+}
