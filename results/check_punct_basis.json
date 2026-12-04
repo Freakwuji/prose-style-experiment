@@ -1,0 +1,26 @@
+{
+ "human": {
+  "incl": 0.1362,
+  "excl": 0.1106,
+  "quote_per_1k": 25.567,
+  "pairs_per_1k": 10.999
+ },
+ "machine": {
+  "incl": 0.183,
+  "excl": 0.1388,
+  "quote_per_1k": 44.2007,
+  "pairs_per_1k": 21.9043
+ },
+ "gen_v5": {
+  "incl": 0.131,
+  "excl": 0.1178,
+  "quote_per_1k": 13.2769,
+  "pairs_per_1k": 6.6384
+ },
+ "gen_files": [
+  "s1.md",
+  "s2.md",
+  "s3.md",
+  "s4.md"
+ ]
+}
