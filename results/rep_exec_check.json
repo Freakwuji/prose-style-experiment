@@ -1,0 +1,344 @@
+[
+ {
+  "file": "sc1.md",
+  "sents": 33,
+  "rows": [
+   {
+    "gram": "罩子",
+    "hits": 16,
+    "max_gap": 4,
+    "tail": 1
+   },
+   {
+    "gram": "蒸汽",
+    "hits": 12,
+    "max_gap": 4,
+    "tail": 1
+   },
+   {
+    "gram": "领子",
+    "hits": 12,
+    "max_gap": 4,
+    "tail": 8
+   },
+   {
+    "gram": "柜台",
+    "hits": 16,
+    "max_gap": 4,
+    "tail": 0
+   },
+   {
+    "gram": "单子",
+    "hits": 13,
+    "max_gap": 4,
+    "tail": 3
+   },
+   {
+    "gram": "熨斗",
+    "hits": 16,
+    "max_gap": 4,
+    "tail": 0
+   },
+   {
+    "gram": "柜子",
+    "hits": 14,
+    "max_gap": 4,
+    "tail": 0
+   },
+   {
+    "gram": "杆子",
+    "hits": 10,
+    "max_gap": 4,
+    "tail": 1
+   }
+  ],
+  "gram_hits_ge5": 8,
+  "gram_gap_le4": 8,
+  "n_grams": 8
+ },
+ {
+  "file": "sc2.md",
+  "sents": 62,
+  "rows": [
+   {
+    "gram": "鞋底",
+    "hits": 13,
+    "max_gap": 10,
+    "tail": 1
+   },
+   {
+    "gram": "胶水",
+    "hits": 16,
+    "max_gap": 9,
+    "tail": 0
+   },
+   {
+    "gram": "钉子",
+    "hits": 17,
+    "max_gap": 8,
+    "tail": 1
+   },
+   {
+    "gram": "楦头",
+    "hits": 13,
+    "max_gap": 9,
+    "tail": 0
+   },
+   {
+    "gram": "架子",
+    "hits": 17,
+    "max_gap": 7,
+    "tail": 0
+   },
+   {
+    "gram": "板凳",
+    "hits": 11,
+    "max_gap": 9,
+    "tail": 0
+   },
+   {
+    "gram": "底子",
+    "hits": 8,
+    "max_gap": 11,
+    "tail": 14
+   },
+   {
+    "gram": "锤子",
+    "hits": 10,
+    "max_gap": 10,
+    "tail": 5
+   }
+  ],
+  "gram_hits_ge5": 8,
+  "gram_gap_le4": 0,
+  "n_grams": 8
+ },
+ {
+  "file": "sc3.md",
+  "sents": 62,
+  "rows": [
+   {
+    "gram": "秤台",
+    "hits": 26,
+    "max_gap": 5,
+    "tail": 4
+   },
+   {
+    "gram": "袋子",
+    "hits": 23,
+    "max_gap": 7,
+    "tail": 3
+   },
+   {
+    "gram": "纸板",
+    "hits": 23,
+    "max_gap": 8,
+    "tail": 3
+   },
+   {
+    "gram": "铁皮",
+    "hits": 16,
+    "max_gap": 9,
+    "tail": 0
+   },
+   {
+    "gram": "秤砣",
+    "hits": 16,
+    "max_gap": 7,
+    "tail": 0
+   },
+   {
+    "gram": "屏幕",
+    "hits": 15,
+    "max_gap": 9,
+    "tail": 2
+   },
+   {
+    "gram": "价格",
+    "hits": 13,
+    "max_gap": 9,
+    "tail": 1
+   },
+   {
+    "gram": "毛重",
+    "hits": 13,
+    "max_gap": 8,
+    "tail": 5
+   }
+  ],
+  "gram_hits_ge5": 8,
+  "gram_gap_le4": 0,
+  "n_grams": 8
+ },
+ {
+  "file": "sc4.md",
+  "sents": 56,
+  "rows": [
+   {
+    "gram": "池子",
+    "hits": 18,
+    "max_gap": 4,
+    "tail": 3
+   },
+   {
+    "gram": "碗架",
+    "hits": 14,
+    "max_gap": 4,
+    "tail": 2
+   },
+   {
+    "gram": "泡沫",
+    "hits": 14,
+    "max_gap": 4,
+    "tail": 3
+   },
+   {
+    "gram": "抹布",
+    "hits": 15,
+    "max_gap": 4,
+    "tail": 2
+   },
+   {
+    "gram": "蒸箱",
+    "hits": 16,
+    "max_gap": 4,
+    "tail": 1
+   },
+   {
+    "gram": "地漏",
+    "hits": 16,
+    "max_gap": 4,
+    "tail": 1
+   },
+   {
+    "gram": "水池",
+    "hits": 14,
+    "max_gap": 4,
+    "tail": 0
+   },
+   {
+    "gram": "碗底",
+    "hits": 14,
+    "max_gap": 4,
+    "tail": 0
+   }
+  ],
+  "gram_hits_ge5": 8,
+  "gram_gap_le4": 8,
+  "n_grams": 8
+ },
+ {
+  "file": "sc5.md",
+  "sents": 56,
+  "rows": [
+   {
+    "gram": "桩子",
+    "hits": 29,
+    "max_gap": 4,
+    "tail": 1
+   },
+   {
+    "gram": "线板",
+    "hits": 22,
+    "max_gap": 4,
+    "tail": 2
+   },
+   {
+    "gram": "座子",
+    "hits": 18,
+    "max_gap": 3,
+    "tail": 4
+   },
+   {
+    "gram": "栏杆",
+    "hits": 20,
+    "max_gap": 4,
+    "tail": 2
+   },
+   {
+    "gram": "电表",
+    "hits": 18,
+    "max_gap": 4,
+    "tail": 3
+   },
+   {
+    "gram": "黄线",
+    "hits": 19,
+    "max_gap": 4,
+    "tail": 1
+   },
+   {
+    "gram": "插头",
+    "hits": 28,
+    "max_gap": 4,
+    "tail": 2
+   },
+   {
+    "gram": "车把",
+    "hits": 20,
+    "max_gap": 4,
+    "tail": 1
+   }
+  ],
+  "gram_hits_ge5": 8,
+  "gram_gap_le4": 8,
+  "n_grams": 8
+ },
+ {
+  "file": "sc6.md",
+  "sents": 45,
+  "rows": [
+   {
+    "gram": "柜子",
+    "hits": 15,
+    "max_gap": 5,
+    "tail": 3
+   },
+   {
+    "gram": "取件码",
+    "hits": 14,
+    "max_gap": 5,
+    "tail": 2
+   },
+   {
+    "gram": "包裹",
+    "hits": 16,
+    "max_gap": 5,
+    "tail": 1
+   },
+   {
+    "gram": "胶带",
+    "hits": 15,
+    "max_gap": 5,
+    "tail": 1
+   },
+   {
+    "gram": "皮带",
+    "hits": 13,
+    "max_gap": 5,
+    "tail": 0
+   },
+   {
+    "gram": "摄像头",
+    "hits": 14,
+    "max_gap": 5,
+    "tail": 0
+   },
+   {
+    "gram": "格口",
+    "hits": 18,
+    "max_gap": 5,
+    "tail": 3
+   },
+   {
+    "gram": "面单",
+    "hits": 14,
+    "max_gap": 5,
+    "tail": 2
+   }
+  ],
+  "gram_hits_ge5": 8,
+  "gram_gap_le4": 0,
+  "n_grams": 8
+ }
+]
