@@ -11,6 +11,7 @@ import random
 import re
 import statistics as st
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, "code")
@@ -89,6 +90,52 @@ def ratio(units, rng, n_rand=300):
 def d1d2(text, seed=7):
     rng = random.Random(seed)
     return ratio(paras(text), rng), ratio(sents(text), rng)
+
+
+# ---------- 冻结口径（plans/243 预注册，勿改） ----------
+# plans/242–245 的 `D2'` 原先只存在于临时脚本里，本段把它固化，保证可用仓库代码复现。
+DROP_FRAC = 0.05     # 去掉「体内最高频 5% bigram」
+N_RAND = 300         # 随机句对数
+SEED = 7             # random.Random 种子
+
+
+def d1(text, seed=SEED):
+    """段间重叠比（`D1`）。"""
+    return ratio(paras(text), random.Random(seed))
+
+
+def d2p(text, seed=SEED, drop_frac=DROP_FRAC, n_rand=N_RAND):
+    """句间重叠比（`D2'`）——`plans/243` 冻结定义。
+
+    先把每个句子的 bigram 集合减去「该文本内出现频次最高的 drop_frac 比例」的 bigram
+    （去掉场景术语等体内高频词），再算 相邻句重叠均值 / 随机句对重叠均值。
+    """
+    rng = random.Random(seed)
+    ss = sents(text)
+    if len(ss) < 4:
+        return None
+    B = [bigrams(s) for s in ss]
+    allc = Counter(b for s in B for b in s)
+    if not allc:
+        return None
+    # ⚠ 不能用 most_common()：B 是 set，Counter 的插入顺序依赖字符串哈希（每进程随机），
+    # 频次并列时会选出**不同的**高频集合，导致 D2' 跨进程不可复现。
+    # 按 (频次降序, bigram 字典序) 排序来固定选择。
+    ranked = sorted(allc.items(), key=lambda kv: (-kv[1], kv[0]))
+    hot = {g for g, _ in ranked[:max(int(len(allc) * drop_frac), 1)]}
+    B = [s - hot for s in B]
+    adj = [x for x in (ov(B[i], B[i + 1]) for i in range(len(B) - 1)) if x is not None]
+    rnd = []
+    for _ in range(n_rand):
+        i, j = rng.randrange(len(B)), rng.randrange(len(B))
+        if i != j:
+            x = ov(B[i], B[j])
+            if x is not None:
+                rnd.append(x)
+    if not adj or not rnd or np.mean(rnd) <= 1e-9:
+        return None
+    return float(np.mean(adj) / np.mean(rnd))
+
 
 
 # ---------- 扰动（与 plans/241 一致） ----------

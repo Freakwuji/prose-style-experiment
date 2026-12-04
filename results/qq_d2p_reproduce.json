@@ -1,0 +1,18 @@
+{
+ "recomputed": {
+  "hexi": 3.0512,
+  "wang": 3.1655,
+  "mach": 0.8647
+ },
+ "stored": {
+  "hexi": 3.1077093405156653,
+  "wang": 3.1655162252878086,
+  "mach": 0.855
+ },
+ "match_to_1e3": false,
+ "params": {
+  "drop_frac": 0.05,
+  "n_rand": 300,
+  "seed": 7
+ }
+}

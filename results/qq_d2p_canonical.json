@@ -1,0 +1,66 @@
+{
+ "human": {
+  "hexi": 2.174,
+  "wang": 2.504,
+  "n_h": 194,
+  "n_w": 120,
+  "auc_human_internal": 0.439
+ },
+ "batches": {
+  "seam2_1": {
+   "n": 200,
+   "median": 0.77,
+   "auc": 0.776,
+   "scene": 1
+  },
+  "s2_base_ref": {
+   "n": 70,
+   "median": 0.683,
+   "auc": 0.772,
+   "scene": 2
+  },
+  "s4_base_ref": {
+   "n": 120,
+   "median": 0.928,
+   "auc": 0.74,
+   "scene": 4
+  },
+  "seam2_1_nosim": {
+   "n": 60,
+   "median": 0.729,
+   "auc": 0.775,
+   "scene": 1
+  },
+  "seam2_1_tight": {
+   "n": 70,
+   "median": 0.576,
+   "auc": 0.78,
+   "scene": 1
+  },
+  "seam2_1_c2fill": {
+   "n": 200,
+   "median": 0.665,
+   "auc": 0.781,
+   "scene": 1
+  },
+  "seam2_1_sim12": {
+   "n": 70,
+   "median": 0.878,
+   "auc": 0.738,
+   "scene": 1
+  },
+  "sk_chain_base": {
+   "n": 70,
+   "median": 0.772,
+   "auc": 0.748,
+   "scene": 1
+  }
+ },
+ "criteria": {
+  "V1": false,
+  "V2": false,
+  "V3": true,
+  "V4": true
+ },
+ "note": "canonical after fixing hash-seed-dependent hot-bigram selection"
+}
