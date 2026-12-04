@@ -84,6 +84,15 @@ METRICS = [
     ("sent_mean", lambda t: st.mean([hz(s) for s in sents(t)]) if sents(t) else 0.0, False),
     ("sent_p90", lambda t: _pctl([hz(s) for s in sents(t)], 0.90), False),
     ("sent_sd", lambda t: st.pstdev([hz(s) for s in sents(t)]) if len(sents(t)) > 1 else 0.0, False),
+    # R344 途中定：人机差别主要不在句长"位置"，在"离散度"——
+    # 人类 CV 0.652（p10 7.6 / p90 46.1），q 臂均长 27.3 却 CV 只有 0.233。
+    ("sent_cv", lambda t: (st.pstdev([hz(s) for s in sents(t)]) /
+                           st.mean([hz(s) for s in sents(t)]))
+     if len(sents(t)) > 1 and st.mean([hz(s) for s in sents(t)]) else 0.0, False),
+    ("short15_share", lambda t: (sum(1 for s in sents(t) if hz(s) <= 15) /
+                                 len(sents(t))) if sents(t) else 0.0, False),
+    ("long40_share", lambda t: (sum(1 for s in sents(t) if hz(s) >= 40) /
+                                len(sents(t))) if sents(t) else 0.0, False),
     ("clause_per_1000", lambda t: per_text(t)["clause_per_1000"], False),
     ("clause_per_sent", lambda t: per_text(t)["clause_per_sent"], False),
     ("link_per_1000", lambda t: per_text(t)["link_per_1000"], False),

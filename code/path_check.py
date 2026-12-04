@@ -45,6 +45,13 @@ ARM_PARA = {"D": (4, 6, 180, 320)}
 ARM_PUNCT_SKIP = set()
 
 
+def _n_over_45(text: str) -> int:
+    """45 个汉字以上的句子数（只读显示，不进 PASS/FAIL）。"""
+    import re
+    return sum(1 for seg in re.split(r"[。！？!?…]+", text)
+               if len(re.findall(r"[\u4e00-\u9fff]", seg)) >= 45)
+
+
 def check_one(name: str, text: str, arm: str, no_ent: bool = False) -> dict:
     r = g.fn_report(name, text)
     fails: list[str] = []
@@ -137,6 +144,10 @@ def main() -> int:
                  r["clause_per_sent"], r["fw_per_clause"]))
         print("标点 %.4f ｜ 对话 %.4f ｜ 引号 %d 对(%.2f/千字) ｜ 单句最多逗号 %d"
               % (r["punct_dens"], r["dial"], r["quotes"], r["quote_per1k"], r["max_comma"]))
+        # 只读显示（不进 PASS/FAIL）：句长配额类实验需要现场核对 45–55 字句数与 45+ 句数，
+        # 没有这两个数，agent 会自己写脚本去数，直接把上下文烧光（R344 的教训）。
+        print("句数 %d ｜ 45-55字句 %d ｜ 45+字句 %d ｜ 最长句 %d"
+              % (r["sents"], r["long45_55"], _n_over_45(p.read_text(encoding="utf-8")), r["longest"]))
         if res["pass"]:
             npass += 1
         else:
