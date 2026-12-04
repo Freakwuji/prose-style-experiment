@@ -1,0 +1,11 @@
+{
+ "file": "s5c32.md",
+ "tag": "seam2_conn2",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 431,
+ "seconds": 9.3,
+ "generated_at": "2026-12-05T02:06:44+0800"
+}
