@@ -1,0 +1,92 @@
+[
+ {
+  "piece": "sc1",
+  "sents": 54,
+  "sents_base": 54,
+  "quotes": 14,
+  "quotes_base": 14,
+  "commas_delta": -14,
+  "emph_k": 7.59,
+  "dens": 0.123,
+  "max_comma": 5,
+  "gate_ok": true,
+  "cjk_same": true,
+  "fails": []
+ },
+ {
+  "piece": "sc2",
+  "sents": 48,
+  "sents_base": 48,
+  "quotes": 14,
+  "quotes_base": 14,
+  "commas_delta": -14,
+  "emph_k": 14.88,
+  "dens": 0.1245,
+  "max_comma": 5,
+  "gate_ok": true,
+  "cjk_same": true,
+  "fails": [
+   "强调14.88∉[6,8]"
+  ]
+ },
+ {
+  "piece": "sc3",
+  "sents": 51,
+  "sents_base": 51,
+  "quotes": 14,
+  "quotes_base": 14,
+  "commas_delta": -14,
+  "emph_k": 6.7,
+  "dens": 0.1273,
+  "max_comma": 5,
+  "gate_ok": true,
+  "cjk_same": true,
+  "fails": []
+ },
+ {
+  "piece": "sc4",
+  "sents": 54,
+  "sents_base": 54,
+  "quotes": 14,
+  "quotes_base": 14,
+  "commas_delta": -14,
+  "emph_k": 5.93,
+  "dens": 0.1246,
+  "max_comma": 5,
+  "gate_ok": true,
+  "cjk_same": true,
+  "fails": [
+   "强调5.93∉[6,8]"
+  ]
+ },
+ {
+  "piece": "sc5",
+  "sents": 56,
+  "sents_base": 56,
+  "quotes": 14,
+  "quotes_base": 14,
+  "commas_delta": -14,
+  "emph_k": 9.14,
+  "dens": 0.1272,
+  "max_comma": 5,
+  "gate_ok": true,
+  "cjk_same": true,
+  "fails": [
+   "强调9.14∉[6,8]"
+  ]
+ },
+ {
+  "piece": "sc6",
+  "sents": 67,
+  "sents_base": 67,
+  "quotes": 15,
+  "quotes_base": 15,
+  "commas_delta": -14,
+  "emph_k": 6.02,
+  "dens": 0.1263,
+  "max_comma": 5,
+  "gate_ok": true,
+  "cjk_same": true,
+  "fails": []
+ }
+]
