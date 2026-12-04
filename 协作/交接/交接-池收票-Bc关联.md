@@ -40,7 +40,7 @@ cmd /c "tcb db execute --sql \"select count(*) from eval_answers where tag='pool
 1. **确认票况**：`python -X utf8 code/pool_bc_vs_votes.py`（0 票时它会自己拒答并打印下一步）。
 2. **票到 ≥8 组**后跑 `python -X utf8 code/pool_bc_vs_votes.py --json` → `results/pool_bc_votes.json`。
 3. **同时跑装置级读数**：`python -X utf8 code/pool_report.py --json --defects`（胜率 + Bc/Dc 诊断列）。
-4. **写回执**：`协作/交接-池收票-回执.md`，含：票数、可用组数、ρ、置换 p、按装置的 ρ、你的读数建议（H1/H0/样本不足）。
+4. **写回执**：`协作/交接/交接-池收票-回执.md`，含：票数、可用组数、ρ、置换 p、按装置的 ρ、你的读数建议（H1/H0/样本不足）。
 5. **提交**：只 add 你自己的路径（见 §4），push 后确认 `X..Y HEAD -> main`。
 
 ## 4 写范围与禁改清单（防撞车）
@@ -48,7 +48,7 @@ cmd /c "tcb db execute --sql \"select count(*) from eval_answers where tag='pool
 **你只写**：
 - `results/pool_bc_votes.json`
 - `results/pool_report.json`（若跑了 `--json`）
-- `协作/交接-池收票-回执.md`
+- `协作/交接/交接-池收票-回执.md`
 
 **只读、禁改**：`plans/00-goal.md`、`code/gate_axes.py`、`results/gate.json`、`code/aux_*.py`（判者线）、
 `results/pool_200/`、`results/pool_index.json`、`cloudbase/`、`plans/8x–9x`（本会话与主会话的分区）。
