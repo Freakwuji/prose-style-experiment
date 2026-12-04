@@ -1,0 +1,318 @@
+{
+ "tag": "qq_probe2",
+ "configs": [
+  {
+   "config": "NONE",
+   "settings": {
+    "effort": "none",
+    "cap": 32
+   },
+   "flips": [
+    {
+     "item": "sc1",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 0,
+       "sec": 0.2,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 0,
+       "sec": 0.6,
+       "err": ""
+      }
+     ]
+    },
+    {
+     "item": "sc3",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 0,
+       "sec": 0.2,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 0,
+       "sec": 0.2,
+       "err": ""
+      }
+     ]
+    },
+    {
+     "item": "sc6",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 0,
+       "sec": 0.3,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 0,
+       "sec": 0.2,
+       "err": ""
+      }
+     ]
+    }
+   ],
+   "same_arm": 0,
+   "always_first": 3
+  },
+  {
+   "config": "DFLT",
+   "settings": {
+    "effort": null,
+    "cap": 1024
+   },
+   "flips": [
+    {
+     "item": "sc1",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 169,
+       "sec": 1.6,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 231,
+       "sec": 2.2,
+       "err": ""
+      }
+     ]
+    },
+    {
+     "item": "sc3",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 454,
+       "sec": 3.7,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 225,
+       "sec": 1.9,
+       "err": ""
+      }
+     ]
+    },
+    {
+     "item": "sc6",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 177,
+       "sec": 1.6,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 210,
+       "sec": 1.9,
+       "err": ""
+      }
+     ]
+    }
+   ],
+   "same_arm": 0,
+   "always_first": 3
+  },
+  {
+   "config": "HIGH",
+   "settings": {
+    "effort": "high",
+    "cap": 2048
+   },
+   "flips": [
+    {
+     "item": "sc1",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 178,
+       "sec": 1.5,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 299,
+       "sec": 2.5,
+       "err": ""
+      }
+     ]
+    },
+    {
+     "item": "sc3",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 429,
+       "sec": 19.9,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 264,
+       "sec": 2.5,
+       "err": ""
+      }
+     ]
+    },
+    {
+     "item": "sc6",
+     "answers": [
+      "甲",
+      "甲"
+     ],
+     "chose_a": [
+      true,
+      false
+     ],
+     "same_arm": false,
+     "always_first": true,
+     "detail": [
+      {
+       "order": 0,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 181,
+       "sec": 1.6,
+       "err": ""
+      },
+      {
+       "order": 1,
+       "answer": "甲",
+       "raw": "甲",
+       "reasoning_tokens": 286,
+       "sec": 2.4,
+       "err": ""
+      }
+     ]
+    }
+   ],
+   "same_arm": 0,
+   "always_first": 3
+  }
+ ],
+ "total_tokens": 46069
+}

@@ -1,0 +1,109 @@
+{
+"meta": {
+"tag": "qq_stageA",
+"model": "deepseek-flash",
+"temperature": 0,
+"effort": "none",
+"base": "https://maas.whu.edu.cn/v1",
+"route": "activity",
+"personas": {
+"pe1": "责任编辑",
+"pe2": "普通读者",
+"pe3": "文体学者"
+},
+"reps": 4,
+"note": "LLM 判官，非人类判者；同一模型多次运行，互不独立。结论只作阶段A提示，不作最终结论。",
+"last_run": "2026-12-05T01:06:25"
+},
+"stats": {
+"calls": 6,
+"prompt_tokens": 14567,
+"completion_tokens": 12
+},
+"votes": [
+{
+"form": "qq_nq",
+"item": "sc1",
+"persona": "pe1",
+"rep": 0,
+"judge": "qq_nq|pe1|r0",
+"answer": "甲",
+"pick_arm": "nq",
+"raw": "甲",
+"ok": true,
+"err": "",
+"sec": 0.38,
+"ts": "2026-12-05T01:06:25"
+},
+{
+"form": "qq_nq",
+"item": "sc2",
+"persona": "pe1",
+"rep": 0,
+"judge": "qq_nq|pe1|r0",
+"answer": "甲",
+"pick_arm": "nq",
+"raw": "甲",
+"ok": true,
+"err": "",
+"sec": 0.28,
+"ts": "2026-12-05T01:06:27"
+},
+{
+"form": "qq_nq",
+"item": "sc3",
+"persona": "pe1",
+"rep": 0,
+"judge": "qq_nq|pe1|r0",
+"answer": "甲",
+"pick_arm": "q",
+"raw": "甲",
+"ok": true,
+"err": "",
+"sec": 0.42,
+"ts": "2026-12-05T01:06:29"
+},
+{
+"form": "qq_nq",
+"item": "sc4",
+"persona": "pe1",
+"rep": 0,
+"judge": "qq_nq|pe1|r0",
+"answer": "甲",
+"pick_arm": "q",
+"raw": "甲",
+"ok": true,
+"err": "",
+"sec": 0.22,
+"ts": "2026-12-05T01:06:30"
+},
+{
+"form": "qq_nq",
+"item": "sc5",
+"persona": "pe1",
+"rep": 0,
+"judge": "qq_nq|pe1|r0",
+"answer": "甲",
+"pick_arm": "nq",
+"raw": "甲",
+"ok": true,
+"err": "",
+"sec": 2.96,
+"ts": "2026-12-05T01:06:35"
+},
+{
+"form": "qq_nq",
+"item": "sc6",
+"persona": "pe1",
+"rep": 0,
+"judge": "qq_nq|pe1|r0",
+"answer": "甲",
+"pick_arm": "nq",
+"raw": "甲",
+"ok": true,
+"err": "",
+"sec": 0.4,
+"ts": "2026-12-05T01:06:37"
+}
+]
+}

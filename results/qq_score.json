@@ -1,0 +1,245 @@
+{
+ "tag": "qq_score",
+ "protocol": "v2 双向打分",
+ "n_votes": 108,
+ "model": "deepseek-flash",
+ "forms": {
+  "qq_nq": {
+   "pair": [
+    "q",
+    "nq"
+   ],
+   "distance": 0.26,
+   "n_obs": 36,
+   "n_usable": 36,
+   "n_bad": 0,
+   "win_mean": 0.5,
+   "win_sd": 0.0,
+   "t": 0.0,
+   "t_infinite": false,
+   "p": 1.0,
+   "df": 5,
+   "mde": 0.1574,
+   "win_side_a": 1.0,
+   "win_side_b": 0.0,
+   "pos_gap_pp": 100.0,
+   "flip_pairs": 18,
+   "flip_same_arm": 0,
+   "per_persona": {
+    "pe1": 0.5,
+    "pe2": 0.5,
+    "pe3": 0.5
+   },
+   "items": [
+    {
+     "id": "sc1",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 7.0,
+     "mean_score_b": 6.333,
+     "mean_diff": 0.667
+    },
+    {
+     "id": "sc2",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 6.833,
+     "mean_score_b": 7.667,
+     "mean_diff": -0.833
+    },
+    {
+     "id": "sc3",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 7.667,
+     "mean_score_b": 7.917,
+     "mean_diff": -0.25
+    },
+    {
+     "id": "sc4",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 7.083,
+     "mean_score_b": 7.917,
+     "mean_diff": -0.833
+    },
+    {
+     "id": "sc5",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 7.333,
+     "mean_score_b": 7.333,
+     "mean_diff": 0.0
+    },
+    {
+     "id": "sc6",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 7.333,
+     "mean_score_b": 6.75,
+     "mean_diff": 0.583
+    }
+   ]
+  },
+  "qq_rep": {
+   "pair": [
+    "q",
+    "rep"
+   ],
+   "distance": 0.27,
+   "n_obs": 36,
+   "n_usable": 35,
+   "n_bad": 1,
+   "win_mean": 0.35,
+   "win_sd": 0.4183,
+   "t": -0.8783,
+   "t_infinite": false,
+   "p": 0.41997,
+   "df": 5,
+   "mde": 0.439,
+   "win_side_a": 0.5,
+   "win_side_b": 0.1765,
+   "pos_gap_pp": 32.35,
+   "flip_pairs": 17,
+   "flip_same_arm": 12,
+   "per_persona": {
+    "pe1": 0.3636,
+    "pe2": 0.3333,
+    "pe3": 0.3333
+   },
+   "items": [
+    {
+     "id": "sc1",
+     "n": 6,
+     "rate": 0.0,
+     "mean_score_a": 2.833,
+     "mean_score_b": 8.333,
+     "mean_diff": -5.5
+    },
+    {
+     "id": "sc2",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 7.333,
+     "mean_score_b": 7.583,
+     "mean_diff": -0.25
+    },
+    {
+     "id": "sc3",
+     "n": 5,
+     "rate": 0.6,
+     "mean_score_a": 7.9,
+     "mean_score_b": 7.1,
+     "mean_diff": 0.8
+    },
+    {
+     "id": "sc4",
+     "n": 6,
+     "rate": 0.0,
+     "mean_score_a": 2.0,
+     "mean_score_b": 8.667,
+     "mean_diff": -6.667
+    },
+    {
+     "id": "sc5",
+     "n": 6,
+     "rate": 0.0,
+     "mean_score_a": 2.333,
+     "mean_score_b": 8.5,
+     "mean_diff": -6.167
+    },
+    {
+     "id": "sc6",
+     "n": 6,
+     "rate": 1.0,
+     "mean_score_a": 8.333,
+     "mean_score_b": 1.667,
+     "mean_diff": 6.667
+    }
+   ]
+  },
+  "qq_mid": {
+   "pair": [
+    "q",
+    "mid"
+   ],
+   "distance": 0.6,
+   "n_obs": 36,
+   "n_usable": 35,
+   "n_bad": 1,
+   "win_mean": 0.5167,
+   "win_sd": 0.2819,
+   "t": 0.1448,
+   "t_infinite": false,
+   "p": 0.89049,
+   "df": 5,
+   "mde": 0.2958,
+   "win_side_a": 0.8333,
+   "win_side_b": 0.1765,
+   "pos_gap_pp": 65.69,
+   "flip_pairs": 17,
+   "flip_same_arm": 6,
+   "per_persona": {
+    "pe1": 0.5833,
+    "pe2": 0.4167,
+    "pe3": 0.5455
+   },
+   "items": [
+    {
+     "id": "sc1",
+     "n": 5,
+     "rate": 0.6,
+     "mean_score_a": 7.1,
+     "mean_score_b": 5.3,
+     "mean_diff": 1.8
+    },
+    {
+     "id": "sc2",
+     "n": 6,
+     "rate": 0.1667,
+     "mean_score_a": 2.667,
+     "mean_score_b": 8.333,
+     "mean_diff": -5.667
+    },
+    {
+     "id": "sc3",
+     "n": 6,
+     "rate": 0.3333,
+     "mean_score_a": 5.167,
+     "mean_score_b": 7.333,
+     "mean_diff": -2.167
+    },
+    {
+     "id": "sc4",
+     "n": 6,
+     "rate": 1.0,
+     "mean_score_a": 8.0,
+     "mean_score_b": 4.0,
+     "mean_diff": 4.0
+    },
+    {
+     "id": "sc5",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 6.833,
+     "mean_score_b": 7.167,
+     "mean_diff": -0.333
+    },
+    {
+     "id": "sc6",
+     "n": 6,
+     "rate": 0.5,
+     "mean_score_a": 6.917,
+     "mean_score_b": 6.75,
+     "mean_diff": 0.167
+    }
+   ]
+  }
+ },
+ "verdict": "不可判（>50% 但未过 2.57 或 <66%）⇒ 需更大 n，不许报『无差异』",
+ "primary": false,
+ "secondary": false,
+ "monotone": true,
+ "t_crit": 2.5706,
+ "mde_assumed_sd": 0.15
+}

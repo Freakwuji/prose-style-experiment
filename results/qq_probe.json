@@ -1,0 +1,107 @@
+{
+ "tag": "qq_probe",
+ "aa": [
+  {
+   "probe": "AA-甲乙",
+   "persona": "pe1",
+   "labels": [
+    "甲",
+    "乙"
+   ],
+   "choice": "分不出",
+   "raw": "分不出",
+   "err": "",
+   "tok": 2279
+  },
+  {
+   "probe": "AA-甲乙",
+   "persona": "pe2",
+   "labels": [
+    "甲",
+    "乙"
+   ],
+   "choice": "分不出",
+   "raw": "分不出",
+   "err": "",
+   "tok": 2272
+  },
+  {
+   "probe": "AA-甲乙",
+   "persona": "pe3",
+   "labels": [
+    "甲",
+    "乙"
+   ],
+   "choice": "分不出",
+   "raw": "分不出",
+   "err": "",
+   "tok": 2272
+  },
+  {
+   "probe": "AA-AB",
+   "persona": "pe1",
+   "labels": [
+    "A",
+    "B"
+   ],
+   "choice": "分不出",
+   "raw": "分不出",
+   "err": "",
+   "tok": 2279
+  },
+  {
+   "probe": "AA-序",
+   "persona": "pe1",
+   "labels": [
+    "第一段",
+    "第二段"
+   ],
+   "choice": "分不出",
+   "raw": "分不出",
+   "err": "",
+   "tok": 2283
+  }
+ ],
+ "flip": [
+  {
+   "item": "sc1",
+   "first_choice": "甲",
+   "second_choice": "甲",
+   "chose_a": [
+    true,
+    false
+   ],
+   "same_arm": false,
+   "always_first": true
+  },
+  {
+   "item": "sc3",
+   "first_choice": "甲",
+   "second_choice": "甲",
+   "chose_a": [
+    true,
+    false
+   ],
+   "same_arm": false,
+   "always_first": true
+  },
+  {
+   "item": "sc6",
+   "first_choice": "甲",
+   "second_choice": "甲",
+   "chose_a": [
+    true,
+    false
+   ],
+   "same_arm": false,
+   "always_first": true
+  }
+ ],
+ "verdict": [
+  "FLIP 恒选首位 ⇒ 判官读的是位置不是内容，单向结果不可用"
+ ],
+ "aa_first": 0,
+ "flip_always_first": 3,
+ "flip_same_arm": 0,
+ "tokens": 25591
+}

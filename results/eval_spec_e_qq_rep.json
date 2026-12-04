@@ -1,0 +1,75 @@
+{
+ "tag": "qq_rep",
+ "title": "文字评读",
+ "question": "这两段里，哪一段更像是真人作家写的？",
+ "n_options": 2,
+ "pairs": [
+  {
+   "id": "sc1",
+   "a": {
+    "arm": "rep",
+    "file": "results/gen_v9/rep/sc1.md"
+   },
+   "b": {
+    "arm": "q",
+    "file": "results/gen_v9/q/sc1.md"
+   }
+  },
+  {
+   "id": "sc2",
+   "a": {
+    "arm": "q",
+    "file": "results/gen_v9/q/sc2.md"
+   },
+   "b": {
+    "arm": "rep",
+    "file": "results/gen_v9/rep/sc2.md"
+   }
+  },
+  {
+   "id": "sc3",
+   "a": {
+    "arm": "q",
+    "file": "results/gen_v9/q/sc3.md"
+   },
+   "b": {
+    "arm": "rep",
+    "file": "results/gen_v9/rep/sc3.md"
+   }
+  },
+  {
+   "id": "sc4",
+   "a": {
+    "arm": "rep",
+    "file": "results/gen_v9/rep/sc4.md"
+   },
+   "b": {
+    "arm": "q",
+    "file": "results/gen_v9/q/sc4.md"
+   }
+  },
+  {
+   "id": "sc5",
+   "a": {
+    "arm": "rep",
+    "file": "results/gen_v9/rep/sc5.md"
+   },
+   "b": {
+    "arm": "q",
+    "file": "results/gen_v9/q/sc5.md"
+   }
+  },
+  {
+   "id": "sc6",
+   "a": {
+    "arm": "q",
+    "file": "results/gen_v9/q/sc6.md"
+   },
+   "b": {
+    "arm": "rep",
+    "file": "results/gen_v9/rep/sc6.md"
+   }
+  }
+ ],
+ "note": "同场景配对，臂名不进页面；左右由页面 uid 确定性随机"
+}
