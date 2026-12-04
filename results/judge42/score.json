@@ -1,0 +1,68 @@
+{
+ "detail": {
+  "human": 4.92,
+  "machine": 4.92,
+  "diff": 0.0,
+  "auc": 0.493,
+  "old": {
+   "human": 2.5,
+   "machine": 4.25,
+   "auc": 0.969
+  }
+ },
+ "selection": {
+  "human": 3.67,
+  "machine": 3.92,
+  "diff": 0.25,
+  "auc": 0.559,
+  "old": {
+   "human": 2.58,
+   "machine": 3.75,
+   "auc": 0.927
+  }
+ },
+ "voice": {
+  "human": 4.5,
+  "machine": 4.08,
+  "diff": -0.42,
+  "auc": 0.392,
+  "old": {
+   "human": 2.67,
+   "machine": 4.0,
+   "auc": 0.917
+  }
+ },
+ "intent": {
+  "human": 4.83,
+  "machine": 3.83,
+  "diff": -1.0,
+  "auc": 0.271,
+  "old": {
+   "human": 3.08,
+   "machine": 4.0,
+   "auc": 0.854
+  }
+ },
+ "natural": {
+  "human": 4.83,
+  "machine": 4,
+  "diff": -0.83,
+  "auc": 0.299,
+  "old": {
+   "human": 2.58,
+   "machine": 3.67,
+   "auc": 0.903
+  }
+ },
+ "overall": {
+  "human": 4.5,
+  "machine": 4.08,
+  "diff": -0.42,
+  "auc": 0.417,
+  "old": {
+   "human": 5.25,
+   "machine": 7.08,
+   "auc": 0.972
+  }
+ }
+}

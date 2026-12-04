@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "id": "N01",
+   "pick": "b",
+   "human_side": "b",
+   "hit": true,
+   "conf": 5,
+   "why": "对白抢白打岔，单字拟声段切开场面"
+  },
+  {
+   "id": "N02",
+   "pick": "b",
+   "human_side": "b",
+   "hit": true,
+   "conf": 5,
+   "why": "连串耳光用拟声分段，旁观者群像成排罗列"
+  },
+  {
+   "id": "N03",
+   "pick": "a",
+   "human_side": "a",
+   "hit": true,
+   "conf": 4,
+   "why": "对白全无引号，中间整段插入函件科普"
+  },
+  {
+   "id": "N04",
+   "pick": "a",
+   "human_side": "a",
+   "hit": true,
+   "conf": 5,
+   "why": "对白不加引号，叙述夹自问自答式议论"
+  },
+  {
+   "id": "N05",
+   "pick": "b",
+   "human_side": "b",
+   "hit": true,
+   "conf": 5,
+   "why": "对白裸置无引号，插大段病理铺陈"
+  },
+  {
+   "id": "N06",
+   "pick": "a",
+   "human_side": "a",
+   "hit": true,
+   "conf": 5,
+   "why": "字幕：对话体+括号旁白，场景硬切"
+  },
+  {
+   "id": "N07",
+   "pick": "b",
+   "human_side": "b",
+   "hit": true,
+   "conf": 5,
+   "why": "第一人称絮叨自嘲，术语与口语混排"
+  },
+  {
+   "id": "N08",
+   "pick": "b",
+   "human_side": "b",
+   "hit": true,
+   "conf": 5,
+   "why": "外交辞令长篇独白，作者议论直插"
+  },
+  {
+   "id": "N09",
+   "pick": "a",
+   "human_side": "a",
+   "hit": true,
+   "conf": 4,
+   "why": "会议纪要式平铺，报告腔与括注编号"
+  },
+  {
+   "id": "N10",
+   "pick": "a",
+   "human_side": "a",
+   "hit": true,
+   "conf": 4,
+   "why": "叙述忽转抒情反问，场景跳切生硬"
+  },
+  {
+   "id": "N11",
+   "pick": "a",
+   "human_side": "a",
+   "hit": true,
+   "conf": 4,
+   "why": "省略号分场，设定解释成段倾倒"
+  },
+  {
+   "id": "N12",
+   "pick": "b",
+   "human_side": "b",
+   "hit": true,
+   "conf": 5,
+   "why": "对白无引号，主角长篇自辩独白"
+  }
+ ],
+ "hit": 12,
+ "n": 12,
+ "p": 0.0005,
+ "verdict": "判官在这批新语料上**能部分识别**人写（高于瞎猜）"
+}

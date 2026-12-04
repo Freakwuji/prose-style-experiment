@@ -1,0 +1,18 @@
+{
+ "half_per_1k": {
+  "human": 6.6,
+  "machine": 0.0
+ },
+ "human_with_half": 16,
+ "machine_with_half": 1,
+ "dens_before": {
+  "human": 0.1219,
+  "machine": 0.1818,
+  "auc": 0.977
+ },
+ "dens_after": {
+  "human": 0.1283,
+  "machine": 0.1818,
+  "auc": 0.947
+ }
+}

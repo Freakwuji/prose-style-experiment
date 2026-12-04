@@ -1,0 +1,62 @@
+{
+ "P01": {
+  "human_side": "a",
+  "human_cid": "H23",
+  "machine_cid": "M27"
+ },
+ "P02": {
+  "human_side": "a",
+  "human_cid": "H08",
+  "machine_cid": "M39"
+ },
+ "P03": {
+  "human_side": "a",
+  "human_cid": "H32",
+  "machine_cid": "M19"
+ },
+ "P04": {
+  "human_side": "b",
+  "human_cid": "H18",
+  "machine_cid": "M31"
+ },
+ "P05": {
+  "human_side": "b",
+  "human_cid": "H33",
+  "machine_cid": "M36"
+ },
+ "P06": {
+  "human_side": "b",
+  "human_cid": "H34",
+  "machine_cid": "M17"
+ },
+ "P07": {
+  "human_side": "b",
+  "human_cid": "H22",
+  "machine_cid": "M34"
+ },
+ "P08": {
+  "human_side": "b",
+  "human_cid": "H35",
+  "machine_cid": "M06"
+ },
+ "P09": {
+  "human_side": "a",
+  "human_cid": "H09",
+  "machine_cid": "M03"
+ },
+ "P10": {
+  "human_side": "b",
+  "human_cid": "H15",
+  "machine_cid": "M16"
+ },
+ "P11": {
+  "human_side": "a",
+  "human_cid": "H05",
+  "machine_cid": "M07"
+ },
+ "P12": {
+  "human_side": "a",
+  "human_cid": "H39",
+  "machine_cid": "M35"
+ }
+}
