@@ -131,12 +131,39 @@ def shape(t: str) -> dict:
 Q = chr(0x201c) + chr(0x201d) + chr(0x300c) + chr(0x300d)
 
 
+def ent_pats(ent):
+    """entities.json 是 {文件名: {物品名: [写法...]}}；递归取**全部写法含别名**。"""
+    out = []
+
+    def walk(x):
+        if isinstance(x, str):
+            out.append(x)
+        elif isinstance(x, list):
+            for y in x:
+                walk(y)
+        elif isinstance(x, dict):
+            for k, v in x.items():
+                out.append(k)
+                walk(v)
+
+    walk(ent or {})
+    return [x for x in dict.fromkeys(out) if x]
+
+
 def ent_hits(flat, ent):
     if not ent:
         return []
     out = []
-    for _n, pats in ent.items():
-        hits = [i for i, x in enumerate(flat) if any(re.search(re.escape(pp), x) for pp in pats)]
+    groups = ent if all(isinstance(v, (list, dict)) and not isinstance(v, str)
+                        for v in ent.values()) else {}
+    for _n, pats in (groups.items() if groups else {}):
+        pl = ent_pats(pats) + ([_n] if isinstance(_n, str) else [])
+        hits = [i for i, x in enumerate(flat) if any(re.search(re.escape(pp), x) for pp in pl)]
+        if hits:
+            out.append(hits)
+    if not out:                      # 传进来的是单件字典
+        pl = ent_pats(ent)
+        hits = [i for i, x in enumerate(flat) if any(re.search(re.escape(pp), x) for pp in pl)]
         if hits:
             out.append(hits)
     return out
@@ -237,7 +264,7 @@ def auto_short(text: str, want: float = 0.28, limit: int = 60,
 def repair_ent(text, ent, limit=40):
     """用门本身当判据就地修复回访间隔（合并间隔内的相邻句）。"""
     import path_check as P
-    P.g.ENT = ent or {}
+    P.g.ENT = {"x.md": ent or {}}
     fixed = 0
     for _ in range(limit):
         r = P.check_one("x.md", text, "A")
@@ -316,6 +343,7 @@ def main() -> int:
             print("%-8s 计划解析失败：%s" % (p.stem, e))
             continue
         t = p.read_text(encoding="utf-8")
+        ent_one = ENT.get(p.name, ENT) if isinstance(ENT, dict) else None
         before = shape(t)
         if "--use-rewrite" not in sys.argv:
             plan = dict(plan)
@@ -326,11 +354,11 @@ def main() -> int:
             if added2:
                 msgs.append("脚本补长句 %d" % added2)
         if "--auto-short" in sys.argv:
-            out, added = auto_short(out, ent=ENT)
+            out, added = auto_short(out, ent=ent_one)
             if added:
                 msgs.append("脚本补短句 %d" % added)
         if "--repair-ent" in sys.argv:
-            out, fx = repair_ent(out, ENT)
+            out, fx = repair_ent(out, ent_one)
             if fx:
                 msgs.append("修复回访 %d" % fx)
         after = shape(out)
