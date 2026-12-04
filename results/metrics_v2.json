@@ -1,0 +1,100 @@
+{
+ "n": [
+  42,
+  42
+ ],
+ "B2 句长分布": {
+  "p10": {
+   "human": 7.571,
+   "machine": 6.119,
+   "auc": 0.321,
+   "lo": 0.207,
+   "hi": 0.44,
+   "separable": true
+  },
+  "p50": {
+   "human": 22.881,
+   "machine": 16.81,
+   "auc": 0.184,
+   "lo": 0.099,
+   "hi": 0.28,
+   "separable": true
+  },
+  "p90": {
+   "human": 46.143,
+   "machine": 30.667,
+   "auc": 0.064,
+   "lo": 0.022,
+   "hi": 0.119,
+   "separable": true
+  },
+  "long_share": {
+   "human": 0.028,
+   "machine": 0.001,
+   "auc": 0.188,
+   "lo": 0.113,
+   "hi": 0.268,
+   "separable": true
+  }
+ },
+ "B4 话题回归": {
+  "recall": {
+   "human": 0.118,
+   "machine": 0.134,
+   "auc": 0.668,
+   "lo": 0.553,
+   "hi": 0.782,
+   "separable": true
+  },
+  "mean_gap": {
+   "human": 7.554,
+   "machine": 12.569,
+   "auc": 0.922,
+   "lo": 0.86,
+   "hi": 0.972,
+   "separable": true
+  }
+ },
+ "B5 段落功能": {
+  "dialogue": {
+   "human": 0.163,
+   "machine": 0.288,
+   "auc": 0.681,
+   "lo": 0.557,
+   "hi": 0.792,
+   "separable": true
+  },
+  "action": {
+   "human": 0.01,
+   "machine": 0.137,
+   "auc": 0.82,
+   "lo": 0.735,
+   "hi": 0.896,
+   "separable": true
+  },
+  "description": {
+   "human": 0.803,
+   "machine": 0.575,
+   "auc": 0.208,
+   "lo": 0.116,
+   "hi": 0.315,
+   "separable": true
+  },
+  "entropy": {
+   "human": 1.159,
+   "machine": 1.881,
+   "auc": 0.777,
+   "lo": 0.67,
+   "hi": 0.871,
+   "separable": true
+  },
+  "run": {
+   "human": 5.125,
+   "machine": 2.32,
+   "auc": 0.193,
+   "lo": 0.098,
+   "hi": 0.293,
+   "separable": true
+  }
+ }
+}

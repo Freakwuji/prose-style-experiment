@@ -1,0 +1,98 @@
+{
+ "n": {
+  "human": 42,
+  "machine": 42,
+  "machine_lm": 17
+ },
+ "old_n12": {
+  "sent_mean": {
+   "human": 37.2168,
+   "machine": 19.0803,
+   "auc": 0.062
+  },
+  "punct_dens": {
+   "human": 0.1257,
+   "machine": 0.1703,
+   "auc": 0.889
+  },
+  "para_len": {
+   "human": 54.4993,
+   "machine": 84.1914,
+   "auc": 0.854
+  },
+  "four_gram": {
+   "human": 0.0135,
+   "machine": 0.0021,
+   "auc": 0.094
+  },
+  "mattr": {
+   "human": 0.8649,
+   "machine": 0.9006,
+   "auc": 0.896
+  }
+ },
+ "new": {
+  "sent_mean": {
+   "human": 27.8123,
+   "machine": 17.8793,
+   "auc": 0.092,
+   "lo": 0.037,
+   "hi": 0.162,
+   "auc_n12": 0.062
+  },
+  "punct_dens": {
+   "human": 0.1277,
+   "machine": 0.1829,
+   "auc": 0.954,
+   "lo": 0.907,
+   "hi": 0.988,
+   "auc_n12": 0.889
+  },
+  "para_len": {
+   "human": 92.5158,
+   "machine": 101.4054,
+   "auc": 0.744,
+   "lo": 0.63,
+   "hi": 0.842,
+   "auc_n12": 0.854
+  },
+  "four_gram": {
+   "human": 0.0166,
+   "machine": 0.017,
+   "auc": 0.401,
+   "lo": 0.281,
+   "hi": 0.515,
+   "auc_n12": 0.094
+  },
+  "mattr": {
+   "human": 0.8543,
+   "machine": 0.8823,
+   "auc": 0.869,
+   "lo": 0.78,
+   "hi": 0.942,
+   "auc_n12": 0.896
+  },
+  "subj_rep": {
+   "human": 0.1667,
+   "machine": 0.3397,
+   "auc": 0.671,
+   "lo": 0.564,
+   "hi": 0.768,
+   "auc_n12": 0.646
+  },
+  "pron_share": {
+   "human": 0.0613,
+   "machine": 0.0701,
+   "auc": 0.563,
+   "lo": 0.437,
+   "hi": 0.688,
+   "auc_n12": 0.858
+  },
+  "_mahal": {
+   "human": 1.6,
+   "machine": 2.85
+  },
+  "_rf_loocv_acc": 0.952
+ },
+ "lm": {}
+}
