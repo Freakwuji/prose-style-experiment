@@ -1,8 +1,8 @@
 {
- "emphatic_per_1000": 7.066606525334536,
- "qvd": 0.8199999999999988,
- "gate_pass": 5,
- "gate_n": 5,
+ "emphatic_per_1000": 8.32492431886983,
+ "qvd": 1.0,
+ "gate_pass": 6,
+ "gate_n": 6,
  "per_piece": [
   {
    "f": "sc1",
@@ -11,6 +11,15 @@
    "sents_e": 54,
    "paras_q": 16,
    "paras_e": 16,
+   "fails": []
+  },
+  {
+   "f": "sc2",
+   "emph": 14.878621769772906,
+   "sents_q": 48,
+   "sents_e": 48,
+   "paras_q": 14,
+   "paras_e": 14,
    "fails": []
   },
   {
