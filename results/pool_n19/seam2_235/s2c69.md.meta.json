@@ -1,0 +1,11 @@
+{
+ "file": "s2c69.md",
+ "tag": "seam2_235",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 699,
+ "seconds": 7.7,
+ "generated_at": "2026-12-05T00:09:38+0800"
+}
