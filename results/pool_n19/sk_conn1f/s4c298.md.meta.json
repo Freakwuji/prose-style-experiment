@@ -1,0 +1,11 @@
+{
+ "file": "s4c298.md",
+ "tag": "sk_conn1f",
+ "skel": "conn1f",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,subj10,lema3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 781,
+ "seconds": 8.4,
+ "generated_at": "2026-12-04T21:47:08+0800"
+}

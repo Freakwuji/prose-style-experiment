@@ -1,0 +1,11 @@
+{
+ "file": "s3c59.md",
+ "tag": "nol3",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana,subj10",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 834,
+ "seconds": 9.9,
+ "generated_at": "2026-12-04T21:39:45+0800"
+}

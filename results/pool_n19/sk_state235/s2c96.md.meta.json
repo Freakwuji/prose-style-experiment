@@ -1,0 +1,11 @@
+{
+ "file": "s2c96.md",
+ "tag": "sk_state235",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,subj10,lema3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 638,
+ "seconds": 7.4,
+ "generated_at": "2026-12-04T21:59:15+0800"
+}

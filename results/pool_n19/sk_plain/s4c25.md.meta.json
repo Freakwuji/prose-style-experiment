@@ -1,0 +1,11 @@
+{
+ "file": "s4c25.md",
+ "tag": "sk_plain",
+ "skel": "plain",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,subj10,lema3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 808,
+ "seconds": 8.3,
+ "generated_at": "2026-12-04T21:35:52+0800"
+}

@@ -1,0 +1,11 @@
+{
+ "file": "s2c22.md",
+ "tag": "nol3",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana,subj10",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 641,
+ "seconds": 8.7,
+ "generated_at": "2026-12-04T21:37:24+0800"
+}

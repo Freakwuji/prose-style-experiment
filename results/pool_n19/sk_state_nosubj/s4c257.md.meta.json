@@ -1,0 +1,11 @@
+{
+ "file": "s4c257.md",
+ "tag": "sk_state_nosubj",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 597,
+ "seconds": 8.2,
+ "generated_at": "2026-12-04T22:09:04+0800"
+}
