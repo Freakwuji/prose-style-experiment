@@ -1,0 +1,11 @@
+{
+ "file": "s2c45.md",
+ "tag": "seam2_2_nosim",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,nosim",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 534,
+ "seconds": 4.9,
+ "generated_at": "2026-12-05T04:00:44+0800"
+}
