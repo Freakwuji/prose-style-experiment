@@ -38,8 +38,10 @@ def lens(text: str) -> list[int]:
 
 
 def main() -> int:
-    src = ROOT / "results" / "gen_v9" / "q"
-    dst = ROOT / "results" / "gen_v9" / "ep"
+    src = ROOT / "results" / "gen_v9" / (
+        sys.argv[sys.argv.index("--base") + 1] if "--base" in sys.argv else "q")
+    dst = ROOT / "results" / "gen_v9" / (
+        sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "ep")
     if not (dst / "entities.json").exists():
         shutil.copy2(src / "entities.json", dst / "entities.json")
     ent = json.loads((dst / "entities.json").read_text(encoding="utf-8"))
@@ -86,7 +88,7 @@ def main() -> int:
     print("E1 强调标点合计 %.2f/千字（目标 [4,8]，人类 8.07）" % e)
 
     if "--json" in sys.argv:
-        p = ROOT / "results" / "ep_check.json"
+        p = ROOT / "results" / ("ep_check_" + dst.name + ".json")
         p.write_text(json.dumps({
             "emphatic_per_1000": e, "qvd": v, "gate_pass": len(okg), "gate_n": len(rows),
             "per_piece": [{"f": n, "emph": sum(per), "sents_q": n0, "sents_e": n1,
