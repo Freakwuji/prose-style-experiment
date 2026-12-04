@@ -1,0 +1,11 @@
+{
+ "file": "s5c76.md",
+ "tag": "r66a",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 523,
+ "seconds": 5.8,
+ "generated_at": "2026-12-04T19:07:27+0800"
+}

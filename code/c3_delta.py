@@ -15,8 +15,10 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import cue_detect as C          # noqa: E402
 
 PAIRS = [
+    ("r66a", "bc_sent66a"),
+    ("r66b", "bc_sent66b"),
+    ("r66c", "bc_sent66c"),
     ("r60b", "bc_sent60b"),
-    ("v4", "bc_sent58"),
     ("r64s4", "bc_sent64s4"),
     ("r64a_sub", "bc_sent64a_sub"),
     ("v5_51fam", "bc_sent51_3p"),
