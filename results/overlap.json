@@ -1,0 +1,30 @@
+{
+ "sent_mean": {
+  "human_mean": 27.812,
+  "machine_mean": 17.879,
+  "human_misjudged_rate": 0.048,
+  "machine_misjudged_rate": 0.476,
+  "human_inside_machine_range": 0.548
+ },
+ "punct_dens": {
+  "human_mean": 0.128,
+  "machine_mean": 0.183,
+  "human_misjudged_rate": 0.024,
+  "machine_misjudged_rate": 0.429,
+  "human_inside_machine_range": 0.31
+ },
+ "para_len": {
+  "human_mean": 92.516,
+  "machine_mean": 101.405,
+  "human_misjudged_rate": 0.119,
+  "machine_misjudged_rate": 0.548,
+  "human_inside_machine_range": 0.976
+ },
+ "four_gram": {
+  "human_mean": 0.017,
+  "machine_mean": 0.017,
+  "human_misjudged_rate": 0.429,
+  "machine_misjudged_rate": 0.738,
+  "human_inside_machine_range": 1.0
+ }
+}

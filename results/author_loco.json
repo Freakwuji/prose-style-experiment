@@ -1,0 +1,231 @@
+{
+ "full": {
+  "sent_mean": 0.092,
+  "punct_dens": 0.954,
+  "para_len": 0.744,
+  "four_gram": 0.401,
+  "b4": 0.922
+ },
+ "loso": {
+  "[1997]《七重外壳》.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.953,
+   "para_len": 0.743,
+   "four_gram": 0.398,
+   "b4": 0.92
+  },
+  "[1997]《三色世界》.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.744,
+   "four_gram": 0.399,
+   "b4": 0.92
+  },
+  "[1997]《生死平衡》.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.747,
+   "four_gram": 0.406,
+   "b4": 0.92
+  },
+  "[1998]《太空雕像》.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.954,
+   "para_len": 0.743,
+   "four_gram": 0.406,
+   "b4": 0.922
+  },
+  "[1998]《豹》.txt": {
+   "sent_mean": 0.085,
+   "punct_dens": 0.952,
+   "para_len": 0.742,
+   "four_gram": 0.401,
+   "b4": 0.922
+  },
+  "[1999]《解读生命》.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.746,
+   "four_gram": 0.41,
+   "b4": 0.92
+  },
+  "[2006]《终极爆炸》.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.754,
+   "four_gram": 0.395,
+   "b4": 0.92
+  },
+  "1992年：光恋 .txt": {
+   "sent_mean": 0.089,
+   "punct_dens": 0.966,
+   "para_len": 0.738,
+   "four_gram": 0.387,
+   "b4": 0.935
+  },
+  "1993年：电脑魔王 .txt": {
+   "sent_mean": 0.074,
+   "punct_dens": 0.961,
+   "para_len": 0.738,
+   "four_gram": 0.387,
+   "b4": 0.93
+  },
+  "1999年：异域.txt": {
+   "sent_mean": 0.093,
+   "punct_dens": 0.952,
+   "para_len": 0.746,
+   "four_gram": 0.406,
+   "b4": 0.92
+  },
+  "2.txt": {
+   "sent_mean": 0.081,
+   "punct_dens": 0.958,
+   "para_len": 0.738,
+   "four_gram": 0.387,
+   "b4": 0.933
+  },
+  "2000年：爱别离 .txt": {
+   "sent_mean": 0.092,
+   "punct_dens": 0.952,
+   "para_len": 0.746,
+   "four_gram": 0.396,
+   "b4": 0.92
+  },
+  "2002年：六道众生 .txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.749,
+   "four_gram": 0.406,
+   "b4": 0.92
+  },
+  "2004年审判日.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.753,
+   "four_gram": 0.408,
+   "b4": 0.92
+  },
+  "2005年：天生我材.txt": {
+   "sent_mean": 0.089,
+   "punct_dens": 0.953,
+   "para_len": 0.746,
+   "four_gram": 0.399,
+   "b4": 0.923
+  },
+  "2007年：假设.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.762,
+   "four_gram": 0.406,
+   "b4": 0.921
+  },
+  "3.txt": {
+   "sent_mean": 0.092,
+   "punct_dens": 0.952,
+   "para_len": 0.746,
+   "four_gram": 0.399,
+   "b4": 0.922
+  },
+  "7.txt": {
+   "sent_mean": 0.091,
+   "punct_dens": 0.952,
+   "para_len": 0.742,
+   "four_gram": 0.399,
+   "b4": 0.925
+  },
+  "刘慈欣小说全合集-50篇短中长.txt": {
+   "sent_mean": 0.096,
+   "punct_dens": 0.951,
+   "para_len": 0.748,
+   "four_gram": 0.402,
+   "b4": 0.918
+  },
+  "完美世界.txt": {
+   "sent_mean": 0.095,
+   "punct_dens": 0.952,
+   "para_len": 0.732,
+   "four_gram": 0.408,
+   "b4": 0.92
+  },
+  "深海余烬 远瞳.txt": {
+   "sent_mean": 0.096,
+   "punct_dens": 0.951,
+   "para_len": 0.732,
+   "four_gram": 0.402,
+   "b4": 0.918
+  },
+  "三色世界.txt": {
+   "sent_mean": 0.094,
+   "punct_dens": 0.952,
+   "para_len": 0.747,
+   "four_gram": 0.404,
+   "b4": 0.92
+  },
+  "替天行道.txt": {
+   "sent_mean": 0.093,
+   "punct_dens": 0.951,
+   "para_len": 0.748,
+   "four_gram": 0.398,
+   "b4": 0.919
+  },
+  "水星播种.txt": {
+   "sent_mean": 0.092,
+   "punct_dens": 0.953,
+   "para_len": 0.744,
+   "four_gram": 0.391,
+   "b4": 0.92
+  },
+  "生死之约.txt": {
+   "sent_mean": 0.095,
+   "punct_dens": 0.952,
+   "para_len": 0.76,
+   "four_gram": 0.386,
+   "b4": 0.918
+  },
+  "豹.txt": {
+   "sent_mean": 0.092,
+   "punct_dens": 0.951,
+   "para_len": 0.734,
+   "four_gram": 0.412,
+   "b4": 0.923
+  },
+  "诡秘之主.txt": {
+   "sent_mean": 0.096,
+   "punct_dens": 0.959,
+   "para_len": 0.732,
+   "four_gram": 0.402,
+   "b4": 0.919
+  },
+  "走进修仙.txt": {
+   "sent_mean": 0.083,
+   "punct_dens": 0.96,
+   "para_len": 0.732,
+   "four_gram": 0.42,
+   "b4": 0.922
+  },
+  "这游戏也太真实了.txt": {
+   "sent_mean": 0.092,
+   "punct_dens": 0.951,
+   "para_len": 0.732,
+   "four_gram": 0.413,
+   "b4": 0.924
+  },
+  "韩松中短篇科幻作品.txt": {
+   "sent_mean": 0.092,
+   "punct_dens": 0.951,
+   "para_len": 0.754,
+   "four_gram": 0.385,
+   "b4": 0.921
+  },
+  "龙族[1-3部全].txt": {
+   "sent_mean": 0.095,
+   "punct_dens": 0.952,
+   "para_len": 0.737,
+   "four_gram": 0.406,
+   "b4": 0.918
+  }
+ },
+ "max_shift": 0.019,
+ "max_shift_source": "走进修仙.txt",
+ "flip": []
+}
