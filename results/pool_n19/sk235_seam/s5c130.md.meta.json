@@ -1,0 +1,11 @@
+{
+ "file": "s5c130.md",
+ "tag": "sk235_seam",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam1",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 420,
+ "seconds": 4.8,
+ "generated_at": "2026-12-04T23:27:39+0800"
+}

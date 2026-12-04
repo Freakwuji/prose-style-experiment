@@ -1,0 +1,11 @@
+{
+ "file": "s2c146.md",
+ "tag": "sk235_seam",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam1",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 878,
+ "seconds": 8.4,
+ "generated_at": "2026-12-04T23:25:17+0800"
+}

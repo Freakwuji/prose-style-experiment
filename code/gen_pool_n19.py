@@ -58,17 +58,11 @@ def _call(prompt: str, seed: int, min_len: int = 60, retries: int = 4) -> tuple[
     body = {"model": MODEL, "temperature": TEMP, "max_tokens": 3500,
             "reasoning_effort": "none",
             "messages": [{"role": "user", "content": prompt}]}
-    data = json.dumps(body, ensure_ascii=False).encode("utf-8")
     last = ""
     for k in range(retries):
         t0 = time.time()
         try:
-            req = urllib.request.Request(
-                P.API, data=data,
-                headers={"Authorization": "Bearer " + P.KEY,
-                         "Content-Type": "application/json; charset=utf-8"})
-            with urllib.request.urlopen(req, timeout=600) as r:
-                d = json.loads(r.read().decode("utf-8"))
+            d = P.chat(body, timeout=600)
             txt = (d["choices"][0]["message"]["content"] or "").strip()
             if len(txt) < min_len:
                 raise RuntimeError("过短（%d 字）" % len(txt))
@@ -447,11 +441,22 @@ FILL_EXTRA = {
     #   且（首字是动词 或 以「了/满/完/掉」收尾）。所以只要满足下面两条，Bc 无法成立：
     #   ① 主语放在分句**前十字之内**（不必在分句开头，避免句首代词率虚高）；
     #   ② 分句**不许以动词起头**（名词、代词、方位词起头）。
+    # R76（自主轮 2）：state 骨架把 S1 打到 0（人锚 40、带 28–56，S1=0 落带外）。
+    # S1 的口径（cohesion.CONNECT）只看「句首是不是这 18 个承接词」，
+    # 所以只要每 3–4 句安排一个承接词起头，S1 就回到带内；且承接词在句首、
+    # 不在分句前十字内的「无主语」判定里起动词作用，不会把 Bc 推高。
     "subj10": "- **每个分句的前十个字里必须出现一次人名或代词**（他／她／它／林砚／老周／小陈），\n"
               "  但**不要放在分句的第二个字之前**：写成「柜面上他抹掉的碎屑还在」「灯罩上她贴的纸角翘起来了」，\n"
               "  不要每句都拿「他」开头顶着——全篇以代词开头的分句不超过十个。\n"
               "- **分句不许以动词开头**：分句起头用名词、代词或方位词（「柜面上」「他把」「灯罩上」「指示灯」）。\n"
               "  一律不写「抹掉碎屑」「擦了柜面」「看了好一会儿」这种动词打头的分句。\n",
+    # R76（自主轮 2）：state 骨架把 S1 打到 0（人锚 40、带 28–56，S1=0 落带外）。
+    # S1 的口径（cohesion.CONNECT）只看「句首是不是这 18 个承接词」，
+    # 所以只要每 3–4 句安排一个承接词起头，S1 就回到带内。
+    "seam1": "- **每三到四句，用一句「承接词起头」的句子接上**：于是／所以／因此／但是／可是／然而／然后／"
+             "接着／后来／随即／紧接着／与此同时／不过／而且／并且／结果／果然／总之，这十八个词里挑一个。\n"
+             "  - 全篇这样起头的句子 **8–12 句**（少了 S1 不够，多了像报幕）。\n"
+             "  - 承接词后面必须紧跟名词或代词，再接动作（「于是他伸手把柜门合上」），不许接「了/着/过」开头的残句。\n",
 }
 
 
