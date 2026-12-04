@@ -45,7 +45,7 @@ ARM_PARA = {"D": (4, 6, 180, 320)}
 ARM_PUNCT_SKIP = set()
 
 
-def check_one(name: str, text: str, arm: str) -> dict:
+def check_one(name: str, text: str, arm: str, no_ent: bool = False) -> dict:
     r = g.fn_report(name, text)
     fails: list[str] = []
 
@@ -89,10 +89,10 @@ def check_one(name: str, text: str, arm: str) -> dict:
     if cpmax is not None and r["clause_per_1000"] > cpmax:
         fails.append("分句 %.1f/千字 > %.0f" % (r["clause_per_1000"], cpmax))
 
-    if not r["entities"]:
+    if not no_ent and not r["entities"]:
         fails.append("entities.json 里没有这篇的实体表")
 
-    for ename, v in r["entities"].items():
+    for ename, v in ({} if no_ent else r["entities"]).items():
         hits = len(v["sents"])
         if hits < COMMON["ent_hits_min"]:
             fails.append("%s 只出现 %d 次(<%d)" % (ename, hits, COMMON["ent_hits_min"]))
@@ -109,14 +109,15 @@ def main() -> int:
     ap = __import__("argparse").ArgumentParser()
     ap.add_argument("dir")
     ap.add_argument("--arm", choices=["A", "B", "C", "D"], required=True)
+    ap.add_argument("--no-ent", action="store_true", help="跳过回访表判定（无回访表对照臂）")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     d = Path(a.dir)
     ent_path = d / "entities.json"
-    if not ent_path.exists():
+    if not a.no_ent and not ent_path.exists():
         print("缺 entities.json（回访表）：%s" % ent_path)
         return 1
-    g.ENT = json.loads(ent_path.read_text(encoding="utf-8"))
+    g.ENT = json.loads(ent_path.read_text(encoding="utf-8")) if not a.no_ent else {}
 
     files = sorted(p for p in d.glob("s*.md") if p.is_file())
     if not files:
@@ -126,7 +127,7 @@ def main() -> int:
     rows, npass = [], 0
     print("臂 %s ｜ 额外配额 %s" % (a.arm, ARM_EXTRA[a.arm] or "无（只查目标）"))
     for p in files:
-        res = check_one(p.name, p.read_text(encoding="utf-8"), a.arm)
+        res = check_one(p.name, p.read_text(encoding="utf-8"), a.arm, a.no_ent)
         rows.append(res)
         r = res["report"]
         print("\n===== %s  %s =====" % (p.name, "PASS" if res["pass"] else "FAIL"))
