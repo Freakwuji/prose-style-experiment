@@ -1,0 +1,11 @@
+{
+ "file": "s1c49.md",
+ "tag": "sk_chain_base",
+ "skel": "chain",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 654,
+ "seconds": 4.8,
+ "generated_at": "2026-12-05T04:48:03+0800"
+}
