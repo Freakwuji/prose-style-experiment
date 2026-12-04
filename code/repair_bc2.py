@@ -159,6 +159,11 @@ def main() -> int:
                 new = new.strip()
                 if not new or len(new) <= 8 or new == old:
                     continue
+                # 引号不变式（plans/139）：改后的引号净差必须与原文一致，
+                # 否则这句会拖坏全篇配对（模型常把旁白剥掉、只回引号内容）。
+                if (new.count("“") - new.count("”")) != (old_s.count("“") - old_s.count("”")):
+                    rejected["引号"] = rejected.get("引号", 0) + 1
+                    continue
                 if a.mode == "merge":
                     # 合并式：长度只能在 0.7–1.5 倍之间（合并不许把两句写成一长串）
                     if not (0.7 * len(old) <= len(new) <= 1.5 * len(old)):
