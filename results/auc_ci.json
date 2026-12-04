@@ -1,0 +1,45 @@
+{
+ "n": [
+  12,
+  12
+ ],
+ "boot": 2000,
+ "rows": {
+  "sent_mean": {
+   "point": 0.062,
+   "lo": 0.0,
+   "hi": 0.167,
+   "width": 0.167
+  },
+  "punct_dens": {
+   "point": 0.889,
+   "lo": 0.715,
+   "hi": 1.0,
+   "width": 0.285
+  },
+  "para_len": {
+   "point": 0.854,
+   "lo": 0.674,
+   "hi": 0.986,
+   "width": 0.312
+  },
+  "four_gram": {
+   "point": 0.094,
+   "lo": 0.0,
+   "hi": 0.25,
+   "width": 0.25
+  },
+  "subj_rep": {
+   "point": 0.646,
+   "lo": 0.458,
+   "hi": 0.833,
+   "width": 0.375
+  },
+  "pron_share": {
+   "point": 0.858,
+   "lo": 0.681,
+   "hi": 0.972,
+   "width": 0.292
+  }
+ }
+}
