@@ -1,0 +1,11 @@
+{
+ "file": "s1c583.md",
+ "tag": "r60f",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 683,
+ "seconds": 6.8,
+ "generated_at": "2026-12-04T08:02:48+0800"
+}
