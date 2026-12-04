@@ -34,7 +34,8 @@ CJK = re.compile(r"[\u4e00-\u9fff]")
 BATCHES = [("b2", R / "gen_v6" / "b2"), ("b3", R / "gen_v6" / "b3"),
            ("c2", R / "gen_v6" / "c2"), ("c2b", R / "gen_v7" / "c2b"),
            ("c2c", R / "gen_v7" / "c2c"), ("c2d", R / "gen_v7" / "c2d"),
-           ("c5", R / "gen_v7" / "c5")]
+           ("c5", R / "gen_v7" / "c5"),
+           ("pA", R / "gen_v8" / "pathA"), ("pB", R / "gen_v8" / "pathB")]
 
 
 def b4_char(t: str) -> dict:
