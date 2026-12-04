@@ -130,6 +130,8 @@ def shape(t: str) -> dict:
 
 Q = chr(0x201c) + chr(0x201d) + chr(0x300c) + chr(0x300d)
 SHORT_WANT = 0.28          # R354：短句目标占比，--short-want 可覆盖
+MERGE_CAP = 56             # R355：合并上限（纯测量用，--merge-cap 可覆盖）
+LONG_WANT = 24.5           # R355：auto_long 的目标均长（纯测量用，--long-want 可覆盖）
 
 
 def depth_at(s, i):
@@ -202,8 +204,9 @@ def split_safe(flat, i, hits):
             return False
     return True
 
-def auto_long(text: str, want_mean: float = 24.5, limit: int = 80) -> tuple[str, int]:
+def auto_long(text: str, want_mean: float = None, limit: int = 80) -> tuple[str, int]:
     """确定性提均长：把相邻两句用逗号并起来（算术活，与 auto_short 对称）。"""
+    want_mean = LONG_WANT if want_mean is None else want_mean
     paras = [x for x in text.split(chr(10)) if x.strip()]
     lists = [split_keep(p) for p in paras]
     added = 0
@@ -218,7 +221,7 @@ def auto_long(text: str, want_mean: float = 24.5, limit: int = 80) -> tuple[str,
                 if any(c in a + b for c in Q) or not a.rstrip().endswith('。'):
                     continue
                 c = n(a) + n(b)
-                if c <= 56 and (best is None or c > best[4]):
+                if c <= MERGE_CAP and (best is None or c > best[4]):
                     best = (pi, si, a, b, c)
         if not best:
             break
@@ -373,7 +376,12 @@ def repair_ent(text, ent, limit=40):
     return text, fixed
 
 def main() -> int:
-    global SHORT_WANT
+    global SHORT_WANT, MERGE_CAP
+    global LONG_WANT
+    if "--long-want" in sys.argv:
+        LONG_WANT = float(sys.argv[sys.argv.index("--long-want") + 1])
+    if "--merge-cap" in sys.argv:
+        MERGE_CAP = int(sys.argv[sys.argv.index("--merge-cap") + 1])
     if "--short-want" in sys.argv:
         SHORT_WANT = float(sys.argv[sys.argv.index("--short-want") + 1])
     src = ROOT / (sys.argv[sys.argv.index("--src") + 1] if "--src" in sys.argv
