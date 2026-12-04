@@ -1,0 +1,11 @@
+{
+ "file": "s1c01.md",
+ "tag": "r66a",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,oneclause,short2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 591,
+ "seconds": 6.0,
+ "generated_at": "2026-12-04T13:39:46+0800"
+}
