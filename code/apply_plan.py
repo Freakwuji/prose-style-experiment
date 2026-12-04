@@ -131,6 +131,17 @@ def shape(t: str) -> dict:
 Q = chr(0x201c) + chr(0x201d) + chr(0x300c) + chr(0x300d)
 
 
+def depth_at(s, i):
+    """s[i] 之前是否在引号内（深度>0 就不许在此断句，否则尾段只含收引号会被算成对话）。"""
+    d = 0
+    for ch in s[:i]:
+        if ch in chr(0x201c) + chr(0x300c):
+            d += 1
+        elif ch in chr(0x201d) + chr(0x300d):
+            d = max(0, d - 1)
+    return d
+
+
 def ent_pats(ent):
     """entities.json 是 {文件名: {物品名: [写法...]}}；递归取**全部写法含别名**。"""
     out = []
@@ -245,6 +256,8 @@ def auto_short(text: str, want: float = 0.28, limit: int = 60,
                     continue
                 for ci, ch in enumerate(s):
                     if ch not in "，；":
+                        continue
+                    if depth_at(s, ci) != 0:
                         continue
                     a, b = s[:ci] + "。", s[ci + 1:]
                     if n(a) <= 15 and n(b) >= 4:
