@@ -1,0 +1,11 @@
+{
+ "file": "s4c346.md",
+ "tag": "r62s4",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 459,
+ "seconds": 6.0,
+ "generated_at": "2026-12-04T08:42:14+0800"
+}
