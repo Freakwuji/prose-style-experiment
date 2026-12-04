@@ -1,0 +1,135 @@
+[
+ {
+  "arm": "gen_v7/c2b",
+  "n": 4,
+  "sent_max": 11.5,
+  "char_max": 236.25,
+  "pass_sent": 2,
+  "pass_char": 2,
+  "flips": []
+ },
+ {
+  "arm": "gen_v7/c2c",
+  "n": 4,
+  "sent_max": 4,
+  "char_max": 86,
+  "pass_sent": 4,
+  "pass_char": 4,
+  "flips": []
+ },
+ {
+  "arm": "gen_v7/c2d",
+  "n": 4,
+  "sent_max": 4.25,
+  "char_max": 129.75,
+  "pass_sent": 3,
+  "pass_char": 3,
+  "flips": []
+ },
+ {
+  "arm": "gen_v8/pathA",
+  "n": 4,
+  "sent_max": 5.25,
+  "char_max": 156.25,
+  "pass_sent": 4,
+  "pass_char": 3,
+  "flips": [
+   "s2(句PASS→字FAIL)"
+  ]
+ },
+ {
+  "arm": "gen_v8/pathB",
+  "n": 4,
+  "sent_max": 3.5,
+  "char_max": 120,
+  "pass_sent": 4,
+  "pass_char": 4,
+  "flips": []
+ },
+ {
+  "arm": "gen_v8/rvlong",
+  "n": 4,
+  "sent_max": 3.5,
+  "char_max": 118.5,
+  "pass_sent": 3,
+  "pass_char": 3,
+  "flips": []
+ },
+ {
+  "arm": "gen_v8/rvshort",
+  "n": 4,
+  "sent_max": 4,
+  "char_max": 117.25,
+  "pass_sent": 3,
+  "pass_char": 3,
+  "flips": []
+ },
+ {
+  "arm": "gen_v9/iq_failed",
+  "n": 5,
+  "sent_max": 8,
+  "char_max": 175,
+  "pass_sent": 2,
+  "pass_char": 2,
+  "flips": []
+ },
+ {
+  "arm": "gen_v9/lg",
+  "n": 3,
+  "sent_max": 14.666666666666666,
+  "char_max": 521.3333333333334,
+  "pass_sent": 1,
+  "pass_char": 1,
+  "flips": []
+ },
+ {
+  "arm": "gen_v9/mid",
+  "n": 6,
+  "sent_max": 8,
+  "char_max": 170.5,
+  "pass_sent": 2,
+  "pass_char": 2,
+  "flips": []
+ },
+ {
+  "arm": "gen_v9/nq",
+  "n": 6,
+  "sent_max": 14.833333333333334,
+  "char_max": 412.8333333333333,
+  "pass_sent": 1,
+  "pass_char": 1,
+  "flips": []
+ },
+ {
+  "arm": "gen_v9/q",
+  "n": 6,
+  "sent_max": 7.5,
+  "char_max": 216.83333333333334,
+  "pass_sent": 2,
+  "pass_char": 2,
+  "flips": [
+   "sc1(句PASS→字FAIL)",
+   "sc6(句FAIL→字PASS)"
+  ]
+ },
+ {
+  "arm": "gen_v9/q_merge",
+  "n": 5,
+  "sent_max": 7,
+  "char_max": 216.8,
+  "pass_sent": 2,
+  "pass_char": 1,
+  "flips": [
+   "sc1(句PASS→字FAIL)"
+  ]
+ },
+ {
+  "arm": "gen_v9/rep",
+  "n": 6,
+  "sent_max": 5,
+  "char_max": 156.33333333333334,
+  "pass_sent": 2,
+  "pass_char": 2,
+  "flips": []
+ }
+]
