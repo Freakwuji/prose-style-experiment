@@ -1,0 +1,68 @@
+{
+ "detail": {
+  "clean": {
+   "human": 4.92,
+   "machine": 5,
+   "auc": 0.552
+  },
+  "semi_blind": {
+   "human": 4.92,
+   "machine": 4.92
+  }
+ },
+ "selection": {
+  "clean": {
+   "human": 3.83,
+   "machine": 3.67,
+   "auc": 0.493
+  },
+  "semi_blind": {
+   "human": 3.67,
+   "machine": 3.92
+  }
+ },
+ "voice": {
+  "clean": {
+   "human": 4.33,
+   "machine": 4.25,
+   "auc": 0.51
+  },
+  "semi_blind": {
+   "human": 4.5,
+   "machine": 4.08
+  }
+ },
+ "intent": {
+  "clean": {
+   "human": 4.5,
+   "machine": 4.25,
+   "auc": 0.448
+  },
+  "semi_blind": {
+   "human": 4.83,
+   "machine": 3.83
+  }
+ },
+ "natural": {
+  "clean": {
+   "human": 4.17,
+   "machine": 4.08,
+   "auc": 0.479
+  },
+  "semi_blind": {
+   "human": 4.83,
+   "machine": 4
+  }
+ },
+ "overall": {
+  "clean": {
+   "human": 4.25,
+   "machine": 4.08,
+   "auc": 0.472
+  },
+  "semi_blind": {
+   "human": 4.5,
+   "machine": 4.08
+  }
+ }
+}

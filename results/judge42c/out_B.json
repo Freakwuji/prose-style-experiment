@@ -1,0 +1,14 @@
+[
+  {"id":"A01","detail":5,"selection":4,"voice":4,"intent":5,"natural":4,"overall":4},
+  {"id":"A02","detail":3,"selection":2,"voice":3,"intent":3,"natural":2,"overall":3},
+  {"id":"A03","detail":5,"selection":3,"voice":4,"intent":5,"natural":4,"overall":4},
+  {"id":"A04","detail":4,"selection":1,"voice":4,"intent":3,"natural":2,"overall":2},
+  {"id":"A05","detail":3,"selection":2,"voice":3,"intent":2,"natural":2,"overall":2},
+  {"id":"A06","detail":5,"selection":4,"voice":4,"intent":3,"natural":5,"overall":4},
+  {"id":"A07","detail":6,"selection":5,"voice":4,"intent":5,"natural":5,"overall":5},
+  {"id":"A08","detail":6,"selection":5,"voice":5,"intent":5,"natural":5,"overall":5},
+  {"id":"A09","detail":6,"selection":5,"voice":6,"intent":6,"natural":6,"overall":6},
+  {"id":"A10","detail":6,"selection":5,"voice":5,"intent":5,"natural":5,"overall":5},
+  {"id":"A11","detail":5,"selection":3,"voice":4,"intent":4,"natural":4,"overall":4},
+  {"id":"A12","detail":6,"selection":5,"voice":5,"intent":5,"natural":5,"overall":5}
+]
