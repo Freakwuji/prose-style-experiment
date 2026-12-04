@@ -1,0 +1,11 @@
+{
+ "file": "s4c40.md",
+ "tag": "seam2_4_c2fill",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,c2fill,short2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 617,
+ "seconds": 5.4,
+ "generated_at": "2026-12-05T03:43:18+0800"
+}
