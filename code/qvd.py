@@ -90,27 +90,6 @@ def main() -> int:
     good = [r[1] for r in rows if r[0] <= floor]
     print("\nP3：QVD ≤ 噪声底(%.2f) 的臂：%s" % (floor, good or "无"))
 
-    # 旧指标（R346 形状距离）与 QVD 的秩相关
-    try:
-        import shape_verdict as S
-        old = []
-        for _v, name, _n, _qv, _mx in rows:
-            d = R / "gen_v9" / name
-            f = sorted(d.glob("sc1.md"))
-            if not f:
-                continue
-            m = S.m1(f[0].read_text(encoding="utf-8"))
-            old.append((name, m))
-        print("（秩相关：见下表的旧形状距离）")
-        dist = {}
-        for name, m in old:
-            # R346 形状距离：五项归一化绝对偏差（沿用 shape_verdict 的锚）
-            import shape_verdict as SV
-            dist[name] = SV.shape_dist(m) if hasattr(SV, "shape_dist") else None
-        print("旧指标可用距：", {k: (round(v, 3) if v is not None else None) for k, v in dist.items()})
-    except Exception as e:                       # noqa: BLE001
-        print("旧指标对比跳过：%s" % e)
-
     if "--json" in sys.argv:
         p = R / "qvd.json"
         p.write_text(json.dumps({
