@@ -1,0 +1,11 @@
+{
+ "file": "s1c43.md",
+ "tag": "s1_c2fill_s9100",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,c2fill,short2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 958,
+ "seconds": 6.6,
+ "generated_at": "2026-12-05T04:23:25+0800"
+}

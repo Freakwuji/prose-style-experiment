@@ -1,0 +1,11 @@
+{
+ "file": "s1c26.md",
+ "tag": "s1_base_s10400",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 738,
+ "seconds": 5.2,
+ "generated_at": "2026-12-05T04:25:58+0800"
+}
