@@ -1,0 +1,26 @@
+{
+ "main": {
+  "human": 7.55,
+  "machine": 12.57,
+  "gen_v5": 9.81,
+  "auc": 0.922
+ },
+ "main_maxgap": {
+  "human": 15.44,
+  "machine": 26.44,
+  "gen_v5": 18.28,
+  "auc": 0.899
+ },
+ "echo": {
+  "human": 12.88,
+  "machine": 26.6,
+  "gen_v5": 18.66,
+  "auc": 0.972
+ },
+ "echo_maxgap": {
+  "human": 12.88,
+  "machine": 26.6,
+  "gen_v5": 18.66,
+  "auc": 0.972
+ }
+}
