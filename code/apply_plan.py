@@ -129,6 +129,7 @@ def shape(t: str) -> dict:
 
 
 Q = chr(0x201c) + chr(0x201d) + chr(0x300c) + chr(0x300d)
+SHORT_WANT = 0.28          # R354：短句目标占比，--short-want 可覆盖
 
 
 def depth_at(s, i):
@@ -372,6 +373,9 @@ def repair_ent(text, ent, limit=40):
     return text, fixed
 
 def main() -> int:
+    global SHORT_WANT
+    if "--short-want" in sys.argv:
+        SHORT_WANT = float(sys.argv[sys.argv.index("--short-want") + 1])
     src = ROOT / (sys.argv[sys.argv.index("--src") + 1] if "--src" in sys.argv
                   else "results/gen_v9/q")
     pdir = ROOT / (sys.argv[sys.argv.index("--plan") + 1] if "--plan" in sys.argv
@@ -406,7 +410,7 @@ def main() -> int:
             if added2:
                 msgs.append("脚本补长句 %d" % added2)
         if "--auto-short" in sys.argv:
-            out, added = auto_short(out, ent=ent_one)
+            out, added = auto_short(out, want=SHORT_WANT, ent=ent_one)
             if added:
                 msgs.append("脚本补短句 %d" % added)
         if "--repair-dial" in sys.argv:
