@@ -1,0 +1,62 @@
+{
+ "emphatic_per_1000": 7.3158425832492435,
+ "qvd": 3.3,
+ "gate_pass": 6,
+ "gate_n": 6,
+ "per_piece": [
+  {
+   "f": "sc1",
+   "emph": 7.593014426727411,
+   "sents_q": 53,
+   "sents_e": 53,
+   "paras_q": 16,
+   "paras_e": 16,
+   "fails": []
+  },
+  {
+   "f": "sc2",
+   "emph": 7.830853563038372,
+   "sents_q": 41,
+   "sents_e": 41,
+   "paras_q": 14,
+   "paras_e": 14,
+   "fails": []
+  },
+  {
+   "f": "sc3",
+   "emph": 7.446016381236039,
+   "sents_q": 43,
+   "sents_e": 43,
+   "paras_q": 14,
+   "paras_e": 14,
+   "fails": []
+  },
+  {
+   "f": "sc4",
+   "emph": 6.6765578635014835,
+   "sents_q": 47,
+   "sents_e": 47,
+   "paras_q": 15,
+   "paras_e": 15,
+   "fails": []
+  },
+  {
+   "f": "sc5",
+   "emph": 7.616146230007617,
+   "sents_q": 50,
+   "sents_e": 50,
+   "paras_q": 15,
+   "paras_e": 15,
+   "fails": []
+  },
+  {
+   "f": "sc6",
+   "emph": 6.766917293233083,
+   "sents_q": 60,
+   "sents_e": 60,
+   "paras_q": 14,
+   "paras_e": 14,
+   "fails": []
+  }
+ ]
+}
