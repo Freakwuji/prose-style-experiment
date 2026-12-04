@@ -1,0 +1,11 @@
+{
+ "file": "s1c39.md",
+ "tag": "seam2_1_tight",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,tight",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 613,
+ "seconds": 4.7,
+ "generated_at": "2026-12-05T03:29:12+0800"
+}
