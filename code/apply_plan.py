@@ -214,8 +214,7 @@ def auto_long(text: str, want_mean: float = 24.5, limit: int = 80) -> tuple[str,
         for pi, ps in enumerate(lists):
             for si in range(len(ps) - 1):
                 a, b = ps[si], ps[si + 1]
-                if (chr(0x201c) in a or chr(0x201d) in a or chr(0x201c) in b
-                        or chr(0x201d) in b or not a.rstrip().endswith('。')):
+                if any(c in a + b for c in Q) or not a.rstrip().endswith('。'):
                     continue
                 c = n(a) + n(b)
                 if c <= 56 and (best is None or c > best[4]):
@@ -273,6 +272,46 @@ def auto_short(text: str, want: float = 0.28, limit: int = 60,
         added += 1
     return "\n\n".join("".join(ps) for ps in lists if ps) + "\n", added
 
+
+def dial_ratio(flat):
+    tot = sum(n(x) for x in flat) or 1
+    d = sum(n(x) for x in flat if chr(0x201c) in x or chr(0x300c) in x)
+    return d / tot
+
+
+def repair_dial(text, cap=0.30, limit=60):
+    """dial = 含“的句子汉字/总汉字。把**收引号之后**的部分断开就移出对话池。"""
+    done = 0
+    for _ in range(limit):
+        paras = [x for x in text.split(chr(10)) if x.strip()]
+        lists = [split_keep(x) for x in paras]
+        flat = [x for ps in lists for x in ps]
+        if dial_ratio(flat) <= cap:
+            return text, done
+        best = None
+        for pi, ps in enumerate(lists):
+            for si, cur in enumerate(ps):
+                if not (chr(0x201c) in cur or chr(0x300c) in cur):
+                    continue
+                for ci, ch in enumerate(cur):
+                    if ch not in "，；":
+                        continue
+                    a, b = cur[:ci] + "。", cur[ci + 1:]
+                    if not (chr(0x201c) in a or chr(0x300c) in a):
+                        continue
+                    if chr(0x201c) in b or chr(0x300c) in b:
+                        continue
+                    if n(b) < 6 or n(a) < 6:
+                        continue
+                    if best is None or n(b) > n(best[3]):
+                        best = (pi, si, a, b)
+        if not best:
+            return text, done
+        pi, si, a, b = best
+        lists[pi][si:si + 1] = [a, b]
+        text = "\n\n".join("".join(ps) for ps in lists if ps) + "\n"
+        done += 1
+    return text, done
 
 def repair_ent(text, ent, limit=40):
     """用门本身当判据就地修复回访间隔（合并间隔内的相邻句）。"""
@@ -370,6 +409,10 @@ def main() -> int:
             out, added = auto_short(out, ent=ent_one)
             if added:
                 msgs.append("脚本补短句 %d" % added)
+        if "--repair-dial" in sys.argv:
+            out, dd = repair_dial(out)
+            if dd:
+                msgs.append("降对话占比 %d" % dd)
         if "--repair-ent" in sys.argv:
             out, fx = repair_ent(out, ent_one)
             if fx:
