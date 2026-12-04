@@ -441,6 +441,17 @@ FILL_EXTRA = {
     # R45：holdobj 把比喻压到 0（人 1.4）。「最多两处」被模型读成「不要」，改正向措辞。
     "sim12": "- 全篇要有 **一处、最多两处**比喻（「像／好像／似的／仿佛」），用在最需要看见的那件东西上；\n"
              "  其余地方照旧只写形状、位置、数量、颜色、声音、温度。\n",
+    # R75（本夜 §二1）：老的 subj（R31）只把 Bc 4.3→4.0，因为它要求「人称代词或人名起头」——
+    #   模型于是每句都写「他……」，ci 爆掉，零形式闭环再删回去，Bc 弹回来（plans/141）。
+    #   Bc 的真实口径（defect_axes.no_subject）是：分句长度 1–15、前十字内无 SUBJ、
+    #   且（首字是动词 或 以「了/满/完/掉」收尾）。所以只要满足下面两条，Bc 无法成立：
+    #   ① 主语放在分句**前十字之内**（不必在分句开头，避免句首代词率虚高）；
+    #   ② 分句**不许以动词起头**（名词、代词、方位词起头）。
+    "subj10": "- **每个分句的前十个字里必须出现一次人名或代词**（他／她／它／林砚／老周／小陈），\n"
+              "  但**不要放在分句的第二个字之前**：写成「柜面上他抹掉的碎屑还在」「灯罩上她贴的纸角翘起来了」，\n"
+              "  不要每句都拿「他」开头顶着——全篇以代词开头的分句不超过十个。\n"
+              "- **分句不许以动词开头**：分句起头用名词、代词或方位词（「柜面上」「他把」「灯罩上」「指示灯」）。\n"
+              "  一律不写「抹掉碎屑」「擦了柜面」「看了好一会儿」这种动词打头的分句。\n",
 }
 
 
@@ -467,12 +478,15 @@ def prompt_pair(scene: int, skel: str, fill: str) -> tuple[str, str]:
     return SKEL[skel] % brief(scene), (HEAD % (extra, brief(scene)))
 
 
-def one(tag: str, scene: int, k: int, skel: str, fill: str, skel_cache: Path | None) -> dict:
+def one(tag: str, scene: int, k: int, skel: str, fill: str, skel_cache: Path | None,
+        seed0: int = 0) -> dict:
     out = BASE / tag
     out.mkdir(parents=True, exist_ok=True)
     name = "s%dc%02d" % (scene, k)
     sp, fp = prompt_pair(scene, skel, fill)
-    seed = 830000 + scene * 1000 + k
+    # plans/144：seed0 是种子段偏移。同一 tag 从 k=1 重跑会与旧批**逐字重复**
+    # （温度固定 + 种子固定 = 确定性），所以新批次必须换 seed0 才叫独立抽样。
+    seed = 830000 + scene * 1000 + k + seed0
     sk_file = out / (name + ".skel.txt")
     if sk_file.exists():
         skeleton = sk_file.read_text(encoding="utf-8-sig")
@@ -491,14 +505,15 @@ def one(tag: str, scene: int, k: int, skel: str, fill: str, skel_cache: Path | N
     return meta
 
 
-def gen(tag: str, skel: str, fill: str, scenes: list[int], n: int, workers: int) -> int:
+def gen(tag: str, skel: str, fill: str, scenes: list[int], n: int, workers: int,
+        seed0: int = 0) -> int:
     jobs = [("%s/s%dc%02d.md" % (tag, sc, k), sc, k)
             for sc in scenes for k in range(1, n + 1)
             if not (BASE / tag / ("s%dc%02d.md" % (sc, k))).exists()]
     print("[%s] skel=%s fill=%s 待生成 %d 份，并发 %d" % (tag, skel, fill, len(jobs), workers))
     t0, done = time.time(), 0
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        futs = {ex.submit(one, tag, sc, k, skel, fill, None): nm for nm, sc, k in jobs}
+        futs = {ex.submit(one, tag, sc, k, skel, fill, None, seed0): nm for nm, sc, k in jobs}
         for f in as_completed(futs):
             try:
                 m = f.result()
@@ -576,6 +591,8 @@ def main() -> int:
     ap.add_argument("--scenes", default="1,2")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--score", action="store_true")
+    ap.add_argument("--seed0", type=int, default=0,
+                    help="种子段偏移：新独立批次必须给（温度与种子固定 ⇒ 从 k=1 重跑会与旧批逐字重复）")
     a = ap.parse_args()
     set_head(a.head)
     scenes = [int(x) for x in a.scenes.split(",") if x.strip()]
@@ -584,7 +601,7 @@ def main() -> int:
         raise SystemExit("!! 未知 fill 片段：%s（可选 %s）" % (bad, list(FILL_EXTRA)))
     if a.score:
         return table(scenes)
-    return gen(a.tag, a.skel, a.fill, scenes, a.n, a.workers)
+    return gen(a.tag, a.skel, a.fill, scenes, a.n, a.workers, a.seed0)
 
 
 if __name__ == "__main__":

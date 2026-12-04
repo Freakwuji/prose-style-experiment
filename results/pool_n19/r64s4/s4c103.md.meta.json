@@ -1,0 +1,11 @@
+{
+ "file": "s4c103.md",
+ "tag": "r64s4",
+ "skel": "conn2",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,subj10,lema3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 604,
+ "seconds": 5.9,
+ "generated_at": "2026-12-04T11:57:11+0800"
+}
