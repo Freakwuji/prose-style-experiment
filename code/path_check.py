@@ -37,7 +37,12 @@ COMMON = {
     "ent_max_gap": 9,
     "ent_tail": 9,
 }
-ARM_EXTRA = {"A": {}, "B": {"clause_per_1000_max": 110.0}}
+ARM_EXTRA = {"A": {}, "B": {"clause_per_1000_max": 110.0}, "C": {}, "D": {"clause_per_1000_max": 110.0}}
+# C 臂（plans/189）：pA 的条件删掉标点/分句配额 —— 这两项只记录、不判定。
+NO_PUNCT_ARMS = {"C"}
+# D 臂（plans/189 §五-1）：长段格式（c2 的 4–6 段 / 180–320 字）＋标点/分句配额。
+ARM_PARA = {"D": (4, 6, 180, 320)}
+ARM_PUNCT_SKIP = set()
 
 
 def check_one(name: str, text: str, arm: str) -> dict:
@@ -48,11 +53,11 @@ def check_one(name: str, text: str, arm: str) -> dict:
     if not (clo <= r["cjk"] <= chi):
         fails.append("汉字 %d ∉ [%d,%d]" % (r["cjk"], clo, chi))
 
-    lo, hi = COMMON["paras"]
+    lo, hi = ARM_PARA.get(arm, (COMMON["paras"][0], COMMON["paras"][1]))[:2]
     if not (lo <= r["paras"] <= hi):
         fails.append("段数 %d ∉ [%d,%d]" % (r["paras"], lo, hi))
 
-    plo, phi = COMMON["para_len"]
+    plo, phi = ARM_PARA.get(arm, (0, 0, COMMON["para_len"][0], COMMON["para_len"][1]))[2:]
     bad = [x for x in r["para_lens"] if not (plo <= x <= phi)]
     if bad:
         fails.append("段长越界 %s ∉ [%d,%d]" % (bad, plo, phi))
@@ -65,7 +70,9 @@ def check_one(name: str, text: str, arm: str) -> dict:
     if not (qlo <= r["quote_per1k"] <= qhi):
         fails.append("引号 %.2f/千字 ∉ [%.0f,%.0f]" % (r["quote_per1k"], qlo, qhi))
 
-    if r["punct_dens"] > COMMON["punct_dens_max"]:
+    if arm in NO_PUNCT_ARMS:
+        r["punct_report_only"] = True
+    elif r["punct_dens"] > COMMON["punct_dens_max"]:
         fails.append("标点密度 %.4f > %.3f" % (r["punct_dens"], COMMON["punct_dens_max"]))
 
     if r["max_comma"] > COMMON["comma_max"]:
@@ -101,7 +108,7 @@ def check_one(name: str, text: str, arm: str) -> dict:
 def main() -> int:
     ap = __import__("argparse").ArgumentParser()
     ap.add_argument("dir")
-    ap.add_argument("--arm", choices=["A", "B"], required=True)
+    ap.add_argument("--arm", choices=["A", "B", "C", "D"], required=True)
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     d = Path(a.dir)
