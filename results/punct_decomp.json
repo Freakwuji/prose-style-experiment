@@ -1,0 +1,40 @@
+{
+ "n": [
+  42,
+  42
+ ],
+ "term_rate": {
+  "human": 41.31,
+  "machine": 58.52,
+  "ratio": 1.416,
+  "auc": 0.854
+ },
+ "intra_rate": {
+  "human": 63.5,
+  "machine": 80.17,
+  "ratio": 1.263,
+  "auc": 0.828
+ },
+ "quote_rate": {
+  "human": 23.96,
+  "machine": 43.81,
+  "ratio": 1.828,
+  "auc": 0.851
+ },
+ "punct_dens": {
+  "human": 0.13,
+  "machine": 0.18,
+  "ratio": 1.417,
+  "auc": 0.957
+ },
+ "bounds": {
+  "term_only": 0.1653,
+  "intra_only": 0.1658,
+  "both": 0.1486,
+  "share_term_only": 0.32
+ },
+ "intra_per_sent": {
+  "human": 1.82,
+  "machine": 1.54
+ }
+}

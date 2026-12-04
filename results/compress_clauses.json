@@ -1,0 +1,36 @@
+{
+ "human": {
+  "punct_dens": 0.1277,
+  "sent_mean": 27.812,
+  "b4_mean_gap": 7.554
+ },
+ "baseline": {
+  "punct": 0.1829,
+  "sent": 17.8793,
+  "b4": 12.5689
+ },
+ "safe": {
+  "punct_dens": 0.1829,
+  "sent_mean": 17.86,
+  "b4_mean_gap": 12.56,
+  "num_keep": 1.0,
+  "name_keep": 1.0,
+  "key4_keep": 1.0,
+  "quotes_ok": 42,
+  "n": 42,
+  "suspicious_head": 0,
+  "pass": false
+ },
+ "aggr": {
+  "punct_dens": 0.1833,
+  "sent_mean": 17.75,
+  "b4_mean_gap": 12.55,
+  "num_keep": 1.0,
+  "name_keep": 1.0,
+  "key4_keep": 0.998,
+  "quotes_ok": 42,
+  "n": 42,
+  "suspicious_head": 0,
+  "pass": false
+ }
+}

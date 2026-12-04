@@ -1,0 +1,22 @@
+{
+ "dial_ratio": {
+  "human": 0.268,
+  "machine": 0.3,
+  "auc": 0.558,
+  "lo": 0.431,
+  "hi": 0.681
+ },
+ "r_dial_punct": 0.378,
+ "narration": {
+  "human": 0.108,
+  "machine": 0.152,
+  "n": [
+   42,
+   42
+  ],
+  "auc": 0.945,
+  "lo": 0.89,
+  "hi": 0.984
+ },
+ "full_auc": 0.954
+}

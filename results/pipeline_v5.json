@@ -1,0 +1,44 @@
+{
+ "human": {
+  "punct": 0.1277,
+  "sent": 27.81,
+  "b4": 7.55
+ },
+ "baseline": {
+  "punct": 0.1829,
+  "sent": 17.88,
+  "p90": 30.4,
+  "b4": 12.57,
+  "quotes_ok": 42,
+  "comma_gt6": 0.002,
+  "bad_comma": 5
+ },
+ "v5-36": {
+  "punct": 0.1829,
+  "sent": 27.97,
+  "p90": 57.2,
+  "b4": 8.44,
+  "quotes_ok": 42,
+  "comma_gt6": 0.117,
+  "bad_comma": 9
+ },
+ "v5-48": {
+  "punct": 0.1829,
+  "sent": 29.22,
+  "p90": 61.0,
+  "b4": 8.24,
+  "quotes_ok": 42,
+  "comma_gt6": 0.144,
+  "bad_comma": 7
+ },
+ "v5-60": {
+  "punct": 0.1829,
+  "sent": 29.75,
+  "p90": 61.5,
+  "b4": 8.16,
+  "quotes_ok": 42,
+  "comma_gt6": 0.153,
+  "bad_comma": 7
+ },
+ "best_punct": 0.1829
+}

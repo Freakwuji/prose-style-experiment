@@ -1,0 +1,33 @@
+{
+ "clause_per_sent": {
+  "human": 2.563,
+  "machine": 2.44,
+  "auc": 0.416
+ },
+ "clause_len": {
+  "human": 10.246,
+  "machine": 7.333,
+  "auc": 0.032
+ },
+ "sent_len": {
+  "human": 25.63,
+  "machine": 17.946,
+  "auc": 0.112
+ },
+ "clause_per_1000": {
+  "human": 101.339,
+  "machine": 137.473,
+  "auc": 0.968
+ },
+ "link_per_1000": {
+  "human": 97.423,
+  "machine": 81.289,
+  "auc": 0.172
+ },
+ "link_per_clause": {
+  "human": 1.0,
+  "machine": 0.599,
+  "auc": 0.04
+ },
+ "counterfactual_intra_rate": 42.84
+}
