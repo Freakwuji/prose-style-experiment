@@ -1,0 +1,11 @@
+{
+ "file": "s4c93.md",
+ "tag": "s4_base_ref",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 498,
+ "seconds": 4.9,
+ "generated_at": "2026-12-05T04:07:49+0800"
+}
