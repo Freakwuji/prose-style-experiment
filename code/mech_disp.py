@@ -106,13 +106,46 @@ def _objective(sh: dict) -> float:
               + 40.0 * abs(sh["short"] - 0.317)) + mean_pen)
 
 
-def process(text: str, max_rounds: int = 200) -> str:
+def ent_penalty(flat, ent: dict) -> float:
+    """回访表惩罚：与 `path_check` 同口径（句距 ≤9、末次距结尾 ≤9）。
+
+    动机（`plans/207f` §五）：按"句"计的回访间隔对**标点不稳健**——
+    同一段正文，只因为句号变多（48→54 句）就从全达标变成全超限。
+    所以做重排时必须把这条门当约束，否则产物进不了任何统计。
+    """
+    if not ent:
+        return 0.0
+    if isinstance(flat, str):
+        from metrics_v2 import sents as _ms
+        flat = _ms(flat)
+    n = len(flat)
+    pen = 0.0
+    for _ename, pats in ent.items():
+        hits = []
+        for i, s in enumerate(flat):
+            if any(re.search(re.escape(p), s) for p in pats):
+                hits.append(i)
+        if not hits:
+            continue
+        gaps = [b - a for a, b in zip(hits, hits[1:])]
+        if gaps:
+            pen += max(0, max(gaps) - 9)
+        pen += max(0, (n - 1 - hits[-1]) - 9)
+    return pen
+
+
+def process(text: str, max_rounds: int = 200, ent: dict | None = None) -> str:
     """爬山：每一步在全文档所有可行的"拆一处 / 并一处"里挑目标函数最好的那步。"""
     paras = [p for p in text.split("\n") if p.strip()]
     lists = [split_keep(p) for p in paras]
     flat = [s for ps in lists for s in ps]
     total = sum(n_cjk(s) for s in flat)
     want_n = max(6, round(total / 25.63))
+
+    def obj_of(ls: list[list[str]]) -> float:
+        text = "\n".join("".join(ps) for ps in ls)
+        f = [s for ps in ls for s in ps]
+        return _objective(shape(f)) - 400.0 * ent_penalty(text, ent)
 
     # 先做一次句数粗对齐（只动长句，尽量少拆）
     for _ in range(max_rounds):
@@ -131,7 +164,7 @@ def process(text: str, max_rounds: int = 200) -> str:
         if got:
             lists[pi][si:si + 1] = list(got)
 
-    best_obj = _objective(shape([s for ps in lists for s in ps]))
+    best_obj = obj_of(lists)
     for _ in range(max_rounds):
         cand_obj, cand_move = best_obj, None
         # 所有拆分
@@ -143,8 +176,7 @@ def process(text: str, max_rounds: int = 200) -> str:
                 if not got:
                     continue
                 tmp = ps[:si] + list(got) + ps[si + 1:]
-                o = _objective(shape([x for j, pj in enumerate(lists)
-                                      for x in (tmp if j == pi else pj)]))
+                o = obj_of([(tmp if j == pi else pj) for j, pj in enumerate(lists)])
                 if o > cand_obj:
                     cand_obj, cand_move = o, ("split", pi, si)
         # 所有合并
@@ -155,8 +187,7 @@ def process(text: str, max_rounds: int = 200) -> str:
                 if n_cjk(ps[si]) + n_cjk(ps[si + 1]) > 56:
                     continue
                 tmp = ps[:si] + [do_merge(ps[si], ps[si + 1])] + ps[si + 2:]
-                o = _objective(shape([x for j, pj in enumerate(lists)
-                                      for x in (tmp if j == pi else pj)]))
+                o = obj_of([(tmp if j == pi else pj) for j, pj in enumerate(lists)])
                 if o > cand_obj:
                     cand_obj, cand_move = o, ("merge", pi, si)
         if not cand_move:
@@ -178,13 +209,20 @@ def main() -> int:
     dst = ROOT / (sys.argv[sys.argv.index("--dst") + 1] if "--dst" in sys.argv
                   else "results/gen_v9/md")
     dry = "--dry" in sys.argv
+    keep_ent = "--keep-ent" in sys.argv
+    ent = None
+    if keep_ent:
+        import json as _json
+        ep = src / "entities.json"
+        ent = _json.loads(ep.read_text(encoding="utf-8")) if ep.exists() else None
+        print("回访表约束：%s" % ("开" if ent else "（未找到 entities.json）"))
     if not dry:
         dst.mkdir(parents=True, exist_ok=True)
     print("%-8s %6s %8s %8s %8s %8s %8s" % ("件", "汉字", "前SD", "后SD", "前≥40", "后≥40", "后≤15"))
     for p in sorted(src.glob("*.md")):
         t = p.read_text(encoding="utf-8")
         before = shape([s for q in t.split("\n") if q.strip() for s in split_keep(q)])
-        out = process(t)
+        out = process(t, ent=ent)
         after = shape([s for q in out.split("\n") if q.strip() for s in split_keep(q)])
         print("%-8s %6d %8.2f %8.2f %8.3f %8.3f %8.3f"
               % (p.stem, sum(n_cjk(s) for s in
