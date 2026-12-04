@@ -1,0 +1,74 @@
+{
+ "punct": [
+  {
+   "src": "srcA(s3)",
+   "mean": 0.124,
+   "range": 0.002,
+   "cv": 0.008,
+   "gap": 0.055,
+   "noisy": false
+  },
+  {
+   "src": "srcB(s4)",
+   "mean": 0.13,
+   "range": 0.008,
+   "cv": 0.027,
+   "gap": 0.055,
+   "noisy": false
+  }
+ ],
+ "sent": [
+  {
+   "src": "srcA(s3)",
+   "mean": 24.424,
+   "range": 6.386,
+   "cv": 0.107,
+   "gap": 9.933,
+   "noisy": true
+  },
+  {
+   "src": "srcB(s4)",
+   "mean": 25.9,
+   "range": 3.72,
+   "cv": 0.064,
+   "gap": 9.933,
+   "noisy": false
+  }
+ ],
+ "p90": [
+  {
+   "src": "srcA(s3)",
+   "mean": 37.667,
+   "range": 17,
+   "cv": 0.213,
+   "gap": 14.69,
+   "noisy": true
+  },
+  {
+   "src": "srcB(s4)",
+   "mean": 45,
+   "range": 14,
+   "cv": 0.127,
+   "gap": 14.69,
+   "noisy": true
+  }
+ ],
+ "b4": [
+  {
+   "src": "srcA(s3)",
+   "mean": 9.996,
+   "range": 2.559,
+   "cv": 0.105,
+   "gap": 5.015,
+   "noisy": true
+  },
+  {
+   "src": "srcB(s4)",
+   "mean": 9.262,
+   "range": 1.277,
+   "cv": 0.06,
+   "gap": 5.015,
+   "noisy": false
+  }
+ ]
+}

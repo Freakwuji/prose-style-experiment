@@ -40,11 +40,13 @@ def metrics(t: str) -> dict:
 
 def main() -> int:
     ap = __import__("argparse").ArgumentParser()
+    ap.add_argument("--dir", default="rw_var")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
-    groups = {"s1": sorted(D.glob("a*.md")), "s2": sorted(D.glob("b*.md"))}
+    d = R / a.dir
+    groups = {"srcA(s3)": sorted(d.glob("a*.md")), "srcB(s4)": sorted(d.glob("b*.md"))}
     if not any(groups.values()):
-        print("缺 results/rw_var/（a1–a3、b1–b3）")
+        print("缺 %s/（a1–a3、b1–b3）" % d.name)
         return 1
     human = {"punct": 0.1277, "sent": 27.812, "p90": 45.095, "b4": 7.554}
     machine = {"punct": 0.1829, "sent": 17.879, "p90": 30.405, "b4": 12.569}
@@ -70,9 +72,9 @@ def main() -> int:
     noisy = [k for k, v in out.items() if any(x["noisy"] for x in v)]
     print("   噪声过大的指标：%s" % ("、".join(noisy) if noisy else "无"))
     if a.json:
-        (R / "rw_variance.json").write_text(json.dumps(out, ensure_ascii=False, indent=1),
-                                            encoding="utf-8", newline="")
-        print("→ results/rw_variance.json")
+        (R / ("rw_variance_%s.json" % a.dir)).write_text(
+            json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8", newline="")
+        print("→ results/rw_variance_%s.json" % a.dir)
     return 0
 
 
