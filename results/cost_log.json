@@ -6,6 +6,12 @@
    "note": "R322-R323 A/B/C 组（会话读数快照）",
    "hourly_tokens": 8228,
    "hourly_cost_cny": 0.0447
+  },
+  {
+   "at": "2026-12-04T13:04:36+08:00",
+   "note": "R326-R327 判官复核+三批（会话快照）",
+   "hourly_tokens": 215000,
+   "hourly_cost_cny": 1.2
   }
  ]
 }
