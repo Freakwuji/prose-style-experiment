@@ -1,0 +1,37 @@
+[
+ {
+  "name": "abs",
+  "snapshot_exists": true,
+  "input_recorded": true,
+  "prompt_recorded": false,
+  "output_present": true
+ },
+ {
+  "name": "form",
+  "snapshot_exists": true,
+  "input_recorded": false,
+  "prompt_recorded": false,
+  "output_present": true
+ },
+ {
+  "name": "persona",
+  "snapshot_exists": false,
+  "input_recorded": false,
+  "prompt_recorded": false,
+  "output_present": true
+ },
+ {
+  "name": "combo",
+  "snapshot_exists": false,
+  "input_recorded": false,
+  "prompt_recorded": false,
+  "output_present": true
+ },
+ {
+  "name": "vs_metrics",
+  "snapshot_exists": false,
+  "input_recorded": false,
+  "prompt_recorded": false,
+  "output_present": true
+ }
+]

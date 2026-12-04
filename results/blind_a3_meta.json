@@ -1,0 +1,10 @@
+{
+ "seed": 20261204,
+ "n_per_queue": 10,
+ "files": [
+  "packet.md",
+  "sheet.csv",
+  "key.json",
+  "analyze.py"
+ ]
+}
