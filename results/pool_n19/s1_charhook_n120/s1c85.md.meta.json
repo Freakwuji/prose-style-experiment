@@ -1,0 +1,11 @@
+{
+ "file": "s1c85.md",
+ "tag": "s1_charhook_n120",
+ "skel": "state",
+ "fill": "charhook",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 852,
+ "seconds": 6.4,
+ "generated_at": "2026-12-05T19:49:47+0800"
+}

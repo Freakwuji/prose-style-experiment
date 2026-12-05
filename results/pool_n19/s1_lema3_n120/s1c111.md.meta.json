@@ -1,0 +1,11 @@
+{
+ "file": "s1c111.md",
+ "tag": "s1_lema3_n120",
+ "skel": "state",
+ "fill": "lema3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 742,
+ "seconds": 5.9,
+ "generated_at": "2026-12-05T19:58:43+0800"
+}

@@ -1,0 +1,11 @@
+{
+ "file": "s1c63.md",
+ "tag": "s1_zeroana_n120",
+ "skel": "state",
+ "fill": "zeroana",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 684,
+ "seconds": 6.3,
+ "generated_at": "2026-12-05T20:23:28+0800"
+}

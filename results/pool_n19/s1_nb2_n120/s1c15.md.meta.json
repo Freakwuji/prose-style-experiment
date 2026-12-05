@@ -1,0 +1,11 @@
+{
+ "file": "s1c15.md",
+ "tag": "s1_nb2_n120",
+ "skel": "state",
+ "fill": "nb2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 900,
+ "seconds": 9.2,
+ "generated_at": "2026-12-05T20:07:20+0800"
+}

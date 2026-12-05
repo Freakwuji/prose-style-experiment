@@ -1,0 +1,11 @@
+{
+ "file": "s1c48.md",
+ "tag": "s1_holdobj_n120",
+ "skel": "state",
+ "fill": "holdobj",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 915,
+ "seconds": 8.8,
+ "generated_at": "2026-12-05T20:02:12+0800"
+}

@@ -1,0 +1,11 @@
+{
+ "file": "s1c104.md",
+ "tag": "s1_nobare_n120",
+ "skel": "state",
+ "fill": "nobare",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 778,
+ "seconds": 6.5,
+ "generated_at": "2026-12-05T20:18:57+0800"
+}
