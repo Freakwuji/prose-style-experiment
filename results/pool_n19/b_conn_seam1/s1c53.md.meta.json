@@ -1,0 +1,11 @@
+{
+ "file": "s1c53.md",
+ "tag": "b_conn_seam1",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam1",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 796,
+ "seconds": 4.9,
+ "generated_at": "2026-12-05T14:34:49+0800"
+}

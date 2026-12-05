@@ -1,0 +1,11 @@
+{
+ "file": "s1c68.md",
+ "tag": "b_conn_long2",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 595,
+ "seconds": 7.1,
+ "generated_at": "2026-12-05T14:29:35+0800"
+}
