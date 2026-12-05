@@ -85,6 +85,8 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=1500, help="总窗口数上限")
     ap.add_argument("--varlen", action="store_true", help="用 400–1400 随机长度窗口")
     ap.add_argument("--seed", type=int, default=20261206)
+    ap.add_argument("--json", default="", help="把逐窗读数写成 JSON（供带扫描复用）")
+    ap.add_argument("--bands", action="store_true", help="扫描 O3c 带下界 0.60–0.80H")
     a = ap.parse_args()
 
     files = sorted(glob.glob(os.path.join(BOOKS, "*.txt")))
@@ -132,6 +134,26 @@ def main() -> int:
         print("  仅看长度门内：O3c 均值 %.1f，带内 %.1f%%" % (
             st.mean(og), 100 * sum(1 for v in og if O3C_LO <= v <= O3C_HI) / len(og)))
         print("  **人类严格率（条件于长度门）= %.1f%%**" % (100 * len(strict) / len(gate)))
+
+    if a.bands:
+        print()
+        print("O3c 带下界扫描（上界恒 1.4H=78.3；人类锚 H=55.9）：")
+        print("  %-10s %-10s %-16s %-16s" % ("下界", "绝对值", "人类严格率", "人类带内率"))
+        for f in (0.60, 0.65, 0.70, 0.75, 0.80):
+            lo = f * 55.9
+            s2 = [r for r in clean if lo <= r["O3c"] <= O3C_HI]
+            inb = [r for r in rows if lo <= r["O3c"] <= O3C_HI]
+            print("  %-10s %-10.1f %-16s %-16s" % (
+                "%.2fH" % f, lo,
+                "%.1f%%" % (100 * len(s2) / len(gate)),
+                "%.1f%%" % (100 * len(inb) / n)))
+
+    if a.json:
+        import json as _json
+        path = a.json if os.path.isabs(a.json) else os.path.join(ROOT, a.json)
+        _json.dump({"n": n, "varlen": bool(a.varlen), "seed": a.seed, "rows": rows},
+                   open(path, "w", encoding="utf-8"), ensure_ascii=False)
+        print("\n→ %s" % path)
     return 0
 
 
