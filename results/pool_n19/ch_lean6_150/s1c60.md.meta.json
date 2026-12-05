@@ -1,0 +1,11 @@
+{
+ "file": "s1c60.md",
+ "tag": "ch_lean6_150",
+ "skel": "chain",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 711,
+ "seconds": 5.7,
+ "generated_at": "2026-12-05T23:23:27+0800"
+}

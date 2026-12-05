@@ -1,0 +1,11 @@
+{
+ "file": "s1c42.md",
+ "tag": "ch_base_150",
+ "skel": "chain",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1208,
+ "seconds": 7.9,
+ "generated_at": "2026-12-05T23:14:58+0800"
+}

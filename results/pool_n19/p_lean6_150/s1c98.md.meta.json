@@ -1,0 +1,11 @@
+{
+ "file": "s1c98.md",
+ "tag": "p_lean6_150",
+ "skel": "plain",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1796,
+ "seconds": 11.5,
+ "generated_at": "2026-12-05T23:09:14+0800"
+}

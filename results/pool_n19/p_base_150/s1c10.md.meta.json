@@ -1,0 +1,11 @@
+{
+ "file": "s1c10.md",
+ "tag": "p_base_150",
+ "skel": "plain",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 559,
+ "seconds": 4.8,
+ "generated_at": "2026-12-05T22:54:48+0800"
+}
