@@ -151,6 +151,9 @@ def main() -> int:
         x, y, t = min(near, key=lambda r: r[1])[1:]
         print("  （无邻近点；最近的 |d|=%.3f 对应 AUC=%.3f，仅供参考）" % (x, y))
 
+    est = 0.151 * l2 + 0.631
+    print("\n参考估计（18 批线性拟合 AUC≈0.151·|d|+0.631，残差 SD 0.026）：")
+    print("  AUC ≈ %.3f  ±0.05  【仅参考，定稿仍跑 AUC】" % est)
     print("\n注意：|d| 只能用于排序/粗筛；定稿请跑 200 次半拆 AUC。")
     return 0
 
