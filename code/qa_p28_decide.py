@@ -81,8 +81,9 @@ def diff(a_tag: str, b_tag: str) -> dict | None:
     xs, ys = Q.col(A, "len"), Q.col(B, "len")
     lo, hi = boot_ci(xs, ys)
     n = min(len(xs), len(ys))
-    sd = (st.pstdev(xs) ** 2 + st.pstdev(ys) ** 2) ** 0.5
-    mde = 2.8 * sd * math.sqrt(2.0 / n)
+    # 差的中位 SE = sqrt(v1/n1 + v2/n2)；早先版本把两臂方差相加成 SD 后又乘 sqrt(2/n)，
+    # 等于多乘一次 √2（MDE 高估 41%）。2026-12-06 04:10 修正，见 plans/320 §十。
+    mde = 2.8 * math.sqrt(st.pstdev(xs) ** 2 / len(xs) + st.pstdev(ys) ** 2 / len(ys))
     ka = sum(1 for x in xs if 600 <= x <= 900)
     kb = sum(1 for x in ys if 600 <= x <= 900)
     pa, pb = ka / len(xs), kb / len(ys)

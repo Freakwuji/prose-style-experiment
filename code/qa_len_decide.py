@@ -61,8 +61,12 @@ def main() -> int:
     yc, yt = Q.col(C, "len"), Q.col(T, "len")
     lo, hi = boot_ci(yt, yc)
     n = min(len(yc), len(yt))
+    # 差的中位 SE = sqrt(v1/n1 + v2/n2)。早先版本把两臂方差相加成 SD 后又乘 sqrt(2/n)，
+    # 等于多乘一次 √2（MDE 高估 41%）。2026-12-06 04:10 修正，见 plans/320 §十。
     sd = (st.pstdev(yt) ** 2 + st.pstdev(yc) ** 2) ** 0.5
-    mde = 2.8 * sd * math.sqrt(2.0 / n)
+    mde = 2.8 * math.sqrt(
+        st.pstdev(yt) ** 2 / len(yt) + st.pstdev(yc) ** 2 / len(yc)
+    )
     med_c, med_t = st.median(yc), st.median(yt)
     d = med_t - med_c
 
