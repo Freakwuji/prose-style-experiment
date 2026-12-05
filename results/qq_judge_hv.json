@@ -1,0 +1,2293 @@
+{
+ "meta": {
+  "protocol": "强制二选一 + 双向换序",
+  "base": "https://maas.whu.edu.cn/v1",
+  "models": [
+   "qwen-flash",
+   "qwen-27b"
+  ],
+  "arms": {
+   "seam2_1": 1.076,
+   "b_conn_long2": 0.888,
+   "b_p8_n2_high_rep": 0.836
+  },
+  "note": "plans/275 P23"
+ },
+ "failed": [
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "err": "no_letter: "
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "err": "no_letter: "
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "err": "HTTPError"
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "err": "no_letter: "
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "err": "no_letter: "
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "err": "HTTPError"
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "err": "no_letter: "
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "err": "no_letter: "
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "err": "HTTPError"
+  }
+ ],
+ "votes": [
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 0,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 7,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 7,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 9,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 9,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 10,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 11,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 0,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 2,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 7,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 7,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 8,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 9,
+   "form": "HB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 10,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 12,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 12,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 13,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 13,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 13,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 15,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 15,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 16,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 16,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "seam2_1",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "seam2_1",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 0,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 0,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 1,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 1,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 1,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 7,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 7,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 7,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 7,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 8,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 8,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 12,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 12,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 15,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 15,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 15,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 16,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_conn_long2",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_conn_long2",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 0,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 0,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 0,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 0,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 1,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 1,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 5,
+   "form": "HB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 7,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 7,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 7,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 7,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 8,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 12,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 12,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 12,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 14,
+   "form": "HA",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 14,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 16,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 16,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-flash",
+   "arm": "b_p8_n2_high_rep",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "model": "qwen-27b",
+   "arm": "b_p8_n2_high_rep",
+   "item": 19,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  }
+ ],
+ "stats": {
+  "qwen-flash|seam2_1": {
+   "n": 20,
+   "acc": 0.925,
+   "se": 0.04095890109545627,
+   "left": 0.6,
+   "agree": 0.8235294117647058
+  },
+  "qwen-flash|b_conn_long2": {
+   "n": 20,
+   "acc": 0.95,
+   "se": 0.03441236008058426,
+   "left": 0.525,
+   "agree": 0.8947368421052632
+  },
+  "qwen-flash|b_p8_n2_high_rep": {
+   "n": 19,
+   "acc": 0.9210526315789473,
+   "se": 0.05752139056405264,
+   "left": 0.5526315789473685,
+   "agree": 0.9375
+  },
+  "qwen-27b|seam2_1": {
+   "n": 20,
+   "acc": 0.775,
+   "se": 0.08487607064668494,
+   "left": 0.475,
+   "agree": 0.85
+  },
+  "qwen-27b|b_conn_long2": {
+   "n": 20,
+   "acc": 0.775,
+   "se": 0.08487607064668493,
+   "left": 0.475,
+   "agree": 0.85
+  },
+  "qwen-27b|b_p8_n2_high_rep": {
+   "n": 20,
+   "acc": 0.725,
+   "se": 0.08487607064668494,
+   "left": 0.425,
+   "agree": 0.75
+  }
+ },
+ "verdict": {
+  "qwen-flash": {
+   "C0": true,
+   "C1": false,
+   "C2": false,
+   "C3": false,
+   "accs": [
+    0.925,
+    0.95,
+    0.921
+   ]
+  },
+  "qwen-27b": {
+   "C0": true,
+   "C1": true,
+   "C2": false,
+   "C3": false,
+   "accs": [
+    0.775,
+    0.775,
+    0.725
+   ]
+  }
+ }
+}
