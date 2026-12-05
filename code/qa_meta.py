@@ -41,6 +41,27 @@ def rate(rows: list[dict], kind: str) -> tuple[int, int]:
     return k, len(rows)
 
 
+AXES = ("O3c", "O3", "S1", "C2", "C3", "C", "Bc", "ci", "len")
+
+
+def contrast_mean(tag_a: str, tag_b: str, axis: str) -> dict:
+    """均值差（处理 − 对照），SE 用两臂样本方差。用于 O3c/ci/S1/C 等连续轴。"""
+    ra, rb = Q.load(tag_a), Q.load(tag_b)
+    xa = [r[axis] for r in ra]
+    xb = [r[axis] for r in rb]
+    na, nb = len(xa), len(xb)
+    ma = sum(xa) / na
+    mb = sum(xb) / nb
+    va = sum((x - ma) ** 2 for x in xa) / (na - 1)
+    vb = sum((x - mb) ** 2 for x in xb) / (nb - 1)
+    d = ma - mb
+    se = math.sqrt(va / na + vb / nb)
+    return {"a": tag_a, "b": tag_b, "n_a": na, "n_b": nb,
+            "p_a": ma, "p_b": mb, "delta": d, "se": se,
+            "ci": (d - 1.96 * se, d + 1.96 * se),
+            "z": d / se if se else 0.0}
+
+
 def contrast(tag_a: str, tag_b: str, kind: str) -> dict:
     ra, rb = Q.load(tag_a), Q.load(tag_b)
     ka, na = rate(ra, kind)
@@ -96,20 +117,34 @@ def main() -> int:
 
     out: dict = {}
     for kind in kinds:
-        items = [dict(label=lb, **contrast(ta, tb, kind)) for lb, ta, tb in pairs]
+        if kind.startswith("axis:"):
+            axis = kind.split(":", 1)[1]
+            if axis not in AXES:
+                raise SystemExit("未知轴 %r；可选 %s" % (axis, ", ".join(AXES)))
+            items = [dict(label=lb, **contrast_mean(ta, tb, axis)) for lb, ta, tb in pairs]
+            unit = ""
+        else:
+            items = [dict(label=lb, **contrast(ta, tb, kind)) for lb, ta, tb in pairs]
+            unit = "pp"
         p = pool(items) if len(items) > 1 else None
         out[kind] = {"items": items, "pooled": p}
         print("=== %s ===" % kind)
         for it in items:
-            print("  %-4s %5.1f%%(n=%d) vs %5.1f%%(n=%d)  Δ=%+6.1fpp  SE=%4.1f  CI[%+5.1f,%+5.1f]  z=%4.2f"
-                  % (it["label"], 100 * it["p_a"], it["n_a"], 100 * it["p_b"], it["n_b"],
-                     100 * it["delta"], 100 * it["se"],
-                     100 * it["ci"][0], 100 * it["ci"][1], it["z"]))
+            if unit:  # 率：×100 显示
+                print("  %-4s %5.1f%%(n=%d) vs %5.1f%%(n=%d)  Δ=%+6.1fpp  SE=%4.1f  CI[%+5.1f,%+5.1f]  z=%4.2f"
+                      % (it["label"], 100 * it["p_a"], it["n_a"], 100 * it["p_b"], it["n_b"],
+                         100 * it["delta"], 100 * it["se"],
+                         100 * it["ci"][0], 100 * it["ci"][1], it["z"]))
+            else:  # 均值轴
+                print("  %-7s %8.2f(n=%d) vs %8.2f(n=%d)  Δ=%+7.2f  SE=%5.2f  CI[%+6.2f,%+6.2f]  z=%4.2f"
+                      % (it["label"], it["p_a"], it["n_a"], it["p_b"], it["n_b"],
+                         it["delta"], it["se"], it["ci"][0], it["ci"][1], it["z"]))
         if p:
-            print("  —— 合并 k=%d：固定效应 %+.1fpp CI[%+.1f,%+.1f]；随机效应 %+.1fpp CI[%+.1f,%+.1f]；I²=%.0f%%（tau²=%.6f）"
-                  % (p["k"], 100 * p["fe"], 100 * p["fe_ci"][0], 100 * p["fe_ci"][1],
-                     100 * p["re"], 100 * p["re_ci"][0], 100 * p["re_ci"][1], p["I2"], p["tau2"]))
-            print("      可检出的 MDE（合并后 SE×2.8）：%.1fpp" % (100 * 2.8 * p["se_re"]))
+            m = 100.0 if unit else 1.0
+            print("  —— 合并 k=%d：固定效应 %+.2f%s CI[%+.2f,%+.2f]；随机效应 %+.2f%s CI[%+.2f,%+.2f]；I²=%.0f%%（tau²=%.6f）"
+                  % (p["k"], m * p["fe"], unit, m * p["fe_ci"][0], m * p["fe_ci"][1],
+                     m * p["re"], unit, m * p["re_ci"][0], m * p["re_ci"][1], p["I2"], p["tau2"]))
+            print("      可检出的 MDE（合并后 SE×2.8）：%.2f%s" % (m * 2.8 * p["se_re"], unit))
         print()
 
     path = ROOT / "results" / ("qa_meta_%s.json" % a.name)
