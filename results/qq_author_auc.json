@@ -1,0 +1,115 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "reps": 200,
+ "seed": 11,
+ "runs": [
+  {
+   "label": "全量 块数≥20",
+   "min_chunks": 20,
+   "clean_only": false,
+   "n_works": 39,
+   "authors": {
+    "何夕": 12,
+    "王晋康": 13,
+    "韩松": 14
+   },
+   "rows": [
+    {
+     "name": "A-out",
+     "n_pairs": 506,
+     "median": 0.852,
+     "q1": 0.786,
+     "q3": 0.902,
+     "mean": 0.841,
+     "min": 0.51,
+     "max": 0.988
+    },
+    {
+     "name": "W-in",
+     "n_pairs": 235,
+     "median": 0.699,
+     "q1": 0.617,
+     "q3": 0.802,
+     "mean": 0.709,
+     "min": 0.329,
+     "max": 0.979
+    },
+    {
+     "name": "W-self",
+     "n_pairs": 39,
+     "median": 0.542,
+     "q1": 0.48,
+     "q3": 0.69,
+     "mean": 0.572,
+     "min": 0.313,
+     "max": 0.87
+    }
+   ],
+   "criteria": {
+    "C1_aout_ok": true,
+    "C2_wself_ok": true,
+    "C3_win_high": false,
+    "C3p_win_low": false
+   },
+   "note": "作品对重叠 ⇒ 只报分布不报 p 值（plans/251 §四）"
+  },
+  {
+   "label": "干净稿 块数≥20",
+   "min_chunks": 20,
+   "clean_only": true,
+   "n_works": 25,
+   "authors": {
+    "何夕": 10,
+    "王晋康": 7,
+    "韩松": 8
+   },
+   "rows": [
+    {
+     "name": "A-out",
+     "n_pairs": 206,
+     "median": 0.85,
+     "q1": 0.796,
+     "q3": 0.908,
+     "mean": 0.844,
+     "min": 0.533,
+     "max": 0.987
+    },
+    {
+     "name": "W-in",
+     "n_pairs": 94,
+     "median": 0.719,
+     "q1": 0.623,
+     "q3": 0.823,
+     "mean": 0.714,
+     "min": 0.337,
+     "max": 0.974
+    },
+    {
+     "name": "W-self",
+     "n_pairs": 25,
+     "median": 0.566,
+     "q1": 0.486,
+     "q3": 0.619,
+     "mean": 0.569,
+     "min": 0.399,
+     "max": 0.805
+    }
+   ],
+   "criteria": {
+    "C1_aout_ok": true,
+    "C2_wself_ok": true,
+    "C3_win_high": false,
+    "C3p_win_low": false
+   },
+   "note": "作品对重叠 ⇒ 只报分布不报 p 值（plans/251 §四）"
+  }
+ ]
+}
