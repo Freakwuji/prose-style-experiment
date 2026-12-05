@@ -1,0 +1,11 @@
+{
+ "file": "s1c83.md",
+ "tag": "s1_dense_n140",
+ "skel": "state",
+ "fill": "dense",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 654,
+ "seconds": 5.4,
+ "generated_at": "2026-12-05T19:30:10+0800"
+}

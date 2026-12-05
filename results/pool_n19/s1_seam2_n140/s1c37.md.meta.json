@@ -1,0 +1,11 @@
+{
+ "file": "s1c37.md",
+ "tag": "s1_seam2_n140",
+ "skel": "state",
+ "fill": "seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1252,
+ "seconds": 10.0,
+ "generated_at": "2026-12-05T19:35:16+0800"
+}
