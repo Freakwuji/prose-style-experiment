@@ -1,0 +1,777 @@
+{
+ "meta": {
+  "protocol": "T_hh 何夕vs王晋康 / T_hm 何夕vs机器；题面统一'更像何夕'",
+  "base": "https://maas.whu.edu.cn/v1",
+  "model": "qwen-flash"
+ },
+ "votes": [
+  {
+   "task": "T_hh",
+   "item": 0,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 0,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 1,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 1,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 2,
+   "form": "AB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 2,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 3,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 3,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 4,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 4,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 5,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 5,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 6,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 6,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 7,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 7,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 8,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 8,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 9,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 9,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 10,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 10,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 11,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 11,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 12,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 12,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 13,
+   "form": "AB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 13,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 14,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 14,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 15,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 15,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 16,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 16,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 17,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 17,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 18,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hh",
+   "item": 18,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 19,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hh",
+   "item": 19,
+   "form": "BA",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 0,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 0,
+   "form": "BA",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 1,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 1,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 2,
+   "form": "AB",
+   "answer": "B",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 2,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 3,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 3,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 4,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 4,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 5,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 5,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 6,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 6,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 7,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 7,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 8,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 8,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 9,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 9,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 10,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 10,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 11,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 11,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 12,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 12,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 13,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 13,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 14,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 14,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 15,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 15,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 16,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 16,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 17,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 17,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 18,
+   "form": "AB",
+   "answer": "A",
+   "err": "",
+   "picked_A": true
+  },
+  {
+   "task": "T_hm",
+   "item": 18,
+   "form": "BA",
+   "answer": "A",
+   "err": "",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 19,
+   "form": "AB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  },
+  {
+   "task": "T_hm",
+   "item": 19,
+   "form": "BA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_A": false
+  }
+ ],
+ "failed": [
+  {
+   "task": "T_hh",
+   "item": 2,
+   "err": "HTTPError"
+  },
+  {
+   "task": "T_hh",
+   "item": 3,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 4,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 6,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 7,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 8,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 8,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 9,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 11,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 13,
+   "err": "HTTPError"
+  },
+  {
+   "task": "T_hh",
+   "item": 15,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 19,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hh",
+   "item": 19,
+   "err": "HTTPError"
+  },
+  {
+   "task": "T_hm",
+   "item": 0,
+   "err": "HTTPError"
+  },
+  {
+   "task": "T_hm",
+   "item": 4,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hm",
+   "item": 5,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hm",
+   "item": 10,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hm",
+   "item": 11,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hm",
+   "item": 19,
+   "err": "no_letter: "
+  },
+  {
+   "task": "T_hm",
+   "item": 19,
+   "err": "no_letter: "
+  }
+ ],
+ "criteria": {
+  "C0": false,
+  "C1": false,
+  "C2": true,
+  "C3": false
+ },
+ "stats": {
+  "T_hh": {
+   "n": 18,
+   "acc": 0.3611111111111111,
+   "se": 0.07885574190858598
+  },
+  "T_hm": {
+   "n": 19,
+   "acc": 0.6052631578947368,
+   "se": 0.061403508771929814
+  },
+  "diff": {
+   "d": 0.24415204678362573,
+   "se": 0.09994307840695114,
+   "ci": [
+    0.048263613106001496,
+    0.44004048046125
+   ]
+  }
+ }
+}
