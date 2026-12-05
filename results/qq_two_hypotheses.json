@@ -1,0 +1,26 @@
+{
+ "rows": {
+  "a_p8_n1_low": {
+   "n": 40,
+   "C": 1.82,
+   "l2": 1.627,
+   "auc": 0.885,
+   "auc_s23": 0.885,
+   "auc_s99": 0.882
+  },
+  "a_p8_n2_low": {
+   "n": 40,
+   "C": 1.42,
+   "l2": 1.448,
+   "auc": 0.87,
+   "auc_s23": 0.872,
+   "auc_s99": 0.87
+  }
+ },
+ "criteria": {
+  "C1_Hd": true,
+  "C2_Hc": false,
+  "C3_split": false,
+  "C4_uninformative": false
+ }
+}

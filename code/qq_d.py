@@ -29,7 +29,8 @@ import band_twoside as B  # noqa: E402
 
 HUMAN = ROOT / "results" / "qq_human_vs_gen2.json"
 POOL = ROOT / "results" / "pool_n19"
-CAL = [ROOT / "results" / "qq_l2_wide.json", ROOT / "results" / "qq_distance_vs_auc.json"]
+CAL = [ROOT / "results" / "qq_l2_wide.json", ROOT / "results" / "qq_distance_vs_auc.json",
+       ROOT / "results" / "qq_two_hypotheses.json"]
 AX = ["O3c", "O3", "S1", "C2", "C", "Bc", "ci"]
 REF_LINE = 0.823          # 人类作者间参照线
 GRADE = [(0.0, 0.823, "不可检测"), (0.823, 0.87, "可检测"), (0.87, 9.9, "明显可检测")]
@@ -65,7 +66,10 @@ def calibration():
         if not p.exists():
             continue
         d = json.loads(p.read_text(encoding="utf-8"))
-        for r in d.get("rows", []):
+        rows = d.get("rows", [])
+        if isinstance(rows, dict):
+            rows = [dict(v, tag=k) for k, v in rows.items()]
+        for r in rows:
             if "l2" in r and "auc" in r:
                 pts.append((float(r["l2"]), float(r["auc"]), r.get("tag") or r.get("arm")))
     seen, uniq = set(), []
