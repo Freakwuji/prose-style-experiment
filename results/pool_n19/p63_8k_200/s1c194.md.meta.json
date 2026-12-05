@@ -1,0 +1,11 @@
+{
+ "file": "s1c194.md",
+ "tag": "p63_8k_200",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 477,
+ "seconds": 4.6,
+ "generated_at": "2026-12-06T06:07:22+0800"
+}
