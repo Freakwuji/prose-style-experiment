@@ -1,0 +1,148 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "reps": 120,
+ "rows": [
+  {
+   "set": "全集(7)",
+   "idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cos_s1_s4a": -0.601,
+   "cos_s1_s4b": -0.352,
+   "cos_s4a_s4b": 0.915,
+   "transfer_s4a": 0.352,
+   "transfer_s4b": 0.436
+  },
+  {
+   "set": "删 O3c",
+   "idx": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cos_s1_s4a": -0.505,
+   "cos_s1_s4b": -0.2,
+   "cos_s4a_s4b": 0.896,
+   "transfer_s4a": 0.358,
+   "transfer_s4b": 0.46
+  },
+  {
+   "set": "删 O3",
+   "idx": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cos_s1_s4a": -0.736,
+   "cos_s1_s4b": -0.461,
+   "cos_s4a_s4b": 0.887,
+   "transfer_s4a": 0.318,
+   "transfer_s4b": 0.398
+  },
+  {
+   "set": "删 S1",
+   "idx": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cos_s1_s4a": -0.604,
+   "cos_s1_s4b": -0.35,
+   "cos_s4a_s4b": 0.918,
+   "transfer_s4a": 0.352,
+   "transfer_s4b": 0.435
+  },
+  {
+   "set": "删 C2",
+   "idx": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "cos_s1_s4a": -0.553,
+   "cos_s1_s4b": -0.298,
+   "cos_s4a_s4b": 0.915,
+   "transfer_s4a": 0.391,
+   "transfer_s4b": 0.468
+  },
+  {
+   "set": "删 C",
+   "idx": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "cos_s1_s4a": -0.528,
+   "cos_s1_s4b": -0.285,
+   "cos_s4a_s4b": 0.916,
+   "transfer_s4a": 0.371,
+   "transfer_s4b": 0.437
+  },
+  {
+   "set": "删 Bc",
+   "idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "cos_s1_s4a": -0.63,
+   "cos_s1_s4b": -0.31,
+   "cos_s4a_s4b": 0.885,
+   "transfer_s4a": 0.36,
+   "transfer_s4b": 0.443
+  },
+  {
+   "set": "删 ci",
+   "idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "cos_s1_s4a": -0.659,
+   "cos_s1_s4b": -0.566,
+   "cos_s4a_s4b": 0.983,
+   "transfer_s4a": 0.34,
+   "transfer_s4b": 0.389
+  }
+ ],
+ "criteria": {
+  "C1_cos_positive": false,
+  "C2_transfer_recovers": false,
+  "C3_c_is_biggest": false
+ }
+}
