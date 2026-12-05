@@ -77,9 +77,15 @@ def main() -> int:
     print("\n口径：端到端=长度门∧C3==0∧O3c∈[39.1,78.3]；纯内容=条件于 600–900；"
           "λ 用该臂中位字数估算每千分句顶针率（plans/305 §二）。")
     if a.json:
-        path = a.json if os.path.isabs(a.json) else os.path.join(Q.ROOT, a.json)
-        json.dump(rows, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print("→ %s" % path)
+        name = a.json
+        if not name.endswith(".json"):
+            name += ".json"
+        if not os.path.isabs(name) and os.sep not in name and "/" not in name:
+            name = os.path.join(Q.ROOT, "results", name)
+        elif not os.path.isabs(name):
+            name = os.path.join(Q.ROOT, name)
+        json.dump(rows, open(name, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("→ %s" % name)
     return 0
 
 
