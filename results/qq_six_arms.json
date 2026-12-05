@@ -1,0 +1,84 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "human": {
+  "all": 2706,
+  "clean": 2111
+ },
+ "arms": {
+  "baseline": {
+   "n": 200,
+   "n_clean": 73,
+   "auc_all": 0.822,
+   "sd_all": 0.014,
+   "auc_clean": 0.769,
+   "sd_clean": 0.025,
+   "prose_all": 0.825,
+   "prose_clean": 0.771,
+   "delta_all": -0.003
+  },
+  "nosim": {
+   "n": 60,
+   "n_clean": 15,
+   "auc_all": 0.81,
+   "sd_all": 0.024,
+   "auc_clean": null,
+   "sd_clean": null,
+   "prose_all": 0.8,
+   "prose_clean": 0.752,
+   "delta_all": 0.01
+  },
+  "nosim7800": {
+   "n": 70,
+   "n_clean": 26,
+   "auc_all": 0.783,
+   "sd_all": 0.027,
+   "auc_clean": 0.771,
+   "sd_clean": 0.041,
+   "prose_all": 0.782,
+   "prose_clean": 0.782,
+   "delta_all": 0.001
+  },
+  "sim12": {
+   "n": 70,
+   "n_clean": 13,
+   "auc_all": 0.827,
+   "sd_all": 0.021,
+   "auc_clean": null,
+   "sd_clean": null,
+   "prose_all": 0.829,
+   "prose_clean": 0.847,
+   "delta_all": -0.002
+  },
+  "tight": {
+   "n": 70,
+   "n_clean": 29,
+   "auc_all": 0.817,
+   "sd_all": 0.024,
+   "auc_clean": 0.823,
+   "sd_clean": 0.035,
+   "prose_all": 0.816,
+   "prose_clean": 0.836,
+   "delta_all": 0.001
+  },
+  "c2fill": {
+   "n": 200,
+   "n_clean": 77,
+   "auc_all": 0.82,
+   "sd_all": 0.014,
+   "auc_clean": 0.834,
+   "sd_clean": 0.021,
+   "prose_all": 0.793,
+   "prose_clean": 0.795,
+   "delta_all": 0.027
+  }
+ },
+ "note": "长度门口径需人类 cjk（未存）⇒ 仍为正文 only；本表为全量/干净稿两口径复算"
+}
