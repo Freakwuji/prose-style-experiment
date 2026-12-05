@@ -1,0 +1,189 @@
+"""跨进程复现性检查器（`plans/247`/`248` 的教训）。
+
+用法：
+    python code/qq_repro_check.py                 # 检查全部已登记指标
+    python code/qq_repro_check.py feat d2p        # 只查指定指标
+
+原理：Python 默认对字符串哈希做每进程随机化（`PYTHONHASHSEED`）。
+若指标实现里出现「迭代 set 再取前 k 个」「Counter.most_common() 取同频项」
+「依赖 dict 插入顺序」等写法，同一份数据在不同进程会算出不同数值，
+而这种差异**不会报错**，只会让结论悄悄失去可复现性。
+
+`D2'` 就是这么栽的（`plans/247`）：`most_common()` 在同频时按插入顺序取，
+输入又是 `set` ⇒ 每次进程选出不同的高频 bigram 集合。
+
+本脚本把同一指标放到多个 `PYTHONHASHSEED` 下各跑一个独立子进程，
+比对结果签名。签名一致 ⇒ 该指标跨进程可复现。
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "code"))
+
+SEEDS = ["0", "1", "999"]
+MACHINE_GLOB = "results/pool_n19/seam2_1/s1c*.md"
+N_MACHINE = 40
+N_HUMAN = 20
+
+
+def _cjk(text: str) -> int:
+    import re
+    return len(re.findall(r"[\u3400-\u4dbf\u4e00-\u9fff]", text or ""))
+
+
+def _sig(values) -> str:
+    return hashlib.md5(json.dumps(values, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def _machine_texts(n: int = N_MACHINE) -> list[str]:
+    files = sorted(ROOT.glob(MACHINE_GLOB))[:n]
+    return [p.read_text(encoding="utf-8-sig") for p in files]
+
+
+def _human_texts(n: int = N_HUMAN) -> list[str]:
+    """取少量人类文本（与 D2'/D1 那批人类集同源，按文件名排序前 N 块）。"""
+    import qq_arrangement_axes as Q
+    d = ROOT / "作品" / "何夕科幻小说合集（TXT）"
+    if not d.exists():
+        return []
+    return Q.chroma(sorted(d.glob("*.txt")), want=n)
+
+
+# ---------- 指标登记 ----------
+
+def metric_feat() -> dict:
+    """N19 八轴（`band_twoside.feat`）+ `C3`。"""
+    import band_twoside as B
+    axes = ["O3c", "O3", "S1", "C2", "C", "Bc", "ci"]
+    rows = []
+    for t in _machine_texts():
+        f = B.feat(t)
+        rows.append([round(float(f[k]), 10) for k in axes])
+    return {"n": len(rows), "sig": _sig(rows)}
+
+
+def metric_d2p() -> dict:
+    """`D2'`（句间重叠比，`plans/243` 冻接口径）。"""
+    import qq_arrangement_axes as Q
+    vals = []
+    for t in _machine_texts() + _human_texts():
+        v = Q.d2p(t)
+        vals.append(None if v is None else round(v, 10))
+    return {"n": len(vals), "sig": _sig(vals)}
+
+
+def metric_d1() -> dict:
+    """`D1`（段间重叠比）。"""
+    import qq_arrangement_axes as Q
+    vals = []
+    for t in _machine_texts() + _human_texts():
+        v = Q.d1(t)
+        vals.append(None if v is None else round(v, 10))
+    return {"n": len(vals), "sig": _sig(vals)}
+
+
+def metric_sents() -> dict:
+    """分句 + bigram 集合的**有序**表示（检查分句/正则有隐性顺序依赖）。"""
+    import qq_arrangement_axes as Q
+    rows = []
+    for t in _machine_texts()[:15]:
+        ss = Q.sents(t)
+        bags = [sorted(Q.bigrams(x)) for x in ss]
+        rows.append([len(ss), _sig(bags), _sig([b[::-1] for b in bags])])
+    return {"n": len(rows), "sig": _sig(rows)}
+
+
+def metric_bad() -> dict:
+    """⚠️ 阳性对照：刻意写成哈希依赖的版本，**应当被判 ❌**。
+
+    复现 `plans/247` 的错误写法：`Counter.most_common()` 作用在 set 上，
+    同频并列时按插入顺序取 ⇒ 跨进程选出不同的高频集合。
+
+    这个指标存在的唯一目的是**证明检查器真的能抓到问题**——
+    没有阳性对照的检查器，和一个从没抓过错的仪器一样不可信（`plans/241` 的教训）。
+    """
+    from collections import Counter
+    import qq_arrangement_axes as Q
+    vals = []
+    for t in _machine_texts()[:15]:
+        bags = [Q.bigrams(s) for s in Q.sents(t)]
+        c = Counter(b for s in bags for b in s)
+        vals.append([g for g, _ in c.most_common(3)])   # ← 故意：同频并列不定序
+    return {"n": len(vals), "sig": _sig(vals)}
+
+
+METRICS = {"feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
+           "sents": metric_sents, "bad": metric_bad}
+
+
+# ---------- 父子进程 ----------
+
+def _child(name: str, out_path: str) -> int:
+    fn = METRICS[name]
+    try:
+        payload = {"ok": True, "metric": name, "seed": os.environ.get("PYTHONHASHSEED", "?"), **fn()}
+    except Exception as exc:  # noqa: BLE001
+        payload = {"ok": False, "metric": name, "seed": os.environ.get("PYTHONHASHSEED", "?"),
+                   "error": f"{type(exc).__name__}: {exc}"}
+    Path(out_path).write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    return 0
+
+
+def _run(name: str) -> list[dict]:
+    results = []
+    with tempfile.TemporaryDirectory() as td:
+        for seed in SEEDS:
+            out = Path(td) / f"{name}_{seed}.json"
+            env = dict(os.environ)
+            env["PYTHONHASHSEED"] = seed
+            env["PYTHONIOENCODING"] = "utf-8"
+            subprocess.run(
+                [sys.executable, "-X", "utf8", __file__, "--child", name, "--out", str(out)],
+                env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False,
+            )
+            if out.exists():
+                results.append(json.loads(out.read_text(encoding="utf-8")))
+            else:
+                results.append({"ok": False, "metric": name, "seed": seed, "error": "子进程未产出"})
+    return results
+
+
+def main(argv: list[str]) -> int:
+    if "--child" in argv:
+        name = argv[argv.index("--child") + 1]
+        out = argv[argv.index("--out") + 1] if "--out" in argv else "child.json"
+        return _child(name, out)
+
+    want = [a for a in argv if a in METRICS] or list(METRICS)
+    print("跨进程复现性检查（PYTHONHASHSEED = %s）\n" % ", ".join(SEEDS))
+    bad = []
+    for name in want:
+        rows = _run(name)
+        sigs = [r.get("sig") for r in rows]
+        ok = all(r.get("ok") for r in rows) and len(set(sigs)) == 1
+        if not ok:
+            bad.append(name)
+        print("%-7s %s" % (name, "✅ 一致" if ok else "❌ 不一致"))
+        for r in rows:
+            if r.get("ok"):
+                print("    seed=%-5s n=%-4s sig=%s" % (r.get("seed"), r.get("n"), r.get("sig")))
+            else:
+                print("    seed=%-5s 失败: %s" % (r.get("seed"), r.get("error")))
+        print()
+    if bad:
+        print("❌ 以下指标跨进程不可复现，**不得写进结论**：%s" % ", ".join(bad))
+        return 1
+    print("✅ 全部一致：这些指标可跨进程复现。")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))
