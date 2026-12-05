@@ -1,0 +1,11 @@
+{
+ "file": "s1c15.md",
+ "tag": "s1_h2_8key_200",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 560,
+ "seconds": 5.7,
+ "generated_at": "2026-12-05T22:02:17+0800"
+}
