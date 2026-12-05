@@ -1,0 +1,11 @@
+{
+ "file": "s1c161.md",
+ "tag": "cn2_200",
+ "skel": "conn2",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1265,
+ "seconds": 12.3,
+ "generated_at": "2026-12-06T02:34:29+0800"
+}
