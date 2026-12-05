@@ -1,0 +1,80 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "rows": [
+  {
+   "arm": "baseline",
+   "n": 200,
+   "l2": 1.076,
+   "maha": 0.303,
+   "cos_h": -0.631,
+   "auc": 0.822
+  },
+  {
+   "arm": "nosim",
+   "n": 60,
+   "l2": 0.974,
+   "maha": 0.111,
+   "cos_h": -0.714,
+   "auc": 0.81
+  },
+  {
+   "arm": "nosim7800",
+   "n": 70,
+   "l2": 0.937,
+   "maha": 0.091,
+   "cos_h": -0.575,
+   "auc": 0.783
+  },
+  {
+   "arm": "sim12",
+   "n": 70,
+   "l2": 1.127,
+   "maha": 0.322,
+   "cos_h": -0.648,
+   "auc": 0.827
+  },
+  {
+   "arm": "tight",
+   "n": 70,
+   "l2": 1.115,
+   "maha": 0.335,
+   "cos_h": -0.64,
+   "auc": 0.817
+  },
+  {
+   "arm": "c2fill",
+   "n": 200,
+   "l2": 1.143,
+   "maha": 0.24,
+   "cos_h": -0.266,
+   "auc": 0.82
+  }
+ ],
+ "corr": {
+  "l2": {
+   "spearman": 0.714,
+   "perm_p": 0.068
+  },
+  "maha": {
+   "spearman": 0.657,
+   "perm_p": 0.087
+  },
+  "cos_h": {
+   "spearman": -0.086,
+   "perm_p": 0.599
+  }
+ },
+ "criteria": {
+  "C1_some_usable": true,
+  "C2_all_useless": false,
+  "C3_l2_usable": true
+ }
+}
