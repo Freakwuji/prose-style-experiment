@@ -1,0 +1,29 @@
+{
+ "a_p14_s4_base": {
+  "n": 30,
+  "len_med": 683.0,
+  "q1": 609,
+  "q3": 790,
+  "para_med": 9.0,
+  "para_len_med": 75.9,
+  "gate": 70.0
+ },
+ "a_p14_s4_null": {
+  "n": 30,
+  "len_med": 731.0,
+  "q1": 623,
+  "q3": 853,
+  "para_med": 9.0,
+  "para_len_med": 74.9,
+  "gate": 73.3
+ },
+ "a_p14_s4_dense4": {
+  "n": 30,
+  "len_med": 718.0,
+  "q1": 655,
+  "q3": 826,
+  "para_med": 8.0,
+  "para_len_med": 88.8,
+  "gate": 76.7
+ }
+}
