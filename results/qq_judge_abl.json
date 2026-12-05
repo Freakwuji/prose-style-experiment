@@ -1,0 +1,1395 @@
+{
+ "meta": {
+  "protocol": "线索消融 A0/A1/A2/A3",
+  "arm": "b_p8_n2_high_rep",
+  "model": "qwen-flash",
+  "base": "https://maas.whu.edu.cn/v1"
+ },
+ "votes": [
+  {
+   "cond": "A0",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 0,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 6,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 7,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 7,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 10,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 12,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 12,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 14,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 18,
+   "form": "HB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "cond": "A0",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A0",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 0,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A1",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 2,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 7,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 7,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A1",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 8,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 12,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A1",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 0,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 2,
+   "form": "HA",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 5,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 6,
+   "form": "HB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 7,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 7,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 8,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 10,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 12,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 12,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 13,
+   "form": "HB",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 17,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A2",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A2",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 0,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 0,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 1,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 1,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 2,
+   "form": "HA",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A3",
+   "item": 2,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 3,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 3,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 4,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 4,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 5,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 5,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A3",
+   "item": 6,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 6,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 7,
+   "form": "HA",
+   "answer": "",
+   "err": "HTTPError",
+   "picked_human": false
+  },
+  {
+   "cond": "A3",
+   "item": 7,
+   "form": "HB",
+   "answer": "A",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A3",
+   "item": 8,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 8,
+   "form": "HB",
+   "answer": "",
+   "err": "no_letter: ",
+   "picked_human": false
+  },
+  {
+   "cond": "A3",
+   "item": 9,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 9,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 10,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 10,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 11,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 11,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 12,
+   "form": "HA",
+   "answer": "B",
+   "err": "",
+   "picked_human": false
+  },
+  {
+   "cond": "A3",
+   "item": 12,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 13,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 13,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 14,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 14,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 15,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 15,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 16,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 16,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 17,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 17,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 18,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 18,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 19,
+   "form": "HA",
+   "answer": "A",
+   "err": "",
+   "picked_human": true
+  },
+  {
+   "cond": "A3",
+   "item": 19,
+   "form": "HB",
+   "answer": "B",
+   "err": "",
+   "picked_human": true
+  }
+ ],
+ "failed": [
+  {
+   "cond": "A0",
+   "item": 6,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A0",
+   "item": 10,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A0",
+   "item": 14,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A0",
+   "item": 18,
+   "err": "HTTPError"
+  },
+  {
+   "cond": "A1",
+   "item": 0,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A2",
+   "item": 0,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A2",
+   "item": 2,
+   "err": "HTTPError"
+  },
+  {
+   "cond": "A2",
+   "item": 6,
+   "err": "HTTPError"
+  },
+  {
+   "cond": "A2",
+   "item": 7,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A2",
+   "item": 8,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A2",
+   "item": 13,
+   "err": "HTTPError"
+  },
+  {
+   "cond": "A3",
+   "item": 2,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A3",
+   "item": 5,
+   "err": "no_letter: "
+  },
+  {
+   "cond": "A3",
+   "item": 7,
+   "err": "HTTPError"
+  },
+  {
+   "cond": "A3",
+   "item": 8,
+   "err": "no_letter: "
+  }
+ ],
+ "stats": {
+  "A0": {
+   "n": 20,
+   "acc": 0.9,
+   "se": 0.06882472016116853
+  },
+  "A1": {
+   "n": 20,
+   "acc": 0.975,
+   "se": 0.025000000000000005
+  },
+  "A2": {
+   "n": 20,
+   "acc": 0.85,
+   "se": 0.0734488722997519
+  },
+  "A3": {
+   "n": 20,
+   "acc": 0.925,
+   "se": 0.05471216549024155
+  }
+ },
+ "criteria": {
+  "C0": true,
+  "C1": false,
+  "C2": true,
+  "C3": false
+ }
+}
