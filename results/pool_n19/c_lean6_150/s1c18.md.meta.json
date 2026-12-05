@@ -1,0 +1,11 @@
+{
+ "file": "s1c18.md",
+ "tag": "c_lean6_150",
+ "skel": "conn",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 752,
+ "seconds": 6.5,
+ "generated_at": "2026-12-05T22:45:10+0800"
+}

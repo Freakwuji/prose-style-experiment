@@ -1,0 +1,11 @@
+{
+ "file": "s1c115.md",
+ "tag": "c_base_150",
+ "skel": "conn",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 834,
+ "seconds": 8.1,
+ "generated_at": "2026-12-05T22:33:19+0800"
+}

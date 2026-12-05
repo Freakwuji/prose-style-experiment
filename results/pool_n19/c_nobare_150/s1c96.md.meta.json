@@ -1,0 +1,11 @@
+{
+ "file": "s1c96.md",
+ "tag": "c_nobare_150",
+ "skel": "conn",
+ "fill": "nobare",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 773,
+ "seconds": 6.4,
+ "generated_at": "2026-12-05T22:40:55+0800"
+}
