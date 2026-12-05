@@ -1,0 +1,89 @@
+{
+ "cells": {
+  "state_base": {
+   "tag": "seam2_1",
+   "n": 70,
+   "l2": 1.18,
+   "auc": 0.828
+  },
+  "chain_base": {
+   "tag": "sk_chain_base",
+   "n": 70,
+   "l2": 1.178,
+   "auc": 0.856
+  },
+  "state_nofig": {
+   "tag": "a_p6_state_nofig",
+   "n": 70,
+   "l2": 1.211,
+   "auc": 0.86
+  },
+  "chain_nofig": {
+   "tag": "a_p6_chain_nofig",
+   "n": 70,
+   "l2": 1.21,
+   "auc": 0.851
+  }
+ },
+ "main_effect_state": {
+  "d_l2": 0.031,
+  "ci_l2": [
+   -0.227,
+   0.252
+  ],
+  "d_auc": 0.031,
+  "ci_auc": [
+   -0.02,
+   0.088
+  ]
+ },
+ "main_effect_chain": {
+  "d_l2": 0.031,
+  "ci_l2": [
+   -0.197,
+   0.256
+  ],
+  "d_auc": -0.005,
+  "ci_auc": [
+   -0.055,
+   0.052
+  ]
+ },
+ "interaction_l2": {
+  "point": -0.0,
+  "ci": [
+   -0.343,
+   0.314
+  ]
+ },
+ "interaction_auc": {
+  "point": 0.036,
+  "ci": [
+   -0.047,
+   0.107
+  ]
+ },
+ "axes_interaction": {
+  "O3c": -0.63,
+  "O3": 12.73,
+  "S1": -12.26,
+  "C2": -11.27,
+  "C": -0.77,
+  "Bc": 0.89,
+  "ci": 0.63
+ },
+ "criteria": {
+  "C1_l2_ci": false,
+  "C2_auc_ci": false,
+  "C3_same_sign": false
+ },
+ "axes_interaction_z": {
+  "O3c": -0.031,
+  "O3": 0.091,
+  "S1": -0.321,
+  "C2": -0.104,
+  "C": -0.35,
+  "Bc": 0.335,
+  "ci": 0.014
+ }
+}
