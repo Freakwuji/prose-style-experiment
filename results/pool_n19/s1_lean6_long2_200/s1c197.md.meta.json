@@ -1,0 +1,11 @@
+{
+ "file": "s1c197.md",
+ "tag": "s1_lean6_long2_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,long2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 573,
+ "seconds": 5.0,
+ "generated_at": "2026-12-05T21:14:59+0800"
+}
