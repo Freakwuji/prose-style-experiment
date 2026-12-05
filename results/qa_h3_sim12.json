@@ -1,0 +1,35 @@
+{
+ "arms": {
+  "sim12_mixed": {
+   "n": 40,
+   "hits_med": 3.0,
+   "hits_mean": 3.325
+  },
+  "figquota2_hard": {
+   "n": 40,
+   "hits_med": 1.0,
+   "hits_mean": 1.4
+  },
+  "base_none": {
+   "n": 40,
+   "hits_med": 4.0,
+   "hits_mean": 3.975
+  }
+ },
+ "mixed_minus_hard": {
+  "delta": 2.0,
+  "ci": [
+   1.0,
+   3.0
+  ]
+ },
+ "mixed_minus_none": {
+  "delta": -1.0,
+  "ci": [
+   -2.0,
+   1.0
+  ]
+ },
+ "seed": 20261205,
+ "boot": 2000
+}
