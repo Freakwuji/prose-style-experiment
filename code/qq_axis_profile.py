@@ -28,12 +28,13 @@ def numkey(p: Path) -> int:
     return int(m.group(1)) if m else 0
 
 
-def main() -> int:
+def main(argv=None) -> int:
+    arms = argv or ARMS
     d = json.loads(HUMAN.read_text(encoding="utf-8"))
     H = np.array([r["x"] for r in d["human"]], float)
     mu, sd = H.mean(0), H.std(0, ddof=1)
     out = {"axes": AX, "human_mean": mu.tolist(), "human_sd": sd.tolist(), "arms": {}}
-    for tag in ARMS:
+    for tag in arms:
         fs = sorted((POOL / tag).glob("*.md"), key=numkey)
         if not fs:
             continue
@@ -76,4 +77,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(main(sys.argv[1:]))
