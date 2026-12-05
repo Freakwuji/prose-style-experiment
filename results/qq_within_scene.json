@@ -1,0 +1,63 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "noise": {
+  "seam2_1": {
+   "mean": 0.964,
+   "p10": 0.94
+  },
+  "s4_base_ref": {
+   "mean": 0.932,
+   "p10": 0.882
+  },
+  "zero_seam2s4": {
+   "mean": 0.955,
+   "p10": 0.913
+  }
+ },
+ "scene1": {
+  "batches": {
+   "seam2_1": 200,
+   "seam2_1_c2fill": 200,
+   "seam2_1_nosim": 60,
+   "seam2_1_sim12": 70,
+   "seam2_1_tight": 70,
+   "s1_base_s9100": 70,
+   "s1_base_s10400": 70,
+   "a_head_v2_s1": 200,
+   "seam2_1_nosim7800": 70
+  },
+  "median": 0.824,
+  "min": 0.565,
+  "max": 0.993,
+  "n_pairs": 72
+ },
+ "scene4": {
+  "batches": {
+   "s4_base_ref": 120,
+   "zero_seam2s4": 200,
+   "bc_seam2s4": 200,
+   "seam2s4": 200,
+   "pass4_in": 120,
+   "pass4_out": 120
+  },
+  "median": 0.541,
+  "min": 0.296,
+  "max": 0.999,
+  "n_pairs": 30
+ },
+ "cross_s1_s4": -0.601,
+ "criteria": {
+  "C1_s1_stable": true,
+  "C1p_s1_unstable": false,
+  "C2_noise_floor_ok": true,
+  "C3_s4_stable": false
+ }
+}
