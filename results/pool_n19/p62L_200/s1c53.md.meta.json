@@ -1,0 +1,11 @@
+{
+ "file": "s1c53.md",
+ "tag": "p62L_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 700,
+ "seconds": 7.2,
+ "generated_at": "2026-12-06T05:18:06+0800"
+}
