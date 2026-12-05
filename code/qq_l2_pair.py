@@ -14,7 +14,7 @@ from qq_feat_cache import feats_tag  # noqa: E402
 
 HUMAN = ROOT / "results" / "qq_human_vs_gen2.json"
 OUT = ROOT / "results" / "qq_l2_pair.json"
-ARMS = {"lean6": "p62L_200", "long2": "p62K_200"}
+ARMS = {"lean6": "p64L_200", "long2": "p64K_200"}
 REPS = 60
 N_M = 200
 SEED = 60

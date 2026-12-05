@@ -1,0 +1,11 @@
+{
+ "file": "s1c74.md",
+ "tag": "p64K_200",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1395,
+ "seconds": 11.7,
+ "generated_at": "2026-12-06T06:36:03+0800"
+}
