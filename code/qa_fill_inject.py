@@ -1,0 +1,82 @@
+"""P22：在**不改 `gen_pool_n19.py`** 的前提下，运行时注入新 fill 片段并跑同窗多臂。
+
+A 线写范围只有 `code/qa_*.py` / `results/qa_*.json` / `results/pool_n19/a_*` / `plans/250-299`；
+而 `FILL_EXTRA` 在 `code/gen_pool_n19.py`（共享文件，pipeline 在调用时才查它）。
+本脚本因此把新词条注入到**已导入的模块对象**上，再用现成的 `qa_arm_runner` 跑，
+共享文件一个字节都不动；若实验成立，由 pipeline 侧把它正式并入 `FILL_EXTRA`。
+
+用法（与 qa_arm_runner 完全一致，只是多一层注入）：
+    python -X utf8 code/qa_fill_inject.py --variant charhook2 --n 120 --scenes 1 \
+        --rounds 4 --skel state --workers 2 \
+        --arm "a_p22_s1_base=<七元组>" --arm "a_p22_s1_null=<七元组>" \
+        --arm "a_p22_s1_ch2=<七元组>,charhook2"
+
+`--variant` 决定注入哪一条文本（都在本文件里写死，便于审计与复现）。
+"""
+
+from __future__ import annotations
+
+import sys
+
+# ---------------------------------------------------------------------------
+# 候选 fill 片段：每条都写清"它想改什么"（plans/299 §五 的预测对象）
+# ---------------------------------------------------------------------------
+VARIANTS: dict[str, str] = {
+    # 核心假设：把 charhook 的「一个」改成「两个」。
+    # 位置与 charhookz 一致（句中/句末），避免"句首三个字"这条另开一份预算。
+    "charhook2": (
+        "- **每一句都要挂着上一句的两个实字**（人、物、动作都算）：写这一句之前，"
+        "先看上一句里出现过的两个实词，把它们放进这一句的**句中或句末**，不要都堆在句首。\n"
+    ),
+    # 对照写法：只加"至少两个"，不限制位置（用来区分"数词"与"位置"两个因素）。
+    "charhook2free": (
+        "- **每一句都要挂着上一句的至少两个实字**（人、物、动作都算），放在哪里都行。\n"
+    ),
+    # 备选机制：原样复用同一件实物的名字（对应 plans/280 §七 的 repeatname）。
+    "repeatname": (
+        "- **下一个 beat 的第一句，原样再说一次上一个 beat 末句里那件实物的名字**："
+        "不要用指代（它/那个/这东西），也不要换说法（同义改写）。\n"
+    ),
+}
+
+
+def inject(variants: list[str]) -> None:
+    import gen_pool_n19 as G
+
+    for name in variants:
+        if name not in VARIANTS:
+            raise SystemExit(
+                "!! 未知 variant %r；可选 %s" % (name, ", ".join(sorted(VARIANTS)))
+            )
+        if name in G.FILL_EXTRA:
+            raise SystemExit("!! %r 已存在于 FILL_EXTRA，勿用注入覆盖官方词条" % name)
+        G.FILL_EXTRA[name] = VARIANTS[name]
+        print("[inject] %s ← %d 字（仅本进程内生效）" % (name, len(VARIANTS[name])))
+    print("[inject] FILL_EXTRA 现有 %d 项" % len(G.FILL_EXTRA))
+
+
+def main() -> int:
+    args = sys.argv[1:]
+    variants: list[str] = []
+    rest: list[str] = []
+    i = 0
+    while i < len(args):
+        if args[i] == "--variant":
+            variants.append(args[i + 1])
+            i += 2
+        else:
+            rest.append(args[i])
+            i += 1
+    if not variants:
+        raise SystemExit("!! 需要至少一个 --variant")
+
+    inject(variants)
+
+    import qa_arm_runner
+
+    sys.argv = ["qa_arm_runner"] + rest
+    return qa_arm_runner.main()
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
