@@ -1,0 +1,11 @@
+{
+ "file": "s1c06.md",
+ "tag": "b_p8_n2_high_rep",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,figquota2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 651,
+ "seconds": 5.8,
+ "generated_at": "2026-12-05T13:48:07+0800"
+}
