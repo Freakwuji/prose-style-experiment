@@ -1,0 +1,192 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "reps": 200,
+ "seed": 23,
+ "source": "seam2_1 (scene 1)",
+ "results": {
+  "全量": [
+   {
+    "target": "场景1 seam2_1",
+    "tag": "seam2_1",
+    "scene": 1,
+    "n": 200,
+    "same": 0.822,
+    "transfer": 0.828,
+    "delta": 0.006
+   },
+   {
+    "target": "场景4 s4_base_ref",
+    "tag": "s4_base_ref",
+    "scene": 4,
+    "n": 120,
+    "same": 0.733,
+    "transfer": 0.354,
+    "delta": -0.379
+   },
+   {
+    "target": "场景4 zero_seam2s4",
+    "tag": "zero_seam2s4",
+    "scene": 4,
+    "n": 200,
+    "same": 0.774,
+    "transfer": 0.435,
+    "delta": -0.339
+   },
+   {
+    "target": "场景2",
+    "tag": "v_seam2",
+    "scene": 2,
+    "n": 150,
+    "same": 0.765,
+    "transfer": 0.618,
+    "delta": -0.147
+   },
+   {
+    "target": "场景2(长度门)",
+    "tag": "v_seam2",
+    "scene": 2,
+    "n": 77,
+    "same": 0.779,
+    "transfer": 0.662,
+    "delta": -0.117
+   },
+   {
+    "target": "场景3",
+    "tag": "v_seam2",
+    "scene": 3,
+    "n": 150,
+    "same": 0.845,
+    "transfer": 0.732,
+    "delta": -0.113
+   },
+   {
+    "target": "场景3(长度门)",
+    "tag": "v_seam2",
+    "scene": 3,
+    "n": 89,
+    "same": 0.834,
+    "transfer": 0.754,
+    "delta": -0.08
+   },
+   {
+    "target": "场景5",
+    "tag": "v_seam2",
+    "scene": 5,
+    "n": 150,
+    "same": 0.659,
+    "transfer": 0.495,
+    "delta": -0.164
+   },
+   {
+    "target": "场景5(长度门)",
+    "tag": "v_seam2",
+    "scene": 5,
+    "n": 49,
+    "same": 0.68,
+    "transfer": 0.502,
+    "delta": -0.179
+   }
+  ],
+  "全量_criteria": {
+   "C1_self_ok": true,
+   "C2_transfer_ok": false,
+   "C2p_scene_specific": true
+  },
+  "干净稿": [
+   {
+    "target": "场景1 seam2_1",
+    "tag": "seam2_1",
+    "scene": 1,
+    "n": 103,
+    "same": 0.785,
+    "transfer": 0.795,
+    "delta": 0.009
+   },
+   {
+    "target": "场景4 s4_base_ref",
+    "tag": "s4_base_ref",
+    "scene": 4,
+    "n": 23,
+    "same": 0.705,
+    "transfer": 0.351,
+    "delta": -0.354
+   },
+   {
+    "target": "场景4 zero_seam2s4",
+    "tag": "zero_seam2s4",
+    "scene": 4,
+    "n": 61,
+    "same": 0.753,
+    "transfer": 0.428,
+    "delta": -0.325
+   },
+   {
+    "target": "场景2",
+    "tag": "v_seam2",
+    "scene": 2,
+    "n": 150,
+    "same": 0.756,
+    "transfer": 0.568,
+    "delta": -0.188
+   },
+   {
+    "target": "场景2(长度门)",
+    "tag": "v_seam2",
+    "scene": 2,
+    "n": 77,
+    "same": 0.768,
+    "transfer": 0.621,
+    "delta": -0.146
+   },
+   {
+    "target": "场景3",
+    "tag": "v_seam2",
+    "scene": 3,
+    "n": 150,
+    "same": 0.841,
+    "transfer": 0.663,
+    "delta": -0.178
+   },
+   {
+    "target": "场景3(长度门)",
+    "tag": "v_seam2",
+    "scene": 3,
+    "n": 89,
+    "same": 0.828,
+    "transfer": 0.688,
+    "delta": -0.141
+   },
+   {
+    "target": "场景5",
+    "tag": "v_seam2",
+    "scene": 5,
+    "n": 150,
+    "same": 0.673,
+    "transfer": 0.471,
+    "delta": -0.201
+   },
+   {
+    "target": "场景5(长度门)",
+    "tag": "v_seam2",
+    "scene": 5,
+    "n": 49,
+    "same": 0.694,
+    "transfer": 0.487,
+    "delta": -0.207
+   }
+  ],
+  "干净稿_criteria": {
+   "C1_self_ok": false,
+   "C2_transfer_ok": false,
+   "C2p_scene_specific": true
+  }
+ }
+}
