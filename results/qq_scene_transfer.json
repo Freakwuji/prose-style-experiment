@@ -95,6 +95,11 @@
     "delta": -0.179
    }
   ],
+  "全量_reverse": {
+   "same_scene1": 0.822,
+   "reverse_transfer": 0.465,
+   "delta": -0.357
+  },
   "全量_criteria": {
    "C1_self_ok": true,
    "C2_transfer_ok": false,
@@ -183,6 +188,11 @@
     "delta": -0.207
    }
   ],
+  "干净稿_reverse": {
+   "same_scene1": 0.785,
+   "reverse_transfer": 0.447,
+   "delta": -0.338
+  },
   "干净稿_criteria": {
    "C1_self_ok": false,
    "C2_transfer_ok": false,

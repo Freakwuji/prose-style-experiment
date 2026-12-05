@@ -102,6 +102,33 @@ def projection_auc_same(A, Bv, srcA, srcB, reps=REPS):
     return float(np.mean(v))
 
 
+def reverse_check(HA: np.ndarray, label: str) -> dict:
+    """反向迁移：用场景 4 拟合方向，回测场景 1。
+
+    用途：验证 §5.2 的「符号反转」是不是真的方向相反。
+    - 若反向也跌到 0.5 以下 ⇒ 两个场景的机器性方向相反（强证据）
+    - 若反向正常（≈同场景）⇒ 是场景 4 独有的分布特性，不是方向相反
+    """
+    s4_all, s4_cln = load_machine("zero_seam2s4")
+    s1_all, s1_cln = load_machine("seam2_1")
+    S4 = s4_cln if "干净" in label else s4_all
+    S1 = s1_cln if "干净" in label else s1_all
+    if len(S4) < 12 or len(S1) < 12:
+        return {}
+    same = half_auc_same(HA, S1)
+    trans = projection_auc_same(HA, S1, HA, S4)
+    print("\n反向迁移（源=场景4 zero_seam2s4 %d 份 → 目标=场景1 %d 份）" % (len(S4), len(S1)))
+    print("  同场景 AUC %.3f | 反向迁移 AUC %.3f | 差 %+.3f" % (same, trans, trans - same))
+    if trans < 0.5:
+        print("  ⇒ 反向迁移也低于 0.5 ⇒ **两个场景的机器性方向确实相反**")
+    elif trans >= same - 0.15:
+        print("  ⇒ 反向迁移基本正常 ⇒ 不是方向相反，而是场景 4 独有的分布特性")
+    else:
+        print("  ⇒ 反向迁移部分下降 ⇒ 方向部分不同，符号反转的说法要收敛")
+    return {"same_scene1": round(same, 3), "reverse_transfer": round(trans, 3),
+            "delta": round(trans - same, 3)}
+
+
 def main() -> int:
     res = {}
     for clean in (False, True):
@@ -138,6 +165,7 @@ def main() -> int:
                              "same": round(same, 3), "transfer": round(trans, 3),
                              "delta": round(trans - same, 3)})
         res[label] = rows
+        res[label + "_reverse"] = reverse_check(HA, label)
 
         # 判据
         selfrow = next((r for r in rows if r["tag"] == "seam2_1"), None)
