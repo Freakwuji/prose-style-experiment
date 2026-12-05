@@ -85,15 +85,16 @@ def main(argv: list[str]) -> int:
     spans_full_day = bool(peak) and (
         peak.replace(" ", "") in {"0-24", "0-23", "0:00-24:00"} or peak.startswith("0-24")
     )
-    # `program_r53` 的路由默认值就是 activity（L104: environ.get("DSH_JUDGE_ROUTE", _ACTIVITY)），
-    # 所以 route=activity 时官方分支根本不可达，峰时拦截只是第二道保险。
-    # 宿主的 User 作用域环境变量不会传播到已运行的进程 ⇒ 新 shell 里 peak 为空是常态，
-    # 此时以「路由默认=activity + 脚本只读活动凭据」为准，peak 缺失只记警告。
+    # ⚠ 2026-12-06 修正（旧版这里只记警告，是**错的**）：
+    # `program_r53.chat()` 第 178-180 行 -- 活动路由**抛任何异常**时，只要
+    # `_official_ok()` 为真（有官方 key 且非峰时），就 `_set_route(_OFFICIAL)` 并重试一次。
+    # 也就是说 **route=activity 并不能阻止官方分支**，它会在"活动 key 链接不良"的那一刻被触发，
+    # 而这正是本线最可能遇到的场景（429/超时/网关抖动）。
+    # ⇒ 唯一可靠的拦截是让 `_official_ok()` 恒假：`DSH_OFFICIAL_PEAK` 覆盖全天。
     if not spans_full_day:
-        if route == "activity":
-            notes.append("⚠ DSH_OFFICIAL_PEAK 未设（新 shell 常见）；因路由恒为 activity，官方分支不可达 ✅")
-        else:
-            problems.append("DSH_OFFICIAL_PEAK 未覆盖全天，且路由非 activity：官方 key 可能被放行")
+        problems.append(
+            "DSH_OFFICIAL_PEAK 未覆盖全天：活动路由一旦抛异常，program_r53.chat() 会自动切到"
+            "凭据文件里的官方 key 重试（L178-180）。请先设 $env:DSH_OFFICIAL_PEAK=\"0-24\"。")
 
     allow = os.environ.get("DSH_ALLOW_OFFICIAL_AT_PEAK")
     if allow == "1":
