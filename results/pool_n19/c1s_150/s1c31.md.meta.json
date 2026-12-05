@@ -1,0 +1,11 @@
+{
+ "file": "s1c31.md",
+ "tag": "c1s_150",
+ "skel": "conn1s",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 661,
+ "seconds": 6.6,
+ "generated_at": "2026-12-06T03:15:12+0800"
+}
