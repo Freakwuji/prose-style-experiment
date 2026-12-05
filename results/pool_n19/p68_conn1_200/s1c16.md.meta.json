@@ -1,0 +1,11 @@
+{
+ "file": "s1c16.md",
+ "tag": "p68_conn1_200",
+ "skel": "conn1",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 500,
+ "seconds": 5.7,
+ "generated_at": "2026-12-06T07:32:34+0800"
+}
