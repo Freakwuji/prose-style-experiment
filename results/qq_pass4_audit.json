@@ -1,0 +1,58 @@
+{
+ "axes": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "baseline": {
+  "pass4_vs_zero": 0.32354375972949884,
+  "pass4_vs_base": 0.5373563632393168,
+  "base_vs_zero": 0.9151183050827351
+ },
+ "leave_one_out": {
+  "O3c": {
+   "pass4_vs_zero": 0.24069047804674026,
+   "pass4_vs_base": 0.48504495044342083,
+   "base_vs_zero": 0.8962941307795098
+  },
+  "O3": {
+   "pass4_vs_zero": 0.19328819169986083,
+   "pass4_vs_base": 0.4595047257874387,
+   "base_vs_zero": 0.8872514294715893
+  },
+  "S1": {
+   "pass4_vs_zero": 0.5269760634670306,
+   "pass4_vs_base": 0.7507086822020982,
+   "base_vs_zero": 0.9183218338981401
+  },
+  "C2": {
+   "pass4_vs_zero": 0.3243414577210658,
+   "pass4_vs_base": 0.5537794726778257,
+   "base_vs_zero": 0.914900031664839
+  },
+  "C": {
+   "pass4_vs_zero": 0.3298706885263818,
+   "pass4_vs_base": 0.5687006580002638,
+   "base_vs_zero": 0.9164293605417697
+  },
+  "Bc": {
+   "pass4_vs_zero": 0.12983782065924834,
+   "pass4_vs_base": 0.38192025475002006,
+   "base_vs_zero": 0.8851131271866542
+  },
+  "ci": {
+   "pass4_vs_zero": 0.5598118461411039,
+   "pass4_vs_base": 0.6038168550367108,
+   "base_vs_zero": 0.9831283963044084
+  }
+ },
+ "criteria": {
+  "C1_single_axis": false,
+  "C2_s1_biggest": false,
+  "C3_family_intact": true
+ }
+}
