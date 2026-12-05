@@ -120,8 +120,32 @@ def metric_bad() -> dict:
     return {"n": len(vals), "sig": _sig(vals)}
 
 
+def metric_l2() -> dict:
+    """`|d|`（七轴标准化距离）——P60/P62 的承重指标，2026-12-06 加入。
+
+    检查整条链路：特征提取 → 人类基准 mean/sd → L2 范数，跨进程是否稳定。
+    用两个真实池（lean6 / 8键+long2，seed0=9200）算绝对值，
+    避免"指标本身稳但池子读进来不稳"这类问题被漏掉。
+    """
+    from pathlib import Path
+    import numpy as np
+    from qq_feat_cache import feats_tag
+    root = Path(__file__).resolve().parent.parent
+    d = json.loads((root / "results" / "qq_human_vs_gen2.json").read_text(encoding="utf-8"))
+    byw: dict[str, list] = {}
+    for r in d["human"]:
+        byw.setdefault(r["w"], []).append(r["x"])
+    H = np.array([x for v in byw.values() for x in v], float)
+    mu, sd = H.mean(0), H.std(0, ddof=1)
+    vals = []
+    for t in ("p62L_200", "p62K_200"):
+        M = feats_tag(t)
+        vals.append(round(float(np.linalg.norm((M.mean(0) - mu) / sd)), 10))
+    return {"n": len(vals), "sig": _sig(vals), "values": vals}
+
+
 METRICS = {"feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
-           "sents": metric_sents, "bad": metric_bad}
+           "sents": metric_sents, "bad": metric_bad, "l2": metric_l2}
 
 
 # ---------- 父子进程 ----------
