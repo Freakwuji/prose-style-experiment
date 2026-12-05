@@ -1,0 +1,11 @@
+{
+ "file": "s2c88.md",
+ "tag": "s2_base_ref",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 583,
+ "seconds": 6.9,
+ "generated_at": "2026-12-05T15:23:04+0800"
+}
