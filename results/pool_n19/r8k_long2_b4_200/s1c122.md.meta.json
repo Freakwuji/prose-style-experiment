@@ -1,0 +1,11 @@
+{
+ "file": "s1c122.md",
+ "tag": "r8k_long2_b4_200",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 434,
+ "seconds": 5.1,
+ "generated_at": "2026-12-06T01:00:35+0800"
+}
