@@ -1,0 +1,40 @@
+{
+ "n": 480,
+ "rows": {
+  "s_num": {
+   "within_rho": -0.155,
+   "partial_C": -0.12,
+   "partial_chars": -0.015
+  },
+  "s_mean": {
+   "within_rho": 0.016,
+   "partial_C": -0.011,
+   "partial_chars": 0.02
+  },
+  "s_sd": {
+   "within_rho": -0.042,
+   "partial_C": -0.057,
+   "partial_chars": -0.04
+  },
+  "s_short": {
+   "within_rho": -0.017,
+   "partial_C": 0.007,
+   "partial_chars": -0.007
+  },
+  "s_long": {
+   "within_rho": 0.031,
+   "partial_C": -0.016,
+   "partial_chars": 0.014
+  },
+  "chars": {
+   "within_rho": -0.151,
+   "partial_C": -0.134,
+   "partial_chars": 0.0
+  },
+  "C": {
+   "within_rho": -0.135,
+   "partial_C": 0.0,
+   "partial_chars": -0.144
+  }
+ }
+}
