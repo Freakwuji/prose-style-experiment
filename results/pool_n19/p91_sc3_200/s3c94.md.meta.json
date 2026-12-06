@@ -1,0 +1,11 @@
+{
+ "file": "s3c94.md",
+ "tag": "p91_sc3_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 783,
+ "seconds": 8.7,
+ "generated_at": "2026-12-06T15:26:01+0800"
+}
