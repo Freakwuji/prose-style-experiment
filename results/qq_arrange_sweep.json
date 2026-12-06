@@ -1,0 +1,826 @@
+{
+ "a_h3_sim12": {
+  "windows": 40,
+  "S": 3.096,
+  "range": 0.0
+ },
+ "a_head_v2_s1": {
+  "windows": 60,
+  "S": 3.513,
+  "range": 0.387
+ },
+ "a_lenA_600": {
+  "windows": 60,
+  "S": 3.116,
+  "range": 0.207
+ },
+ "a_lenB_1800": {
+  "windows": 60,
+  "S": 3.804,
+  "range": 0.397
+ },
+ "a_p11_v2_charhookz": {
+  "windows": 60,
+  "S": 3.524,
+  "range": 0.248
+ },
+ "a_p12_v1": {
+  "windows": 60,
+  "S": 3.743,
+  "range": 0.272
+ },
+ "a_p12_v2": {
+  "windows": 60,
+  "S": 3.685,
+  "range": 0.194
+ },
+ "a_p15_s1_base": {
+  "windows": 60,
+  "S": 3.709,
+  "range": 0.242
+ },
+ "a_p15_s1_nodense": {
+  "windows": 60,
+  "S": 3.13,
+  "range": 0.365
+ },
+ "a_p15_s1_null": {
+  "windows": 60,
+  "S": 3.712,
+  "range": 0.5
+ },
+ "a_p19_c1_base": {
+  "windows": 60,
+  "S": 3.981,
+  "range": 0.372
+ },
+ "a_p19_c1_nodense": {
+  "windows": 60,
+  "S": 3.438,
+  "range": 0.315
+ },
+ "a_p19_c1_null": {
+  "windows": 60,
+  "S": 3.792,
+  "range": 0.248
+ },
+ "a_p20_s1_base": {
+  "windows": 60,
+  "S": 3.597,
+  "range": 0.201
+ },
+ "a_p20_s1_nodense": {
+  "windows": 60,
+  "S": 3.162,
+  "range": 0.237
+ },
+ "a_p20_s1_null": {
+  "windows": 60,
+  "S": 3.61,
+  "range": 0.383
+ },
+ "a_p21_s1_nd": {
+  "windows": 60,
+  "S": 3.448,
+  "range": 0.576
+ },
+ "a_p21_s1_null": {
+  "windows": 60,
+  "S": 3.175,
+  "range": 0.112
+ },
+ "a_p21_s1_tight": {
+  "windows": 60,
+  "S": 3.323,
+  "range": 0.205
+ },
+ "a_p22_s1_base": {
+  "windows": 60,
+  "S": 2.995,
+  "range": 0.16
+ },
+ "a_p22_s1_ch2": {
+  "windows": 60,
+  "S": 3.03,
+  "range": 0.357
+ },
+ "a_p22_s1_null": {
+  "windows": 60,
+  "S": 3.357,
+  "range": 0.257
+ },
+ "a_p23_s1_base": {
+  "windows": 60,
+  "S": 3.006,
+  "range": 0.211
+ },
+ "a_p23_s1_null": {
+  "windows": 60,
+  "S": 2.97,
+  "range": 0.168
+ },
+ "a_p23_s1_rn": {
+  "windows": 60,
+  "S": 3.117,
+  "range": 0.132
+ },
+ "a_p25_s1_d4": {
+  "windows": 60,
+  "S": 3.537,
+  "range": 0.347
+ },
+ "a_p25_s1_nd": {
+  "windows": 60,
+  "S": 3.701,
+  "range": 0.372
+ },
+ "a_p25_s1_null": {
+  "windows": 60,
+  "S": 3.602,
+  "range": 0.302
+ },
+ "a_p34_s1_base": {
+  "windows": 60,
+  "S": 3.684,
+  "range": 0.165
+ },
+ "a_p34_s1_e_rn": {
+  "windows": 60,
+  "S": 3.879,
+  "range": 0.551
+ },
+ "a_p35_s1_base": {
+  "windows": 60,
+  "S": 3.674,
+  "range": 0.448
+ },
+ "a_p35_s1_seam": {
+  "windows": 60,
+  "S": 3.481,
+  "range": 0.184
+ },
+ "a_p6_chain_base_rep": {
+  "windows": 60,
+  "S": 3.588,
+  "range": 0.455
+ },
+ "a_p6_chain_nofig": {
+  "windows": 60,
+  "S": 3.522,
+  "range": 0.132
+ },
+ "a_p6_state_nofig": {
+  "windows": 60,
+  "S": 3.861,
+  "range": 0.547
+ },
+ "a_p8_n0_low": {
+  "windows": 40,
+  "S": 3.647,
+  "range": 0.0
+ },
+ "a_p8_n1_high": {
+  "windows": 40,
+  "S": 3.937,
+  "range": 0.0
+ },
+ "a_p8_n1_low": {
+  "windows": 40,
+  "S": 3.311,
+  "range": 0.0
+ },
+ "a_p8_n2_high": {
+  "windows": 40,
+  "S": 3.506,
+  "range": 0.0
+ },
+ "a_p8_n2_low": {
+  "windows": 40,
+  "S": 3.967,
+  "range": 0.0
+ },
+ "a_p8_ninf_low": {
+  "windows": 40,
+  "S": 3.038,
+  "range": 0.0
+ },
+ "a_p9_v2_inword": {
+  "windows": 60,
+  "S": 3.772,
+  "range": 0.548
+ },
+ "a_p9_v2_inword_xOFFICIAL": {
+  "windows": 60,
+  "S": 3.559,
+  "range": 0.184
+ },
+ "a_q2_s1_2400_c3": {
+  "windows": 60,
+  "S": 3.509,
+  "range": 0.388
+ },
+ "a_q2_s1_b": {
+  "windows": 40,
+  "S": 2.948,
+  "range": 0.0
+ },
+ "a_q2_s1_c": {
+  "windows": 60,
+  "S": 3.644,
+  "range": 0.311
+ },
+ "a_q2_s1_c_2400": {
+  "windows": 60,
+  "S": 3.793,
+  "range": 0.329
+ },
+ "a_sk_conn1h_s1_2400": {
+  "windows": 60,
+  "S": 3.743,
+  "range": 0.152
+ },
+ "a_sk_conn1h_s1_3600": {
+  "windows": 60,
+  "S": 3.652,
+  "range": 0.212
+ },
+ "a_sk_plain_s1_2400": {
+  "windows": 60,
+  "S": 4.159,
+  "range": 0.558
+ },
+ "a_t06_s1_2400": {
+  "windows": 60,
+  "S": 3.606,
+  "range": 0.247
+ },
+ "a_t11_s1_2400": {
+  "windows": 60,
+  "S": 3.303,
+  "range": 0.179
+ },
+ "b_conn_long2": {
+  "windows": 60,
+  "S": 3.734,
+  "range": 0.469
+ },
+ "b_conn_seam1": {
+  "windows": 60,
+  "S": 3.646,
+  "range": 0.438
+ },
+ "b_long2_fig2": {
+  "windows": 60,
+  "S": 3.737,
+  "range": 0.632
+ },
+ "b_p8_n2_high_rep": {
+  "windows": 60,
+  "S": 3.574,
+  "range": 0.535
+ },
+ "bc_sent51": {
+  "windows": 60,
+  "S": 3.396,
+  "range": 0.238
+ },
+ "bc_sent51_3p": {
+  "windows": 60,
+  "S": 3.516,
+  "range": 0.263
+ },
+ "bc_sent56": {
+  "windows": 60,
+  "S": 3.529,
+  "range": 0.244
+ },
+ "bc_sent58": {
+  "windows": 60,
+  "S": 3.615,
+  "range": 0.254
+ },
+ "bc_sent60b": {
+  "windows": 60,
+  "S": 3.458,
+  "range": 0.308
+ },
+ "bc_sent60e": {
+  "windows": 60,
+  "S": 3.513,
+  "range": 0.255
+ },
+ "bc_sent60f": {
+  "windows": 60,
+  "S": 3.415,
+  "range": 0.363
+ },
+ "bc_sent66a": {
+  "windows": 60,
+  "S": 3.67,
+  "range": 0.266
+ },
+ "bc_sent66b": {
+  "windows": 60,
+  "S": 3.39,
+  "range": 0.147
+ },
+ "bc_sent66c": {
+  "windows": 60,
+  "S": 3.622,
+  "range": 0.278
+ },
+ "c1f_150": {
+  "windows": 60,
+  "S": 3.434,
+  "range": 0.211
+ },
+ "c1g_150": {
+  "windows": 60,
+  "S": 3.329,
+  "range": 0.036
+ },
+ "c1i_150": {
+  "windows": 60,
+  "S": 3.97,
+  "range": 0.368
+ },
+ "c1s_150": {
+  "windows": 60,
+  "S": 3.397,
+  "range": 0.257
+ },
+ "c_base_150": {
+  "windows": 60,
+  "S": 3.53,
+  "range": 0.241
+ },
+ "c_lean6_150": {
+  "windows": 60,
+  "S": 2.851,
+  "range": 0.195
+ },
+ "c_nobare_150": {
+  "windows": 60,
+  "S": 3.137,
+  "range": 0.417
+ },
+ "ch_base_150": {
+  "windows": 60,
+  "S": 3.69,
+  "range": 0.36
+ },
+ "ch_lean6_150": {
+  "windows": 60,
+  "S": 3.33,
+  "range": 0.383
+ },
+ "cn1_200": {
+  "windows": 60,
+  "S": 3.54,
+  "range": 0.423
+ },
+ "cn2_200": {
+  "windows": 60,
+  "S": 3.682,
+  "range": 0.351
+ },
+ "lean6_b2_200": {
+  "windows": 60,
+  "S": 3.386,
+  "range": 0.203
+ },
+ "lean6_b3_200": {
+  "windows": 60,
+  "S": 3.165,
+  "range": 0.342
+ },
+ "p60K_200": {
+  "windows": 60,
+  "S": 3.67,
+  "range": 0.205
+ },
+ "p60L_200": {
+  "windows": 60,
+  "S": 3.212,
+  "range": 0.128
+ },
+ "p62K_200": {
+  "windows": 60,
+  "S": 3.491,
+  "range": 0.177
+ },
+ "p62L_200": {
+  "windows": 60,
+  "S": 3.197,
+  "range": 0.372
+ },
+ "p63_8k_200": {
+  "windows": 60,
+  "S": 4.071,
+  "range": 0.516
+ },
+ "p64K_200": {
+  "windows": 60,
+  "S": 3.759,
+  "range": 0.542
+ },
+ "p64L_200": {
+  "windows": 60,
+  "S": 3.397,
+  "range": 0.252
+ },
+ "p68_conn1_200": {
+  "windows": 60,
+  "S": 3.375,
+  "range": 0.329
+ },
+ "p68_state_200": {
+  "windows": 60,
+  "S": 3.372,
+  "range": 0.345
+ },
+ "p70_state_200": {
+  "windows": 60,
+  "S": 3.121,
+  "range": 0.126
+ },
+ "p72K_200": {
+  "windows": 60,
+  "S": 3.537,
+  "range": 0.208
+ },
+ "p72L_200": {
+  "windows": 60,
+  "S": 3.034,
+  "range": 0.247
+ },
+ "p76_q27b_probe": {
+  "windows": 60,
+  "S": 7.725,
+  "range": 0.573
+ },
+ "p76_qwen_200": {
+  "windows": 60,
+  "S": 5.725,
+  "range": 0.509
+ },
+ "p76_qwen_base_100": {
+  "windows": 60,
+  "S": 5.295,
+  "range": 0.767
+ },
+ "p82_nocmp_200": {
+  "windows": 60,
+  "S": 2.958,
+  "range": 0.273
+ },
+ "p84_cal_200": {
+  "windows": 60,
+  "S": 3.246,
+  "range": 0.109
+ },
+ "p84b_only3_200": {
+  "windows": 60,
+  "S": 2.807,
+  "range": 0.197
+ },
+ "p84b_only3_s9930": {
+  "windows": 60,
+  "S": 3.145,
+  "range": 0.441
+ },
+ "p84b_only3_s9940": {
+  "windows": 60,
+  "S": 2.964,
+  "range": 0.266
+ },
+ "p88_slen_200": {
+  "windows": 60,
+  "S": 2.804,
+  "range": 0.099
+ },
+ "p89_tail_200": {
+  "windows": 60,
+  "S": 3.235,
+  "range": 0.293
+ },
+ "p90_pos_200": {
+  "windows": 60,
+  "S": 4.254,
+  "range": 0.504
+ },
+ "p_base_150": {
+  "windows": 60,
+  "S": 3.633,
+  "range": 0.221
+ },
+ "p_lean6_150": {
+  "windows": 60,
+  "S": 3.835,
+  "range": 0.176
+ },
+ "qm_qwen_100": {
+  "windows": 60,
+  "S": 5.072,
+  "range": 0.998
+ },
+ "r51": {
+  "windows": 60,
+  "S": 3.362,
+  "range": 0.297
+ },
+ "r56": {
+  "windows": 60,
+  "S": 3.325,
+  "range": 0.309
+ },
+ "r58": {
+  "windows": 60,
+  "S": 3.401,
+  "range": 0.298
+ },
+ "r60b": {
+  "windows": 60,
+  "S": 3.322,
+  "range": 0.282
+ },
+ "r60e": {
+  "windows": 60,
+  "S": 3.564,
+  "range": 0.152
+ },
+ "r60f": {
+  "windows": 60,
+  "S": 3.225,
+  "range": 0.278
+ },
+ "r66a": {
+  "windows": 60,
+  "S": 3.577,
+  "range": 0.34
+ },
+ "r66b": {
+  "windows": 60,
+  "S": 3.323,
+  "range": 0.107
+ },
+ "r66c": {
+  "windows": 60,
+  "S": 3.518,
+  "range": 0.46
+ },
+ "r8k_long2_200": {
+  "windows": 60,
+  "S": 4.182,
+  "range": 0.338
+ },
+ "r8k_long2_b3_200": {
+  "windows": 60,
+  "S": 3.419,
+  "range": 0.232
+ },
+ "r8k_long2_b4_200": {
+  "windows": 60,
+  "S": 3.738,
+  "range": 0.382
+ },
+ "r8k_nd_long2_200": {
+  "windows": 60,
+  "S": 3.147,
+  "range": 0.489
+ },
+ "s1_base_n140": {
+  "windows": 60,
+  "S": 3.632,
+  "range": 0.157
+ },
+ "s1_base_s10400": {
+  "windows": 60,
+  "S": 3.42,
+  "range": 0.17
+ },
+ "s1_base_s9100": {
+  "windows": 60,
+  "S": 3.356,
+  "range": 0.226
+ },
+ "s1_c2fill_s10400": {
+  "windows": 60,
+  "S": 3.908,
+  "range": 0.529
+ },
+ "s1_c2fill_s9100": {
+  "windows": 60,
+  "S": 3.625,
+  "range": 0.221
+ },
+ "s1_charhook_n120": {
+  "windows": 60,
+  "S": 3.058,
+  "range": 0.088
+ },
+ "s1_dense_n140": {
+  "windows": 60,
+  "S": 3.837,
+  "range": 0.412
+ },
+ "s1_h2_8key_200": {
+  "windows": 60,
+  "S": 3.552,
+  "range": 0.462
+ },
+ "s1_holdobj_n120": {
+  "windows": 60,
+  "S": 3.42,
+  "range": 0.218
+ },
+ "s1_lean6_200": {
+  "windows": 60,
+  "S": 3.346,
+  "range": 0.437
+ },
+ "s1_lean6_h2_200": {
+  "windows": 60,
+  "S": 3.439,
+  "range": 0.356
+ },
+ "s1_lean6_long2_200": {
+  "windows": 60,
+  "S": 3.397,
+  "range": 0.212
+ },
+ "s1_lean6_o3c_400": {
+  "windows": 60,
+  "S": 3.216,
+  "range": 0.153
+ },
+ "s1_lema3_n120": {
+  "windows": 60,
+  "S": 3.162,
+  "range": 0.287
+ },
+ "s1_nb2_n120": {
+  "windows": 60,
+  "S": 3.234,
+  "range": 0.362
+ },
+ "s1_nob_nb2_200": {
+  "windows": 60,
+  "S": 2.867,
+  "range": 0.317
+ },
+ "s1_nobare_200": {
+  "windows": 60,
+  "S": 3.345,
+  "range": 0.219
+ },
+ "s1_nobare_n120": {
+  "windows": 60,
+  "S": 3.708,
+  "range": 0.226
+ },
+ "s1_seam2_n140": {
+  "windows": 60,
+  "S": 3.129,
+  "range": 0.173
+ },
+ "s1_zeroana_n120": {
+  "windows": 60,
+  "S": 3.414,
+  "range": 0.226
+ },
+ "seam2_1": {
+  "windows": 60,
+  "S": 3.685,
+  "range": 0.274
+ },
+ "seam2_1_c2fill": {
+  "windows": 60,
+  "S": 3.974,
+  "range": 0.206
+ },
+ "seam2_1_nosim": {
+  "windows": 60,
+  "S": 3.469,
+  "range": 0.631
+ },
+ "seam2_1_nosim7800": {
+  "windows": 60,
+  "S": 3.826,
+  "range": 0.368
+ },
+ "seam2_1_sim12": {
+  "windows": 60,
+  "S": 3.658,
+  "range": 0.371
+ },
+ "seam2_1_tight": {
+  "windows": 60,
+  "S": 3.562,
+  "range": 0.474
+ },
+ "sk_chain_base": {
+  "windows": 60,
+  "S": 3.681,
+  "range": 0.21
+ },
+ "sk_chain_c2fill": {
+  "windows": 60,
+  "S": 3.632,
+  "range": 0.368
+ },
+ "t30_100": {
+  "windows": 60,
+  "S": 3.2,
+  "range": 0.245
+ },
+ "v4": {
+  "windows": 60,
+  "S": 3.301,
+  "range": 0.332
+ },
+ "v4e": {
+  "windows": 60,
+  "S": 3.496,
+  "range": 0.314
+ },
+ "v4g": {
+  "windows": 60,
+  "S": 3.409,
+  "range": 0.137
+ },
+ "v4h": {
+  "windows": 60,
+  "S": 3.408,
+  "range": 0.284
+ },
+ "v5_51fam": {
+  "windows": 60,
+  "S": 3.37,
+  "range": 0.281
+ },
+ "v66a": {
+  "windows": 60,
+  "S": 3.539,
+  "range": 0.246
+ },
+ "v66b": {
+  "windows": 60,
+  "S": 3.371,
+  "range": 0.326
+ },
+ "v66c": {
+  "windows": 60,
+  "S": 3.554,
+  "range": 0.512
+ },
+ "zero51_3p": {
+  "windows": 60,
+  "S": 3.496,
+  "range": 0.149
+ },
+ "zero60c": {
+  "windows": 60,
+  "S": 3.403,
+  "range": 0.403
+ },
+ "zero60f": {
+  "windows": 60,
+  "S": 3.452,
+  "range": 0.186
+ },
+ "zero60g": {
+  "windows": 60,
+  "S": 3.26,
+  "range": 0.352
+ },
+ "zero66a": {
+  "windows": 60,
+  "S": 3.579,
+  "range": 0.284
+ },
+ "zero66b": {
+  "windows": 60,
+  "S": 3.347,
+  "range": 0.199
+ },
+ "zero66c": {
+  "windows": 60,
+  "S": 3.577,
+  "range": 0.333
+ },
+ "_summary": {
+  "pools": 162,
+  "S_min": 2.804,
+  "S_max": 7.725,
+  "span": 4.921,
+  "inner_range": 0.294,
+  "band": 4.824,
+  "verdict": "N3 排列宽度可调（极差 4.921）",
+  "qwen": {
+   "p76_qwen_200": 5.725,
+   "p76_qwen_base_100": 5.295,
+   "qm_qwen_100": 5.072
+  }
+ }
+}
