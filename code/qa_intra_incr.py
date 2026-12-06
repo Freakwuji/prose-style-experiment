@@ -182,7 +182,7 @@ def main() -> int:
     d = [b - a for a, b in zip(ra, rb)]
     rng = random.Random(SEED)
     boot = sorted(st.mean([rng.choice(d) for _ in d]) for _ in range(2000))
-    lo, hi = boot[int(0.025 * len(boot))], int(0.975 * len(boot))
+    lo, hi = boot[int(0.025 * len(boot))], boot[int(0.975 * len(boot))]
     print("\n模型 A（9 轴）AUC = %.3f ± %.3f" % (st.mean(ra), st.pstdev(ra)))
     print("模型 B（9 轴+5 句内）AUC = %.3f ± %.3f" % (st.mean(rb), st.pstdev(rb)))
     print("ΔAUC = %+.4f  95%%CI [%+.4f, %+.4f]  （MDE 0.042）" % (st.mean(d), lo, hi))
@@ -195,7 +195,30 @@ def main() -> int:
         mark = "  ←" if k in IN else ""
         if k in IN:
             print("  %-8s %+.3f%s" % (k, v, mark))
+    # 控制组：去掉标点类特征，看增量还剩多少（防"排版可分"冒充"句法可分"）
+    for name, keep in (("C 去掉 cexh", [k for k in IN if k != "cexh"]),
+                       ("D 只留 csent", ["csent"])):
+        Xc = np.array([[r[k] for k in A9 + keep] for r in rows], float)
+        mu3, sd3 = Xc.mean(0), Xc.std(0) + 1e-9
+        Xc = (Xc - mu3) / sd3
+        rc = cv(Xc)
+        dd = [b - a for a, b in zip(ra, rc)]
+        b2 = sorted(st.mean([rng.choice(dd) for _ in dd]) for _ in range(2000))
+        print("  %-14s AUC = %.3f  ΔAUC vs A = %+.4f  CI [%+.4f, %+.4f]"
+              % (name, st.mean(rc), st.mean(dd),
+                 b2[int(0.025 * len(b2))], b2[int(0.975 * len(b2))]))
     big = [k for k, v in zip(A9 + IN, w[1:]) if k in IN and abs(v) > 0.3]
+    print("\n单特征 AUC（不拟合，直接拿来排序）：")
+    for k in IN:
+        col = np.array([r[k] for r in rows], float)
+        print("  %-8s AUC = %.3f" % (k, auc(col, y)))
+    art = {}
+    for lab, docs in (("human", Hd), ("machine", Gd)):
+        art[lab] = {"hash": round(st.mean([d.count("#") for d in docs]), 2),
+                    "nl": round(st.mean([d.count(chr(10)) for d in docs]), 1),
+                    "star": round(st.mean([d.count("*") for d in docs]), 2),
+                    "cjk": round(st.mean([len(K.hz(d)) for d in docs]), 1)}
+    print("\n排版诊断（每篇均值）：%s" % art)
     print("J3（≥1 个句内特征 |系数| > 0.3）：%s" % ("成立：" + ",".join(big) if big else "**未成立**"))
 
     (ROOT / "results" / "qa_intra_incr.json").write_text(json.dumps(
