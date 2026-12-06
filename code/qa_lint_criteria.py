@@ -28,7 +28,7 @@ MERGE = re.compile(r"合并|汇总|pooled")
 LAYER = re.compile(r"箱|层|加权|配对|分位")
 CTRL = re.compile(r"对照|控制组|基线|匹配|配对|baseline")
 COV = re.compile(r"长度匹配|匹配|协变量|同一长度|等长")
-EXTREME = re.compile(r"最大值|上限|最高|max|极限")
+EXTREME = re.compile(r"最大值|上限|最高|max|极限|最多|封顶|极值|天花板")
 ZERO = re.compile(r"未能证明|不能证明")
 
 
@@ -69,9 +69,9 @@ def lint(path: Path):
     if re.search(r"(两组|高分组|低分组|对比)", text) and not COV.search(text):
         warns.append(("④ 协变量", "有组间比较但未出现「长度匹配/协变量」"))
 
-    # ⑤ 中位当极值用
+    # ⑤ 中位当极值用（窗口 ±6 行：+1 召回、+1 假阳，实测后取宽版——WARN 级宁多提示）
     for n in lineno_hits(lines, EXTREME):
-        seg = " ".join(lines[max(0, n - 3):n + 2])
+        seg = " ".join(lines[max(0, n - 6):n + 2])
         if CENTER.search(seg):
             warns.append(("⑤ 中位当极值", "L%d 「中位」与「最大/上限」出现在同一段" % n))
 
