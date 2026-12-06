@@ -1,0 +1,11 @@
+{
+ "file": "s1c60.md",
+ "tag": "qm_qwen_100",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "qwen-flash",
+ "temperature": 0.85,
+ "n_cjk": 681,
+ "seconds": 5.7,
+ "generated_at": "2026-12-06T23:40:34+0800"
+}
