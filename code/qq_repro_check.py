@@ -176,8 +176,73 @@ def metric_pct() -> dict:
     return {"n": len(vals), "sig": _sig(vals), "med_p": float(np.median(pr))}
 
 
+def metric_disp() -> dict:
+    """色散 S（类内平均两两距离，`plans/392/396/407` 的承重指标），2026-12-07 加入。
+
+    固定池 `s1_lean6_200`、固定 50 窗（按文件名排序取前 50，**不用随机**，避免抽样不可复现）、
+    四人池标准化。检查：特征缓存读取 → 标准化 → 两两距离 → 均值，整条链路跨进程是否稳定。
+    """
+    from pathlib import Path
+    import numpy as np
+    root = Path(__file__).resolve().parent.parent
+    AX = ["O3c", "O3", "S1", "C2", "C", "Bc", "ci"]
+    d = json.loads((root / "results" / "qq_human_win_feats.json").read_text(encoding="utf-8"))
+    liu = json.loads((root / "results" / "qq_liu_win_feats.json").read_text(encoding="utf-8"))
+    H = {a: np.array(v, float)[:120] for a, v in d.items()}
+    H["刘慈欣"] = np.array([liu[str(i)] for i in range(120)], float)
+    Hall = np.vstack([H[a] for a in sorted(H)])
+    mu, sd = Hall.mean(0), Hall.std(0, ddof=1)
+    cache = json.loads((root / "results" / "qq_disp_screen_feats.json").read_text(encoding="utf-8"))
+    keys = sorted([k for k in cache if k.startswith("s1_lean6_200|")],
+                  key=lambda s: s.split("|", 1)[1])[:50]
+    Z = (np.array([cache[k] for k in keys], float) - mu) / sd
+    D = np.sqrt(((Z[:, None, :] - Z[None, :, :]) ** 2).sum(-1))
+    iu = np.triu_indices(len(Z), 1)
+    vals = [round(float(D[iu].mean()), 10)]
+    return {"n": len(Z), "sig": _sig(vals), "values": vals}
+
+
+def metric_self1() -> dict:
+    """1-NN 自认率（`plans/392` 的承重指标），2026-12-07 加入。
+
+    机器侧取 `s1_lean6_200` 前 50 窗（按文件名排序），人类侧取四作者各 120 窗；
+    每个机器窗在"机器其余窗 + 四个人类作者"里找最近邻，统计被判回自己类的比例。
+    """
+    from pathlib import Path
+    import numpy as np
+    root = Path(__file__).resolve().parent.parent
+    d = json.loads((root / "results" / "qq_human_win_feats.json").read_text(encoding="utf-8"))
+    liu = json.loads((root / "results" / "qq_liu_win_feats.json").read_text(encoding="utf-8"))
+    H = {a: np.array(v, float)[:120] for a, v in d.items()}
+    H["刘慈欣"] = np.array([liu[str(i)] for i in range(120)], float)
+    Hall = np.vstack([H[a] for a in sorted(H)])
+    mu, sd = Hall.mean(0), Hall.std(0, ddof=1)
+    cache = json.loads((root / "results" / "qq_disp_screen_feats.json").read_text(encoding="utf-8"))
+    keys = sorted([k for k in cache if k.startswith("s1_lean6_200|")],
+                  key=lambda s: s.split("|", 1)[1])[:50]
+    Mz = (np.array([cache[k] for k in keys], float) - mu) / sd
+    Z = {a: (H[a] - mu) / sd for a in sorted(H)}
+    own = []
+    for i in range(len(Mz)):
+        others = np.delete(Mz, i, axis=0)
+        best_d, best_lab = np.inf, ""
+        for j, row in enumerate(others):
+            dd = float(np.linalg.norm(Mz[i] - row))
+            if dd < best_d:
+                best_d, best_lab = dd, "machine"
+        for a in sorted(Z):
+            for row in Z[a]:
+                dd = float(np.linalg.norm(Mz[i] - row))
+                if dd < best_d:
+                    best_d, best_lab = dd, a
+        own.append(1 if best_lab == "machine" else 0)
+    vals = [round(float(np.mean(own)), 10), int(sum(own))]
+    return {"n": len(Mz), "sig": _sig(vals), "values": vals}
+
+
 METRICS = {"pct": metric_pct, "feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
-           "sents": metric_sents, "bad": metric_bad, "l2": metric_l2}
+           "sents": metric_sents, "bad": metric_bad, "l2": metric_l2,
+           "disp": metric_disp, "self1": metric_self1}
 
 
 # ---------- 父子进程 ----------

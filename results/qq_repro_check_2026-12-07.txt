@@ -1,0 +1,48 @@
+﻿跨进程复现性检查（PYTHONHASHSEED = 0, 1, 999）
+
+pct     ✅ 一致
+    seed=0     n=40   sig=4a274419d5645467
+    seed=1     n=40   sig=4a274419d5645467
+    seed=999   n=40   sig=4a274419d5645467
+
+feat    ✅ 一致
+    seed=0     n=40   sig=d16099d9b0cddaca
+    seed=1     n=40   sig=d16099d9b0cddaca
+    seed=999   n=40   sig=d16099d9b0cddaca
+
+d2p     ✅ 一致
+    seed=0     n=60   sig=9e89ee6c43bab3e3
+    seed=1     n=60   sig=9e89ee6c43bab3e3
+    seed=999   n=60   sig=9e89ee6c43bab3e3
+
+d1      ✅ 一致
+    seed=0     n=60   sig=fbc489e5b451c9ec
+    seed=1     n=60   sig=fbc489e5b451c9ec
+    seed=999   n=60   sig=fbc489e5b451c9ec
+
+sents   ✅ 一致
+    seed=0     n=15   sig=1d8df78209a97935
+    seed=1     n=15   sig=1d8df78209a97935
+    seed=999   n=15   sig=1d8df78209a97935
+
+bad     ❌ 不一致
+    seed=0     n=15   sig=5bcec4640dd19910
+    seed=1     n=15   sig=f340b9ac8587cfd7
+    seed=999   n=15   sig=e3e184d9e1c2c2a5
+
+l2      ✅ 一致
+    seed=0     n=2    sig=c423aabe47b5a893
+    seed=1     n=2    sig=c423aabe47b5a893
+    seed=999   n=2    sig=c423aabe47b5a893
+
+disp    ✅ 一致
+    seed=0     n=50   sig=ca043b7606384434
+    seed=1     n=50   sig=ca043b7606384434
+    seed=999   n=50   sig=ca043b7606384434
+
+self1   ✅ 一致
+    seed=0     n=50   sig=4e623831e4e5bed8
+    seed=1     n=50   sig=4e623831e4e5bed8
+    seed=999   n=50   sig=4e623831e4e5bed8
+
+❌ 以下指标跨进程不可复现，**不得写进结论**：bad
