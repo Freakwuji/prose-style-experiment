@@ -86,6 +86,23 @@ def lint(path: Path):
     if not ZERO.search(text):
         warns.append(("⑦ 零结果", "全文无「未能证明」，零结果时可能写成「不存在」"))
 
+    # ⑧（R1）全文只用一种中心统计量却做组间比较（中位/均值须同行给证据）
+    has_c, has_m = bool(CENTER.search(text)), bool(MEAN.search(text))
+    if has_c != has_m:
+        for i in crit:
+            s = lines[i]
+            if re.search(r"(高于|低于|大于|小于|超过|更接近)", s) and re.search(r"\d", s):
+                warns.append(("⑧ 中心统计量同行",
+                              "L%d 判据做比较但全文只用「%s」，另一种中心统计量从未出现"
+                              % (i + 1, "中位" if has_c else "均值")))
+                break
+
+    # ⑨（R8）达标类指标的方差分解未说明做在 0/1 上
+    if re.search(r"(标准差|\bSD\b|σ|方差|分解)", text) and \
+       re.search(r"(达标|通过率|合格率|严格率|干净稿率|命中率)", text) and \
+       not re.search(r"(0/1|二分|指示变量|哑变量|比例口径|门线口径)", text):
+        warns.append(("⑨ 达标类做 0/1 分解", "出现达标率与方差/分解，但未写明做在「0/1」上"))
+
     return errs, warns
 
 
@@ -107,7 +124,8 @@ def report(files):
 
 
 def selftest():
-    """已知缺陷反向验证：lint 必须抓到 395/399/401，且不误报 392。"""
+    """已知缺陷反向验证：lint 必须抓到 395/399/401，且不误报 392；另加 ⑧⑨ 的合成用例。"""
+    import tempfile
     cases = [
         ("395", "plans/395-预注册-人类兼得是否只在开篇窗口成立-2026-12-07.md", True),
         ("399", "plans/399-最后两类断言-方向无关重判与分箱AUC-2026-12-07.md", False),
@@ -129,8 +147,29 @@ def selftest():
                  len(e), len(w), "PASS" if good else "**自检失败**"))
         for t, m in e + w:
             print("        - %s %s" % (t, m))
-    print("\n自检 %d/%d" % (ok, len(cases)))
-    return 0 if ok == len(cases) else 2
+
+    # ⑧⑨ 合成用例（规则级单测，不依赖历史文件）
+    syn = {
+        "⑧ 该命中": ("判据：机器中位 0.42 高于人类 0.38。\n对照组：人类。\n未能证明\n", True),
+        "⑧ 该干净": ("判据：机器中位 0.42、均值 0.45，高于人类中位 0.38、均值 0.40（同为中位比较）。\n对照组：人类。\n未能证明\n", False),
+        "⑨ 该命中": ("判据：严格率高于基线。用方差分解估题面贡献。\n对照组：基线。\n未能证明\n", True),
+        "⑨ 该干净": ("判据：严格率高于基线，方差分解做在 0/1 指示变量上。\n对照组：基线。\n未能证明\n", False),
+    }
+    for name, (body, should) in syn.items():
+        with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as f:
+            f.write(body)
+            tmp = Path(f.name)
+        try:
+            e, w = lint(tmp)
+            got = bool(e or w)
+        finally:
+            tmp.unlink(missing_ok=True)
+        good = got == should
+        ok += good
+        print("  %-8s 期望%s 实得%s  %s" % (name, "命中" if should else "干净",
+                                            "命中" if got else "干净", "PASS" if good else "**自检失败**"))
+    print("\n自检 %d/%d" % (ok, len(cases) + len(syn)))
+    return 0 if ok == len(cases) + len(syn) else 2
 
 
 def main() -> int:
