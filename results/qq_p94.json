@@ -1,0 +1,699 @@
+{
+ "meta": {
+  "note": "plans/361 P94",
+  "models": [
+   "qwen-27b",
+   "qwen-flash"
+  ],
+  "base": "https://maas.whu.edu.cn/v1"
+ },
+ "stats": {
+  "calls": 57
+ },
+ "votes": [
+  {
+   "model": "qwen-27b",
+   "pid": "C1",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 274,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C1",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 274,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C2",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 265,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C2",
+   "kind": "close",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 265,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C3",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 289,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C3",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 289,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C4",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 290,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C4",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 290,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C5",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 253,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C5",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 253,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C6",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 268,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "C6",
+   "kind": "close",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 268,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F1",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 256,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F1",
+   "kind": "far",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 256,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F2",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 267,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F2",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 267,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F3",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 275,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F3",
+   "kind": "far",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 275,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F4",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 270,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F4",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 270,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F5",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 260,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F5",
+   "kind": "far",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 260,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F6",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 275,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "F6",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 275,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H1",
+   "kind": "human_human",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 258,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H1",
+   "kind": "human_human",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 258,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H2",
+   "kind": "human_human",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 289,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H2",
+   "kind": "human_human",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 289,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H3",
+   "kind": "human_human",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 271,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H3",
+   "kind": "human_human",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 271,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H4",
+   "kind": "human_human",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 261,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H4",
+   "kind": "human_human",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 261,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H5",
+   "kind": "human_human",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 263,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H5",
+   "kind": "human_human",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 263,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H6",
+   "kind": "human_human",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 276,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-27b",
+   "pid": "H6",
+   "kind": "human_human",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 276,
+    "c": 2
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C1",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 310,
+    "c": 400
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C1",
+   "kind": "close",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 310,
+    "c": 441
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C2",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 301,
+    "c": 441
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C2",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 301,
+    "c": 374
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C3",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 325,
+    "c": 304
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C3",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 325,
+    "c": 353
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C4",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 326,
+    "c": 323
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C5",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 289,
+    "c": 231
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C6",
+   "kind": "close",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 304,
+    "c": 292
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "C6",
+   "kind": "close",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 304,
+    "c": 276
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F1",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 292,
+    "c": 453
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F2",
+   "kind": "far",
+   "order": 0,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 303,
+    "c": 386
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F2",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 303,
+    "c": 229
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F3",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 311,
+    "c": 310
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F3",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 311,
+    "c": 229
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F4",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 306,
+    "c": 371
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F4",
+   "kind": "far",
+   "order": 1,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 306,
+    "c": 507
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F5",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 296,
+    "c": 499
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F5",
+   "kind": "far",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 296,
+    "c": 382
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F6",
+   "kind": "far",
+   "order": 0,
+   "pick": "乙",
+   "raw": "乙",
+   "usage": {
+    "p": 311,
+    "c": 320
+   }
+  },
+  {
+   "model": "qwen-flash",
+   "pid": "F6",
+   "kind": "far",
+   "order": 1,
+   "pick": "甲",
+   "raw": "甲",
+   "usage": {
+    "p": 311,
+    "c": 275
+   }
+  }
+ ]
+}
