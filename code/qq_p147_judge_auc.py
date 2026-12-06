@@ -125,7 +125,7 @@ def run(limit: int | None = None) -> dict:
                         continue
                     human_side = "甲" if order == "HM" else "乙"
                     rec[k] = {"pick": v, "correct": int(v == human_side),
-                              "pair": name, "cond": cond, "item": i, "order": order}
+                              "pair": name, "cond": cond, "item": i + start, "order": order}
                     added += 1
                     if added % 10 == 0:
                         save(state)
