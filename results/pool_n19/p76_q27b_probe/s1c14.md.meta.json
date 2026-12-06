@@ -1,0 +1,11 @@
+{
+ "file": "s1c14.md",
+ "tag": "p76_q27b_probe",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "qwen-27b",
+ "temperature": 0.85,
+ "n_cjk": 223,
+ "seconds": 13.9,
+ "generated_at": "2026-12-06T11:15:52+0800"
+}
