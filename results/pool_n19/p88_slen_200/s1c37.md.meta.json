@@ -1,0 +1,11 @@
+{
+ "file": "s1c37.md",
+ "tag": "p88_slen_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,slen",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 551,
+ "seconds": 6.7,
+ "generated_at": "2026-12-06T13:53:57+0800"
+}
