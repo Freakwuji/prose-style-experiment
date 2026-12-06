@@ -36,7 +36,7 @@ VAR = {
     # 去掉动作起头，保留禁代词
     "B": "**下一拍的开头**：不要用实物名，**也不要用「他／她／它」**。",
 }
-NAME = {"A": "conn1hA", "B": "conn1hB", "g": "conn1g", "h": "conn1h"}
+NAME = {"A": "conn1hA", "B": "conn1hB", "g": "conn1g", "h": "conn1h", "s": "state"}
 
 
 def main() -> int:
@@ -47,7 +47,7 @@ def main() -> int:
 
     variant = opt("--variant", "A")
     if variant not in NAME:
-        raise SystemExit("--variant 只能是 A / B / g / h")
+        raise SystemExit("--variant 只能是 A / B / g / h / s")
     scene = int(opt("--scene", "3"))
     bf = Path(opt("--brief-file", "plans/458-题面-s3-第二题.txt"))
     if not bf.is_absolute():
@@ -80,7 +80,7 @@ def main() -> int:
         raise SystemExit("字数没进到 prompt 里")
     G.brief = lambda sc: text
     a, b = G.prompt_pair(scene, skel, EIGHT)
-    if b == base_b and target == "1200" and variant in VAR:
+    if b == base_b and target == "1200" and variant != "s":
         raise SystemExit("prompt 没变（题干注入失败？）")
     print("骨架 %s：prompt %d 字；正文 prompt %d 字（含 @@BEATS@@：%s）"
           % (skel, len(a), len(b), "@@BEATS@@" in b))
