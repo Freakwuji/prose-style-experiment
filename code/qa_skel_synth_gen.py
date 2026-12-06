@@ -56,6 +56,7 @@ def main() -> int:
     n = opt("--n", "120")
     tag = opt("--tag", "a_q4_s3_ch%s" % variant)
     head = opt("--head", "v1")
+    fill = opt("--fill", EIGHT)
 
     if variant in VAR:
         if ORIG not in G.SKEL["conn1h"]:
@@ -75,11 +76,11 @@ def main() -> int:
         G.HEAD = G.FILL_HEAD2 if head == "v2" else G.FILL_HEAD
         assert "全文约 %s 汉字" % target in G.HEAD
 
-    base_a, base_b = G.prompt_pair(scene, skel, EIGHT)
+    base_a, base_b = G.prompt_pair(scene, skel, fill)
     if target != "1200" and ("全文约 %s 汉字" % target) not in base_b:
         raise SystemExit("字数没进到 prompt 里")
     G.brief = lambda sc: text
-    a, b = G.prompt_pair(scene, skel, EIGHT)
+    a, b = G.prompt_pair(scene, skel, fill)
     if b == base_b and target == "1200" and variant != "s":
         raise SystemExit("prompt 没变（题干注入失败？）")
     print("骨架 %s：prompt %d 字；正文 prompt %d 字（含 @@BEATS@@：%s）"
@@ -91,7 +92,7 @@ def main() -> int:
         return 0
 
     A._lock_activity()                       # noqa: SLF001
-    sys.argv = ["gen_pool_n19.py", "--tag", tag, "--skel", skel, "--fill", EIGHT,
+    sys.argv = ["gen_pool_n19.py", "--tag", tag, "--skel", skel, "--fill", fill,
                 "--n", str(n), "--scenes", str(scene), "--head", head, "--workers", "2"]
     print("tag=%s n=%s scenes=%d skel=%s target=%s" % (tag, n, scene, skel, target))
     print("路由检查：%s" % __import__("program_r53").route())
