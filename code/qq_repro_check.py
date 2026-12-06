@@ -202,6 +202,42 @@ def metric_disp() -> dict:
     return {"n": len(Z), "sig": _sig(vals), "values": vals}
 
 
+def metric_disp13() -> dict:
+    """排列轴色散 S13（13 根 `h_band.axes` 轴，`plans/425/428/429` 的承重指标），2026-12-07 加入。
+
+    固定池 `p128_C`（nosim 试点）、固定 15 窗（按文件名排序取前 15，**不用随机**），
+    标准化基准用 `results/qq_arrange_human_base.json`（700 字人类窗，n=40 时算出的 mu/sd）。
+    检查：读正文 → 算 13 轴 → 标准化 → 两两距离 → 均值，整条链路跨进程是否稳定。
+    """
+    import sys
+    from pathlib import Path
+    import numpy as np
+    root = Path(__file__).resolve().parent.parent
+    sys.path.insert(0, str(root / "code"))
+    import h_band as HB
+    base = json.loads((root / "results" / "qq_arrange_human_base.json").read_text(encoding="utf-8"))
+    keys, mu, sd = base["axes"], np.array(base["mu"]), np.array(base["sd"])
+    fs = sorted((root / "results" / "pool_n19" / "p128_C").glob("s1c*.md"))[:15]
+    vecs = []
+    for f in fs:
+        txt = None
+        for enc in ("utf-8", "utf-8-sig", "gb18030", "utf-16"):
+            try:
+                txt = f.read_text(encoding=enc); break
+            except Exception:  # noqa: BLE001
+                continue
+        if txt is None:
+            continue
+        a = HB.axes(txt)
+        if a:
+            vecs.append([float(a[k]) for k in keys])
+    Z = (np.array(vecs, float) - mu) / sd
+    D = np.sqrt(((Z[:, None, :] - Z[None, :, :]) ** 2).sum(-1))
+    iu = np.triu_indices(len(Z), 1)
+    vals = [round(float(D[iu].mean()), 10)]
+    return {"n": len(Z), "sig": _sig(vals), "values": vals}
+
+
 def metric_self1() -> dict:
     """1-NN 自认率（`plans/392` 的承重指标），2026-12-07 加入。
 
@@ -270,7 +306,7 @@ def metric_deff() -> dict:
 
 METRICS = {"pct": metric_pct, "feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
            "sents": metric_sents, "bad": metric_bad, "l2": metric_l2,
-           "disp": metric_disp, "self1": metric_self1, "deff": metric_deff}
+           "disp": metric_disp, "disp13": metric_disp13, "self1": metric_self1, "deff": metric_deff}
 
 
 # ---------- 父子进程 ----------
