@@ -1,0 +1,2168 @@
+{
+ "records": {
+  "A|lean6|00|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|00|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|03|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|03|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|04|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|05|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|07|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|08|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|lean6|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|lean6|09|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|04|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|07|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "A|nosim|09|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "A|nosim|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|02|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|03|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|03|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|04|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|07|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|08|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|lean6|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|lean6|09|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|01|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "B|nosim|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "B|nosim|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|01|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|03|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|03|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|04|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|06|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|06|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|07|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|lean6|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|lean6|09|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|04|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|07|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|08|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "C|nosim|09|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "C|nosim|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|00|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|00|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|03|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|03|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|04|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|05|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|07|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|lean6|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|lean6|09|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|00|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|04|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|05|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|07|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "D|nosim|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "D|nosim|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|00|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|00|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|02|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|07|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|lean6|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|lean6|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|00|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|02|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|04|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|05|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|05|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|07|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|08|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "E|nosim|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "E|nosim|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|01|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|02|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|04|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|05|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|07|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|08|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|lean6|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|lean6|09|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|00|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|00|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|01|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|01|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|02|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|02|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|03|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|03|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|04|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|04|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|05|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|05|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|06|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|06|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|07|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|07|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|08|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|08|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM",
+   "model": "qwen-flash"
+  },
+  "F|nosim|09|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH",
+   "model": "qwen-flash"
+  },
+  "F|nosim|09|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM",
+   "model": "qwen-flash"
+  }
+ },
+ "meta": {
+  "model": "qwen-flash",
+  "n_item": 10
+ }
+}
