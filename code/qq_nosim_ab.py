@@ -19,7 +19,8 @@ import band_twoside as B  # noqa: E402
 POOL = ROOT / "results" / "pool_n19"
 PAIRS = [("A(93001)", "p140_L6c", "p128_C"),
          ("B(96001)", "p140_L6a", "p138_Cn"),
-         ("C(99201)", "p140_L6b", "p139_Cn")]
+         ("C(99201)", "p140_L6b", "p139_Cn"),
+         ("D(101201)", "p141_L6d", "p141_Nd")]
 AX7 = ["O3c", "O3", "S1", "C2", "C", "Bc", "ci"]
 WINF = ROOT / "results" / "qq_human_win_feats.json"
 LIU = ROOT / "results" / "qq_liu_win_feats.json"
@@ -108,3 +109,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

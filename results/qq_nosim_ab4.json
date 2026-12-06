@@ -1,0 +1,19 @@
+{
+ "n_pairs": 4,
+ "n": 17,
+ "n_boot": 4000,
+ "mean_d7": 0.346,
+ "ci": [
+  -0.198,
+  0.863
+ ],
+ "half_width": 0.531,
+ "includes_zero": true,
+ "all_pairs_positive": true,
+ "per_pair": {
+  "A": 0.098,
+  "B": 0.8,
+  "C": 0.15,
+  "D": 0.336
+ }
+}
