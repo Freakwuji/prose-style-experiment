@@ -1,0 +1,11 @@
+{
+ "file": "s1c27.md",
+ "tag": "p76_qwen_base_100",
+ "skel": "state",
+ "fill": "base",
+ "model": "qwen-flash",
+ "temperature": 0.85,
+ "n_cjk": 1048,
+ "seconds": 7.8,
+ "generated_at": "2026-12-06T11:32:08+0800"
+}
