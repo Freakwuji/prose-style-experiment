@@ -1,0 +1,579 @@
+{
+  "human": {
+    "clean": 76.7,
+    "strict": 42.6
+  },
+  "band": [
+    39.129999999999995,
+    78.25999999999999
+  ],
+  "rows": [
+    {
+      "tag": "a_p27_s3_base",
+      "n": 100,
+      "gate": 69.0,
+      "clean": 41.0,
+      "strict": 25.0,
+      "o3c": 48.45,
+      "len": 648.0
+    },
+    {
+      "tag": "a_p14_s4_dense4",
+      "n": 120,
+      "gate": 70.0,
+      "clean": 32.5,
+      "strict": 23.3,
+      "o3c": 46.1,
+      "len": 746.0
+    },
+    {
+      "tag": "a_p18_s3_null",
+      "n": 120,
+      "gate": 58.3,
+      "clean": 37.5,
+      "strict": 23.3,
+      "o3c": 46.3,
+      "len": 652.0
+    },
+    {
+      "tag": "a_p16_s4_null",
+      "n": 120,
+      "gate": 59.2,
+      "clean": 30.8,
+      "strict": 22.5,
+      "o3c": 43.6,
+      "len": 706.0
+    },
+    {
+      "tag": "a_p33b_s4_nodense",
+      "n": 120,
+      "gate": 70.0,
+      "clean": 34.2,
+      "strict": 20.8,
+      "o3c": 44.0,
+      "len": 706.0
+    },
+    {
+      "tag": "a_p18_s3_base",
+      "n": 120,
+      "gate": 60.0,
+      "clean": 27.5,
+      "strict": 20.0,
+      "o3c": 49.25,
+      "len": 674.0
+    },
+    {
+      "tag": "a_p16_s4_nohead",
+      "n": 120,
+      "gate": 58.3,
+      "clean": 29.2,
+      "strict": 19.2,
+      "o3c": 44.25,
+      "len": 690.0
+    },
+    {
+      "tag": "a_p18_s3_nodense",
+      "n": 120,
+      "gate": 54.2,
+      "clean": 31.7,
+      "strict": 19.2,
+      "o3c": 45.85,
+      "len": 862.0
+    },
+    {
+      "tag": "a_p14b_nodense",
+      "n": 120,
+      "gate": 59.2,
+      "clean": 31.7,
+      "strict": 18.3,
+      "o3c": 41.4,
+      "len": 735.0
+    },
+    {
+      "tag": "a_p33_s4_nodense",
+      "n": 120,
+      "gate": 60.8,
+      "clean": 31.7,
+      "strict": 18.3,
+      "o3c": 45.5,
+      "len": 646.0
+    },
+    {
+      "tag": "a_p24_s4_null",
+      "n": 120,
+      "gate": 62.5,
+      "clean": 24.2,
+      "strict": 16.7,
+      "o3c": 56.05,
+      "len": 676.0
+    },
+    {
+      "tag": "a_p31_s4_base",
+      "n": 120,
+      "gate": 39.2,
+      "clean": 23.3,
+      "strict": 15.8,
+      "o3c": 49.1,
+      "len": 564.0
+    },
+    {
+      "tag": "a_s4_long2_short2",
+      "n": 120,
+      "gate": 47.5,
+      "clean": 20.0,
+      "strict": 15.8,
+      "o3c": 51.45,
+      "len": 630.0
+    },
+    {
+      "tag": "a_p24_s4_d4",
+      "n": 120,
+      "gate": 66.7,
+      "clean": 28.3,
+      "strict": 15.0,
+      "o3c": 51.8,
+      "len": 654.0
+    },
+    {
+      "tag": "a_p25_s1_d4",
+      "n": 120,
+      "gate": 57.5,
+      "clean": 32.5,
+      "strict": 15.0,
+      "o3c": 37.4,
+      "len": 820.0
+    },
+    {
+      "tag": "a_p17_s2_base",
+      "n": 120,
+      "gate": 60.8,
+      "clean": 30.8,
+      "strict": 14.2,
+      "o3c": 38.4,
+      "len": 694.0
+    },
+    {
+      "tag": "a_p13_s4_base",
+      "n": 120,
+      "gate": 34.2,
+      "clean": 18.3,
+      "strict": 13.3,
+      "o3c": 52.65,
+      "len": 554.0
+    },
+    {
+      "tag": "a_p25_s1_null",
+      "n": 120,
+      "gate": 55.8,
+      "clean": 25.8,
+      "strict": 13.3,
+      "o3c": 36.45,
+      "len": 809.0
+    },
+    {
+      "tag": "a_p28_s4_d4base",
+      "n": 120,
+      "gate": 60.0,
+      "clean": 25.0,
+      "strict": 12.5,
+      "o3c": 55.1,
+      "len": 668.0
+    },
+    {
+      "tag": "a_p31_s4_null",
+      "n": 120,
+      "gate": 29.2,
+      "clean": 15.8,
+      "strict": 12.5,
+      "o3c": 49.5,
+      "len": 536.0
+    },
+    {
+      "tag": "a_p34_s1_e_rn",
+      "n": 120,
+      "gate": 50.8,
+      "clean": 30.0,
+      "strict": 12.5,
+      "o3c": 38.25,
+      "len": 639.0
+    },
+    {
+      "tag": "a_p14b_base",
+      "n": 120,
+      "gate": 31.7,
+      "clean": 17.5,
+      "strict": 11.7,
+      "o3c": 48.85,
+      "len": 545.0
+    },
+    {
+      "tag": "a_p32_s4_sq",
+      "n": 120,
+      "gate": 36.7,
+      "clean": 17.5,
+      "strict": 11.7,
+      "o3c": 48.1,
+      "len": 548.0
+    },
+    {
+      "tag": "a_p34_s1_base",
+      "n": 120,
+      "gate": 50.8,
+      "clean": 35.0,
+      "strict": 11.7,
+      "o3c": 35.75,
+      "len": 604.0
+    },
+    {
+      "tag": "a_p14b_null",
+      "n": 120,
+      "gate": 31.7,
+      "clean": 15.8,
+      "strict": 10.8,
+      "o3c": 50.55,
+      "len": 551.0
+    },
+    {
+      "tag": "a_p20_s1_null",
+      "n": 120,
+      "gate": 52.5,
+      "clean": 35.0,
+      "strict": 10.8,
+      "o3c": 36.7,
+      "len": 628.0
+    },
+    {
+      "tag": "a_p25_s1_nd",
+      "n": 120,
+      "gate": 47.5,
+      "clean": 32.5,
+      "strict": 10.8,
+      "o3c": 35.95,
+      "len": 629.0
+    },
+    {
+      "tag": "a_s4_long2",
+      "n": 120,
+      "gate": 39.2,
+      "clean": 16.7,
+      "strict": 10.8,
+      "o3c": 46.25,
+      "len": 569.0
+    },
+    {
+      "tag": "a_p13_s4_long2",
+      "n": 120,
+      "gate": 40.0,
+      "clean": 18.3,
+      "strict": 10.0,
+      "o3c": 47.65,
+      "len": 576.0
+    },
+    {
+      "tag": "a_p15_s1_base",
+      "n": 120,
+      "gate": 41.7,
+      "clean": 25.0,
+      "strict": 10.0,
+      "o3c": 35.05,
+      "len": 607.0
+    },
+    {
+      "tag": "a_p16_s4_nodense",
+      "n": 120,
+      "gate": 65.8,
+      "clean": 29.2,
+      "strict": 10.0,
+      "o3c": 42.8,
+      "len": 731.0
+    },
+    {
+      "tag": "a_p23_s1_rn",
+      "n": 120,
+      "gate": 65.8,
+      "clean": 42.5,
+      "strict": 10.0,
+      "o3c": 30.6,
+      "len": 810.0
+    },
+    {
+      "tag": "a_p24_s4_nd",
+      "n": 120,
+      "gate": 26.7,
+      "clean": 12.5,
+      "strict": 10.0,
+      "o3c": 50.4,
+      "len": 540.0
+    },
+    {
+      "tag": "a_p28_s4_d4_chk",
+      "n": 112,
+      "gate": 44.6,
+      "clean": 15.2,
+      "strict": 9.8,
+      "o3c": 53.85,
+      "len": 608.0
+    },
+    {
+      "tag": "a_p17_s2_nodense",
+      "n": 120,
+      "gate": 55.8,
+      "clean": 32.5,
+      "strict": 9.2,
+      "o3c": 30.95,
+      "len": 890.0
+    },
+    {
+      "tag": "a_p17_s2_null",
+      "n": 120,
+      "gate": 51.7,
+      "clean": 29.2,
+      "strict": 9.2,
+      "o3c": 42.6,
+      "len": 676.0
+    },
+    {
+      "tag": "a_p22_s1_ch2",
+      "n": 120,
+      "gate": 60.8,
+      "clean": 40.0,
+      "strict": 9.2,
+      "o3c": 33.65,
+      "len": 791.0
+    },
+    {
+      "tag": "a_p28_s4_nd_chk",
+      "n": 120,
+      "gate": 27.5,
+      "clean": 12.5,
+      "strict": 9.2,
+      "o3c": 50.9,
+      "len": 526.0
+    },
+    {
+      "tag": "a_p31_s4_only",
+      "n": 120,
+      "gate": 32.5,
+      "clean": 17.5,
+      "strict": 9.2,
+      "o3c": 49.4,
+      "len": 526.0
+    },
+    {
+      "tag": "a_p32_s4_base",
+      "n": 120,
+      "gate": 31.7,
+      "clean": 13.3,
+      "strict": 9.2,
+      "o3c": 49.8,
+      "len": 552.0
+    },
+    {
+      "tag": "a_p32_s4_null",
+      "n": 120,
+      "gate": 28.3,
+      "clean": 15.8,
+      "strict": 9.2,
+      "o3c": 49.35,
+      "len": 536.0
+    },
+    {
+      "tag": "a_p20_s1_base",
+      "n": 120,
+      "gate": 48.3,
+      "clean": 33.3,
+      "strict": 8.3,
+      "o3c": 36.0,
+      "len": 616.0
+    },
+    {
+      "tag": "a_p20_s1_nodense",
+      "n": 120,
+      "gate": 70.8,
+      "clean": 46.7,
+      "strict": 8.3,
+      "o3c": 30.25,
+      "len": 814.0
+    },
+    {
+      "tag": "a_p23_s1_base",
+      "n": 120,
+      "gate": 58.3,
+      "clean": 40.8,
+      "strict": 8.3,
+      "o3c": 27.45,
+      "len": 800.0
+    },
+    {
+      "tag": "a_head_v2_s1",
+      "n": 200,
+      "gate": 59.5,
+      "clean": 36.0,
+      "strict": 8.0,
+      "o3c": 27.5,
+      "len": 674.0
+    },
+    {
+      "tag": "a_p22_s1_null",
+      "n": 120,
+      "gate": 54.2,
+      "clean": 31.7,
+      "strict": 7.5,
+      "o3c": 26.1,
+      "len": 812.0
+    },
+    {
+      "tag": "a_p23_s1_null",
+      "n": 120,
+      "gate": 63.3,
+      "clean": 40.0,
+      "strict": 7.5,
+      "o3c": 28.95,
+      "len": 818.0
+    },
+    {
+      "tag": "a_p12_v1",
+      "n": 200,
+      "gate": 52.0,
+      "clean": 28.5,
+      "strict": 7.0,
+      "o3c": 35.1,
+      "len": 636.0
+    },
+    {
+      "tag": "a_p15_s1_null",
+      "n": 120,
+      "gate": 43.3,
+      "clean": 25.0,
+      "strict": 6.7,
+      "o3c": 35.55,
+      "len": 614.0
+    },
+    {
+      "tag": "a_p19_c1_null",
+      "n": 120,
+      "gate": 50.8,
+      "clean": 28.3,
+      "strict": 6.7,
+      "o3c": 33.65,
+      "len": 610.0
+    },
+    {
+      "tag": "a_p21_s1_nd",
+      "n": 120,
+      "gate": 57.5,
+      "clean": 39.2,
+      "strict": 6.7,
+      "o3c": 28.65,
+      "len": 794.0
+    },
+    {
+      "tag": "a_p21_s1_tight",
+      "n": 120,
+      "gate": 60.8,
+      "clean": 40.0,
+      "strict": 6.7,
+      "o3c": 29.0,
+      "len": 795.0
+    },
+    {
+      "tag": "a_p22_s1_base",
+      "n": 120,
+      "gate": 54.2,
+      "clean": 34.2,
+      "strict": 6.7,
+      "o3c": 29.1,
+      "len": 833.0
+    },
+    {
+      "tag": "a_p28_s4_null",
+      "n": 120,
+      "gate": 30.8,
+      "clean": 10.0,
+      "strict": 6.7,
+      "o3c": 47.6,
+      "len": 533.0
+    },
+    {
+      "tag": "a_p11_v2_charhookz",
+      "n": 200,
+      "gate": 58.5,
+      "clean": 37.0,
+      "strict": 6.5,
+      "o3c": 28.55,
+      "len": 685.0
+    },
+    {
+      "tag": "a_p12_v2",
+      "n": 200,
+      "gate": 58.0,
+      "clean": 39.5,
+      "strict": 6.5,
+      "o3c": 29.65,
+      "len": 668.0
+    },
+    {
+      "tag": "a_p19_c1_base",
+      "n": 120,
+      "gate": 46.7,
+      "clean": 28.3,
+      "strict": 5.8,
+      "o3c": 33.6,
+      "len": 602.0
+    },
+    {
+      "tag": "a_p9_v2_inword",
+      "n": 200,
+      "gate": 52.0,
+      "clean": 30.0,
+      "strict": 5.5,
+      "o3c": 29.05,
+      "len": 684.0
+    },
+    {
+      "tag": "a_p9_v2_inword_xOFFICIAL",
+      "n": 200,
+      "gate": 51.0,
+      "clean": 35.5,
+      "strict": 5.0,
+      "o3c": 29.35,
+      "len": 644.0
+    },
+    {
+      "tag": "a_p15_s1_nodense",
+      "n": 120,
+      "gate": 61.7,
+      "clean": 42.5,
+      "strict": 4.2,
+      "o3c": 29.25,
+      "len": 812.0
+    },
+    {
+      "tag": "a_p28_s4_base",
+      "n": 120,
+      "gate": 31.7,
+      "clean": 10.8,
+      "strict": 4.2,
+      "o3c": 47.2,
+      "len": 547.0
+    },
+    {
+      "tag": "a_p21_s1_null",
+      "n": 120,
+      "gate": 50.8,
+      "clean": 33.3,
+      "strict": 3.3,
+      "o3c": 27.2,
+      "len": 847.0
+    },
+    {
+      "tag": "a_p19_c1_nodense",
+      "n": 120,
+      "gate": 55.8,
+      "clean": 33.3,
+      "strict": 2.5,
+      "o3c": 24.65,
+      "len": 829.0
+    }
+  ]
+}
