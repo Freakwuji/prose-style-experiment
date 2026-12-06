@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """只读 `results/qa_arm_features.json`（不碰生成语料）复算已知数字，证明该导出**充分**。
 
 用途：接手方克隆仓库后，不必拿到 `results/pool_n19/a_*` 也能重算全部中位数/率/MDE。
@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import json
+import math
 import statistics as st
 import sys
 from pathlib import Path
@@ -18,6 +19,21 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 H_O3C = 55.9
 LO, HI = 0.7 * H_O3C, 1.4 * H_O3C
+
+
+def _wilson(k, n, z=1.96):
+    """Wilson 区间（与 qa_config_replicates.py / qa_rate_diff.py 同口径）。
+    不用 Wald：n=558、p=0.226 时两者差 0.2pp，混用会让同一个数出现两个 CI。"""
+    p = k / n
+    d = 1 + z * z / n
+    c = p + z * z / (2 * n)
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return 100 * (c - h) / d, 100 * (c + h) / d
+
+
+def _strict(d):
+    """单篇是否过三档严格判据（d 为字段名→值）。"""
+    return 600 <= d["len"] <= 900 and d["C3"] == 0 and LO <= d["O3c"] <= HI
 
 
 def rates(rows, F):
@@ -87,9 +103,68 @@ def main() -> int:
         ok &= same
         print("  %-22s 复算 %6.2f  实测 %6.2f  %s" % (tag, med, exp, "✅" if same else "❌"))
 
-    print("\n结论：%s" % ("✅ 导出的 JSON 足以脱离语料复算全部分析量" if ok else "❌ 有不一致，导出不充分"))
+    # ── 今日（12-06）新增结论的检查点，全部只用导出 JSON 复算 ──
+    print("\n今日新增结论检查点（plans/350/351/352）")
+
+    # 350：场景 3 的 8 键 E 六次重复合并 = 22.6%[19.3,26.2]
+    E = "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2"
+    s3 = []
+    for tag, arm in arms.items():
+        m = arm.get("meta") or {}
+        if m.get("scene_file") == 3 and m.get("fill") == E and "v1" not in tag and "v2" not in tag:
+            s3.append((tag, arm["rows"]))
+    if s3:
+        k = sum(sum(1 for r in rows if _strict(dict(zip(F, r)))) for _, rows in s3)
+        nn = sum(len(rows) for _, rows in s3)
+        p = 100 * k / nn
+        lo, hi = _wilson(k, nn)
+        same = abs(p - 22.6) <= 0.05 and nn == 558
+        ok &= same
+        print("  场景3×E 合并严格 %.1f%% [%.1f,%.1f]（%d 臂 %d 篇）  期望 22.6[19.3,26.2]/558 篇  %s"
+              % (p, lo, hi, len(s3), nn, "✅" if same else "❌"))
+
+    # 351：四终点漂移词典的 Q 值（只复核最大那两个）
+    print("  351 的 Cochran Q（场景3 干净稿、场景4 严格）")
+    for sc, fill, key_name, exp_q in ((3, E, "clean", 11.3), (4, E, "strict", 13.0)):
+        vals = []
+        for tag, arm in arms.items():
+            m = arm.get("meta") or {}
+            if m.get("scene_file") == sc and m.get("fill") == fill and "v1" not in tag and "v2" not in tag:
+                rec = [dict(zip(F, r)) for r in arm["rows"]]
+                if key_name == "clean":
+                    c = sum(1 for r in rec if 600 <= r["len"] <= 900 and r["C3"] == 0)
+                else:
+                    c = sum(1 for r in rec if _strict(r))
+                vals.append((c, len(rec)))
+        if len(vals) >= 2:
+            K = sum(c for c, _ in vals)
+            N = sum(n for _, n in vals)
+            P = K / N
+            Q = sum(n * (c / n - P) ** 2 for c, n in vals) / (P * (1 - P)) if 0 < P < 1 else 0.0
+            df = len(vals) - 1
+            ok &= abs(Q - exp_q) <= 0.15
+            print("    %s 场景%d %-5s Q=%5.2f（df=%d）期望 %.1f  %s"
+                  % (key_name, sc, "", Q, df, exp_q, "✅" if abs(Q - exp_q) <= 0.15 else "❌"))
+
+    # 352：场景 4 含 dense 的 <600% = 66.1%
+    low = tot = 0
+    for tag, arm in arms.items():
+        m = arm.get("meta") or {}
+        if m.get("scene_file") == 4 and m.get("fill") == E and "v1" not in tag and "v2" not in tag:
+            for r in arm["rows"]:
+                tot += 1
+                if dict(zip(F, r))["len"] < 600:
+                    low += 1
+    if tot:
+        pct = 100 * low / tot
+        ok &= abs(pct - 66.1) <= 0.15
+        print("  场景4×E 的 <600 占比 %.1f%%（%d/%d）  期望 66.1%%  %s"
+              % (pct, low, tot, "✅" if abs(pct - 66.1) <= 0.15 else "❌"))
+
+    print("\n结论：%s" % ("✅ 导出的 JSON 足以脱离语料复算全部分析量（含今日新增结论）" if ok else "❌ 有不一致，导出不充分"))
     return 0 if ok else 1
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
