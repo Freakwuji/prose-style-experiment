@@ -39,6 +39,7 @@ def main() -> int:
     tag = opt("--tag", "a_q2_s1_%s_c3" % target)
     head = opt("--head", "v1")
     skel = opt("--skel", "state")
+    guard = opt("--guard", C3LINE)
 
     text = bf.read_text(encoding="utf-8").strip()
 
@@ -55,10 +56,12 @@ def main() -> int:
     anchor = "【形式要求】\n"
     if anchor not in G.FILL_HEAD:
         raise SystemExit("找不到锚点：%r" % anchor)
-    if "%" in C3LINE:
-        raise SystemExit("C3LINE 不能含 %%（FILL_HEAD 是格式串）")
-    G.FILL_HEAD = G.FILL_HEAD.replace(anchor, anchor + C3LINE, 1)
-    if C3LINE.strip() not in G.FILL_HEAD:
+    if "%" in guard:
+        raise SystemExit("guard 不能含 %%（FILL_HEAD 是格式串）")
+    if not guard.endswith("\n"):
+        guard = guard + "\n"
+    G.FILL_HEAD = G.FILL_HEAD.replace(anchor, anchor + guard, 1)
+    if guard.strip() not in G.FILL_HEAD:
         raise SystemExit("抑制句插入失败")
 
     # 3) 题干（先重绑 HEAD：`HEAD = FILL_HEAD` 在 import 时已绑定，不打补丁前检查会看不到抑制句）
@@ -68,13 +71,13 @@ def main() -> int:
     b = G.prompt_pair(scene, skel, EIGHT)[1]
     if b == base_b:
         raise SystemExit("题干注入后 prompt 没变")
-    if C3LINE.strip() not in b:
+    if guard.strip() not in b:
         raise SystemExit("抑制句没进 prompt")
 
     A._lock_activity()                       # noqa: SLF001
     sys.argv = ["gen_pool_n19.py", "--tag", tag, "--skel", skel, "--fill", EIGHT,
                 "--n", str(n), "--scenes", str(scene), "--head", head, "--workers", "2"]
-    print("长度=%s；已插抑制句 %d 字" % (new, len(C3LINE)))
+    print("长度=%s；已插抑制句 %d 字：%s" % (new, len(guard), guard.strip()[:40]))
     print("tag=%s n=%s scenes=%d head=%s" % (tag, n, scene, head))
     print("路由检查：%s" % __import__("program_r53").route())
     return G.main()
