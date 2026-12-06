@@ -1,0 +1,11 @@
+{
+ "file": "s1c83.md",
+ "tag": "p70_state_200",
+ "skel": "state",
+ "fill": "base",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 650,
+ "seconds": 6.0,
+ "generated_at": "2026-12-06T08:16:22+0800"
+}
