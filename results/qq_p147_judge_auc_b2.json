@@ -1,0 +1,3848 @@
+{
+ "records": {
+  "A|lean6|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH"
+  },
+  "A|lean6|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM"
+  },
+  "A|lean6|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH"
+  },
+  "A|lean6|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM"
+  },
+  "A|lean6|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH"
+  },
+  "A|lean6|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM"
+  },
+  "A|lean6|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH"
+  },
+  "A|lean6|23|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM"
+  },
+  "A|lean6|24|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH"
+  },
+  "A|lean6|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM"
+  },
+  "A|lean6|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH"
+  },
+  "A|lean6|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM"
+  },
+  "A|lean6|26|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH"
+  },
+  "A|lean6|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM"
+  },
+  "A|lean6|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH"
+  },
+  "A|lean6|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM"
+  },
+  "A|lean6|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH"
+  },
+  "A|lean6|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM"
+  },
+  "A|lean6|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH"
+  },
+  "A|lean6|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM"
+  },
+  "A|lean6|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 10,
+   "order": "MH"
+  },
+  "A|lean6|30|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 10,
+   "order": "HM"
+  },
+  "A|lean6|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 11,
+   "order": "MH"
+  },
+  "A|lean6|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 11,
+   "order": "HM"
+  },
+  "A|lean6|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 12,
+   "order": "MH"
+  },
+  "A|lean6|32|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 12,
+   "order": "HM"
+  },
+  "A|lean6|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 13,
+   "order": "MH"
+  },
+  "A|lean6|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 13,
+   "order": "HM"
+  },
+  "A|lean6|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 14,
+   "order": "MH"
+  },
+  "A|lean6|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 14,
+   "order": "HM"
+  },
+  "A|lean6|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 15,
+   "order": "MH"
+  },
+  "A|lean6|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 15,
+   "order": "HM"
+  },
+  "A|lean6|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 16,
+   "order": "MH"
+  },
+  "A|lean6|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 16,
+   "order": "HM"
+  },
+  "A|lean6|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 17,
+   "order": "MH"
+  },
+  "A|lean6|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 17,
+   "order": "HM"
+  },
+  "A|lean6|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 18,
+   "order": "MH"
+  },
+  "A|lean6|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 18,
+   "order": "HM"
+  },
+  "A|lean6|39|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 19,
+   "order": "MH"
+  },
+  "A|lean6|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "lean6",
+   "item": 19,
+   "order": "HM"
+  },
+  "A|nosim|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH"
+  },
+  "A|nosim|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM"
+  },
+  "A|nosim|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH"
+  },
+  "A|nosim|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM"
+  },
+  "A|nosim|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH"
+  },
+  "A|nosim|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM"
+  },
+  "A|nosim|23|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH"
+  },
+  "A|nosim|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM"
+  },
+  "A|nosim|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH"
+  },
+  "A|nosim|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM"
+  },
+  "A|nosim|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH"
+  },
+  "A|nosim|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM"
+  },
+  "A|nosim|26|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH"
+  },
+  "A|nosim|26|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM"
+  },
+  "A|nosim|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH"
+  },
+  "A|nosim|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM"
+  },
+  "A|nosim|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH"
+  },
+  "A|nosim|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM"
+  },
+  "A|nosim|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH"
+  },
+  "A|nosim|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM"
+  },
+  "A|nosim|30|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 10,
+   "order": "MH"
+  },
+  "A|nosim|30|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 10,
+   "order": "HM"
+  },
+  "A|nosim|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 11,
+   "order": "MH"
+  },
+  "A|nosim|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 11,
+   "order": "HM"
+  },
+  "A|nosim|32|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 12,
+   "order": "MH"
+  },
+  "A|nosim|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 12,
+   "order": "HM"
+  },
+  "A|nosim|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 13,
+   "order": "MH"
+  },
+  "A|nosim|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 13,
+   "order": "HM"
+  },
+  "A|nosim|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 14,
+   "order": "MH"
+  },
+  "A|nosim|34|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 14,
+   "order": "HM"
+  },
+  "A|nosim|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 15,
+   "order": "MH"
+  },
+  "A|nosim|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 15,
+   "order": "HM"
+  },
+  "A|nosim|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 16,
+   "order": "MH"
+  },
+  "A|nosim|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 16,
+   "order": "HM"
+  },
+  "A|nosim|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 17,
+   "order": "MH"
+  },
+  "A|nosim|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 17,
+   "order": "HM"
+  },
+  "A|nosim|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 18,
+   "order": "MH"
+  },
+  "A|nosim|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 18,
+   "order": "HM"
+  },
+  "A|nosim|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 19,
+   "order": "MH"
+  },
+  "A|nosim|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "cond": "nosim",
+   "item": 19,
+   "order": "HM"
+  },
+  "B|lean6|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH"
+  },
+  "B|lean6|20|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM"
+  },
+  "B|lean6|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH"
+  },
+  "B|lean6|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM"
+  },
+  "B|lean6|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH"
+  },
+  "B|lean6|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM"
+  },
+  "B|lean6|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH"
+  },
+  "B|lean6|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM"
+  },
+  "B|lean6|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH"
+  },
+  "B|lean6|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM"
+  },
+  "B|lean6|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH"
+  },
+  "B|lean6|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM"
+  },
+  "B|lean6|26|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH"
+  },
+  "B|lean6|26|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM"
+  },
+  "B|lean6|27|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH"
+  },
+  "B|lean6|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM"
+  },
+  "B|lean6|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH"
+  },
+  "B|lean6|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM"
+  },
+  "B|lean6|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH"
+  },
+  "B|lean6|29|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM"
+  },
+  "B|lean6|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 10,
+   "order": "MH"
+  },
+  "B|lean6|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 10,
+   "order": "HM"
+  },
+  "B|lean6|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 11,
+   "order": "MH"
+  },
+  "B|lean6|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 11,
+   "order": "HM"
+  },
+  "B|lean6|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 12,
+   "order": "MH"
+  },
+  "B|lean6|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 12,
+   "order": "HM"
+  },
+  "B|lean6|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 13,
+   "order": "MH"
+  },
+  "B|lean6|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 13,
+   "order": "HM"
+  },
+  "B|lean6|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 14,
+   "order": "MH"
+  },
+  "B|lean6|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 14,
+   "order": "HM"
+  },
+  "B|lean6|35|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 15,
+   "order": "MH"
+  },
+  "B|lean6|35|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 15,
+   "order": "HM"
+  },
+  "B|lean6|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 16,
+   "order": "MH"
+  },
+  "B|lean6|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 16,
+   "order": "HM"
+  },
+  "B|lean6|37|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 17,
+   "order": "MH"
+  },
+  "B|lean6|37|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 17,
+   "order": "HM"
+  },
+  "B|lean6|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 18,
+   "order": "MH"
+  },
+  "B|lean6|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 18,
+   "order": "HM"
+  },
+  "B|lean6|39|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 19,
+   "order": "MH"
+  },
+  "B|lean6|39|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "lean6",
+   "item": 19,
+   "order": "HM"
+  },
+  "B|nosim|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH"
+  },
+  "B|nosim|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM"
+  },
+  "B|nosim|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH"
+  },
+  "B|nosim|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM"
+  },
+  "B|nosim|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH"
+  },
+  "B|nosim|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM"
+  },
+  "B|nosim|23|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH"
+  },
+  "B|nosim|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM"
+  },
+  "B|nosim|24|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH"
+  },
+  "B|nosim|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM"
+  },
+  "B|nosim|25|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH"
+  },
+  "B|nosim|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM"
+  },
+  "B|nosim|26|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH"
+  },
+  "B|nosim|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM"
+  },
+  "B|nosim|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH"
+  },
+  "B|nosim|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM"
+  },
+  "B|nosim|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH"
+  },
+  "B|nosim|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM"
+  },
+  "B|nosim|29|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH"
+  },
+  "B|nosim|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM"
+  },
+  "B|nosim|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 10,
+   "order": "MH"
+  },
+  "B|nosim|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 10,
+   "order": "HM"
+  },
+  "B|nosim|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 11,
+   "order": "MH"
+  },
+  "B|nosim|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 11,
+   "order": "HM"
+  },
+  "B|nosim|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 12,
+   "order": "MH"
+  },
+  "B|nosim|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 12,
+   "order": "HM"
+  },
+  "B|nosim|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 13,
+   "order": "MH"
+  },
+  "B|nosim|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 13,
+   "order": "HM"
+  },
+  "B|nosim|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 14,
+   "order": "MH"
+  },
+  "B|nosim|34|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 14,
+   "order": "HM"
+  },
+  "B|nosim|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 15,
+   "order": "MH"
+  },
+  "B|nosim|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 15,
+   "order": "HM"
+  },
+  "B|nosim|36|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 16,
+   "order": "MH"
+  },
+  "B|nosim|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 16,
+   "order": "HM"
+  },
+  "B|nosim|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 17,
+   "order": "MH"
+  },
+  "B|nosim|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 17,
+   "order": "HM"
+  },
+  "B|nosim|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 18,
+   "order": "MH"
+  },
+  "B|nosim|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 18,
+   "order": "HM"
+  },
+  "B|nosim|39|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 19,
+   "order": "MH"
+  },
+  "B|nosim|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "cond": "nosim",
+   "item": 19,
+   "order": "HM"
+  },
+  "C|lean6|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH"
+  },
+  "C|lean6|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM"
+  },
+  "C|lean6|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH"
+  },
+  "C|lean6|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM"
+  },
+  "C|lean6|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH"
+  },
+  "C|lean6|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM"
+  },
+  "C|lean6|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH"
+  },
+  "C|lean6|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM"
+  },
+  "C|lean6|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH"
+  },
+  "C|lean6|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM"
+  },
+  "C|lean6|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH"
+  },
+  "C|lean6|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM"
+  },
+  "C|lean6|26|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH"
+  },
+  "C|lean6|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM"
+  },
+  "C|lean6|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH"
+  },
+  "C|lean6|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM"
+  },
+  "C|lean6|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH"
+  },
+  "C|lean6|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM"
+  },
+  "C|lean6|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH"
+  },
+  "C|lean6|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM"
+  },
+  "C|lean6|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 10,
+   "order": "MH"
+  },
+  "C|lean6|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 10,
+   "order": "HM"
+  },
+  "C|lean6|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 11,
+   "order": "MH"
+  },
+  "C|lean6|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 11,
+   "order": "HM"
+  },
+  "C|lean6|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 12,
+   "order": "MH"
+  },
+  "C|lean6|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 12,
+   "order": "HM"
+  },
+  "C|lean6|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 13,
+   "order": "MH"
+  },
+  "C|lean6|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 13,
+   "order": "HM"
+  },
+  "C|lean6|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 14,
+   "order": "MH"
+  },
+  "C|lean6|34|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 14,
+   "order": "HM"
+  },
+  "C|lean6|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 15,
+   "order": "MH"
+  },
+  "C|lean6|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 15,
+   "order": "HM"
+  },
+  "C|lean6|36|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 16,
+   "order": "MH"
+  },
+  "C|lean6|36|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 16,
+   "order": "HM"
+  },
+  "C|lean6|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 17,
+   "order": "MH"
+  },
+  "C|lean6|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 17,
+   "order": "HM"
+  },
+  "C|lean6|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 18,
+   "order": "MH"
+  },
+  "C|lean6|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 18,
+   "order": "HM"
+  },
+  "C|lean6|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 19,
+   "order": "MH"
+  },
+  "C|lean6|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "lean6",
+   "item": 19,
+   "order": "HM"
+  },
+  "C|nosim|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH"
+  },
+  "C|nosim|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM"
+  },
+  "C|nosim|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH"
+  },
+  "C|nosim|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM"
+  },
+  "C|nosim|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH"
+  },
+  "C|nosim|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM"
+  },
+  "C|nosim|23|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH"
+  },
+  "C|nosim|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM"
+  },
+  "C|nosim|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH"
+  },
+  "C|nosim|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM"
+  },
+  "C|nosim|25|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH"
+  },
+  "C|nosim|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM"
+  },
+  "C|nosim|26|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH"
+  },
+  "C|nosim|26|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM"
+  },
+  "C|nosim|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH"
+  },
+  "C|nosim|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM"
+  },
+  "C|nosim|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH"
+  },
+  "C|nosim|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM"
+  },
+  "C|nosim|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH"
+  },
+  "C|nosim|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM"
+  },
+  "C|nosim|30|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 10,
+   "order": "MH"
+  },
+  "C|nosim|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 10,
+   "order": "HM"
+  },
+  "C|nosim|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 11,
+   "order": "MH"
+  },
+  "C|nosim|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 11,
+   "order": "HM"
+  },
+  "C|nosim|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 12,
+   "order": "MH"
+  },
+  "C|nosim|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 12,
+   "order": "HM"
+  },
+  "C|nosim|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 13,
+   "order": "MH"
+  },
+  "C|nosim|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 13,
+   "order": "HM"
+  },
+  "C|nosim|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 14,
+   "order": "MH"
+  },
+  "C|nosim|34|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 14,
+   "order": "HM"
+  },
+  "C|nosim|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 15,
+   "order": "MH"
+  },
+  "C|nosim|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 15,
+   "order": "HM"
+  },
+  "C|nosim|36|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 16,
+   "order": "MH"
+  },
+  "C|nosim|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 16,
+   "order": "HM"
+  },
+  "C|nosim|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 17,
+   "order": "MH"
+  },
+  "C|nosim|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 17,
+   "order": "HM"
+  },
+  "C|nosim|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 18,
+   "order": "MH"
+  },
+  "C|nosim|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 18,
+   "order": "HM"
+  },
+  "C|nosim|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 19,
+   "order": "MH"
+  },
+  "C|nosim|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "cond": "nosim",
+   "item": 19,
+   "order": "HM"
+  },
+  "D|lean6|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH"
+  },
+  "D|lean6|20|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM"
+  },
+  "D|lean6|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH"
+  },
+  "D|lean6|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM"
+  },
+  "D|lean6|22|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH"
+  },
+  "D|lean6|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM"
+  },
+  "D|lean6|23|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH"
+  },
+  "D|lean6|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM"
+  },
+  "D|lean6|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH"
+  },
+  "D|lean6|24|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM"
+  },
+  "D|lean6|25|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH"
+  },
+  "D|lean6|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM"
+  },
+  "D|lean6|26|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH"
+  },
+  "D|lean6|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM"
+  },
+  "D|lean6|27|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH"
+  },
+  "D|lean6|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM"
+  },
+  "D|lean6|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH"
+  },
+  "D|lean6|28|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM"
+  },
+  "D|lean6|29|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH"
+  },
+  "D|lean6|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM"
+  },
+  "D|lean6|30|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 10,
+   "order": "MH"
+  },
+  "D|lean6|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 10,
+   "order": "HM"
+  },
+  "D|lean6|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 11,
+   "order": "MH"
+  },
+  "D|lean6|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 11,
+   "order": "HM"
+  },
+  "D|lean6|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 12,
+   "order": "MH"
+  },
+  "D|lean6|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 12,
+   "order": "HM"
+  },
+  "D|lean6|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 13,
+   "order": "MH"
+  },
+  "D|lean6|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 13,
+   "order": "HM"
+  },
+  "D|lean6|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 14,
+   "order": "MH"
+  },
+  "D|lean6|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 14,
+   "order": "HM"
+  },
+  "D|lean6|35|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 15,
+   "order": "MH"
+  },
+  "D|lean6|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 15,
+   "order": "HM"
+  },
+  "D|lean6|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 16,
+   "order": "MH"
+  },
+  "D|lean6|36|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 16,
+   "order": "HM"
+  },
+  "D|lean6|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 17,
+   "order": "MH"
+  },
+  "D|lean6|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 17,
+   "order": "HM"
+  },
+  "D|lean6|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 18,
+   "order": "MH"
+  },
+  "D|lean6|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 18,
+   "order": "HM"
+  },
+  "D|lean6|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 19,
+   "order": "MH"
+  },
+  "D|lean6|39|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "lean6",
+   "item": 19,
+   "order": "HM"
+  },
+  "D|nosim|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH"
+  },
+  "D|nosim|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM"
+  },
+  "D|nosim|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH"
+  },
+  "D|nosim|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM"
+  },
+  "D|nosim|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH"
+  },
+  "D|nosim|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM"
+  },
+  "D|nosim|23|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH"
+  },
+  "D|nosim|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM"
+  },
+  "D|nosim|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH"
+  },
+  "D|nosim|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM"
+  },
+  "D|nosim|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH"
+  },
+  "D|nosim|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM"
+  },
+  "D|nosim|26|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH"
+  },
+  "D|nosim|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM"
+  },
+  "D|nosim|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH"
+  },
+  "D|nosim|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM"
+  },
+  "D|nosim|28|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH"
+  },
+  "D|nosim|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM"
+  },
+  "D|nosim|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH"
+  },
+  "D|nosim|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM"
+  },
+  "D|nosim|30|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 10,
+   "order": "MH"
+  },
+  "D|nosim|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 10,
+   "order": "HM"
+  },
+  "D|nosim|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 11,
+   "order": "MH"
+  },
+  "D|nosim|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 11,
+   "order": "HM"
+  },
+  "D|nosim|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 12,
+   "order": "MH"
+  },
+  "D|nosim|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 12,
+   "order": "HM"
+  },
+  "D|nosim|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 13,
+   "order": "MH"
+  },
+  "D|nosim|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 13,
+   "order": "HM"
+  },
+  "D|nosim|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 14,
+   "order": "MH"
+  },
+  "D|nosim|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 14,
+   "order": "HM"
+  },
+  "D|nosim|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 15,
+   "order": "MH"
+  },
+  "D|nosim|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 15,
+   "order": "HM"
+  },
+  "D|nosim|36|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 16,
+   "order": "MH"
+  },
+  "D|nosim|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 16,
+   "order": "HM"
+  },
+  "D|nosim|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 17,
+   "order": "MH"
+  },
+  "D|nosim|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 17,
+   "order": "HM"
+  },
+  "D|nosim|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 18,
+   "order": "MH"
+  },
+  "D|nosim|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 18,
+   "order": "HM"
+  },
+  "D|nosim|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 19,
+   "order": "MH"
+  },
+  "D|nosim|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "cond": "nosim",
+   "item": 19,
+   "order": "HM"
+  },
+  "E|lean6|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH"
+  },
+  "E|lean6|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM"
+  },
+  "E|lean6|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH"
+  },
+  "E|lean6|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM"
+  },
+  "E|lean6|22|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH"
+  },
+  "E|lean6|22|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM"
+  },
+  "E|lean6|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH"
+  },
+  "E|lean6|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM"
+  },
+  "E|lean6|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH"
+  },
+  "E|lean6|24|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM"
+  },
+  "E|lean6|25|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH"
+  },
+  "E|lean6|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM"
+  },
+  "E|lean6|26|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH"
+  },
+  "E|lean6|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM"
+  },
+  "E|lean6|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH"
+  },
+  "E|lean6|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM"
+  },
+  "E|lean6|28|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH"
+  },
+  "E|lean6|28|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM"
+  },
+  "E|lean6|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH"
+  },
+  "E|lean6|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM"
+  },
+  "E|lean6|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 10,
+   "order": "MH"
+  },
+  "E|lean6|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 10,
+   "order": "HM"
+  },
+  "E|lean6|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 11,
+   "order": "MH"
+  },
+  "E|lean6|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 11,
+   "order": "HM"
+  },
+  "E|lean6|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 12,
+   "order": "MH"
+  },
+  "E|lean6|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 12,
+   "order": "HM"
+  },
+  "E|lean6|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 13,
+   "order": "MH"
+  },
+  "E|lean6|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 13,
+   "order": "HM"
+  },
+  "E|lean6|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 14,
+   "order": "MH"
+  },
+  "E|lean6|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 14,
+   "order": "HM"
+  },
+  "E|lean6|35|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 15,
+   "order": "MH"
+  },
+  "E|lean6|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 15,
+   "order": "HM"
+  },
+  "E|lean6|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 16,
+   "order": "MH"
+  },
+  "E|lean6|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 16,
+   "order": "HM"
+  },
+  "E|lean6|37|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 17,
+   "order": "MH"
+  },
+  "E|lean6|37|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 17,
+   "order": "HM"
+  },
+  "E|lean6|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 18,
+   "order": "MH"
+  },
+  "E|lean6|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 18,
+   "order": "HM"
+  },
+  "E|lean6|39|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 19,
+   "order": "MH"
+  },
+  "E|lean6|39|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "lean6",
+   "item": 19,
+   "order": "HM"
+  },
+  "E|nosim|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH"
+  },
+  "E|nosim|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM"
+  },
+  "E|nosim|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH"
+  },
+  "E|nosim|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM"
+  },
+  "E|nosim|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH"
+  },
+  "E|nosim|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM"
+  },
+  "E|nosim|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH"
+  },
+  "E|nosim|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM"
+  },
+  "E|nosim|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH"
+  },
+  "E|nosim|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM"
+  },
+  "E|nosim|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH"
+  },
+  "E|nosim|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM"
+  },
+  "E|nosim|26|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH"
+  },
+  "E|nosim|26|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM"
+  },
+  "E|nosim|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH"
+  },
+  "E|nosim|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM"
+  },
+  "E|nosim|28|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH"
+  },
+  "E|nosim|28|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM"
+  },
+  "E|nosim|29|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH"
+  },
+  "E|nosim|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM"
+  },
+  "E|nosim|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 10,
+   "order": "MH"
+  },
+  "E|nosim|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 10,
+   "order": "HM"
+  },
+  "E|nosim|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 11,
+   "order": "MH"
+  },
+  "E|nosim|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 11,
+   "order": "HM"
+  },
+  "E|nosim|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 12,
+   "order": "MH"
+  },
+  "E|nosim|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 12,
+   "order": "HM"
+  },
+  "E|nosim|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 13,
+   "order": "MH"
+  },
+  "E|nosim|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 13,
+   "order": "HM"
+  },
+  "E|nosim|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 14,
+   "order": "MH"
+  },
+  "E|nosim|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 14,
+   "order": "HM"
+  },
+  "E|nosim|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 15,
+   "order": "MH"
+  },
+  "E|nosim|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 15,
+   "order": "HM"
+  },
+  "E|nosim|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 16,
+   "order": "MH"
+  },
+  "E|nosim|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 16,
+   "order": "HM"
+  },
+  "E|nosim|37|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 17,
+   "order": "MH"
+  },
+  "E|nosim|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 17,
+   "order": "HM"
+  },
+  "E|nosim|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 18,
+   "order": "MH"
+  },
+  "E|nosim|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 18,
+   "order": "HM"
+  },
+  "E|nosim|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 19,
+   "order": "MH"
+  },
+  "E|nosim|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "cond": "nosim",
+   "item": 19,
+   "order": "HM"
+  },
+  "F|lean6|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 0,
+   "order": "MH"
+  },
+  "F|lean6|20|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 0,
+   "order": "HM"
+  },
+  "F|lean6|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 1,
+   "order": "MH"
+  },
+  "F|lean6|21|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 1,
+   "order": "HM"
+  },
+  "F|lean6|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 2,
+   "order": "MH"
+  },
+  "F|lean6|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 2,
+   "order": "HM"
+  },
+  "F|lean6|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 3,
+   "order": "MH"
+  },
+  "F|lean6|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 3,
+   "order": "HM"
+  },
+  "F|lean6|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 4,
+   "order": "MH"
+  },
+  "F|lean6|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 4,
+   "order": "HM"
+  },
+  "F|lean6|25|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 5,
+   "order": "MH"
+  },
+  "F|lean6|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 5,
+   "order": "HM"
+  },
+  "F|lean6|26|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 6,
+   "order": "MH"
+  },
+  "F|lean6|26|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 6,
+   "order": "HM"
+  },
+  "F|lean6|27|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 7,
+   "order": "MH"
+  },
+  "F|lean6|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 7,
+   "order": "HM"
+  },
+  "F|lean6|28|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 8,
+   "order": "MH"
+  },
+  "F|lean6|28|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 8,
+   "order": "HM"
+  },
+  "F|lean6|29|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 9,
+   "order": "MH"
+  },
+  "F|lean6|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 9,
+   "order": "HM"
+  },
+  "F|lean6|30|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 10,
+   "order": "MH"
+  },
+  "F|lean6|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 10,
+   "order": "HM"
+  },
+  "F|lean6|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 11,
+   "order": "MH"
+  },
+  "F|lean6|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 11,
+   "order": "HM"
+  },
+  "F|lean6|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 12,
+   "order": "MH"
+  },
+  "F|lean6|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 12,
+   "order": "HM"
+  },
+  "F|lean6|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 13,
+   "order": "MH"
+  },
+  "F|lean6|33|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 13,
+   "order": "HM"
+  },
+  "F|lean6|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 14,
+   "order": "MH"
+  },
+  "F|lean6|34|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 14,
+   "order": "HM"
+  },
+  "F|lean6|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 15,
+   "order": "MH"
+  },
+  "F|lean6|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 15,
+   "order": "HM"
+  },
+  "F|lean6|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 16,
+   "order": "MH"
+  },
+  "F|lean6|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 16,
+   "order": "HM"
+  },
+  "F|lean6|37|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 17,
+   "order": "MH"
+  },
+  "F|lean6|37|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 17,
+   "order": "HM"
+  },
+  "F|lean6|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 18,
+   "order": "MH"
+  },
+  "F|lean6|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 18,
+   "order": "HM"
+  },
+  "F|lean6|39|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 19,
+   "order": "MH"
+  },
+  "F|lean6|39|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "lean6",
+   "item": 19,
+   "order": "HM"
+  },
+  "F|nosim|20|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 0,
+   "order": "MH"
+  },
+  "F|nosim|20|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 0,
+   "order": "HM"
+  },
+  "F|nosim|21|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 1,
+   "order": "MH"
+  },
+  "F|nosim|21|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 1,
+   "order": "HM"
+  },
+  "F|nosim|22|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 2,
+   "order": "MH"
+  },
+  "F|nosim|22|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 2,
+   "order": "HM"
+  },
+  "F|nosim|23|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 3,
+   "order": "MH"
+  },
+  "F|nosim|23|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 3,
+   "order": "HM"
+  },
+  "F|nosim|24|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 4,
+   "order": "MH"
+  },
+  "F|nosim|24|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 4,
+   "order": "HM"
+  },
+  "F|nosim|25|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 5,
+   "order": "MH"
+  },
+  "F|nosim|25|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 5,
+   "order": "HM"
+  },
+  "F|nosim|26|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 6,
+   "order": "MH"
+  },
+  "F|nosim|26|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 6,
+   "order": "HM"
+  },
+  "F|nosim|27|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 7,
+   "order": "MH"
+  },
+  "F|nosim|27|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 7,
+   "order": "HM"
+  },
+  "F|nosim|28|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 8,
+   "order": "MH"
+  },
+  "F|nosim|28|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 8,
+   "order": "HM"
+  },
+  "F|nosim|29|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 9,
+   "order": "MH"
+  },
+  "F|nosim|29|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 9,
+   "order": "HM"
+  },
+  "F|nosim|30|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 10,
+   "order": "MH"
+  },
+  "F|nosim|30|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 10,
+   "order": "HM"
+  },
+  "F|nosim|31|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 11,
+   "order": "MH"
+  },
+  "F|nosim|31|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 11,
+   "order": "HM"
+  },
+  "F|nosim|32|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 12,
+   "order": "MH"
+  },
+  "F|nosim|32|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 12,
+   "order": "HM"
+  },
+  "F|nosim|33|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 13,
+   "order": "MH"
+  },
+  "F|nosim|33|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 13,
+   "order": "HM"
+  },
+  "F|nosim|34|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 14,
+   "order": "MH"
+  },
+  "F|nosim|34|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 14,
+   "order": "HM"
+  },
+  "F|nosim|35|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 15,
+   "order": "MH"
+  },
+  "F|nosim|35|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 15,
+   "order": "HM"
+  },
+  "F|nosim|36|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 16,
+   "order": "MH"
+  },
+  "F|nosim|36|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 16,
+   "order": "HM"
+  },
+  "F|nosim|37|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 17,
+   "order": "MH"
+  },
+  "F|nosim|37|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 17,
+   "order": "HM"
+  },
+  "F|nosim|38|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 18,
+   "order": "MH"
+  },
+  "F|nosim|38|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 18,
+   "order": "HM"
+  },
+  "F|nosim|39|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 19,
+   "order": "MH"
+  },
+  "F|nosim|39|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "cond": "nosim",
+   "item": 19,
+   "order": "HM"
+  }
+ },
+ "meta": {
+  "n_item": 20,
+  "instr": "哪一段更像真人作家写的？只回答 甲 或 乙，不要解释。"
+ }
+}
