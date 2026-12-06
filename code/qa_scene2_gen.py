@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
-"""`plans/408`：注入**新题干**跑一批，检验人机分离是否题面无关。
+"""注入**第二道题**跑一批（`plans/408`/`409`）。**不改** `gen_pool_n19.py`。
 
-做法：**不改** `gen_pool_n19.py`，只 monkeypatch 它的 `brief()`；
-其余参数与参照臂 `a_p12_v2` 完全一致（skel=state、八条 fill、--head v2、同模型同温度）。
+只 monkeypatch 题干 `brief()`；骨架/配方/head/模型/温度与参照臂完全一致。
 活动路由由 `qa_gen_activity._lock_activity()` 三重锁定。
 
-用法：python -X utf8 code/qa_scene2_gen.py [--n 40] [--tag a_q2_s1_b]
+用法：
+  python -X utf8 code/qa_scene2_gen.py --scene 1 --n 40 --tag a_q2_s1_b --head v2
+  python -X utf8 code/qa_scene2_gen.py --scene 4 --n 40 --tag a_q2_s4_b --head v1
 """
 from __future__ import annotations
 
@@ -20,40 +21,49 @@ import gen_pool_n19 as G          # noqa: E402
 import qa_gen_activity as A       # noqa: E402
 
 EIGHT = "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2"
-
 HEADLINE = "写一段约 1200 字的中文科幻小说片段。一次成稿，不要先写草稿再改。"
 
-# 新题干：同语域（科幻片段、两人一问一答），但**另一个人物/处境的题**
+# 每个场景的**第二道题**（同结构、同语域，人物与情境全换）
 NEW = {
     1: ("深夜的深海观测站，值班的苏闵发现声呐记录里有一段信号在四小时里原样重复了十七次，"
         "老技术员陈铎调出十五年前的同类档案，说那批记录后来被判定为“设备自噪声”，两人一问一答。"),
-}
-NEW_OLD = {
-    1: ("深夜的研究所机房，林砚盯着那块显示地球演化结果的屏幕，退休工程师周德海关掉了模型里的生命选项，"
-        "黄色大陆随即变成一片干涸的沙地，他说蚂蚁搬空一座山要十亿年。两人一问一答。"),
+    4: ("市养老院的走廊，八十七岁的退伍兵赵亭半夜睡不着，跟值夜的护工讲起一九六三年那场洪水里"
+        "他把弟弟托给一条船的那晚，讲着讲着开始怀疑自己是不是记错了河的名字，护工拿来他的旧立功证书对证。"),
 }
 
 
 def brief2(scene: int) -> str:
     """与 G.brief 同构：首行 + 场景行。"""
-    body = NEW.get(scene) or NEW_OLD[scene]
+    body = NEW.get(scene)
+    if body is None:
+        return G.brief.__wrapped__(scene) if hasattr(G.brief, "__wrapped__") else _orig(scene)
     return HEADLINE + "\n\n场景：" + body
+
+
+_ORIG = G.brief
+
+
+def _orig(scene: int) -> str:
+    return _ORIG(scene)
 
 
 def main() -> int:
     argv = sys.argv[1:]
-    n = "40"
-    tag = "a_q2_s1_b"
-    if "--n" in argv:
-        n = argv[argv.index("--n") + 1]
-    if "--tag" in argv:
-        tag = argv[argv.index("--tag") + 1]
+
+    def opt(name, default):
+        return argv[argv.index(name) + 1] if name in argv else default
+
+    scene = opt("--scene", "1")
+    n = opt("--n", "40")
+    tag = opt("--tag", "a_q2_s%d_b" % int(scene))
+    head = opt("--head", "v1")
+    skel = opt("--skel", "state")
 
     A._lock_activity()                      # noqa: SLF001  三重锁：只走活动 key
-    G.brief = brief2                        # 只替换题干，其余一律沿用
-    sys.argv = ["gen_pool_n19.py", "--tag", tag, "--skel", "state", "--fill", EIGHT,
-                "--n", n, "--scenes", "1", "--head", "v2", "--workers", "2"]
-    print("新题干已注入；tag=%s n=%s" % (tag, n))
+    G.brief = brief2
+    sys.argv = ["gen_pool_n19.py", "--tag", tag, "--skel", skel, "--fill", EIGHT,
+                "--n", str(n), "--scenes", str(scene), "--head", head, "--workers", "2"]
+    print("第二道题已注入：scene=%s tag=%s n=%s head=%s" % (scene, tag, n, head))
     print("路由检查：%s" % __import__("program_r53").route())
     return G.main()
 
