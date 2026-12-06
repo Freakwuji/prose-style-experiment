@@ -1,0 +1,11 @@
+{
+ "file": "s1c157.md",
+ "tag": "p89_tail_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,tail",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 750,
+ "seconds": 6.5,
+ "generated_at": "2026-12-06T14:26:19+0800"
+}
