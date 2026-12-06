@@ -1,0 +1,18 @@
+{
+ "n_cells": 60,
+ "acc_run1": 0.933,
+ "acc_run2": 0.908,
+ "per_pair_diff": {
+  "A": -0.05,
+  "B": -0.05,
+  "C": 0.0,
+  "D": -0.05,
+  "E": 0.0,
+  "F": 0.0
+ },
+ "diff_sd": 0.027,
+ "diff_range": 0.05,
+ "gate_2sd": 0.055,
+ "item_flip_rate": 0.05,
+ "cell_r": 0.828
+}
