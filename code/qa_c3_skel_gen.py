@@ -41,7 +41,13 @@ FMT_NEW = "输出格式：1. 谁做什么 → 复用：某物 → 之后：某�
 
 ZERO = "**同一拍相邻两句主语是同一个人时，第二句直接接动词、不重复「他」（零形式回指）。**\n"
 
-NAME = {"c1": "conn1g_c1", "c2": "conn1g_c2"}
+# `plans/476`："加强式"顶针禁令（追加到 conn1g 末尾，收尾句规则原样保留）
+BAN = ("**顶针禁令（最重要）**：相邻两句不许共用同一个词。上一句里出现过的名词或动词，"
+       "**下一句的开头四个字里不许再出现**，也不许用「它／它们／那／这」去指代它——"
+       "要回指就把那个词放到下一句的**句中或句末**，句首直接落动作。\n")
+BAN_ANCHOR = "其余六个 beat 不写开头词。只写这七行，不要写正文。\n"
+
+NAME = {"c1": "conn1g_c1", "c2": "conn1g_c2", "tk": "conn1g_tk"}
 
 
 def build(variant: str) -> str:
@@ -59,8 +65,14 @@ def build(variant: str) -> str:
         out = base.replace(ZERO, "")
         if "零形式回指" in out:
             raise SystemExit("c2 替换不干净")
+    elif variant == "tk":
+        if BAN_ANCHOR not in base:
+            raise SystemExit("conn1g 里找不到追加锚点，模板已变")
+        out = base.replace(BAN_ANCHOR, BAN + BAN_ANCHOR)
+        if "顶针禁令" not in out:
+            raise SystemExit("tk 追加失败")
     else:
-        raise SystemExit("--variant 只能是 c1 / c2")
+        raise SystemExit("--variant 只能是 c1 / c2 / tk")
     assert out != base
     return out
 
@@ -116,6 +128,8 @@ def main() -> int:
 def template_guard(variant: str, prompt: str) -> bool:
     if variant == "c1":
         return "收尾句" in prompt or C_ORIG[:20] in prompt
+    if variant == "tk":
+        return "顶针禁令" not in prompt
     return "零形式回指" in prompt
 
 
