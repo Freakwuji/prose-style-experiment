@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -73,6 +74,15 @@ def main() -> int:
                 meta = {k: j.get(k) for k in ("fill", "skel", "scene", "n", "head") if k in j}
             except Exception:
                 pass
+        # scene **只能从文件名取**（meta 里没有 scene 字段）。
+        # 这条是我自己踩过的坑：按 (fill, skel) 分组会把不同场景混在一起，
+        # 算出来的"批间极差 22.4pp"其实是场景差异，不是窗口漂移。
+        scenes = sorted({
+            int(m.group(1))
+            for f in d.glob("s*c*.md")
+            if (m := re.match(r"s(\d+)c", f.name))
+        })
+        meta["scene_file"] = scenes[0] if len(scenes) == 1 else (scenes or None)
         out["arms"][d.name] = {
             "meta": meta,
             "rows": [[f[k] for k in FIELDS] for f in feats],
