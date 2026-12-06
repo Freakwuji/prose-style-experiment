@@ -61,7 +61,8 @@ def main() -> int:
     if C3LINE.strip() not in G.FILL_HEAD:
         raise SystemExit("抑制句插入失败")
 
-    # 3) 题干
+    # 3) 题干（先重绑 HEAD：`HEAD = FILL_HEAD` 在 import 时已绑定，不打补丁前检查会看不到抑制句）
+    G.set_head(head)
     base_b = G.prompt_pair(scene, skel, EIGHT)[1]
     G.brief = lambda sc: text
     b = G.prompt_pair(scene, skel, EIGHT)[1]
