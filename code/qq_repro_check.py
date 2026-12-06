@@ -144,7 +144,39 @@ def metric_l2() -> dict:
     return {"n": len(vals), "sig": _sig(vals), "values": vals}
 
 
-METRICS = {"feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
+
+
+def metric_pct() -> dict:
+    """P100 百分位仪器：固定文本上的 median p（去 den_all 依赖）。"""
+    import numpy as np
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import band_twoside as B
+    from qq_human_band import windows as _win
+
+    AX = ["O3c", "O3", "S1", "C2", "C", "Bc", "ci"]
+    win = Path(__file__).resolve().parent.parent / "results" / "qq_human_win_feats.json"
+    import json as _json
+    d = _json.loads(win.read_text(encoding="utf-8"))
+    Hs = {k: np.array(v, float) for k, v in d.items()}
+    names = list(Hs)
+    H = np.vstack([Hs[a] for a in names])
+    idx = np.concatenate([np.full(len(Hs[a]), i) for i, a in enumerate(names)])
+    mu, sd = H.mean(0), H.std(0, ddof=1)
+    Z = (H - mu) / sd
+    D = np.sqrt(((Z[:, None, :] - Z[None, :, :]) ** 2).sum(-1))
+    np.fill_diagonal(D, np.inf)
+    Dx = np.where(idx[:, None] == idx[None, :], np.inf, D)
+    nn = np.sort(Dx.min(1))
+
+    M = np.array([[B.feat(s)[k] for k in AX] for s in _machine_texts(40)], float)
+    Mz = (M - mu) / sd
+    dv = np.sqrt(((Mz[:, None, :] - Z[None, :, :]) ** 2).sum(-1)).min(1)
+    pr = np.searchsorted(nn, dv, side="right") / len(nn)
+    vals = [round(float(x), 6) for x in pr]
+    return {"n": len(vals), "sig": _sig(vals), "med_p": float(np.median(pr))}
+
+
+METRICS = {"pct": metric_pct, "feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
            "sents": metric_sents, "bad": metric_bad, "l2": metric_l2}
 
 
