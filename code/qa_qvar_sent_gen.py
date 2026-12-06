@@ -21,6 +21,7 @@ import qa_gen_activity as A       # noqa: E402
 
 EIGHT = "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2"
 SENT_OLD = "25 到 30 句"
+LEN_OLD = "全文约 1200 汉字"
 
 
 def main() -> int:
@@ -34,6 +35,7 @@ def main() -> int:
     if not bf.is_absolute():
         bf = ROOT / bf
     sent_new = opt("--sent", "40 到 45 句")
+    target = opt("--target", "1200")
     n = opt("--n", "120")
     tag = opt("--tag", "a_q4_s3_ch_s40")
     head = opt("--head", "v1")
@@ -50,9 +52,16 @@ def main() -> int:
         raise SystemExit("句数句已经是目标值，prompt 不会变")
     for attr in ("FILL_HEAD", "FILL_HEAD2"):
         setattr(G, attr, getattr(G, attr).replace(SENT_OLD, sent_new))
+    if target != "1200":
+        if LEN_OLD not in G.FILL_HEAD:
+            raise SystemExit("找不到字数句：%r" % LEN_OLD)
+        for attr in ("FILL_HEAD", "FILL_HEAD2"):
+            setattr(G, attr, getattr(G, attr).replace(LEN_OLD, "全文约 %s 汉字" % target))
     # HEAD 是 import 时的别名，必段同步，否则 prompt_pair 用的还是旧 HEAD
     G.HEAD = G.FILL_HEAD2 if head == "v2" else G.FILL_HEAD
     assert sent_new in G.FILL_HEAD and sent_new in G.HEAD
+    if target != "1200":
+        assert ("全文约 %s 汉字" % target) in G.HEAD
 
     base_a, base_b = G.prompt_pair(scene, skel, EIGHT)
     if sent_new not in base_b:
