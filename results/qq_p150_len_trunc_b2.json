@@ -1,0 +1,2409 @@
+{
+ "records": {
+  "A|full|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 1171,
+   "cjk_used": 1171
+  },
+  "A|full|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 1171,
+   "cjk_used": 1171
+  },
+  "A|trunc|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 1171,
+   "cjk_used": 707
+  },
+  "A|trunc|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 1171,
+   "cjk_used": 707
+  },
+  "A|full|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 848,
+   "cjk_used": 848
+  },
+  "A|full|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 848,
+   "cjk_used": 848
+  },
+  "A|trunc|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 848,
+   "cjk_used": 514
+  },
+  "A|trunc|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 848,
+   "cjk_used": 514
+  },
+  "A|full|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 805,
+   "cjk_used": 805
+  },
+  "A|full|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 805,
+   "cjk_used": 805
+  },
+  "A|trunc|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 805,
+   "cjk_used": 495
+  },
+  "A|trunc|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 805,
+   "cjk_used": 495
+  },
+  "A|full|13|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "variant": "full",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 959,
+   "cjk_used": 959
+  },
+  "A|full|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "variant": "full",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 959,
+   "cjk_used": 959
+  },
+  "A|trunc|13|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 959,
+   "cjk_used": 585
+  },
+  "A|trunc|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 959,
+   "cjk_used": 585
+  },
+  "A|full|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 684,
+   "cjk_used": 684
+  },
+  "A|full|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 684,
+   "cjk_used": 684
+  },
+  "A|trunc|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 684,
+   "cjk_used": 420
+  },
+  "A|trunc|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 684,
+   "cjk_used": 420
+  },
+  "A|full|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 914,
+   "cjk_used": 914
+  },
+  "A|full|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 914,
+   "cjk_used": 914
+  },
+  "A|trunc|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 914,
+   "cjk_used": 560
+  },
+  "A|trunc|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 914,
+   "cjk_used": 560
+  },
+  "A|full|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 638,
+   "cjk_used": 638
+  },
+  "A|full|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 638,
+   "cjk_used": 638
+  },
+  "A|trunc|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 638,
+   "cjk_used": 389
+  },
+  "A|trunc|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 638,
+   "cjk_used": 389
+  },
+  "A|full|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 724,
+   "cjk_used": 724
+  },
+  "A|full|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 724,
+   "cjk_used": 724
+  },
+  "A|trunc|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 724,
+   "cjk_used": 434
+  },
+  "A|trunc|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 724,
+   "cjk_used": 434
+  },
+  "A|full|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 809,
+   "cjk_used": 809
+  },
+  "A|full|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 809,
+   "cjk_used": 809
+  },
+  "A|trunc|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 809,
+   "cjk_used": 497
+  },
+  "A|trunc|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 809,
+   "cjk_used": 497
+  },
+  "A|full|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 868,
+   "cjk_used": 868
+  },
+  "A|full|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "full",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 868,
+   "cjk_used": 868
+  },
+  "A|trunc|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 868,
+   "cjk_used": 531
+  },
+  "A|trunc|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "A",
+   "variant": "trunc",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 868,
+   "cjk_used": 531
+  },
+  "B|full|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 947,
+   "cjk_used": 947
+  },
+  "B|full|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 947,
+   "cjk_used": 947
+  },
+  "B|trunc|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 947,
+   "cjk_used": 580
+  },
+  "B|trunc|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 947,
+   "cjk_used": 580
+  },
+  "B|full|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 827,
+   "cjk_used": 827
+  },
+  "B|full|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 827,
+   "cjk_used": 827
+  },
+  "B|trunc|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 827,
+   "cjk_used": 506
+  },
+  "B|trunc|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 827,
+   "cjk_used": 506
+  },
+  "B|full|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 1189,
+   "cjk_used": 1189
+  },
+  "B|full|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 1189,
+   "cjk_used": 1189
+  },
+  "B|trunc|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 1189,
+   "cjk_used": 728
+  },
+  "B|trunc|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 1189,
+   "cjk_used": 728
+  },
+  "B|full|13|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "variant": "full",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 1129,
+   "cjk_used": 1129
+  },
+  "B|full|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "variant": "full",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 1129,
+   "cjk_used": 1129
+  },
+  "B|trunc|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 1129,
+   "cjk_used": 680
+  },
+  "B|trunc|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 1129,
+   "cjk_used": 680
+  },
+  "B|full|14|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "variant": "full",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 652,
+   "cjk_used": 652
+  },
+  "B|full|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 652,
+   "cjk_used": 652
+  },
+  "B|trunc|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 652,
+   "cjk_used": 394
+  },
+  "B|trunc|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 652,
+   "cjk_used": 394
+  },
+  "B|full|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 693,
+   "cjk_used": 693
+  },
+  "B|full|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 693,
+   "cjk_used": 693
+  },
+  "B|trunc|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 693,
+   "cjk_used": 433
+  },
+  "B|trunc|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 693,
+   "cjk_used": 433
+  },
+  "B|full|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 926,
+   "cjk_used": 926
+  },
+  "B|full|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 926,
+   "cjk_used": 926
+  },
+  "B|trunc|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 926,
+   "cjk_used": 588
+  },
+  "B|trunc|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 926,
+   "cjk_used": 588
+  },
+  "B|full|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 1132,
+   "cjk_used": 1132
+  },
+  "B|full|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 1132,
+   "cjk_used": 1132
+  },
+  "B|trunc|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 1132,
+   "cjk_used": 688
+  },
+  "B|trunc|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 1132,
+   "cjk_used": 688
+  },
+  "B|full|18|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "B",
+   "variant": "full",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 771,
+   "cjk_used": 771
+  },
+  "B|full|18|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "B",
+   "variant": "full",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 771,
+   "cjk_used": 771
+  },
+  "B|trunc|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 771,
+   "cjk_used": 463
+  },
+  "B|trunc|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 771,
+   "cjk_used": 463
+  },
+  "B|full|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 874,
+   "cjk_used": 874
+  },
+  "B|full|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "full",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 874,
+   "cjk_used": 874
+  },
+  "B|trunc|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 874,
+   "cjk_used": 530
+  },
+  "B|trunc|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "B",
+   "variant": "trunc",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 874,
+   "cjk_used": 530
+  },
+  "C|full|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 929,
+   "cjk_used": 929
+  },
+  "C|full|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 929,
+   "cjk_used": 929
+  },
+  "C|trunc|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 929,
+   "cjk_used": 560
+  },
+  "C|trunc|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 929,
+   "cjk_used": 560
+  },
+  "C|full|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 673,
+   "cjk_used": 673
+  },
+  "C|full|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 673,
+   "cjk_used": 673
+  },
+  "C|trunc|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 673,
+   "cjk_used": 417
+  },
+  "C|trunc|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 673,
+   "cjk_used": 417
+  },
+  "C|full|12|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "variant": "full",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 801,
+   "cjk_used": 801
+  },
+  "C|full|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 801,
+   "cjk_used": 801
+  },
+  "C|trunc|12|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 801,
+   "cjk_used": 494
+  },
+  "C|trunc|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 801,
+   "cjk_used": 494
+  },
+  "C|full|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 980,
+   "cjk_used": 980
+  },
+  "C|full|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "variant": "full",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 980,
+   "cjk_used": 980
+  },
+  "C|trunc|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 980,
+   "cjk_used": 591
+  },
+  "C|trunc|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 980,
+   "cjk_used": 591
+  },
+  "C|full|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 647,
+   "cjk_used": 647
+  },
+  "C|full|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 647,
+   "cjk_used": 647
+  },
+  "C|trunc|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 647,
+   "cjk_used": 393
+  },
+  "C|trunc|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 647,
+   "cjk_used": 393
+  },
+  "C|full|15|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "C",
+   "variant": "full",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 771,
+   "cjk_used": 771
+  },
+  "C|full|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 771,
+   "cjk_used": 771
+  },
+  "C|trunc|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 771,
+   "cjk_used": 486
+  },
+  "C|trunc|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 771,
+   "cjk_used": 486
+  },
+  "C|full|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 717,
+   "cjk_used": 717
+  },
+  "C|full|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 717,
+   "cjk_used": 717
+  },
+  "C|trunc|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 717,
+   "cjk_used": 433
+  },
+  "C|trunc|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 717,
+   "cjk_used": 433
+  },
+  "C|full|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 700,
+   "cjk_used": 700
+  },
+  "C|full|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 700,
+   "cjk_used": 700
+  },
+  "C|trunc|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 700,
+   "cjk_used": 428
+  },
+  "C|trunc|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 700,
+   "cjk_used": 428
+  },
+  "C|full|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 940,
+   "cjk_used": 940
+  },
+  "C|full|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 940,
+   "cjk_used": 940
+  },
+  "C|trunc|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 940,
+   "cjk_used": 579
+  },
+  "C|trunc|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 940,
+   "cjk_used": 579
+  },
+  "C|full|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 652,
+   "cjk_used": 652
+  },
+  "C|full|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "full",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 652,
+   "cjk_used": 652
+  },
+  "C|trunc|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 652,
+   "cjk_used": 392
+  },
+  "C|trunc|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "C",
+   "variant": "trunc",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 652,
+   "cjk_used": 392
+  },
+  "D|full|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 765,
+   "cjk_used": 765
+  },
+  "D|full|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 765,
+   "cjk_used": 765
+  },
+  "D|trunc|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 765,
+   "cjk_used": 460
+  },
+  "D|trunc|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 765,
+   "cjk_used": 460
+  },
+  "D|full|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 742,
+   "cjk_used": 742
+  },
+  "D|full|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 742,
+   "cjk_used": 742
+  },
+  "D|trunc|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 742,
+   "cjk_used": 451
+  },
+  "D|trunc|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 742,
+   "cjk_used": 451
+  },
+  "D|full|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 904,
+   "cjk_used": 904
+  },
+  "D|full|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 904,
+   "cjk_used": 904
+  },
+  "D|trunc|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 904,
+   "cjk_used": 553
+  },
+  "D|trunc|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 904,
+   "cjk_used": 553
+  },
+  "D|full|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 611,
+   "cjk_used": 611
+  },
+  "D|full|13|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 611,
+   "cjk_used": 611
+  },
+  "D|trunc|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 611,
+   "cjk_used": 369
+  },
+  "D|trunc|13|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 611,
+   "cjk_used": 369
+  },
+  "D|full|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 692,
+   "cjk_used": 692
+  },
+  "D|full|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 692,
+   "cjk_used": 692
+  },
+  "D|trunc|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 692,
+   "cjk_used": 420
+  },
+  "D|trunc|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 692,
+   "cjk_used": 420
+  },
+  "D|full|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 1031,
+   "cjk_used": 1031
+  },
+  "D|full|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 1031,
+   "cjk_used": 1031
+  },
+  "D|trunc|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 1031,
+   "cjk_used": 624
+  },
+  "D|trunc|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 1031,
+   "cjk_used": 624
+  },
+  "D|full|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 862,
+   "cjk_used": 862
+  },
+  "D|full|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 862,
+   "cjk_used": 862
+  },
+  "D|trunc|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 862,
+   "cjk_used": 532
+  },
+  "D|trunc|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 862,
+   "cjk_used": 532
+  },
+  "D|full|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 1110,
+   "cjk_used": 1110
+  },
+  "D|full|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 1110,
+   "cjk_used": 1110
+  },
+  "D|trunc|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 1110,
+   "cjk_used": 667
+  },
+  "D|trunc|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 1110,
+   "cjk_used": 667
+  },
+  "D|full|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 693,
+   "cjk_used": 693
+  },
+  "D|full|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 693,
+   "cjk_used": 693
+  },
+  "D|trunc|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 693,
+   "cjk_used": 420
+  },
+  "D|trunc|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 693,
+   "cjk_used": 420
+  },
+  "D|full|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "full",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 1055,
+   "cjk_used": 1055
+  },
+  "D|full|19|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "D",
+   "variant": "full",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 1055,
+   "cjk_used": 1055
+  },
+  "D|trunc|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 1055,
+   "cjk_used": 664
+  },
+  "D|trunc|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "D",
+   "variant": "trunc",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 1055,
+   "cjk_used": 664
+  },
+  "E|full|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 786,
+   "cjk_used": 786
+  },
+  "E|full|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 786,
+   "cjk_used": 786
+  },
+  "E|trunc|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 786,
+   "cjk_used": 479
+  },
+  "E|trunc|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 786,
+   "cjk_used": 479
+  },
+  "E|full|11|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "variant": "full",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 831,
+   "cjk_used": 831
+  },
+  "E|full|11|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "variant": "full",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 831,
+   "cjk_used": 831
+  },
+  "E|trunc|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 831,
+   "cjk_used": 498
+  },
+  "E|trunc|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 831,
+   "cjk_used": 498
+  },
+  "E|full|12|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "variant": "full",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 785,
+   "cjk_used": 785
+  },
+  "E|full|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 785,
+   "cjk_used": 785
+  },
+  "E|trunc|12|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 785,
+   "cjk_used": 488
+  },
+  "E|trunc|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 785,
+   "cjk_used": 488
+  },
+  "E|full|13|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "E",
+   "variant": "full",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 671,
+   "cjk_used": 671
+  },
+  "E|full|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "variant": "full",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 671,
+   "cjk_used": 671
+  },
+  "E|trunc|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 671,
+   "cjk_used": 417
+  },
+  "E|trunc|13|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 671,
+   "cjk_used": 417
+  },
+  "E|full|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 1125,
+   "cjk_used": 1125
+  },
+  "E|full|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 1125,
+   "cjk_used": 1125
+  },
+  "E|trunc|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 1125,
+   "cjk_used": 677
+  },
+  "E|trunc|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 1125,
+   "cjk_used": 677
+  },
+  "E|full|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 635,
+   "cjk_used": 635
+  },
+  "E|full|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 635,
+   "cjk_used": 635
+  },
+  "E|trunc|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 635,
+   "cjk_used": 383
+  },
+  "E|trunc|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 635,
+   "cjk_used": 383
+  },
+  "E|full|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 1006,
+   "cjk_used": 1006
+  },
+  "E|full|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 1006,
+   "cjk_used": 1006
+  },
+  "E|trunc|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 1006,
+   "cjk_used": 606
+  },
+  "E|trunc|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 1006,
+   "cjk_used": 606
+  },
+  "E|full|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 608,
+   "cjk_used": 608
+  },
+  "E|full|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 608,
+   "cjk_used": 608
+  },
+  "E|trunc|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 608,
+   "cjk_used": 382
+  },
+  "E|trunc|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 608,
+   "cjk_used": 382
+  },
+  "E|full|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 1015,
+   "cjk_used": 1015
+  },
+  "E|full|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 1015,
+   "cjk_used": 1015
+  },
+  "E|trunc|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 1015,
+   "cjk_used": 650
+  },
+  "E|trunc|18|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 1015,
+   "cjk_used": 650
+  },
+  "E|full|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 853,
+   "cjk_used": 853
+  },
+  "E|full|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "full",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 853,
+   "cjk_used": 853
+  },
+  "E|trunc|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 853,
+   "cjk_used": 526
+  },
+  "E|trunc|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "E",
+   "variant": "trunc",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 853,
+   "cjk_used": 526
+  },
+  "F|full|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 811,
+   "cjk_used": 811
+  },
+  "F|full|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 811,
+   "cjk_used": 811
+  },
+  "F|trunc|10|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 10,
+   "order": "MH",
+   "cjk_full": 811,
+   "cjk_used": 502
+  },
+  "F|trunc|10|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 10,
+   "order": "HM",
+   "cjk_full": 811,
+   "cjk_used": 502
+  },
+  "F|full|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 964,
+   "cjk_used": 964
+  },
+  "F|full|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 964,
+   "cjk_used": 964
+  },
+  "F|trunc|11|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 11,
+   "order": "MH",
+   "cjk_full": 964,
+   "cjk_used": 604
+  },
+  "F|trunc|11|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 11,
+   "order": "HM",
+   "cjk_full": 964,
+   "cjk_used": 604
+  },
+  "F|full|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 891,
+   "cjk_used": 891
+  },
+  "F|full|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 891,
+   "cjk_used": 891
+  },
+  "F|trunc|12|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 12,
+   "order": "MH",
+   "cjk_full": 891,
+   "cjk_used": 547
+  },
+  "F|trunc|12|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 12,
+   "order": "HM",
+   "cjk_full": 891,
+   "cjk_used": 547
+  },
+  "F|full|13|MH": {
+   "pick": "甲",
+   "correct": 0,
+   "pair": "F",
+   "variant": "full",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 986,
+   "cjk_used": 986
+  },
+  "F|full|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "variant": "full",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 986,
+   "cjk_used": 986
+  },
+  "F|trunc|13|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 13,
+   "order": "MH",
+   "cjk_full": 986,
+   "cjk_used": 610
+  },
+  "F|trunc|13|HM": {
+   "pick": "乙",
+   "correct": 0,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 13,
+   "order": "HM",
+   "cjk_full": 986,
+   "cjk_used": 610
+  },
+  "F|full|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 864,
+   "cjk_used": 864
+  },
+  "F|full|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 864,
+   "cjk_used": 864
+  },
+  "F|trunc|14|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 14,
+   "order": "MH",
+   "cjk_full": 864,
+   "cjk_used": 529
+  },
+  "F|trunc|14|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 14,
+   "order": "HM",
+   "cjk_full": 864,
+   "cjk_used": 529
+  },
+  "F|full|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 573,
+   "cjk_used": 573
+  },
+  "F|full|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 573,
+   "cjk_used": 573
+  },
+  "F|trunc|15|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 15,
+   "order": "MH",
+   "cjk_full": 573,
+   "cjk_used": 347
+  },
+  "F|trunc|15|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 15,
+   "order": "HM",
+   "cjk_full": 573,
+   "cjk_used": 347
+  },
+  "F|full|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 891,
+   "cjk_used": 891
+  },
+  "F|full|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 891,
+   "cjk_used": 891
+  },
+  "F|trunc|16|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 16,
+   "order": "MH",
+   "cjk_full": 891,
+   "cjk_used": 535
+  },
+  "F|trunc|16|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 16,
+   "order": "HM",
+   "cjk_full": 891,
+   "cjk_used": 535
+  },
+  "F|full|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 525,
+   "cjk_used": 525
+  },
+  "F|full|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 525,
+   "cjk_used": 525
+  },
+  "F|trunc|17|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 17,
+   "order": "MH",
+   "cjk_full": 525,
+   "cjk_used": 317
+  },
+  "F|trunc|17|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 17,
+   "order": "HM",
+   "cjk_full": 525,
+   "cjk_used": 317
+  },
+  "F|full|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 798,
+   "cjk_used": 798
+  },
+  "F|full|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 798,
+   "cjk_used": 798
+  },
+  "F|trunc|18|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 18,
+   "order": "MH",
+   "cjk_full": 798,
+   "cjk_used": 481
+  },
+  "F|trunc|18|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 18,
+   "order": "HM",
+   "cjk_full": 798,
+   "cjk_used": 481
+  },
+  "F|full|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 682,
+   "cjk_used": 682
+  },
+  "F|full|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "full",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 682,
+   "cjk_used": 682
+  },
+  "F|trunc|19|MH": {
+   "pick": "乙",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 19,
+   "order": "MH",
+   "cjk_full": 682,
+   "cjk_used": 410
+  },
+  "F|trunc|19|HM": {
+   "pick": "甲",
+   "correct": 1,
+   "pair": "F",
+   "variant": "trunc",
+   "item": 19,
+   "order": "HM",
+   "cjk_full": 682,
+   "cjk_used": 410
+  }
+ },
+ "meta": {
+  "batch": 2,
+  "cut": 0.6,
+  "n_item": 10
+ }
+}

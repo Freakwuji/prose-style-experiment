@@ -1,0 +1,19 @@
+{
+ "per_pair": {
+  "A": null,
+  "B": null,
+  "C": null,
+  "D": null,
+  "E": null,
+  "F": null
+ },
+ "mean_d": 0.046,
+ "n_pos": 6,
+ "ci": [
+  -0.008,
+  0.104
+ ],
+ "includes_zero": true,
+ "n_records": 480,
+ "D1": true
+}
