@@ -1,0 +1,11 @@
+{
+ "file": "s1c20.md",
+ "tag": "p128_A",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 840,
+ "seconds": 8.3,
+ "generated_at": "2026-12-07T00:49:20+0800"
+}

@@ -1,0 +1,11 @@
+{
+ "file": "s1c22.md",
+ "tag": "p128_D",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,c2fill,nosim",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 919,
+ "seconds": 7.4,
+ "generated_at": "2026-12-07T00:55:41+0800"
+}
