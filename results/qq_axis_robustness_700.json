@@ -1,0 +1,46 @@
+{
+ "win": 700,
+ "axes": [
+  "n_para",
+  "para_mean",
+  "comma_per_sent",
+  "sent_cv",
+  "short4_pct",
+  "quote_pct",
+  "quote_len",
+  "sim_per1k",
+  "three_short",
+  "para_end_ratio",
+  "para_end_cv",
+  "para_end_pron%",
+  "para_end_short10%"
+ ],
+ "human": {
+  "何夕": {
+   "n": 119,
+   "S": 4.801
+  },
+  "王晋康": {
+   "n": 537,
+   "S": 4.696
+  },
+  "韩松": {
+   "n": 199,
+   "S": 4.589
+  }
+ },
+ "machine": {
+  "s1_lean6_200": {
+   "n": 200,
+   "S": 3.149
+  },
+  "s1_seam2_n140": {
+   "n": 140,
+   "S": 3.103
+  },
+  "a_p23_s1_base": {
+   "n": 120,
+   "S": 3.193
+  }
+ }
+}

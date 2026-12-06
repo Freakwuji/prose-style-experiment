@@ -1,0 +1,63 @@
+{
+ "axes": [
+  "n_para",
+  "para_mean",
+  "comma_per_sent",
+  "sent_cv",
+  "short4_pct",
+  "quote_pct",
+  "quote_len",
+  "sim_per1k",
+  "three_short",
+  "para_end_ratio",
+  "para_end_cv",
+  "para_end_pron%",
+  "para_end_short10%"
+ ],
+ "human": {
+  "何夕": {
+   "n": 120,
+   "S": 4.836
+  },
+  "王晋康": {
+   "n": 120,
+   "S": 4.468
+  },
+  "韩松": {
+   "n": 120,
+   "S": 4.548
+  }
+ },
+ "machine": {
+  "s1_lean6_200": {
+   "n": 200,
+   "S": 3.153,
+   "files": 200,
+   "inband": true
+  },
+  "s1_seam2_n140": {
+   "n": 140,
+   "S": 3.143,
+   "files": 140,
+   "inband": true
+  },
+  "a_p23_s1_base": {
+   "n": 120,
+   "S": 3.104,
+   "files": 120,
+   "inband": true
+  },
+  "s1_zeroana_n120": {
+   "n": 120,
+   "S": 3.244,
+   "files": 120,
+   "inband": true
+  },
+  "p72L_200": {
+   "n": 200,
+   "S": 3.13,
+   "files": 200,
+   "inband": true
+  }
+ }
+}
