@@ -90,6 +90,21 @@ def pick_batch(tags: list[str], k: int, rng: random.Random, group: str) -> list[
     return out[:k]
 
 
+def read_smart(p: Path) -> str:
+    """**编码自适应读取**：utf-8 → gb18030 → 最后才 replace。
+
+    2026-12-06 修：原来这里对何夕原著用 `errors="replace"`，而何夕的 txt 是 GBK，
+    导致 24 条里 6 条（人类组一半）是乱码（`plans/364`）。
+    """
+    raw = p.read_bytes()
+    for enc in ("utf-8-sig", "gb18030"):
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return raw.decode("utf-8", errors="replace")
+
+
 def build() -> int:
     rng = random.Random(SEED)
     items = []
@@ -113,7 +128,7 @@ def build() -> int:
         picked.append(rest.pop())
     for a, f in picked[:N_HUMAN]:
         items.append({"cls": "human", "group": "human", "src": "%s/%s" % (a, f.stem),
-                      "text": window(f.read_text(encoding="utf-8", errors="replace"))})
+                      "text": window(read_smart(f))})
     items += pick_batch(CLOSE, N_CLOSE, rng, "close")
     items += pick_batch(FAR, N_FAR, rng, "far")
     for it in items:

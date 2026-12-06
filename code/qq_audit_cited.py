@@ -121,6 +121,16 @@ def main() -> int:
     chk("场景3 AUC", float(half_auc(H, feats_tag("p91_sc3_200"), 240, seed=777)),
         0.8096, 0.004, "§六十四")
 
+    # 9. 编码完整性（`plans/364`）：评测/呈现面不得含乱码
+    for pack, nm in ((ROOT / "results" / "qq_blind_pack2.json", "盲评包24条"),
+                     (ROOT / "results" / "qq_blind_pilot_pack.json", "试点包8条")):
+        if not pack.exists():
+            continue
+        pj = json.loads(pack.read_text(encoding="utf-8"))
+        pitems = pj["items"] if isinstance(pj, dict) else pj
+        nbad = sum(1 for i in pitems if i["text"].count("\ufffd") > 0)
+        chk("%s 乱码条数" % nm, float(nbad), 0.0, 0.0, "§七十")
+
     w1 = max(len(n) for n, _, _, _ in ROWS)
     print("=== 引用面可重算审计（%d 项）===" % len(ROWS))
     for name, got, exp, flag in ROWS:
