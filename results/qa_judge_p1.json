@@ -1,0 +1,1452 @@
+{
+ "rows": [
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 0,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 1,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 2,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 3,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 4,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 5,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 6,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 7,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 8,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 9,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 10,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 11,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 12,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 13,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 14,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 15,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 16,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 17,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 18,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 19,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 20,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 21,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 22,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 23,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 24,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 25,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 26,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 27,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 28,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 29,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 30,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 31,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 32,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 33,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 34,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 35,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 36,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 37,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 38,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 39,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 40,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 41,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 42,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 43,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 44,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 45,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 46,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 47,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "何夕",
+   "idx": 48,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 49,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 50,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 51,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 52,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 53,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 54,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 55,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 56,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 57,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 58,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 59,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 60,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 61,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 62,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 63,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 64,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 65,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 66,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 67,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 68,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 69,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 70,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 71,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 72,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 73,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 74,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 75,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 76,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 77,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 78,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 79,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 80,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 81,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 82,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 83,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 84,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 85,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 86,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 87,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 88,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 89,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 90,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 91,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 92,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 93,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 94,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 95,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "王晋康",
+   "idx": 96,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 97,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 98,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 99,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 100,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 101,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 102,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 103,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 104,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 105,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 106,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 107,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 108,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 109,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 110,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 111,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 112,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 113,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 114,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 115,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 116,
+   "ans": "AI"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 117,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 118,
+   "ans": "人类"
+  },
+  {
+   "side": "human",
+   "src": "韩松",
+   "idx": 119,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 0,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 1,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 2,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 3,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 4,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 5,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 6,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 7,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 8,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 9,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 10,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_head_v2_s1",
+   "idx": 11,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 12,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 13,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 14,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 15,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 16,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 17,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenA_600",
+   "idx": 18,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenB_1800",
+   "idx": 19,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenB_1800",
+   "idx": 20,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenB_1800",
+   "idx": 21,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenB_1800",
+   "idx": 22,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenB_1800",
+   "idx": 23,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_lenB_1800",
+   "idx": 24,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 25,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 26,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 27,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 28,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 29,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 30,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 31,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 32,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 33,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 34,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 35,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v1",
+   "idx": 36,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 37,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 38,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 39,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 40,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 41,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 42,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 43,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 44,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 45,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 46,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 47,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p12_v2",
+   "idx": 48,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 49,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 50,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 51,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 52,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 53,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 54,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_base",
+   "idx": 55,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 56,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 57,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 58,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 59,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 60,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 61,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p15_s1_null",
+   "idx": 62,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 63,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 64,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 65,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 66,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 67,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 68,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_base",
+   "idx": 69,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 70,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 71,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 72,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 73,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 74,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 75,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p19_c1_null",
+   "idx": 76,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 77,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 78,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 79,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 80,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 81,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 82,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_base",
+   "idx": 83,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 84,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 85,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 86,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 87,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 88,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 89,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p20_s1_null",
+   "idx": 90,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 91,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 92,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 93,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 94,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 95,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 96,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p25_s1_nd",
+   "idx": 97,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 98,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 99,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 100,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 101,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 102,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 103,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p34_s1_base",
+   "idx": 104,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 105,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 106,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 107,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 108,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 109,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 110,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 111,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 112,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p35_s1_base",
+   "idx": 113,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p6_chain_base_rep",
+   "idx": 114,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p6_chain_base_rep",
+   "idx": 115,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_p6_chain_base_rep",
+   "idx": 116,
+   "ans": "AI"
+  },
+  {
+   "side": "machine",
+   "src": "a_p6_chain_base_rep",
+   "idx": 117,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_q2_s1_b",
+   "idx": 118,
+   "ans": "人类"
+  },
+  {
+   "side": "machine",
+   "src": "a_q2_s1_b",
+   "idx": 119,
+   "ans": "人类"
+  }
+ ],
+ "auc": 0.5791666666666667,
+ "ci": [
+  0.5208333333333334,
+  0.6375
+ ],
+ "acc": 0.5791666666666667,
+ "p_machine_as_human": 0.25,
+ "p_human_as_ai": 0.5916666666666667
+}
