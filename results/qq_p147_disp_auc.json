@@ -1,0 +1,51 @@
+{
+ "n": 40,
+ "reps": 200,
+ "pairs": {
+  "A": {
+   "auc_lean6": 0.933,
+   "auc_nosim": 0.901,
+   "d_auc": -0.032
+  },
+  "B": {
+   "auc_lean6": 0.911,
+   "auc_nosim": 0.836,
+   "d_auc": -0.074
+  },
+  "C": {
+   "auc_lean6": 0.909,
+   "auc_nosim": 0.898,
+   "d_auc": -0.012
+  },
+  "D": {
+   "auc_lean6": 0.893,
+   "auc_nosim": 0.943,
+   "d_auc": 0.05
+  },
+  "E": {
+   "auc_lean6": 0.955,
+   "auc_nosim": 0.935,
+   "d_auc": -0.019
+  },
+  "F": {
+   "auc_lean6": 0.935,
+   "auc_nosim": 0.85,
+   "d_auc": -0.084
+  }
+ },
+ "mean_d_auc": -0.029,
+ "n_positive": 1,
+ "range": [
+  -0.084,
+  0.05
+ ],
+ "verdict": "D1 ❌（|ΔAUC| 0.029 < 0.03）⇒ 本设计精度下未检出，不能断言解耦，需阶段 2",
+ "D1": false,
+ "D2": true,
+ "ci_pairs_bootstrap": [
+  -0.06,
+  0.006
+ ],
+ "includes_zero": true,
+ "n_negative": 5
+}
