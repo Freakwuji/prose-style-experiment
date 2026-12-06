@@ -1,0 +1,11 @@
+{
+ "file": "s1c114.md",
+ "tag": "p72K_200",
+ "skel": "state",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 366,
+ "seconds": 5.9,
+ "generated_at": "2026-12-06T09:10:01+0800"
+}
