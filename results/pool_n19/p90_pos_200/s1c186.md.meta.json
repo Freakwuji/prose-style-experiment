@@ -1,0 +1,11 @@
+{
+ "file": "s1c186.md",
+ "tag": "p90_pos_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,pos",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 1067,
+ "seconds": 8.7,
+ "generated_at": "2026-12-06T14:42:30+0800"
+}
