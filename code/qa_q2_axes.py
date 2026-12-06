@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 import band_twoside as BS              # noqa: E402
+from qa_report_pair import pair        # noqa: E402
 
 POOL = ROOT / "results" / "pool_n19"
 PAIRS = {
@@ -73,13 +74,22 @@ def main() -> int:
     for ax, (over, v) in verdict.items():
         print("  %-4s %s" % (ax, v))
 
-    print("\n=== 三个关键轴的中位数（旧 → 新）===")
+    print("\n=== 三个关键轴（R1：中位与均值同行给出；`qa_report_pair` 强制）===")
     for ax in ("S1", "O3c", "ci"):
-        cells = []
         for s, (ro, rn, _h) in data.items():
-            cells.append("s%d %.1f→%.1f" % (s, st.median([r[ax] for r in ro]), st.median([r[ax] for r in rn])))
-        print("  %-4s %s" % (ax, " ｜ ".join(cells)))
-    print("\n注：s1 的配对同时换了 head（v1→v2）⇒ 其 Δ 不能单独归因于题面。")
+            a = [r[ax] for r in ro]
+            b = [r[ax] for r in rn]
+            print("  " + pair("s%d %s 旧" % (s, ax), len(a), st.median(a), st.mean(a)))
+            print("  " + pair("s%d %s 新" % (s, ax), len(b), st.median(b), st.mean(b)))
+        dm = [st.mean([r[ax] for r in rn]) - st.mean([r[ax] for r in ro])
+              for ro, rn, _h in data.values()]
+        dmed = [st.median([r[ax] for r in rn]) - st.median([r[ax] for r in ro])
+                for ro, rn, _h in data.values()]
+        mism = [s for s, x, y in zip(list(data), dm, dmed) if (x > 0) != (y > 0) and x * y != 0]
+        print("  ⇒ %s 均值差 %s ｜ 中位差 %s ｜ 逐场景符号不一致: %s\n"
+              % (ax, " ".join("%+.2f" % x for x in dm), " ".join("%+.2f" % x for x in dmed),
+                 ("s" + ",".join(str(m) for m in mism)) if mism else "无"))
+    print("注：s1 的配对同时换了 head（v1→v2）⇒ 其 Δ 不能单独归因于题面。")
     return 0
 
 
