@@ -1,0 +1,11 @@
+{
+ "file": "s1c16.md",
+ "tag": "p142_L6e",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 635,
+ "seconds": 6.4,
+ "generated_at": "2026-12-07T03:14:47+0800"
+}

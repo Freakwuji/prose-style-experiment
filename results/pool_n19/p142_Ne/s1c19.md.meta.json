@@ -1,0 +1,11 @@
+{
+ "file": "s1c19.md",
+ "tag": "p142_Ne",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,nosim",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 687,
+ "seconds": 5.6,
+ "generated_at": "2026-12-07T03:35:16+0800"
+}

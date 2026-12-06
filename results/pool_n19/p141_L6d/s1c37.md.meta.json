@@ -1,0 +1,11 @@
+{
+ "file": "s1c37.md",
+ "tag": "p141_L6d",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 868,
+ "seconds": 7.0,
+ "generated_at": "2026-12-07T03:11:49+0800"
+}
