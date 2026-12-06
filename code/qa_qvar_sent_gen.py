@@ -50,11 +50,13 @@ def main() -> int:
         raise SystemExit("句数句已经是目标值，prompt 不会变")
     for attr in ("FILL_HEAD", "FILL_HEAD2"):
         setattr(G, attr, getattr(G, attr).replace(SENT_OLD, sent_new))
-    assert sent_new in G.FILL_HEAD
+    # HEAD 是 import 时的别名，必段同步，否则 prompt_pair 用的还是旧 HEAD
+    G.HEAD = G.FILL_HEAD2 if head == "v2" else G.FILL_HEAD
+    assert sent_new in G.FILL_HEAD and sent_new in G.HEAD
 
     base_a, base_b = G.prompt_pair(scene, skel, EIGHT)
     if sent_new not in base_b:
-        raise SystemExit("句数句没进到 prompt 里（prompt_pair 没用 FILL_HEAD？）")
+        raise SystemExit("句数句没进到 prompt 里")
     G.brief = lambda sc: text
     a, b = G.prompt_pair(scene, skel, EIGHT)
     if a == base_a or b == base_b:
@@ -62,6 +64,12 @@ def main() -> int:
     if sent_new not in b:
         raise SystemExit("题干注入后句数句丢了")
     print("prompt 已变（%d → %d 字），句数句 = %r" % (len(base_b), len(b), sent_new))
+
+    if "--dry-run" in argv:
+        print("【dry-run】骨架 prompt %d 字；正文 prompt %d 字，含 @@BEATS@@：%s"
+              % (len(a), len(b), "@@BEATS@@" in b))
+        print("句数片段：%r" % b[b.find("句", b.find(sent_new) - 60):b.find(sent_new) + 20])
+        return 0
 
     A._lock_activity()                       # noqa: SLF001
     sys.argv = ["gen_pool_n19.py", "--tag", tag, "--skel", skel, "--fill", EIGHT,
