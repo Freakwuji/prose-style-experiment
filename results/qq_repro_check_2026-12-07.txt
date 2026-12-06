@@ -45,4 +45,9 @@ self1   ✅ 一致
     seed=1     n=50   sig=4e623831e4e5bed8
     seed=999   n=50   sig=4e623831e4e5bed8
 
+deff    ✅ 一致
+    seed=0     n=2    sig=415e4bf33ea9de3d
+    seed=1     n=2    sig=415e4bf33ea9de3d
+    seed=999   n=2    sig=415e4bf33ea9de3d
+
 ❌ 以下指标跨进程不可复现，**不得写进结论**：bad

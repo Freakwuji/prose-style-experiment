@@ -240,9 +240,37 @@ def metric_self1() -> dict:
     return {"n": len(Mz), "sig": _sig(vals), "values": vals}
 
 
+def metric_deff() -> dict:
+    """有效维度 `D_eff = (Σλ)²/Σλ²`（`plans/413` 的"云的形状"指标），2026-12-07 加入。
+
+    固定：人类何夕前 50 窗 + 机器 `s1_lean6_200` 前 50 窗（均按排序取，不用随机）。
+    """
+    from pathlib import Path
+    import numpy as np
+    root = Path(__file__).resolve().parent.parent
+    d = json.loads((root / "results" / "qq_human_win_feats.json").read_text(encoding="utf-8"))
+    liu = json.loads((root / "results" / "qq_liu_win_feats.json").read_text(encoding="utf-8"))
+    H = {a: np.array(v, float)[:120] for a, v in d.items()}
+    H["刘慈欣"] = np.array([liu[str(i)] for i in range(120)], float)
+    Hall = np.vstack([H[a] for a in sorted(H)])
+    mu, sd = Hall.mean(0), Hall.std(0, ddof=1)
+
+    def deff(Z):
+        lam = np.clip(np.linalg.eigvalsh(np.cov(Z, rowvar=False))[::-1], 0, None)
+        s = lam.sum()
+        return float(s * s / float((lam ** 2).sum())) if s > 0 else float("nan")
+
+    vals = [round(deff((H["何夕"][:50] - mu) / sd), 10)]
+    cache = json.loads((root / "results" / "qq_disp_screen_feats.json").read_text(encoding="utf-8"))
+    keys = sorted([k for k in cache if k.startswith("s1_lean6_200|")],
+                  key=lambda s: s.split("|", 1)[1])[:50]
+    vals.append(round(deff((np.array([cache[k] for k in keys], float) - mu) / sd), 10))
+    return {"n": len(vals), "sig": _sig(vals), "values": vals}
+
+
 METRICS = {"pct": metric_pct, "feat": metric_feat, "d2p": metric_d2p, "d1": metric_d1,
            "sents": metric_sents, "bad": metric_bad, "l2": metric_l2,
-           "disp": metric_disp, "self1": metric_self1}
+           "disp": metric_disp, "self1": metric_self1, "deff": metric_deff}
 
 
 # ---------- 父子进程 ----------
