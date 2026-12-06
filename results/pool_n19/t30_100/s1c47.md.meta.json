@@ -1,0 +1,11 @@
+{
+ "file": "s1c47.md",
+ "tag": "t30_100",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.3,
+ "n_cjk": 861,
+ "seconds": 14.3,
+ "generated_at": "2026-12-06T23:16:59+0800"
+}
