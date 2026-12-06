@@ -1,0 +1,11 @@
+{
+ "file": "s1c129.md",
+ "tag": "p84b_only3_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,only3",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 441,
+ "seconds": 5.3,
+ "generated_at": "2026-12-06T12:57:39+0800"
+}

@@ -1,0 +1,11 @@
+{
+ "file": "s1c74.md",
+ "tag": "p84_cal_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,calib",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 722,
+ "seconds": 8.0,
+ "generated_at": "2026-12-06T12:32:14+0800"
+}
