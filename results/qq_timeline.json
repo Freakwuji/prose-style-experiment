@@ -1429,6 +1429,46 @@
    "l2": 1.9079,
    "S1_z": 0.3022,
    "Bc_z": 0.313
+  },
+  {
+   "tag": "a_p35_s1_base",
+   "skel": "state",
+   "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+   "n": 150,
+   "t": "2026-12-06T08:28:31",
+   "l2": 1.0052,
+   "S1_z": 0.1445,
+   "Bc_z": -0.2271
+  },
+  {
+   "tag": "a_p35_s1_seam",
+   "skel": "state",
+   "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,seam",
+   "n": 150,
+   "t": "2026-12-06T08:32:31",
+   "l2": 1.1183,
+   "S1_z": 0.17,
+   "Bc_z": -0.1203
+  },
+  {
+   "tag": "p72L_200",
+   "skel": "state",
+   "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+   "n": 200,
+   "t": "2026-12-06T08:35:31",
+   "l2": 1.0788,
+   "S1_z": 0.2476,
+   "Bc_z": -0.0276
+  },
+  {
+   "tag": "p72K_200",
+   "skel": "state",
+   "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2",
+   "n": 200,
+   "t": "2026-12-06T09:00:25",
+   "l2": 1.044,
+   "S1_z": 0.0964,
+   "Bc_z": -0.2456
   }
  ],
  "families": {
@@ -1922,6 +1962,16 @@
     "l2": 0.9966,
     "S1_z": 0.2577,
     "Bc_z": -0.1653
+   },
+   {
+    "tag": "a_p35_s1_base",
+    "skel": "state",
+    "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+    "n": 150,
+    "t": "2026-12-06T08:28:31",
+    "l2": 1.0052,
+    "S1_z": 0.1445,
+    "Bc_z": -0.2271
    }
   ],
   "state|dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2": [
@@ -2024,6 +2074,16 @@
     "l2": 0.8262,
     "S1_z": 0.1264,
     "Bc_z": -0.2244
+   },
+   {
+    "tag": "p72K_200",
+    "skel": "state",
+    "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,long2",
+    "n": 200,
+    "t": "2026-12-06T09:00:25",
+    "l2": 1.044,
+    "S1_z": 0.0964,
+    "Bc_z": -0.2456
    }
   ],
   "state|dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,inword": [
@@ -2346,6 +2406,16 @@
     "l2": 1.0734,
     "S1_z": 0.2573,
     "Bc_z": -0.1295
+   },
+   {
+    "tag": "p72L_200",
+    "skel": "state",
+    "fill": "charhook,holdobj,nobare,nb2,lema3,seam2",
+    "n": 200,
+    "t": "2026-12-06T08:35:31",
+    "l2": 1.0788,
+    "S1_z": 0.2476,
+    "Bc_z": -0.0276
    }
   ],
   "state|dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2,dense4": [
@@ -2424,9 +2494,9 @@
   ]
  },
  "_step_stats": {
-  "mean": 0.1427,
-  "median": 0.0966,
+  "mean": 0.1403,
+  "median": 0.0934,
   "max": 0.4556,
-  "n": 81
+  "n": 84
  }
 }
