@@ -1,0 +1,11 @@
+{
+ "file": "s1c06.md",
+ "tag": "p82_nocmp_200",
+ "skel": "state",
+ "fill": "charhook,holdobj,nobare,nb2,lema3,seam2,nocmp",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 649,
+ "seconds": 11.0,
+ "generated_at": "2026-12-06T12:11:15+0800"
+}
