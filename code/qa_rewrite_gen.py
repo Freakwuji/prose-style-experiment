@@ -29,6 +29,7 @@ import gen_pool_n19 as G          # noqa: E402
 import program_r53 as P           # noqa: E402
 import qa_gen_activity as A       # noqa: E402
 import cue_detect as CD           # noqa: E402
+import cohesion as CO             # noqa: E402
 
 BASE = ROOT / "results" / "pool_n19"
 CJK = G.CJK
@@ -48,6 +49,43 @@ TPL_TRIM = (
     "**不要改写情节、人物、场景、顺序、语气**；不要重写整段，能删就删；**不要添加任何新内容**；\n"
     "不要加标题、说明、总结。写完自己数一遍汉字数：仍超过 {hi} 就继续删。\n"
     "只输出改后的正文。\n\n"
+    "原稿如下：\n\n{src}\n"
+)
+
+
+def weave_block(src: str, cap: int = 25) -> str:
+    """列出 `O3c` 口径下**最不咬合**的相邻句对（实字 Jaccard 最低者），给模型做「衔接加固」。
+    排除：任一句太短（<10 字）、或含引号（对话行，重合天然为 0，无意义）。"""
+    ss = CO.split_sents(src)
+    rows = []
+    for i in range(1, len(ss)):
+        a, b = ss[i - 1], ss[i]
+        if len(a) < 10 or len(b) < 10:
+            continue
+        if "“" in a or "”" in a or "「" in a or "」" in a or "“" in b or "”" in b:
+            continue
+        ca, cb = set(CO.content(a)), set(CO.content(b))
+        if not ca or not cb:
+            continue
+        rows.append((len(ca & cb) / len(ca | cb), i))
+    rows.sort()
+    out = []
+    clean = lambda t: " ".join(t.split())
+    for k, (j, i) in enumerate(rows[:cap], 1):
+        out.append("  %2d) 前句结尾「%s」 重合%.2f 后句开头「%s」"
+                   % (k, clean(ss[i - 1])[-14:], j, clean(ss[i])[:14]))
+    return "\n".join(out)
+
+
+TPL_WEAVE = (
+    "下面是一段中文小说。它有一个毛病：有些**相邻的两句几乎不共享任何实词**，读起来像两块拼接。\n"
+    "检测器把最不咬合的 25 处列在下面（前面是前句结尾，后面是后句开头）：\n{seams}\n\n"
+    "请**只在这些位置做加固**：让后一句自然地回指前一句里的某个具体物件、动作或称呼"
+    "（共用实词、或用代词回指那件东西），使两句读起来是接着说的。要求：\n"
+    "1. **至少真正改掉 12 处**（不是原样返回）；\n"
+    "2. **不要添加新情节**、不要改顺序与语气、不要加标题说明；\n"
+    "3. 全文保持 {lo_soft}–{hi_soft} 汉字；除加固处外尽量逐字保留；\n"
+    "4. 只输出正文，不要解释。\n\n"
     "原稿如下：\n\n{src}\n"
 )
 
@@ -121,9 +159,10 @@ def main() -> int:
     lo, hi = [int(x) for x in opt("--window", "700,900").split(",")]
     limit = int(opt("--n", "300"))
     mode = opt("--mode", "lengthen")
-    if mode not in ("lengthen", "c3", "c3list", "trim"):
-        raise SystemExit("--mode 只能是 lengthen / c3 / c3list / trim")
-    tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST, "trim": TPL_TRIM}[mode]
+    if mode not in ("lengthen", "c3", "c3list", "trim", "weave"):
+        raise SystemExit("--mode 只能是 lengthen / c3 / c3list / trim / weave")
+    tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST,
+           "trim": TPL_TRIM, "weave": TPL_WEAVE}[mode]
 
     src_dir, dst_dir = BASE / src_tag, BASE / dst_tag
     if not src_dir.is_dir():
@@ -146,6 +185,8 @@ def main() -> int:
             if mode == "c3list":
                 out, dt = call(tpl.format(lo_soft=lo, hi_soft=hi, src=src,
                                           seams=seam_block(src), n_seam=CD.cue_c3(src)[0]))
+            elif mode == "weave":
+                out, dt = call(tpl.format(lo_soft=lo, hi_soft=hi, src=src, seams=weave_block(src)))
             else:
                 out, dt = call(tpl.format(lo=lo, hi=hi, lo_soft=lo, hi_soft=hi, src=src))
         except SystemExit as e:
