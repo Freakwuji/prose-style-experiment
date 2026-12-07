@@ -1,0 +1,44 @@
+{
+ "pairs": [
+  {
+   "label": "s4 原题",
+   "base_c3": 0.35833333333333334,
+   "delta": 0.09166666666666667,
+   "dose_base": 1200,
+   "dose_conn1g": 1200,
+   "same_dose": true
+  },
+  {
+   "label": "s3 題四",
+   "base_c3": 0.25833333333333336,
+   "delta": 0.08333333333333331,
+   "dose_base": 1200,
+   "dose_conn1g": 1200,
+   "same_dose": true
+  },
+  {
+   "label": "s3 題四",
+   "base_c3": 0.4083333333333333,
+   "delta": -0.07500000000000001,
+   "dose_base": 1800,
+   "dose_conn1g": 1800,
+   "same_dose": true
+  },
+  {
+   "label": "s3 第三题",
+   "base_c3": 0.4583333333333333,
+   "delta": -0.05833333333333329,
+   "dose_base": 1200,
+   "dose_conn1g": 3600,
+   "same_dose": false
+  },
+  {
+   "label": "s4 第三题",
+   "base_c3": 0.6333333333333333,
+   "delta": -0.10833333333333328,
+   "dose_base": 1200,
+   "dose_conn1g": 2400,
+   "same_dose": false
+  }
+ ]
+}
