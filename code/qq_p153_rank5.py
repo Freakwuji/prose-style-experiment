@@ -26,7 +26,8 @@ POOL = ROOT / "results" / "pool_n19"
 PAIRS = [("A", "p140_L6c", "p128_C"), ("B", "p140_L6a", "p138_Cn"),
          ("C", "p140_L6b", "p139_Cn"), ("D", "p141_L6d", "p141_Nd"),
          ("E", "p142_L6e", "p142_Ne"), ("F", "p142_L6f", "p142_Nf")]
-OUT = ROOT / "results" / "qq_p153_rank5.json"
+BATCH = int(sys.argv[3]) if len(sys.argv) > 3 else 1
+OUT = ROOT / "results" / ("qq_p153_rank5.json" if BATCH == 1 else "qq_p154_items20.json")
 NITEM = 20
 NCAP = 5
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "deepseek-flash"
@@ -66,9 +67,12 @@ def ask_pair(a: str, b: str) -> str:
 
 
 def main() -> int:
-    hums = human_pool(NITEM * NCAP)
-    print("人类窗 %d 个（需要 %d）" % (len(hums), NITEM * NCAP))
-    if len(hums) < NITEM * NCAP:
+    WIN0 = 0 if BATCH == 1 else NITEM * NCAP
+    ITEM0 = 0 if BATCH == 1 else NITEM
+    need = WIN0 + NITEM * NCAP
+    hums = human_pool(need)
+    print("人类窗 %d 个（需要 %d，用 [%d:%d]）" % (len(hums), need, WIN0, need))
+    if len(hums) < need:
         print("!! 人类窗不足")
         return 1
     state = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {
@@ -77,7 +81,7 @@ def main() -> int:
     added = 0
     for name, lt, nt in PAIRS:
         for cond, tag in (("lean6", lt), ("nosim", nt)):
-            fs = sorted((POOL / tag).glob("s1c*.md"))[:NITEM]
+            fs = sorted((POOL / tag).glob("s1c*.md"))[ITEM0:ITEM0 + NITEM]
             if len(fs) < NITEM:
                 print("!! %s 不足 %d 篇" % (tag, NITEM))
                 continue
@@ -86,9 +90,9 @@ def main() -> int:
                 if not mach:
                     continue
                 for v in range(NCAP):
-                    h = hums[i * NCAP + v]
+                    h = hums[WIN0 + i * NCAP + v]
                     for order in ("MH", "HM"):
-                        k = "%s|%s|%02d|%d|%s" % (name, cond, i, v, order)
+                        k = "%s|%s|%02d|%d|%s" % (name, cond, i + ITEM0, v, order)
                         if k in rec:
                             continue
                         if added >= LIMIT:
@@ -106,7 +110,7 @@ def main() -> int:
                             continue
                         human_side = "甲" if order == "HM" else "乙"
                         rec[k] = {"pick": val, "correct": int(val == human_side), "pair": name,
-                                  "cond": cond, "item": i, "win": v, "order": order, "model": MODEL}
+                                  "cond": cond, "item": i + ITEM0, "win": v, "order": order, "model": MODEL}
                         added += 1
                         if added % 50 == 0:
                             OUT.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
