@@ -22,7 +22,8 @@ import band_twoside as BS      # noqa: E402
 EDGE_LO, EDGE_HI = 39.13, 78.26
 
 LADDERS = [
-    ("s1 conn1h", 1, [(2400, "a_sk_conn1h_s1_2400"), (3600, "a_sk_conn1h_s1_3600")]),
+    ("s1 conn1h", 1, [(2400, "a_sk_conn1h_s1_2400"), (3600, "a_sk_conn1h_s1_3600"),
+                      (4800, "a_sk_conn1h_s1_4800")]),
     ("s3 conn1g", 3, [(2400, "a_q5_s3_cg24"), (3600, "a_q5_s3_cg36"), (4800, "a_q5_s3_cg48")]),
 ]
 
