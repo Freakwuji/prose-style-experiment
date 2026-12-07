@@ -42,6 +42,16 @@ TPL = (
 )
 
 # `plans/509`：**C3 守卫**（生成后第二道）。只改"同字顶针"那类接缝，不碰情节。
+TPL_TRIM = (
+    "下面是一段中文小说片段，它**写得太长了**（需要删到 {lo}–{hi} 汉字）。\n"
+    "请**只做删减**：删掉重复的修饰、枝节的描写、可省的铺垫与过渡；\n"
+    "**不要改写情节、人物、场景、顺序、语气**；不要重写整段，能删就删；**不要添加任何新内容**；\n"
+    "不要加标题、说明、总结。写完自己数一遍汉字数：仍超过 {hi} 就继续删。\n"
+    "只输出改后的正文。\n\n"
+    "原稿如下：\n\n{src}\n"
+)
+
+
 def seam_block(src: str, cap: int = 25) -> str:
     """把 `cue_detect.cue_c3` 检出的「尾/首重叠」逐条列成清单（给模型看的是**位置与字面**，不是分数）。"""
     n, _den, ex = CD.cue_c3(src)
@@ -111,9 +121,9 @@ def main() -> int:
     lo, hi = [int(x) for x in opt("--window", "700,900").split(",")]
     limit = int(opt("--n", "300"))
     mode = opt("--mode", "lengthen")
-    if mode not in ("lengthen", "c3", "c3list"):
-        raise SystemExit("--mode 只能是 lengthen / c3 / c3list")
-    tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST}[mode]
+    if mode not in ("lengthen", "c3", "c3list", "trim"):
+        raise SystemExit("--mode 只能是 lengthen / c3 / c3list / trim")
+    tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST, "trim": TPL_TRIM}[mode]
 
     src_dir, dst_dir = BASE / src_tag, BASE / dst_tag
     if not src_dir.is_dir():
