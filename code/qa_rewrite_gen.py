@@ -28,6 +28,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import gen_pool_n19 as G          # noqa: E402
 import program_r53 as P           # noqa: E402
 import qa_gen_activity as A       # noqa: E402
+import cue_detect as CD           # noqa: E402
 
 BASE = ROOT / "results" / "pool_n19"
 CJK = G.CJK
@@ -39,6 +40,44 @@ TPL = (
     "写完自己数一遍汉字数：不足 {lo} 就继续补写，超过 {hi} 就删到 {hi} 以内。\n\n"
     "原稿如下：\n\n{src}\n"
 )
+
+# `plans/509`：**C3 守卫**（生成后第二道）。只改"同字顶针"那类接缝，不碰情节。
+def seam_block(src: str, cap: int = 25) -> str:
+    """把 `cue_detect.cue_c3` 检出的「尾/首重叠」逐条列成清单（给模型看的是**位置与字面**，不是分数）。"""
+    n, _den, ex = CD.cue_c3(src)
+    lines = []
+    for k, e in enumerate(ex[:cap], 1):
+        lines.append("  %2d) 前句结尾「%s」 ‖%s‖ 后句开头「%s」" % (k, e.split(" ‖")[0], e.split("‖")[1], e.split("‖ ")[-1]))
+    if n > cap:
+        lines.append("  ……另有 %d 处同类接缝" % (n - cap))
+    return "\n".join(lines)
+
+
+TPL_C3LIST = (
+    "下面是一段中文小说片段。它有一批**同字顶针**的接缝：相邻小句之间，上一句结尾的词被下一句开头重复。\n"
+    "检测器已在下面逐条列出（共 {n_seam} 处，列前 25 条）：\n{seams}\n\n"
+    "请**只改这些接缝**：让每个接缝处的后句开头不再重复前句结尾的字词。要求：\n"
+    "1. **不要改变情节、人物、场景、顺序、语气**；不要加标题、说明、总结；\n"
+    "2. 保持全文 {lo_soft}–{hi_soft} 汉字；\n"
+    "3. 除接缝处外尽量逐字保留；**不要原样返回**。\n"
+    "只输出改后的正文，不要解释。\n\n"
+    "原稿如下：\n\n{src}\n"
+)
+
+
+
+TPL_C3 = (
+    "下面是一段中文小说片段。它有一个毛病：有不少句子用**同字顶针**把两句缝在一起——"
+    "上一句结尾的字（常见是「的」「了」「着」「就」「他」「她」这类）被下一句的开头又重复一遍。\n"
+    "请**逐处找出这些接缝并改掉**（通常有 10–30 处；**至少改 12 处**），"
+    "让每句的开头不再承接上一句结尾的字。要求：\n"
+    "1. **不要改变情节、人物、场景、顺序、语气**；不要加标题、说明、总结；\n"
+    "2. 保持全文 {lo_soft}–{hi_soft} 汉字；不要把句子改短，也不要把段落合并；\n"
+    "3. 除接缝处的措辞外，其余尽量逐字保留；**不要原样返回不改**。\n"
+    "写完自己数一遍汉字数，不要写任何解释。\n\n"
+    "原稿如下：\n\n{src}\n"
+)
+
 
 
 def call(prompt: str, retries: int = 4) -> tuple[str, float]:
@@ -71,6 +110,10 @@ def main() -> int:
     scene = opt("--scene", "2")
     lo, hi = [int(x) for x in opt("--window", "700,900").split(",")]
     limit = int(opt("--n", "300"))
+    mode = opt("--mode", "lengthen")
+    if mode not in ("lengthen", "c3", "c3list"):
+        raise SystemExit("--mode 只能是 lengthen / c3 / c3list")
+    tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST}[mode]
 
     src_dir, dst_dir = BASE / src_tag, BASE / dst_tag
     if not src_dir.is_dir():
@@ -90,7 +133,11 @@ def main() -> int:
         src = f.read_text(encoding="utf-8-sig").strip()
         t0 = time.time()
         try:
-            out, dt = call(TPL.format(lo=lo, hi=hi, src=src))
+            if mode == "c3list":
+                out, dt = call(tpl.format(lo_soft=lo, hi_soft=hi, src=src,
+                                          seams=seam_block(src), n_seam=CD.cue_c3(src)[0]))
+            else:
+                out, dt = call(tpl.format(lo=lo, hi=hi, lo_soft=lo, hi_soft=hi, src=src))
         except SystemExit as e:
             print("  [%3d/%3d] %-14s 失败：%s" % (i, len(todo), f.name, e))
             bad += 1
