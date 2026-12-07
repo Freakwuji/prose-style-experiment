@@ -1,0 +1,1928 @@
+{
+ "records": {
+  "A|00|SN": {
+   "pair": "A",
+   "item": 0,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|00|NS": {
+   "pair": "A",
+   "item": 0,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|01|SN": {
+   "pair": "A",
+   "item": 1,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|01|NS": {
+   "pair": "A",
+   "item": 1,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|02|SN": {
+   "pair": "A",
+   "item": 2,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|02|NS": {
+   "pair": "A",
+   "item": 2,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|03|SN": {
+   "pair": "A",
+   "item": 3,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|03|NS": {
+   "pair": "A",
+   "item": 3,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|04|SN": {
+   "pair": "A",
+   "item": 4,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|04|NS": {
+   "pair": "A",
+   "item": 4,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|05|SN": {
+   "pair": "A",
+   "item": 5,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|05|NS": {
+   "pair": "A",
+   "item": 5,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|06|SN": {
+   "pair": "A",
+   "item": 6,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|06|NS": {
+   "pair": "A",
+   "item": 6,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|07|SN": {
+   "pair": "A",
+   "item": 7,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|07|NS": {
+   "pair": "A",
+   "item": 7,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|08|SN": {
+   "pair": "A",
+   "item": 8,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|08|NS": {
+   "pair": "A",
+   "item": 8,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|09|SN": {
+   "pair": "A",
+   "item": 9,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|09|NS": {
+   "pair": "A",
+   "item": 9,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|10|SN": {
+   "pair": "A",
+   "item": 10,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|10|NS": {
+   "pair": "A",
+   "item": 10,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|11|SN": {
+   "pair": "A",
+   "item": 11,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|11|NS": {
+   "pair": "A",
+   "item": 11,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|12|SN": {
+   "pair": "A",
+   "item": 12,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|12|NS": {
+   "pair": "A",
+   "item": 12,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|13|SN": {
+   "pair": "A",
+   "item": 13,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|13|NS": {
+   "pair": "A",
+   "item": 13,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|14|SN": {
+   "pair": "A",
+   "item": 14,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|14|NS": {
+   "pair": "A",
+   "item": 14,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|15|SN": {
+   "pair": "A",
+   "item": 15,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|15|NS": {
+   "pair": "A",
+   "item": 15,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|16|SN": {
+   "pair": "A",
+   "item": 16,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|16|NS": {
+   "pair": "A",
+   "item": 16,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|17|SN": {
+   "pair": "A",
+   "item": 17,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|17|NS": {
+   "pair": "A",
+   "item": 17,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|18|SN": {
+   "pair": "A",
+   "item": 18,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|18|NS": {
+   "pair": "A",
+   "item": 18,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "A|19|SN": {
+   "pair": "A",
+   "item": 19,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "A|19|NS": {
+   "pair": "A",
+   "item": 19,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|00|SN": {
+   "pair": "B",
+   "item": 0,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|00|NS": {
+   "pair": "B",
+   "item": 0,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|01|SN": {
+   "pair": "B",
+   "item": 1,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|01|NS": {
+   "pair": "B",
+   "item": 1,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|02|SN": {
+   "pair": "B",
+   "item": 2,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|02|NS": {
+   "pair": "B",
+   "item": 2,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|03|SN": {
+   "pair": "B",
+   "item": 3,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|03|NS": {
+   "pair": "B",
+   "item": 3,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|04|SN": {
+   "pair": "B",
+   "item": 4,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|04|NS": {
+   "pair": "B",
+   "item": 4,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|05|SN": {
+   "pair": "B",
+   "item": 5,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|05|NS": {
+   "pair": "B",
+   "item": 5,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|06|SN": {
+   "pair": "B",
+   "item": 6,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|06|NS": {
+   "pair": "B",
+   "item": 6,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|07|SN": {
+   "pair": "B",
+   "item": 7,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|07|NS": {
+   "pair": "B",
+   "item": 7,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|08|SN": {
+   "pair": "B",
+   "item": 8,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|08|NS": {
+   "pair": "B",
+   "item": 8,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|09|SN": {
+   "pair": "B",
+   "item": 9,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|09|NS": {
+   "pair": "B",
+   "item": 9,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|10|SN": {
+   "pair": "B",
+   "item": 10,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|10|NS": {
+   "pair": "B",
+   "item": 10,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|11|SN": {
+   "pair": "B",
+   "item": 11,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|11|NS": {
+   "pair": "B",
+   "item": 11,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|12|SN": {
+   "pair": "B",
+   "item": 12,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|12|NS": {
+   "pair": "B",
+   "item": 12,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|13|SN": {
+   "pair": "B",
+   "item": 13,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|13|NS": {
+   "pair": "B",
+   "item": 13,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|14|SN": {
+   "pair": "B",
+   "item": 14,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|14|NS": {
+   "pair": "B",
+   "item": 14,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|15|SN": {
+   "pair": "B",
+   "item": 15,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|15|NS": {
+   "pair": "B",
+   "item": 15,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|16|SN": {
+   "pair": "B",
+   "item": 16,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|16|NS": {
+   "pair": "B",
+   "item": 16,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|17|SN": {
+   "pair": "B",
+   "item": 17,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|17|NS": {
+   "pair": "B",
+   "item": 17,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|18|SN": {
+   "pair": "B",
+   "item": 18,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|18|NS": {
+   "pair": "B",
+   "item": 18,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "B|19|SN": {
+   "pair": "B",
+   "item": 19,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "B|19|NS": {
+   "pair": "B",
+   "item": 19,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|00|SN": {
+   "pair": "C",
+   "item": 0,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|00|NS": {
+   "pair": "C",
+   "item": 0,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|01|SN": {
+   "pair": "C",
+   "item": 1,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|01|NS": {
+   "pair": "C",
+   "item": 1,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|02|SN": {
+   "pair": "C",
+   "item": 2,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|02|NS": {
+   "pair": "C",
+   "item": 2,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|03|SN": {
+   "pair": "C",
+   "item": 3,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|03|NS": {
+   "pair": "C",
+   "item": 3,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|04|SN": {
+   "pair": "C",
+   "item": 4,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|04|NS": {
+   "pair": "C",
+   "item": 4,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|05|SN": {
+   "pair": "C",
+   "item": 5,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|05|NS": {
+   "pair": "C",
+   "item": 5,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|06|SN": {
+   "pair": "C",
+   "item": 6,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|06|NS": {
+   "pair": "C",
+   "item": 6,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|07|SN": {
+   "pair": "C",
+   "item": 7,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|07|NS": {
+   "pair": "C",
+   "item": 7,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|08|SN": {
+   "pair": "C",
+   "item": 8,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|08|NS": {
+   "pair": "C",
+   "item": 8,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|09|SN": {
+   "pair": "C",
+   "item": 9,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|09|NS": {
+   "pair": "C",
+   "item": 9,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|10|SN": {
+   "pair": "C",
+   "item": 10,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|10|NS": {
+   "pair": "C",
+   "item": 10,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|11|SN": {
+   "pair": "C",
+   "item": 11,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|11|NS": {
+   "pair": "C",
+   "item": 11,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|12|SN": {
+   "pair": "C",
+   "item": 12,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|12|NS": {
+   "pair": "C",
+   "item": 12,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|13|SN": {
+   "pair": "C",
+   "item": 13,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|13|NS": {
+   "pair": "C",
+   "item": 13,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|14|SN": {
+   "pair": "C",
+   "item": 14,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|14|NS": {
+   "pair": "C",
+   "item": 14,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|15|SN": {
+   "pair": "C",
+   "item": 15,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|15|NS": {
+   "pair": "C",
+   "item": 15,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|16|SN": {
+   "pair": "C",
+   "item": 16,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|16|NS": {
+   "pair": "C",
+   "item": 16,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|17|SN": {
+   "pair": "C",
+   "item": 17,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|17|NS": {
+   "pair": "C",
+   "item": 17,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|18|SN": {
+   "pair": "C",
+   "item": 18,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|18|NS": {
+   "pair": "C",
+   "item": 18,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "C|19|SN": {
+   "pair": "C",
+   "item": 19,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "C|19|NS": {
+   "pair": "C",
+   "item": 19,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|00|SN": {
+   "pair": "D",
+   "item": 0,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|00|NS": {
+   "pair": "D",
+   "item": 0,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|01|SN": {
+   "pair": "D",
+   "item": 1,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|01|NS": {
+   "pair": "D",
+   "item": 1,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|02|SN": {
+   "pair": "D",
+   "item": 2,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|02|NS": {
+   "pair": "D",
+   "item": 2,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|03|SN": {
+   "pair": "D",
+   "item": 3,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|03|NS": {
+   "pair": "D",
+   "item": 3,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|04|SN": {
+   "pair": "D",
+   "item": 4,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|04|NS": {
+   "pair": "D",
+   "item": 4,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|05|SN": {
+   "pair": "D",
+   "item": 5,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|05|NS": {
+   "pair": "D",
+   "item": 5,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|06|SN": {
+   "pair": "D",
+   "item": 6,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|06|NS": {
+   "pair": "D",
+   "item": 6,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|07|SN": {
+   "pair": "D",
+   "item": 7,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|07|NS": {
+   "pair": "D",
+   "item": 7,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|08|SN": {
+   "pair": "D",
+   "item": 8,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|08|NS": {
+   "pair": "D",
+   "item": 8,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|09|SN": {
+   "pair": "D",
+   "item": 9,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|09|NS": {
+   "pair": "D",
+   "item": 9,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|10|SN": {
+   "pair": "D",
+   "item": 10,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|10|NS": {
+   "pair": "D",
+   "item": 10,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|11|SN": {
+   "pair": "D",
+   "item": 11,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|11|NS": {
+   "pair": "D",
+   "item": 11,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|12|SN": {
+   "pair": "D",
+   "item": 12,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|12|NS": {
+   "pair": "D",
+   "item": 12,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|13|SN": {
+   "pair": "D",
+   "item": 13,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|13|NS": {
+   "pair": "D",
+   "item": 13,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|14|SN": {
+   "pair": "D",
+   "item": 14,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|14|NS": {
+   "pair": "D",
+   "item": 14,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|15|SN": {
+   "pair": "D",
+   "item": 15,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|15|NS": {
+   "pair": "D",
+   "item": 15,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|16|SN": {
+   "pair": "D",
+   "item": 16,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|16|NS": {
+   "pair": "D",
+   "item": 16,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|17|SN": {
+   "pair": "D",
+   "item": 17,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|17|NS": {
+   "pair": "D",
+   "item": 17,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|18|SN": {
+   "pair": "D",
+   "item": 18,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|18|NS": {
+   "pair": "D",
+   "item": 18,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "D|19|SN": {
+   "pair": "D",
+   "item": 19,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "D|19|NS": {
+   "pair": "D",
+   "item": 19,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|00|SN": {
+   "pair": "E",
+   "item": 0,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|00|NS": {
+   "pair": "E",
+   "item": 0,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|01|SN": {
+   "pair": "E",
+   "item": 1,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|01|NS": {
+   "pair": "E",
+   "item": 1,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|02|SN": {
+   "pair": "E",
+   "item": 2,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|02|NS": {
+   "pair": "E",
+   "item": 2,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|03|SN": {
+   "pair": "E",
+   "item": 3,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|03|NS": {
+   "pair": "E",
+   "item": 3,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|04|SN": {
+   "pair": "E",
+   "item": 4,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|04|NS": {
+   "pair": "E",
+   "item": 4,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|05|SN": {
+   "pair": "E",
+   "item": 5,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|05|NS": {
+   "pair": "E",
+   "item": 5,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|06|SN": {
+   "pair": "E",
+   "item": 6,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|06|NS": {
+   "pair": "E",
+   "item": 6,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|07|SN": {
+   "pair": "E",
+   "item": 7,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|07|NS": {
+   "pair": "E",
+   "item": 7,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|08|SN": {
+   "pair": "E",
+   "item": 8,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|08|NS": {
+   "pair": "E",
+   "item": 8,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|09|SN": {
+   "pair": "E",
+   "item": 9,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|09|NS": {
+   "pair": "E",
+   "item": 9,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|10|SN": {
+   "pair": "E",
+   "item": 10,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|10|NS": {
+   "pair": "E",
+   "item": 10,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|11|SN": {
+   "pair": "E",
+   "item": 11,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|11|NS": {
+   "pair": "E",
+   "item": 11,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|12|SN": {
+   "pair": "E",
+   "item": 12,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|12|NS": {
+   "pair": "E",
+   "item": 12,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|13|SN": {
+   "pair": "E",
+   "item": 13,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|13|NS": {
+   "pair": "E",
+   "item": 13,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|14|SN": {
+   "pair": "E",
+   "item": 14,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|14|NS": {
+   "pair": "E",
+   "item": 14,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|15|SN": {
+   "pair": "E",
+   "item": 15,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|15|NS": {
+   "pair": "E",
+   "item": 15,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|16|SN": {
+   "pair": "E",
+   "item": 16,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|16|NS": {
+   "pair": "E",
+   "item": 16,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|17|SN": {
+   "pair": "E",
+   "item": 17,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|17|NS": {
+   "pair": "E",
+   "item": 17,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|18|SN": {
+   "pair": "E",
+   "item": 18,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|18|NS": {
+   "pair": "E",
+   "item": 18,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "E|19|SN": {
+   "pair": "E",
+   "item": 19,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "E|19|NS": {
+   "pair": "E",
+   "item": 19,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|00|SN": {
+   "pair": "F",
+   "item": 0,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|00|NS": {
+   "pair": "F",
+   "item": 0,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|01|SN": {
+   "pair": "F",
+   "item": 1,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|01|NS": {
+   "pair": "F",
+   "item": 1,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|02|SN": {
+   "pair": "F",
+   "item": 2,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|02|NS": {
+   "pair": "F",
+   "item": 2,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|03|SN": {
+   "pair": "F",
+   "item": 3,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|03|NS": {
+   "pair": "F",
+   "item": 3,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|04|SN": {
+   "pair": "F",
+   "item": 4,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|04|NS": {
+   "pair": "F",
+   "item": 4,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|05|SN": {
+   "pair": "F",
+   "item": 5,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|05|NS": {
+   "pair": "F",
+   "item": 5,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|06|SN": {
+   "pair": "F",
+   "item": 6,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|06|NS": {
+   "pair": "F",
+   "item": 6,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|07|SN": {
+   "pair": "F",
+   "item": 7,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|07|NS": {
+   "pair": "F",
+   "item": 7,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|08|SN": {
+   "pair": "F",
+   "item": 8,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|08|NS": {
+   "pair": "F",
+   "item": 8,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|09|SN": {
+   "pair": "F",
+   "item": 9,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|09|NS": {
+   "pair": "F",
+   "item": 9,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|10|SN": {
+   "pair": "F",
+   "item": 10,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|10|NS": {
+   "pair": "F",
+   "item": 10,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|11|SN": {
+   "pair": "F",
+   "item": 11,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|11|NS": {
+   "pair": "F",
+   "item": 11,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|12|SN": {
+   "pair": "F",
+   "item": 12,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|12|NS": {
+   "pair": "F",
+   "item": 12,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|13|SN": {
+   "pair": "F",
+   "item": 13,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|13|NS": {
+   "pair": "F",
+   "item": 13,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|14|SN": {
+   "pair": "F",
+   "item": 14,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|14|NS": {
+   "pair": "F",
+   "item": 14,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|15|SN": {
+   "pair": "F",
+   "item": 15,
+   "order": "SN",
+   "pick": "乙",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|15|NS": {
+   "pair": "F",
+   "item": 15,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|16|SN": {
+   "pair": "F",
+   "item": 16,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|16|NS": {
+   "pair": "F",
+   "item": 16,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|17|SN": {
+   "pair": "F",
+   "item": 17,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|17|NS": {
+   "pair": "F",
+   "item": 17,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|18|SN": {
+   "pair": "F",
+   "item": 18,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|18|NS": {
+   "pair": "F",
+   "item": 18,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  },
+  "F|19|SN": {
+   "pair": "F",
+   "item": 19,
+   "order": "SN",
+   "pick": "甲",
+   "picked_sim": 0,
+   "model": "deepseek-flash"
+  },
+  "F|19|NS": {
+   "pair": "F",
+   "item": 19,
+   "order": "NS",
+   "pick": "甲",
+   "picked_sim": 1,
+   "model": "deepseek-flash"
+  }
+ },
+ "meta": {
+  "model": "deepseek-flash",
+  "design": "same-text 2AFC: lean6 vs +sim"
+ }
+}
