@@ -92,7 +92,7 @@ def main() -> int:
         t, kind, cjk = sel[name]
         tpl = R.TPL if kind == "short" else R.TPL_TRIM
         try:
-            out, _ = R.call(tpl.format(lo_soft=lo_soft, hi_soft=hi_soft, src=t))
+            out, _ = R.call(tpl.format(lo=lo_soft, hi=hi_soft, src=t))
             calls += 1
         except SystemExit as e:
             print("  失败 %s：%s" % (name, e))
