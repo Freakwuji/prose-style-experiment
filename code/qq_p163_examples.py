@@ -134,7 +134,11 @@ def main() -> int:
     L.append("| `orphan` 里的片段 | 出现次数（全部） | 其中**本次替换生成**的 |\n|---|---|---|")
     for _s, _c2 in _fc.most_common(12):
         L.append("| %s | %d | %d |" % (_s, _c2, _fr.get(_s, 0)))
-    L.append("| **合计** | **%d** | **%d** |" % (_tot, _totr))
+    _sum12 = sum(c for _x, c in _fc.most_common(12))
+    _sum12r = sum(_fr.get(_x, 0) for _x, _c4 in _fc.most_common(12))
+    L.append("| **上列 12 项小计** | **%d** | **%d** |" % (_sum12, _sum12r))
+    L.append("| 未列出的其余片段 | %d | %d |" % (_tot - _sum12, _totr - _sum12r))
+    L.append("| **全体（= 两行相加，不是 12 项之和）** | **%d** | **%d** |" % (_tot, _totr))
     L.append("")
     _top5 = sum(c for _x, c in _fc.most_common(5))
     _top5r = sum(_fr.get(_x, 0) for _x, _c3 in _fc.most_common(5))
