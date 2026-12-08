@@ -235,15 +235,15 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 何夕 +0.0867 | P153 | `plans/453` | `results/qq_p153_rank5.json` | `code/qq_p153_rank5.py` |
 | 何夕(items20–39) +0.1000 | P154 | `plans/454` | `results/qq_p154_items20.json` | `code/qq_p154_*.py` |
 | 王晋康 +0.0867 | P155 | `plans/455` | `results/qq_p155_xauthor.json` | `code/qq_p155_xauthor.py` |
-| 三批合并 +0.0911（篇 [+0.0628,+0.1197] / 双向 [+0.0583,+0.1242]） | P153+P154+P155 | — | 同上三文件 | `code/qq_paired_boot.py`（`paired_ci_multi`） |
+| 三批合并 +0.0911（篇 **[+0.0633,+0.1200]** / 双向 **[+0.0563,+0.1308]**，`n_boot=8000, seed=0`） | P153+P154+P155 | — | 同上三文件 | `code/qq_paired_boot.py`（`paired_ci_multi`）→ `results/ci_canonical.json` |
 | 加比喻到 lean6 −0.0425 | P158 | `plans/458` | `results/qq_p158_abs.json` | `code/qq_a158.py` |
 | 加比喻回 nosim −0.0692（6/6） | P159 | `plans/459` | `results/qq_p159_abs.json` | `code/qq_a159.py` |
 | 只拆比喻 +0.0350（5/6） | P161 | `plans/465`（判官前预注册） | `results/qq_p161_abs.json` | `code/qq_a161.py` |
 | 加比喻按住篇幅（**Δ −0.0175，两口径 CI 均含 0**） | P162 | `plans/468`（判官前预注册）→ `plans/473`（结果） | `results/qq_p162_abs.json` | `code/qq_a162.py` |
-| 孤立比喻·套话化喻体（**判官在跑**） | P163 | `plans/474`（判官前预注册） | `results/qq_p163_abs.json` | `code/qq_a163.py` |
-| qwen-flash 第二判官试点 600 次（**在跑**） | P165 | `plans/476`（启动前预注册） | `results/qq_p164_pilot_qwenflash.json` | `code/qq_pilot_qwen.py` |
+| 孤立比喻·套话化喻体（判官进行中，1600/2400 @ 20:53） | P163 | `plans/474`（判官前预注册） | `results/qq_p163_abs.json` | `code/qq_a163.py` |
+| qwen-flash 第二判官试点 600 次（**已完成：Δ −0.0067，门控不过，不买 2400**） | P165 | `plans/476`（启动前预注册）→ `plans/477`（结果） | `results/qq_p165_pilot_qwenflash.json` | `code/qq_pilot_qwen.py` |
 | 剂量率（**脚本计算，四臂**） | P158/159/161/162 | `plans/467`/`plans/475` | `results/dose_rates.json` | `code/qq_dose_rates.py` |
-| 剂量率 0.0084 / 0.0109 / 0.0046 | P158 / P159 / P161 | — | 同上 | 手算自三批 Δ 与 ΔC（`plans/467 §四`） |
+| ~~剂量率 0.0084 / 0.0109 / 0.0046~~（**已作废，禁止引用**；脚本实测为 0.0150 / 0.0110 / 0.0046） | P158 / P159 / P161 | 撤回记录见 `plans/475` | — | ~~手算~~ ⇒ 一律走 `code/qq_dose_rates.py` |
 | 七轴 / 百分位仪器可复现 | — | — | — | `code/qq_repro_check.py feat pct disp l2`（三 seed 签名一致） |
 | 样本指纹冻结 | — | 硬约束 #11 | `results/sample_sha256.json` | `code/qq_s8_ledger.py` |
 
