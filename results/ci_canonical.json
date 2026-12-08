@@ -229,6 +229,38 @@
    "F": -0.015
   }
  },
+ "P163": {
+  "status": "done",
+  "reference_author": "何夕",
+  "treat": "orphan",
+  "ctrl": "simlen",
+  "n_call": 2400,
+  "acc": {
+   "orphan": 0.7683,
+   "simlen": 0.6367
+  },
+  "delta": 0.1317,
+  "ci_item": [
+   0.1033,
+   0.1608
+  ],
+  "hw_item": 0.0287,
+  "ci_twoway": [
+   0.0883,
+   0.1767
+  ],
+  "hw_twoway": 0.0442,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.16,
+   "B": 0.125,
+   "C": 0.2,
+   "D": 0.065,
+   "E": 0.11,
+   "F": 0.13
+  }
+ },
  "POOLED3": {
   "batches": [
    "P153",

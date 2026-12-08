@@ -64,6 +64,7 @@ BATCHES = [
     ("P159", "qq_p159_abs.json", "simback", "nosim", "何夕"),
     ("P161", "qq_p161_abs.json", "simoff", "simback", "何夕"),
     ("P162", "qq_p162_abs.json", "simlen", "simoff", "何夕"),
+    ("P163", "qq_p163_abs.json", "orphan", "simlen", "何夕"),
 ]
 FILES = ("qq_p153_rank5.json", "qq_p154_items20.json", "qq_p155_xauthor.json")
 

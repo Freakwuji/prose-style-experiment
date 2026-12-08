@@ -879,8 +879,8 @@
    "model": "deepseek-flash",
    "treat": "nosim",
    "ctrl": "lean6",
-   "reference_author": "何夕(篇0-19)",
-   "pre_reg": "plans/453",
+   "reference_author": "何夕",
+   "pre_reg": "plans/453-*",
    "acc": {
     "nosim": 0.7392,
     "lean6": 0.6525
@@ -896,8 +896,6 @@
     0.1533
    ],
    "hw_twoway": 0.0683,
-   "n_pos": 6,
-   "n_neg": 0,
    "per_pair": {
     "A": 0.06,
     "B": 0.12,
@@ -905,7 +903,10 @@
     "D": 0.03,
     "E": 0.18,
     "F": 0.06
-   }
+   },
+   "n_pos": 6,
+   "n_neg": 0,
+   "source": "results/ci_canonical.json"
   },
   "P154": {
    "date": "2026-12-05",
@@ -914,8 +915,8 @@
    "model": "deepseek-flash",
    "treat": "nosim",
    "ctrl": "lean6",
-   "reference_author": "何夕(篇20-39)",
-   "pre_reg": "plans/454",
+   "reference_author": "何夕(items20-39)",
+   "pre_reg": "plans/454-*",
    "acc": {
     "nosim": 0.835,
     "lean6": 0.735
@@ -931,8 +932,6 @@
     0.1558
    ],
    "hw_twoway": 0.0558,
-   "n_pos": 6,
-   "n_neg": 0,
    "per_pair": {
     "A": 0.09,
     "B": 0.13,
@@ -940,7 +939,10 @@
     "D": 0.035,
     "E": 0.13,
     "F": 0.115
-   }
+   },
+   "n_pos": 6,
+   "n_neg": 0,
+   "source": "results/ci_canonical.json"
   },
   "P155": {
    "date": "2026-12-05",
@@ -950,7 +952,7 @@
    "treat": "nosim",
    "ctrl": "lean6",
    "reference_author": "王晋康",
-   "pre_reg": "plans/455",
+   "pre_reg": "plans/455-*",
    "acc": {
     "nosim": 0.8925,
     "lean6": 0.8058
@@ -966,8 +968,6 @@
     0.1333
    ],
    "hw_twoway": 0.0454,
-   "n_pos": 6,
-   "n_neg": 0,
    "per_pair": {
     "A": 0.11,
     "B": 0.065,
@@ -975,7 +975,10 @@
     "D": 0.05,
     "E": 0.095,
     "F": 0.095
-   }
+   },
+   "n_pos": 6,
+   "n_neg": 0,
+   "source": "results/ci_canonical.json"
   },
   "P158": {
    "date": "2026-12-05",
@@ -984,8 +987,8 @@
    "model": "deepseek-flash",
    "treat": "sim",
    "ctrl": "lean6",
-   "reference_author": "何夕",
-   "pre_reg": "plans/458",
+   "reference_author": "加比喻到lean6",
+   "pre_reg": "plans/458-*",
    "acc": {
     "sim": 0.6083,
     "lean6": 0.6508
@@ -1001,8 +1004,6 @@
     -0.0092
    ],
    "hw_twoway": 0.035,
-   "n_pos": 1,
-   "n_neg": 5,
    "per_pair": {
     "A": -0.08,
     "B": -0.015,
@@ -1010,7 +1011,10 @@
     "D": -0.025,
     "E": 0.005,
     "F": -0.05
-   }
+   },
+   "n_pos": 1,
+   "n_neg": 5,
+   "source": "results/ci_canonical.json"
   },
   "P159": {
    "date": "2026-12-06",
@@ -1019,8 +1023,8 @@
    "model": "deepseek-flash",
    "treat": "simback",
    "ctrl": "nosim",
-   "reference_author": "何夕",
-   "pre_reg": "plans/459",
+   "reference_author": "加比喻回nosim",
+   "pre_reg": "plans/459-*",
    "acc": {
     "simback": 0.665,
     "nosim": 0.7342
@@ -1036,8 +1040,6 @@
     -0.0408
    ],
    "hw_twoway": 0.0283,
-   "n_pos": 0,
-   "n_neg": 6,
    "per_pair": {
     "A": -0.055,
     "B": -0.075,
@@ -1045,7 +1047,10 @@
     "D": -0.075,
     "E": -0.03,
     "F": -0.105
-   }
+   },
+   "n_pos": 0,
+   "n_neg": 6,
+   "source": "results/ci_canonical.json"
   },
   "P161": {
    "date": "2026-12-08",
@@ -1054,7 +1059,7 @@
    "model": "deepseek-flash",
    "treat": "simoff",
    "ctrl": "simback",
-   "reference_author": "何夕",
+   "reference_author": "只拆比喻",
    "pre_reg": "plans/465-P161预注册-从simback里只拆比喻的长度匹配单轴检验-2026-12-06.md",
    "acc": {
     "simoff": 0.6767,
@@ -1071,8 +1076,6 @@
     0.0667
    ],
    "hw_twoway": 0.0321,
-   "n_pos": 5,
-   "n_neg": 1,
    "per_pair": {
     "A": 0.045,
     "B": 0.055,
@@ -1080,7 +1083,10 @@
     "D": 0.055,
     "E": 0.015,
     "F": -0.01
-   }
+   },
+   "n_pos": 5,
+   "n_neg": 1,
+   "source": "results/ci_canonical.json"
   },
   "P162": {
    "date": "2026-12-08",
@@ -1089,7 +1095,7 @@
    "model": "deepseek-flash",
    "treat": "simlen",
    "ctrl": "simoff",
-   "reference_author": "何夕",
+   "reference_author": "加比喻按住篇幅",
    "pre_reg": "plans/468-P162预注册-在simoff上加回比喻按住篇幅-判定P161是不对称假象否-2026-12-06.md",
    "acc": {
     "simlen": 0.6483,
@@ -1106,8 +1112,6 @@
     0.0092
    ],
    "hw_twoway": 0.0267,
-   "n_pos": 1,
-   "n_neg": 5,
    "per_pair": {
     "A": -0.02,
     "B": 0.01,
@@ -1116,15 +1120,47 @@
     "E": -0.05,
     "F": -0.015
    },
-   "verdict": "中间带（预注册）；但两口径 CI 均含 0 且效应仅存在于 HM 顺序 ⇒ 未检出可信对称效应",
-   "result_doc": "plans/473-P162结果-加回比喻按住篇幅-C对称性未成立-2026-12-08.md"
+   "n_pos": 1,
+   "n_neg": 5,
+   "source": "results/ci_canonical.json"
+  },
+  "P163": {
+   "date": "2026-12-08",
+   "records_file": "results/qq_p163_abs.json",
+   "n_call": 2400,
+   "model": "deepseek-flash",
+   "treat": "orphan",
+   "ctrl": "simlen",
+   "reference_author": "孤立比喻(套话化喻体)",
+   "pre_reg": "plans/474-P163预注册-孤立比喻臂-分离有无与支撑-2026-12-08.md",
+   "acc": {
+    "orphan": 0.7683,
+    "simlen": 0.6367
+   },
+   "delta": 0.1317,
+   "ci_item": [
+    0.1033,
+    0.1608
+   ],
+   "hw_item": 0.0287,
+   "ci_twoway": [
+    0.0883,
+    0.1767
+   ],
+   "hw_twoway": 0.0442,
+   "per_pair": {
+    "A": 0.16,
+    "B": 0.125,
+    "C": 0.2,
+    "D": 0.065,
+    "E": 0.11,
+    "F": 0.13
+   },
+   "n_pos": 6,
+   "n_neg": 0,
+   "source": "results/ci_canonical.json"
   },
   "POOLED3": {
-   "batches": [
-    "P153",
-    "P154",
-    "P155"
-   ],
    "n_call": 7200,
    "delta": 0.0911,
    "ci_item": [
@@ -1136,13 +1172,21 @@
     0.0563,
     0.1308
    ],
-   "hw_twoway": 0.0373
+   "hw_twoway": 0.0373,
+   "per_batch": [
+    0.0867,
+    0.1,
+    0.0867
+   ],
+   "aggregate": true,
+   "of": [
+    "P153",
+    "P154",
+    "P155"
+   ],
+   "source": "results/ci_canonical.json"
   },
   "HEXI2": {
-   "batches": [
-    "P153",
-    "P154"
-   ],
    "n_call": 4800,
    "delta": 0.0933,
    "ci_item": [
@@ -1154,7 +1198,13 @@
     0.045,
     0.1421
    ],
-   "hw_twoway": 0.0485
+   "hw_twoway": 0.0485,
+   "aggregate": true,
+   "of": [
+    "P153",
+    "P154"
+   ],
+   "source": "results/ci_canonical.json"
   }
  },
  "batches_note": "B 线阶段 III 批次台账。**唯一权威 CI**：`results/ci_canonical.json`（`code/qq_recompute_all.py`，n_boot=8000, seed=0）；本段由它同步而来，两者必须逐位相同。CI 一律配对聚类重采样（plans/463）；同时给篇与双向两种口径（plans/466）。跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。\n\n**聚合项不是独立批次**：`POOLED3` = P153+P154+P155（7200 次判定）、`HEXI2` = P153+P154（4800 次）。它们的 CI 是把并集 records 重新做配对聚类重采样得到的，**不是**各批 Δ 的加权平均。因此本段 `n_call` 直接相加为 **28 800**，但**独立批次数是 7、独立判定次数是 16 800**（论文里报的是后者）。读到 28 800 不必当错——它含了两次聚合重复计数。"

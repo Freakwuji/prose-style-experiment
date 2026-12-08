@@ -29,6 +29,7 @@ ORDER = [
     ("P159", "P159 加比喻（nosim→simback）", -1),
     ("P161", "P161 只拆比喻（simback→simoff）", +1),
     ("P162", "P162 加比喻·篇幅按住（simoff→simlen）", -1),
+    ("P163", "P163 孤立比喻·套话化喻体（simlen→orphan）", +1),
 ]
 
 

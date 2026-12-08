@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "treat": "orphan",
+  "ctrl": "simlen",
+  "n_call": 2400,
+  "judge_model": "deepseek-flash",
+  "pre_reg": "plans/474-P163预注册-孤立比喻臂-分离有无与支撑-2026-12-08.md",
+  "ci": "results/ci_canonical.json 同口径（qq_paired_boot + qq_recompute_all.twoway, n_boot=8000, seed=0）",
+  "MDE": 0.037
+ },
+ "acc_orphan": 0.7683,
+ "acc_simlen": 0.6367,
+ "consistency_simlen_vs_p162": -0.0116,
+ "main": {
+  "label": "主分析（全 120 篇）",
+  "n": 2400,
+  "acc_orphan": 0.7683,
+  "acc_simlen": 0.6367,
+  "delta": 0.1317,
+  "ci_item": [
+   0.1033,
+   0.1608
+  ],
+  "hw_item": 0.0287,
+  "ci_twoway": [
+   0.0883,
+   0.1767
+  ],
+  "hw_twoway": 0.0442,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.16,
+   "B": 0.125,
+   "C": 0.2,
+   "D": 0.065,
+   "E": 0.11,
+   "F": 0.13
+  }
+ },
+ "sens_excl2": {
+  "label": "敏感性1 剔除超阈2篇",
+  "n": 2360,
+  "acc_orphan": 0.7644,
+  "acc_simlen": 0.6322,
+  "delta": 0.1322,
+  "ci_item": [
+   0.1029,
+   0.1624
+  ],
+  "hw_item": 0.0298,
+  "ci_twoway": [
+   0.0909,
+   0.178
+  ],
+  "hw_twoway": 0.0436,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.16,
+   "B": 0.125,
+   "C": 0.2,
+   "D": 0.0684,
+   "E": 0.11,
+   "F": 0.13
+  }
+ },
+ "sens_hot": {
+  "label": "敏感性2 剔除C>12热文本",
+  "n": 2180,
+  "acc_orphan": 0.756,
+  "acc_simlen": 0.6284,
+  "delta": 0.1275,
+  "ci_item": [
+   0.098,
+   0.1574
+  ],
+  "hw_item": 0.0297,
+  "ci_twoway": [
+   0.0855,
+   0.1733
+  ],
+  "hw_twoway": 0.0439,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.1632,
+   "B": 0.1263,
+   "C": 0.1889,
+   "D": 0.0684,
+   "E": 0.1167,
+   "F": 0.1
+  }
+ },
+ "order_MH": {
+  "label": "  MH（机器在前）",
+  "n": 1200,
+  "acc_orphan": 0.7483,
+  "acc_simlen": 0.61,
+  "delta": 0.1383,
+  "ci_item": [
+   0.1033,
+   0.175
+  ],
+  "hw_item": 0.0358,
+  "ci_twoway": [
+   0.08,
+   0.1933
+  ],
+  "hw_twoway": 0.0567,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.18,
+   "B": 0.14,
+   "C": 0.2,
+   "D": 0.03,
+   "E": 0.12,
+   "F": 0.16
+  }
+ },
+ "order_HM": {
+  "label": "  HM（机器在后）",
+  "n": 1200,
+  "acc_orphan": 0.7883,
+  "acc_simlen": 0.6633,
+  "delta": 0.125,
+  "ci_item": [
+   0.09,
+   0.1617
+  ],
+  "hw_item": 0.0358,
+  "ci_twoway": [
+   0.0833,
+   0.1733
+  ],
+  "hw_twoway": 0.045,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.14,
+   "B": 0.11,
+   "C": 0.2,
+   "D": 0.1,
+   "E": 0.1,
+   "F": 0.1
+  }
+ },
+ "order_same_sign": true,
+ "order_both_ge003": true,
+ "dose_corr": 0.026,
+ "dose_p": 0.776,
+ "criteria": {
+  "H1": true,
+  "H0": false,
+  "underpowered_suggestive": false,
+  "ci_item_excludes0": true,
+  "ci_twoway_excludes0": true,
+  "sens_same_sign": true
+ },
+ "verdict": "H1 成立：支撑结构是关键 ⇒ 本研结论重述为「孤立比喻效应」，与 Quinn 2026 合并"
+}
