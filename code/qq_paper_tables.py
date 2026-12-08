@@ -71,7 +71,7 @@ def table_main() -> list:
     """表 1：主效应（禁比喻 ⇒ 判官更易识破），跨文本 + 跨作者。"""
     C = canon()
     L = ["### 表 1　主效应：禁比喻（`nosim`）对判官识别准确率的影响", "",
-         "| 参照作者 / 文本池 | 批次 | Δ 准确率 | 篇聚类 95%CI | 双向聚类 95%CI（主口径） | 族层同向 6/6 | n 判定 |",
+         "| 参照作者 / 文本池 | 批次 | Δ 准确率 | 篇聚类 95%CI | 双向聚类 95%CI（报表顺序，非判定规则） | 族层同向 6/6 | n 判定 |",
          "|---|---|---|---|---|---|---|"]
     for key, who in (("P153", "何夕（篇 0–19）"), ("P154", "何夕（篇 20–39）"), ("P155", "王晋康")):
         e = C[key]
@@ -100,7 +100,7 @@ def table_ablation() -> list:
     C = canon()
     led = load("results.json")["batches"]
     L = ["### 表 2　干预消融：加比喻 / 拆比喻各自的作用", "",
-         "| 臂 | 干预 | 对照 | Δ 准确率 | 篇聚类 95%CI | **双向聚类 95%CI（主口径）** | 族层同向 6/6 | 状态 |",
+         "| 臂 | 干预 | 对照 | Δ 准确率 | 篇聚类 95%CI | **双向聚类 95%CI（报表顺序，非判定规则）** | 族层同向 6/6 | 状态 |",
          "|---|---|---|---|---|---|---|---|"]
     rows = [("P158", "加比喻（贴合具体事物）", "`lean6`"),
             ("P159", "加回比喻", "`nosim`"),
@@ -302,9 +302,9 @@ def table_criteria() -> list:
 def main() -> int:
     parts = [
         "# B 线　论文表格（脚本生成，禁手改）", "",
-        "> 渲染脚本：`code/qq_paper_tables.py`；数据源：`results/results.json` 的 `batches` 段与各 "
-        "`results/qq_*_texts.json`。", "> CI 主口径：`code/qq_paired_boot.py`（配对聚类，`plans/463`）；"
-        "双向聚类见 `plans/466`。", "",
+        "> 渲染脚本：`code/qq_paper_tables.py`；数据源：`results/results.json` 的 `batches` 段与各 `results/qq_*_texts.json`。",
+        "> CI 计算链：`code/qq_recompute_all.py` → `results/ci_canonical.json`（唯一权威）；篇聚类调用 `code/qq_paired_boot.py` 的配对重采样，双向聚类为其加族层的版本（`plans/463`/`plans/466`）。",
+        "> ⚠️ **两列都不叫「主口径」**：判定规则是「两口径各自都不含 0」（正文 §1.3）。", "",
     ]
     for fn in (table_main, table_ablation, table_dose, table_specificity, table_criteria):
         parts += fn()
