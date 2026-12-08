@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "src": "qq_p165_pilot_qwenflash.json",
+  "n_all": 600,
+  "note": "顺序拆分：乙率与准确率"
+ },
+ "simback|HM": {
+  "n": 150,
+  "p_yi": 0.3733,
+  "acc": 0.6267
+ },
+ "simback|MH": {
+  "n": 150,
+  "p_yi": 0.3733,
+  "acc": 0.3733
+ },
+ "simoff|HM": {
+  "n": 150,
+  "p_yi": 0.3667,
+  "acc": 0.6333
+ },
+ "simoff|MH": {
+  "n": 150,
+  "p_yi": 0.3533,
+  "acc": 0.3533
+ },
+ "checks": {
+  "acc": {
+   "simback": 0.5,
+   "simoff": 0.4933
+  },
+  "delta": -0.0067
+ }
+}

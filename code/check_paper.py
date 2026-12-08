@@ -96,7 +96,8 @@ def canon_plain() -> set:
     srcs = [CANON, ROOT / "results" / "dose_rates.json",
             ROOT / "results" / "qq_p163_qc.json",
             ROOT / "results" / "qq_order_test.json",
-            ROOT / "results" / "qq_sametext_drift.json"]
+            ROOT / "results" / "qq_sametext_drift.json",
+            ROOT / "results" / "qq_p165_order.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:
@@ -301,7 +302,7 @@ def main() -> int:
             except Exception:
                 pass
         for name in ("dose_rates.json", "mainarm_axes.json", "qq_order_test.json",
-                     "qq_sametext_drift.json"):
+                     "qq_sametext_drift.json", "qq_p165_order.json"):
             fp = ROOT / "results" / name
             if fp.exists():
                 try:
