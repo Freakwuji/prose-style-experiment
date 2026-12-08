@@ -274,6 +274,7 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 两口径 CI（篇聚类 / 双向，全部 10 条） | 同上 | `code/qq_paired_boot.py` | 判定规则 = **两口径各自都不含 0** |
 | P163 片段数 **791 → 812**、原样保留 **25.5%（202/791）** | `results/qq_p163_qc.json` | `code/qq_p163_qc.py`（片段定义 `spans()`）；样例附录 `paper/B线/appendix_p163_replacements.md` 由 `code/qq_p163_examples.py` 生成 | 两脚本共用同一个 `spans()`，外审可重跑 |
 | 片段数相等的篇 **103/120**（其余 17 篇按起点最近配对） | 同上 | 同上 | 附录里逐条列出 |
+| 参考文献 17 条的可核性 | `results/qq_refs_verify.json` | `code/qq_refs_check.py`（doi.org 302 / handle / Crossref / DataCite / arXiv API） | `docs/literature.json` 为唯一登记源；文献节由 `code/qq_refs_build.py` 生成，`code/qq_paper_struct_check.py` S1–S7 复核 |
 | 投稿就绪的判定（5 轮双视角评审，最终双 Accept） | 无（评审在会话内进行，不进仓库） | 无上下文 subagent `rev-new-neg` / `rev-new-pos` | 本轮 20+ 处整改与其行号见 git 提交 `29009c574`/`4f3fd80f7`/`ec5414b76`/`01a7537d0` 的提交信息 |
 | 判官体检：各批 `acc_mean` / `acc_gap` / 乙率 / `positional` 判定 | `results/qq_judge_health.json` | `code/qq_judge_health.py`（阈值 FLIP_LARGE=0.15、NO_INFO_BAND=0.10 写死） | 正文 §3.6、§8；恒等式 P(乙|MH)≡acc(MH)、P(乙|HM)≡1−acc(HM) 已实测残差 0.000000 |
 | P163 逐篇全表（120 行）、逐族保留率（A 16.1%–B 38.5%） | `results/qq_p163_orphan_texts.json` | `code/qq_p163_examples.py`（与 `qq_p163_qc.py` 共用 `spans()`） | 附录 §二/§三；断言 791/812/25.5%/103 |
