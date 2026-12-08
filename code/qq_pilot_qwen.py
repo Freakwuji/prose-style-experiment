@@ -41,7 +41,7 @@ DS_ACC = 0.0350    # deepseek 在 P161 正式批上的 Δ（plans/473）
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "qwen-flash"
 STAGE = sys.argv[2] if len(sys.argv) > 2 else "gen"
 TAG = re.sub(r"[^a-z0-9]+", "", MODEL.lower())
-OUT = ROOT / "results" / ("qq_p164_pilot_%s.json" % TAG)
+OUT = ROOT / "results" / ("qq_p165_pilot_%s.json" % TAG)
 BAD = ("目录", "访谈", "请谈谈", "创作谈", "后记", "前言", "作品集", "自序", "答问", "问：")
 
 
@@ -109,7 +109,7 @@ def stage_report() -> int:
     d = json.loads(OUT.read_text(encoding="utf-8"))
     rec = {k: v for k, v in d["records"].items() if v.get("correct") is not None}
     n_all = len(d["records"])
-    print("=== P164 试点：%s，n=%d（有效 %d）===" % (MODEL, n_all, len(rec)))
+    print("=== P165 试点：%s，n=%d（有效 %d）===" % (MODEL, n_all, len(rec)))
     if not rec:
         print("!! 无有效判定")
         return 1
@@ -150,7 +150,7 @@ def stage_report() -> int:
     r = PB.paired_ci(rec, "simoff", "simback", pairs=PAIRS, n_boot=8000, seed=0)
     t = twoway(rec, "simoff", "simback")
     print("  simback %.4f (n=%d)  simoff %.4f (n=%d)" % (a_b, n_b, a_o, n_o))
-    print("  Δ = %+.4f  |  篇聚类 CI [%+.4f,%+.4f] (半宽 %.4f)  |  双向 CI [%+.4f,%+.4f]"
+    print("  Δ = %+.4f  |  篇聚类 CI [%+.4f,%+.4f] (半宽 %.4f)  |  双向 CI [%+.4f,%+.4f] (半宽 %.4f)"
           % (r["delta"], r["ci"][0], r["ci"][1], r["half_width"], t["ci"][0], t["ci"][1], t["half_width"]))
     print("  同向对 %d/%d" % (r["n_pos"], r["n_pos"] + r["n_neg"]))
     print("  与 deepseek 的 +%.4f 并排（条目数不同 5 vs 20，不可相减）" % DS_ACC)
@@ -185,7 +185,7 @@ def stage_report() -> int:
            "hw_item": r["half_width"], "hw_twoway": t["half_width"],
            "n_pos": r["n_pos"], "n_neg": r["n_neg"], "per_pair": r["per_pair"],
            "deepseek_p161_delta": DS_ACC, "verdict": verdict}
-    p2 = ROOT / "results" / ("qq_p164_pilot_%s_summary.json" % TAG)
+    p2 = ROOT / "results" / ("qq_p165_pilot_%s_summary.json" % TAG)
     p2.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n⇒ 判定：%s" % verdict)
     print("已写 %s" % p2)

@@ -1,0 +1,6011 @@
+{
+ "records": {
+  "A|simback|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|00|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|00|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|02|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|02|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|02|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|02|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|03|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simback|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simback|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simback|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simback|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "A",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|00|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|00|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|00|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|00|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|00|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|02|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|02|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|02|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "A|simoff|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "A|simoff|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "A|simoff|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "A|simoff|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "A",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|00|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simback|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simback|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|00|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simback|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simback|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|01|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|01|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simback|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|02|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|02|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|02|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|03|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|03|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|03|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|03|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simback|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simback|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simback|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "B",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|00|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simoff|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simoff|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|00|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "B|simoff|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|01|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|02|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|02|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|02|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|03|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|03|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|03|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|03|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "B|simoff|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "B|simoff|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "B|simoff|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "B",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|00|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|00|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|02|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|02|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|02|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|02|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|02|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|02|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simback|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|03|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|03|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|03|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simback|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simback|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simback|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "C",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|00|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|00|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|01|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|02|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|02|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|02|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "C|simoff|02|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|02|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|03|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|03|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|03|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "C|simoff|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "C|simoff|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "C|simoff|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "C",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|00|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|00|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|00|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|00|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|00|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|02|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|03|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simback|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|04|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|04|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|04|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|04|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|04|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|04|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simback|04|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simback|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simback|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "D",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|00|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|01|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|02|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|03|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|04|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|04|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|04|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|04|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|04|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "D|simoff|04|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "D|simoff|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "D|simoff|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "D|simoff|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "D",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|00|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|00|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|00|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|00|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|00|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|00|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|01|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|03|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|03|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|03|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simback|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simback|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simback|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simback|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "E",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|00|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|00|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simoff|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|00|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|00|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|00|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|00|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|00|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|01|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simoff|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|01|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|01|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|01|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|01|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|02|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simoff|03|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simoff|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|03|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simoff|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|03|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "E|simoff|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "E|simoff|04|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|04|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|04|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "E|simoff|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "E|simoff|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "E",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|00|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|00|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|01|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|01|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|01|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|01|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|02|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|02|1|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|02|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|03|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|03|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|03|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|03|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|04|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|04|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|04|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|04|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simback|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|04|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simback|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simback|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simback|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simback",
+   "pair": "F",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|00|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|00|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|00|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|00|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|00|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|00|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|00|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|00|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|00|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|00|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 0,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|01|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|01|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|01|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|01|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|01|2|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 2,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|01|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|01|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|01|3|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 3,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|01|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|01|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 1,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|02|0|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 0,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|02|0|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 0,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|02|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|02|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|02|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|02|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|02|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|02|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|02|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|02|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 2,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|03|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|03|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|03|1|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 1,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|03|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|03|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|03|2|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 2,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|03|3|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 3,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|03|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|03|4|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 4,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|03|4|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 3,
+   "win": 4,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|04|0|MH": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 0,
+   "order": "MH",
+   "correct": true
+  },
+  "F|simoff|04|0|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 0,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|04|1|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 1,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|04|1|HM": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 1,
+   "order": "HM",
+   "correct": true
+  },
+  "F|simoff|04|2|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 2,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|04|2|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 2,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|04|3|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 3,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|04|3|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 3,
+   "order": "HM",
+   "correct": false
+  },
+  "F|simoff|04|4|MH": {
+   "pick": "甲",
+   "raw_head": "甲",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 4,
+   "order": "MH",
+   "correct": false
+  },
+  "F|simoff|04|4|HM": {
+   "pick": "乙",
+   "raw_head": "乙",
+   "cond": "simoff",
+   "pair": "F",
+   "item": 4,
+   "win": 4,
+   "order": "HM",
+   "correct": false
+  }
+ },
+ "meta": {
+  "model": "qwen-flash",
+  "design": "P161 pilot: simoff vs simback, 5 items/pair",
+  "n_item": 5,
+  "n_cap": 5,
+  "pre_reg": "plans/476"
+ }
+}
