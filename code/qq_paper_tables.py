@@ -110,9 +110,15 @@ def table_ablation() -> list:
                      % (key, what, ctrl, c.get("n_call", 0)))
             continue
         same = "%d/6" % (c["n_pos"] if c["delta"] > 0 else c["n_neg"])
-        L.append("| %s | %s | %s | **%s** | %s（半宽 %.4f） | %s（半宽 %.4f） | %s | ✅ |" % (
+        # 状态列语义：**只看区间是否含 0**，与"预注册阈值过没过"分开（后者在表 5）。
+        # 早期版本对所有跑完的臂一律打 ✅，导致 CI 跨零的 P162 也被标成"通过"，属语义错误。
+        lo_i, hi_i = c["ci_item"]
+        lo_t, hi_t = c["ci_twoway"]
+        excl = (lo_i > 0 and lo_t > 0) or (hi_i < 0 and hi_t < 0)
+        stat = "区间不含 0" if excl else "**区间含 0**"
+        L.append("| %s | %s | %s | **%s** | %s（半宽 %.4f） | %s（半宽 %.4f） | %s | %s |" % (
             key, what, ctrl, f4(c["delta"]), ci_txt(c["ci_item"]), c["hw_item"],
-            ci_txt(c["ci_twoway"]), c["hw_twoway"], same))
+            ci_txt(c["ci_twoway"]), c["hw_twoway"], same, stat))
     L += ["", "> 方向符号的含义：**加**比喻为负（判官更易被骗）、**拆**比喻为正（判官更易识破）。",
           "> P161 是本系列里唯一做了长度匹配的单轴操纵，因此它是「C 的独立贡献」的唯一干净估计。", ""]
     return L
