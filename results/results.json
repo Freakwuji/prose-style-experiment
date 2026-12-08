@@ -1207,5 +1207,28 @@
    "source": "results/ci_canonical.json"
   }
  },
- "batches_note": "B 线阶段 III 批次台账。**唯一权威 CI**：`results/ci_canonical.json`（`code/qq_recompute_all.py`，n_boot=8000, seed=0）；本段由它同步而来，两者必须逐位相同。CI 一律配对聚类重采样（plans/463）；同时给篇与双向两种口径（plans/466）。跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。\n\n**聚合项不是独立批次**：`POOLED3` = P153+P154+P155（7200 次判定）、`HEXI2` = P153+P154（4800 次）。它们的 CI 是把并集 records 重新做配对聚类重采样得到的，**不是**各批 Δ 的加权平均。因此本段 `n_call` 直接相加为 **28 800**，但**独立批次数是 7、独立判定次数是 16 800**（论文里报的是后者）。读到 28 800 不必当错——它含了两次聚合重复计数。"
+ "batches_note": "B 线阶段 III 批次台账。**唯一权威 CI**：`results/ci_canonical.json`（`code/qq_recompute_all.py`，n_boot=8000, seed=0）；本段由它同步而来，两者必须逐位相同。CI 一律配对聚类重采样（plans/463）；同时给篇与双向两种口径（plans/466）。跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。\n\n**聚合项不是独立批次**：`POOLED3` = P153+P154+P155（7200 次判定）、`HEXI2` = P153+P154（4800 次）。它们的 CI 是把并集 records 重新做配对聚类重采样得到的，**不是**各批 Δ 的加权平均。因此本段 `n_call` 直接相加为 **31200**，但**独立批次数是 8、独立判定次数是 19200**（论文里报的是后者）。读到 31200 不必当错——它含了两次聚合的重复计数。\n\n**试点不并入本段**：`qwen-flash` 的 P165（600 次）是**门控试点**，不参与 8 批台账、也不进论文的 19 200 次账；它单独记在 `pilots` 段（门控结论：Δ −0.0067，不买 2400）。",
+ "pilots": {
+  "P165": {
+   "date": "2026-12-08",
+   "records_file": "results/qq_p165_pilot_qwenflash.json",
+   "n_call": 600,
+   "model": "qwen-flash",
+   "design": "6 族 × 5 篇/族 × 2 条件 × 2 顺序 × 5 窗",
+   "treat": "simoff",
+   "ctrl": "simback",
+   "delta": -0.0067,
+   "ci_twoway": [
+    -0.07,
+    0.07
+   ],
+   "gate": "试点 Δ ≥ +0.05 才买 2400 ⇒ 未过，不买",
+   "note": "判官基本按位置作答（乙率两顺序一致、准确率随顺序翻转）；拆比喻的弱效应是 deepseek-flash 特异的。",
+   "pre_reg": "plans/476-*",
+   "result": "plans/477-*",
+   "order_check": "results/qq_p165_order.json",
+   "source": "results/qq_p165_pilot_qwenflash.json + results/qq_p165_order.json"
+  }
+ },
+ "pilots_note": "试点批次**不进** `batches`：`batches` 只放参与论文 19 200 次账与表 1/表 2 的判定批次。P165 的 600 次是门控试点，结论是「不买 2400」，因此它只在 `pilots` 与 `docs/trace.md` 出现。"
 }

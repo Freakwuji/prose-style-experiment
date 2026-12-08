@@ -77,6 +77,10 @@ for _agg in ("POOLED3", "HEXI2"):
 path=Path("results/results.json")
 d=json.loads(path.read_text(encoding="utf-8"))
 d["batches"]=reg
+_AGG = ("POOLED3", "HEXI2")
+_n_indep = len([k for k in reg if k not in _AGG])
+_n_call_indep = sum(int(reg[k].get("n_call") or 0) for k in reg if k not in _AGG)
+_n_call_all = sum(int(reg[k].get("n_call") or 0) for k in reg)
 d["batches_note"]=(
     "B 线阶段 III 批次台账。**唯一权威 CI**：`results/ci_canonical.json`"
     "（`code/qq_recompute_all.py`，n_boot=8000, seed=0）；本段由它同步而来，两者必须逐位相同。"
@@ -84,8 +88,41 @@ d["batches_note"]=(
     "跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。\n\n"
     "**聚合项不是独立批次**：`POOLED3` = P153+P154+P155（7200 次判定）、`HEXI2` = P153+P154"
     "（4800 次）。它们的 CI 是把并集 records 重新做配对聚类重采样得到的，**不是**各批 Δ 的加权平均。"
-    "因此本段 `n_call` 直接相加为 **28 800**，但**独立批次数是 7、独立判定次数是 16 800**"
-    "（论文里报的是后者）。读到 28 800 不必当错——它含了两次聚合重复计数。")
+    "因此本段 `n_call` 直接相加为 **%d**，但**独立批次数是 %d、独立判定次数是 %d**"
+    "（论文里报的是后者）。读到 %d 不必当错——它含了两次聚合的重复计数。\n\n"
+    "**试点不并入本段**：`qwen-flash` 的 P165（600 次）是**门控试点**，不参与 8 批台账、"
+    "也不进论文的 19 200 次账；它单独记在 `pilots` 段（门控结论：Δ −0.0067，不买 2400）。"
+    % (_n_call_all, _n_indep, _n_call_indep, _n_call_all))
+
+# P165 试点：单独一段，避免「台账覆盖全部批次」出现盲区
+_p165 = Path("results/qq_p165_pilot_qwenflash.json")
+if _p165.exists():
+    _o = json.loads(Path("results/qq_p165_order.json").read_text(encoding="utf-8")) \
+        if Path("results/qq_p165_order.json").exists() else {}
+    d["pilots"] = {
+        "P165": {
+            "date": "2026-12-08",
+            "records_file": "results/qq_p165_pilot_qwenflash.json",
+            "n_call": 600,
+            "model": "qwen-flash",
+            "design": "6 族 × 5 篇/族 × 2 条件 × 2 顺序 × 5 窗",
+            "treat": "simoff",
+            "ctrl": "simback",
+            "delta": -0.0067,
+            "ci_twoway": [-0.0700, 0.0700],
+            "gate": "试点 Δ ≥ +0.05 才买 2400 ⇒ 未过，不买",
+            "note": "判官基本按位置作答（乙率两顺序一致、准确率随顺序翻转）；"
+                    "拆比喻的弱效应是 deepseek-flash 特异的。",
+            "pre_reg": "plans/476-*",
+            "result": "plans/477-*",
+            "order_check": "results/qq_p165_order.json",
+            "source": "results/qq_p165_pilot_qwenflash.json + results/qq_p165_order.json",
+        }
+    }
+    d["pilots_note"] = (
+        "试点批次**不进** `batches`：`batches` 只放参与论文 19 200 次账与表 1/表 2 的判定批次。"
+        "P165 的 600 次是门控试点，结论是「不买 2400」，因此它只在 `pilots` 与 `docs/trace.md` 出现。"
+    )
 path.write_text(json.dumps(d,ensure_ascii=False,indent=1),encoding="utf-8")
 print("\nresults/results.json 已写入 batches（%d 批，其中独立批次 %d、聚合项 %d）" % (
     len(reg), len([k for k in reg if k not in ("POOLED3", "HEXI2")]),

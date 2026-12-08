@@ -86,7 +86,7 @@
      ① `plans/462`（可引用结论报告）三轮 Reject→Reject→**Accept**；
      ② `paper/B线/main.md`（S6 成篇）第一轮 **Reject**（双视角 14 条 blocking，去重后 **12 条真错**已全改，
      另 2 条设计层缺口只能进局限；`plans/478`），第二轮待 P163 落地。
-     **S8 已对账**（`check_paper.py` 9 项检查退出码 0；含 `batches` 7 批 + `docs/trace.md` 阶段 III +
+     **S8 已对账**（`check_paper.py` **13 项**检查退出码 0；含 `batches` **8 独立批**（+2 聚合项）+ `pilots` 段记 P165 试点 600 次 + `docs/trace.md` 阶段 III 与补记 +
      `sample_sha256.json`；台账 267 也已纳入黑名单扫描）。复盘 `plans/469`，下一步 `plans/470`，长期目标 `plans/471`。
  10. **新文献张力**：Quinn 2026（`doi:10.5281/zenodo.18735463`）主张「比喻缺支撑网络」是 AI 信号
      ⇒ 比喻存在**偏向机器**；我们测到拆比喻后机器更好认 ⇒ 比喻存在**偏向人类**。
