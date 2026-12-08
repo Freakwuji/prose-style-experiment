@@ -136,7 +136,8 @@ def table_specificity() -> list:
     """表 4：干预特异性（七轴，单位 SD）——证明操纵只动了 C。"""
     rows = []
     for f, arm in (("qq_p161_simoff_texts.json", "P161 拆比喻"),
-                   ("qq_p162_simlen_texts.json", "P162 加回·按篇幅")):
+                   ("qq_p162_simlen_texts.json", "P162 加回·按篇幅"),
+                   ("qq_p163_orphan_texts.json", "P163 孤立比喻")):
         p = ROOT / "results" / f
         if not p.exists():
             continue

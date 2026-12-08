@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "n_text": 120,
+  "construct": "喻体片段的跨篇重复度（臂内文档频率均值）",
+  "why_not_idf": "套话词在科幻语料里 df=0 会被算成最罕见，小语料内做不了罕见度",
+  "source": "results/qq_p163_orphan_texts.json"
+ },
+ "repetition_simlen_mean": 16.505,
+ "repetition_orphan_mean": 66.969,
+ "repetition_ratio": 4.06,
+ "repetition_delta_mean": 50.464,
+ "control_wholetext_simlen": 26.598,
+ "control_wholetext_orphan": 28.701,
+ "control_wholetext_delta": 2.103,
+ "n_texts_vehicle_more_repetitive": 117,
+ "n_texts_paired": 120,
+ "n_span_simlen": 791,
+ "n_span_orphan": 812,
+ "span_unchanged_rate": 0.2554,
+ "dC_mean": 0.468,
+ "dC_abs_max": 7.544,
+ "dlen_median_abs": 21.0
+}
