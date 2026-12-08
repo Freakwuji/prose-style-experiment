@@ -245,8 +245,31 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 剂量率（**脚本计算，四臂**） | P158/159/161/162 | `plans/467`/`plans/475` | `results/dose_rates.json` | `code/qq_dose_rates.py` |
 | ~~剂量率 0.0084 / 0.0109 / 0.0046~~（**已作废，禁止引用**；脚本实测为 0.0150 / 0.0110 / 0.0046） | P158 / P159 / P161 | 撤回记录见 `plans/475` | — | ~~手算~~ ⇒ 一律走 `code/qq_dose_rates.py` |
 | 喻体跨篇重复度 16.51→66.97（4.06×）、原样保留率 25.5%、篇幅变化中位绝对值 21 字 | P163 操纵检验 | `plans/474` §三 | `results/qq_p163_qc.json` | 由 `results/qq_p163_orphan_texts.json` 计算 |
+| **顺序 × 条件交互**：P161 `DiD/2 = +0.0150`（置换 p = 0.203）/ P162 `+0.0242`（p = 0.019）；标签偏置 MH−HM 为 −0.03~−0.09（八批全负，Δ 中已抵消） | P153–P163 八批 | 无预注册（本轮新增检验，见 `docs/review-B线-2026-12-08.md` §12.3） | `results/qq_order_test.json` | `code/qq_order_test.py`（篇内置换 8000 次、seed=0；**只出 p 与点估计，不出 CI**） |
+| 八批记录完整性：各 2400 条、无缺口、无非法 `correct` 值 | P153–P163 | — | 八份 `results/qq_p*.json` | 脚本逐批核对（`main.md` §7.1） |
 | 七轴 / 百分位仪器可复现 | — | — | — | `code/qq_repro_check.py feat pct disp l2`（三 seed 签名一致） |
 | 样本指纹冻结 | — | 硬约束 #11 | `results/sample_sha256.json` | `code/qq_s8_ledger.py` |
 
 **人类窗来源**：`作品/何夕科幻小说合集（TXT）`，由 `qq_arrangement_axes.chroma` 抽取并过滤目录/访谈类段落；
 每批取 20 篇 × 5 窗。**同一批次内**人类窗固定，跨批不保证同一窗 ⇒ 跨批绝对值不可相减。
+
+
+---
+
+## 阶段 III 补记（S7 十轮整改后，2026-12-09）：S7/S8 引用的新数字
+
+> 只列 **`paper/B线/main.md` 当前版本实际引用**的数字；每个数字给「源文件 → 生成脚本」，均可重跑。
+
+| 数字（写进结论的） | 出处文件 | 生成 / 复核脚本 | 备注 |
+|---|---|---|---|
+| P163 敏感性 **+0.1322 / +0.1275** | `results/qq_p163_qc.json` | `code/qq_p163_orphan.py` | 剔 2 篇 ΔC 超阈 / 剔 C>12 热文本；**分析项，不入表 5 计数** |
+| P163 片段数 **791→812（+2.7%）** | `results/qq_p163_qc.json` | 同上 | 数量**近似**按住（非严格） |
+| 同文本跨会话漂移 **−0.0109 / −0.0116 / −0.0233** | `results/qq_sametext_drift.json` | `code/qq_sametext_drift.py` | 三对全负；只作用绝对读数，**不得**解释加/拆不对称 |
+| 顺序交互 **DiD/2 与置换 p**（P161 +0.0150/0.203、P162 +0.0242/0.019、P163 +0.0067/0.541、P155 −0.0200/0.094） | `results/qq_order_test.json` | `code/qq_order_test.py` | 只出 p 与点估计，**不出 CI** |
+| 八批 `acc(MH)−acc(HM)`（−0.0883 … +0.0117，8 里 7 负） | `results/qq_order_test.json` | 同上 | 标签偏置，Δ 内已抵消 |
+| P165 六百次：format 100%、甲 63.3%/乙 36.7%、乙率 0.3733/0.3667、准确率随顺序翻转 | `results/qq_p165_order.json` | `code/qq_p165_order.py` | 判官基本按位置作答 |
+| P151 双判官：**qwen +0.233（6/6，CI [+0.100,+0.367]）/ deepseek +0.025（3/6，240 次）** | `results/qq_p151_judge_xmodel.json` | `code/qq_p151_judge_xmodel.py` | **同一批刺激的前 10 篇**，不是独立子样本 |
+| 剂量率 **−0.0150 / −0.0110 / −0.0046 / −0.0023**（6.5× / 4.8×） | `results/dose_rates.json` | `code/qq_dose_rates.py` | 四臂；P163 不入表（ΔC 仅 +0.47，分母太小） |
+| 臂绝对 acc（sim 0.6083 / lean6 0.6508 / simback 0.6650·0.6417 / simoff 0.6767·0.6658 / simlen 0.6483·0.6367 / orphan 0.7683） | `results/ci_canonical.json` 的 `acc` 字段 | `code/qq_recompute_all.py`（`n_boot=8000, seed=0`） | 跨批**不可相减** |
+| 两口径 CI（篇聚类 / 双向，全部 10 条） | 同上 | `code/qq_paired_boot.py` | 判定规则 = **两口径各自都不含 0** |
+| 表 5 的 **2 ✅ / 13 ❌ / 5 其他** | `paper/B线/tables.md` | `code/qq_paper_tables.py` | 逐行可数；第 8 条记 ⚪ 不可判定、第 9 条记 ⛔ |
