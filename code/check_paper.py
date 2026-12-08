@@ -404,6 +404,85 @@ def main() -> int:
             warns.append("第 12 项执行失败：%r" % (e,))
             print("  ⚠️ %r" % (e,))
 
+    # 13 — 「其余轴 ≤N SD」这类不等式主张必须盖住该行点到的那几臂、并按该行的排除项核
+    #      （第十一类失败的机器闸：改一处读数、不等式没人核）
+    print("\n[13] 正文的「≤N SD」不等式盖得住表 4b 对应臂的实测极值")
+    if TABLES.exists() and MAIN.exists():
+        try:
+            tb13 = TABLES.read_text(encoding="utf-8").split("\n")
+            blocks, i13 = [], 0
+            while i13 < len(tb13):
+                if tb13[i13].strip().startswith("| 臂 | C |"):
+                    blk, j13 = [], i13 + 2
+                    while j13 < len(tb13) and tb13[j13].strip().startswith("|"):
+                        blk.append(tb13[j13])
+                        j13 += 1
+                    blocks.append(blk)
+                    i13 = j13
+                else:
+                    i13 += 1
+
+            def parse_rows(rows):
+                out = {}
+                for ln in rows:
+                    cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+                    if len(cells) < 8:
+                        continue
+                    vals = []
+                    for c in cells[1:]:
+                        m = re.match(r"^([+\u2212-]?\d+\.\d+)$", c)
+                        vals.append(abs(float(m.group(1).replace("\u2212", "-"))) if m else None)
+                    out[cells[0]] = vals   # [C,S1,ci,O3,C2,O3c,Bc]
+                return out
+
+            sd13 = {}
+            for blk in blocks:
+                cand = parse_rows(blk)
+                lean = [k for k in cand if k.startswith("lean6")]
+                v0 = [x for x in cand[lean[0]] if x is not None] if lean else []
+                if v0 and max(v0) <= 1.5:   # SD 尺度那张表（原始单位表里会有 9.72 这种量级）
+                    sd13 = cand
+                    break
+
+            lines13 = MAIN.read_text(encoding="utf-8").split("\n")
+            bad13, nchk = [], 0
+            for i, ln in enumerate(lines13):
+                m = re.search(r"≤\s*0\.(\d+)\s*SD", ln)
+                if not m:
+                    continue
+                bound = float("0." + m.group(1))
+                win = ln + " " + (lines13[i - 1] if i else "")
+                named = [k for k in sd13 if k in win]
+                named += [k for k in sd13 if re.match(r"^P16\d", k) and k[:4] in win]
+                if "主效应" in win:
+                    named += [k for k in sd13 if k.startswith("lean6")]
+                if not named:
+                    continue
+                drop = {0}
+                if "C2" in win:
+                    drop.add(4)
+                if "S1" in win or "ci" in win:
+                    drop |= {1, 2}
+                mx = 0.0
+                for k in set(named):
+                    vals = sd13[k]
+                    mx = max([mx] + [v for idx, v in enumerate(vals) if v is not None and idx not in drop])
+                nchk += 1
+                if bound < mx - 1e-9:
+                    bad13.append("第 %d 行：界 %.2f < %s 的实测极值 %.2f"
+                                 % (i + 1, bound, sorted(set(named)), mx))
+            if not sd13:
+                warns.append("第 13 项：表 4b 没解析出数值")
+                print("  ⚠️ 表 4b 解析为空")
+            elif not nchk:
+                warns.append("第 13 项：正文没有可核的不等式主张")
+                print("  ⚠️ 未找到可核的不等式主张")
+            else:
+                ok(not bad13, "核了 %d 处不等式：%s" % (nchk, bad13 or "全部盖得住"))
+        except Exception as e:
+            warns.append("第 13 项执行失败：%r" % (e,))
+            print("  ⚠️ %r" % (e,))
+
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
         for m in fails:
