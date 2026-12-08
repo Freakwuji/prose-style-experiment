@@ -1,0 +1,185 @@
+{
+ "_note": "判官体检。恒等式：P(乙|MH) ≡ acc(MH)、P(乙|HM) ≡ 1−acc(HM) ⇒ 乙率差不是独立证据；判定只用 acc_mean 与 acc_gap。阈值 FLIP_LARGE=0.15、NO_INFO_BAND=0.10 写死在脚本里，改阈值必须改本文件并重跑。",
+ "batches": {
+  "P153": {
+   "file": "results/qq_p153_rank5.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.6517,
+   "acc_hm": 0.74,
+   "acc_gap_mh_minus_hm": -0.0883,
+   "acc_mean": 0.6958,
+   "pick_yi_mh": 0.6517,
+   "pick_yi_hm": 0.26,
+   "pick_yi_all": 0.4558,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P154": {
+   "file": "results/qq_p154_items20.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.77,
+   "acc_hm": 0.8,
+   "acc_gap_mh_minus_hm": -0.03,
+   "acc_mean": 0.785,
+   "pick_yi_mh": 0.77,
+   "pick_yi_hm": 0.2,
+   "pick_yi_all": 0.485,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P155": {
+   "file": "results/qq_p155_xauthor.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.855,
+   "acc_hm": 0.8433,
+   "acc_gap_mh_minus_hm": 0.0117,
+   "acc_mean": 0.8492,
+   "pick_yi_mh": 0.855,
+   "pick_yi_hm": 0.1567,
+   "pick_yi_all": 0.5058,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P158": {
+   "file": "results/qq_p158_abs.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.6108,
+   "acc_hm": 0.6483,
+   "acc_gap_mh_minus_hm": -0.0375,
+   "acc_mean": 0.6296,
+   "pick_yi_mh": 0.6108,
+   "pick_yi_hm": 0.3517,
+   "pick_yi_all": 0.4813,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P159": {
+   "file": "results/qq_p159_abs.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.6683,
+   "acc_hm": 0.7308,
+   "acc_gap_mh_minus_hm": -0.0625,
+   "acc_mean": 0.6996,
+   "pick_yi_mh": 0.6683,
+   "pick_yi_hm": 0.2692,
+   "pick_yi_all": 0.4688,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P161": {
+   "file": "results/qq_p161_abs.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.6283,
+   "acc_hm": 0.69,
+   "acc_gap_mh_minus_hm": -0.0617,
+   "acc_mean": 0.6592,
+   "pick_yi_mh": 0.6283,
+   "pick_yi_hm": 0.31,
+   "pick_yi_all": 0.4692,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P162": {
+   "file": "results/qq_p162_abs.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.6317,
+   "acc_hm": 0.6825,
+   "acc_gap_mh_minus_hm": -0.0508,
+   "acc_mean": 0.6571,
+   "pick_yi_mh": 0.6317,
+   "pick_yi_hm": 0.3175,
+   "pick_yi_all": 0.4746,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P163": {
+   "file": "results/qq_p163_abs.json",
+   "n": 2400,
+   "n_mh": 1200,
+   "n_hm": 1200,
+   "acc_mh": 0.6792,
+   "acc_hm": 0.7258,
+   "acc_gap_mh_minus_hm": -0.0467,
+   "acc_mean": 0.7025,
+   "pick_yi_mh": 0.6792,
+   "pick_yi_hm": 0.2742,
+   "pick_yi_all": 0.4767,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P165": {
+   "file": "results/qq_p165_pilot_qwenflash.json",
+   "n": 600,
+   "n_mh": 300,
+   "n_hm": 300,
+   "acc_mh": 0.3633,
+   "acc_hm": 0.63,
+   "acc_gap_mh_minus_hm": -0.2667,
+   "acc_mean": 0.4967,
+   "pick_yi_mh": 0.3633,
+   "pick_yi_hm": 0.37,
+   "pick_yi_all": 0.3667,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  }
+ },
+ "summary": {
+  "n_batches": 9,
+  "n_positional": 1,
+  "positional_batches": [
+   "P165"
+  ],
+  "max_identity_residual": 0.0,
+  "identity_check": "pass"
+ }
+}
