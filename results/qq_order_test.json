@@ -1,0 +1,130 @@
+{
+ "P153": {
+  "label_bias_MH_minus_HM": -0.0883,
+  "did_half": -0.0033,
+  "perm_p": 0.849,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": -0.01,
+   "B": -0.01,
+   "C": 0.01,
+   "D": -0.03,
+   "E": 0.0,
+   "F": 0.02
+  }
+ },
+ "P154": {
+  "label_bias_MH_minus_HM": -0.03,
+  "did_half": 0.01,
+  "perm_p": 0.478,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": 0.01,
+   "B": 0.05,
+   "C": 0.03,
+   "D": -0.035,
+   "E": -0.02,
+   "F": 0.025
+  }
+ },
+ "P155": {
+  "label_bias_MH_minus_HM": 0.0117,
+  "did_half": -0.02,
+  "perm_p": 0.094,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": -0.0,
+   "B": -0.005,
+   "C": -0.025,
+   "D": -0.02,
+   "E": -0.045,
+   "F": -0.025
+  }
+ },
+ "P158": {
+  "label_bias_MH_minus_HM": -0.0375,
+  "did_half": 0.0042,
+  "perm_p": 0.732,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": -0.01,
+   "B": 0.025,
+   "C": -0.03,
+   "D": -0.015,
+   "E": 0.025,
+   "F": 0.03
+  }
+ },
+ "P159": {
+  "label_bias_MH_minus_HM": -0.0625,
+  "did_half": 0.0025,
+  "perm_p": 0.864,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": 0.035,
+   "B": 0.015,
+   "C": -0.005,
+   "D": 0.025,
+   "E": -0.01,
+   "F": -0.045
+  }
+ },
+ "P161": {
+  "label_bias_MH_minus_HM": -0.0617,
+  "did_half": 0.015,
+  "perm_p": 0.203,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": 0.055,
+   "B": 0.015,
+   "C": 0.01,
+   "D": -0.015,
+   "E": -0.005,
+   "F": 0.03
+  }
+ },
+ "P162": {
+  "label_bias_MH_minus_HM": -0.0508,
+  "did_half": 0.0242,
+  "perm_p": 0.019,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": 0.0,
+   "B": 0.03,
+   "C": 0.04,
+   "D": 0.06,
+   "E": -0.01,
+   "F": 0.025
+  }
+ },
+ "P163": {
+  "label_bias_MH_minus_HM": -0.0467,
+  "did_half": 0.0067,
+  "perm_p": 0.541,
+  "n_unit": 120,
+  "n_perm": 8000,
+  "seed": 0,
+  "per_pair_did_half": {
+   "A": 0.02,
+   "B": 0.015,
+   "C": -0.0,
+   "D": -0.035,
+   "E": 0.01,
+   "F": 0.03
+  }
+ }
+}

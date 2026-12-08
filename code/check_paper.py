@@ -87,12 +87,14 @@ def canon_plain() -> set:
       - results/dose_rates.json        （剂量率，脚本计算）
       - results/qq_p*_summary.json     （各批判官汇总）
       - results/qq_p163_qc.json        （操纵有效性）
+      - results/qq_order_test.json     （顺序 × 条件交互 DiD 与置换 p）
     原则：论文里的每个数都必须能在某个**由脚本写出**的文件里找到，
     而不是"只能来自某一个文件"——后者会逼着人把派生量手算进文档。
     """
     out: set = set()
     srcs = [CANON, ROOT / "results" / "dose_rates.json",
-            ROOT / "results" / "qq_p163_qc.json"]
+            ROOT / "results" / "qq_p163_qc.json",
+            ROOT / "results" / "qq_order_test.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:
@@ -114,6 +116,15 @@ FORBID_ANYWHERE = ("禁写", "不可判定", "禁用", "❌ 禁", "已作废", "
 
 
 CORRECT_CTX = ("旧", "更正", "撤回", "已废", "手算版", "原值", "误", "降为", "降级", "没过")
+
+
+# 取整约定里显式举出的派生数（§7.2）：它们是为了说明取整差异才出现的，
+# 不是分析读数，因此不要求能在 results/*.json 里找到。
+DISPLAY_EXAMPLE = ("0.7683 − 0.6367", "相差 0.0001")
+
+
+def is_display_example(line: str) -> bool:
+    return any(m in line for m in DISPLAY_EXAMPLE)
 
 
 def is_correction(line: str) -> bool:
@@ -179,7 +190,8 @@ def main() -> int:
         t3 = TABLES.read_text(encoding="utf-8")
         found = nums(t3)
         bad = {x for x in found if x not in cp and x.lstrip("+-") not in cp and abs(float(x)) > 1e-9
-               and not any(is_correction(ln) and x in ln for ln in t3.split("\n"))}
+               and not any((is_correction(ln) or is_display_example(ln))
+                            and x in ln for ln in t3.split("\n"))}
         ok(not bad, "tables.md 无不可溯源数值%s"
            % ("" if not bad else "：%s" % sorted(bad)[:8]))
     else:
@@ -190,7 +202,8 @@ def main() -> int:
         t4 = MAIN.read_text(encoding="utf-8")
         bad4 = {x for x in nums(t4)
                 if x not in cp and x.lstrip("+-") not in cp and abs(float(x)) > 1e-9
-                and not any(is_correction(ln) and x in ln for ln in t4.split("\n"))}
+                and not any((is_correction(ln) or is_display_example(ln))
+                            and x in ln for ln in t4.split("\n"))}
         ok(not bad4, "main.md 无不可溯源数值%s"
            % ("" if not bad4 else "：%s" % sorted(bad4)[:8]))
     else:
@@ -283,7 +296,7 @@ def main() -> int:
                 _walk(json.loads(f.read_text(encoding="utf-8")))
             except Exception:
                 pass
-        for name in ("dose_rates.json", "mainarm_axes.json"):
+        for name in ("dose_rates.json", "mainarm_axes.json", "qq_order_test.json"):
             fp = ROOT / "results" / name
             if fp.exists():
                 try:
@@ -292,7 +305,8 @@ def main() -> int:
                     pass
 
         # 白名单：DOI 里的数字、以及正文里**显式标为比值/举例**的派生数
-        WL = ("doi:", "0.0175/0.035", "同样是 0.0109")
+        WL = ("doi:", "0.0175/0.035", "同样是 0.0109",
+              "0.7683 − 0.6367", "相差 0.0001")   # 取整约定里显式举例的派生数
         pat4 = re.compile(r"[+\u2212-]?0\.\d{4}")
         bad9 = []
         for i, ln in enumerate(MAIN.read_text(encoding="utf-8").split("\n"), 1):
