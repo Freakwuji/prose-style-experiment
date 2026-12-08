@@ -65,7 +65,7 @@ def pair_block(src: str, cap: int = 40) -> tuple[str, int]:
             continue
         if any(q in a + b for q in "「」“”\""):
             continue
-        ca, cb = CO.content(a), CO.content(b)
+        ca, cb = set(CO.content(a)), set(CO.content(b))
         if not ca or not cb:
             continue
         j = len(ca & cb) / len(ca | cb)
