@@ -255,6 +255,56 @@ def main() -> int:
         bad = [k for k in inprog if re.search(r"\|\s*%s\s*\|" % k, t) and "进行中" not in t]
         ok(not bad, "未完成批次 %s 均标注为进行中" % (inprog or "无"))
 
+    # 9 — 把一次性审计固化：正文里每个 4 位小数都要能在 results/*.json 里找到
+    print("\n[9] 正文 4 位小数全部可溯源（含 CI 端点，不止 Δ）")
+    if MAIN.exists():
+        pool = set()
+
+        def _add(x):
+            try:
+                pool.add("%+.4f" % float(x))
+                pool.add("%.4f" % float(x))
+            except Exception:
+                pass
+
+        def _walk(o):
+            if isinstance(o, dict):
+                for v in o.values():
+                    _walk(v)
+            elif isinstance(o, (list, tuple)):
+                for v in o:
+                    _walk(v)
+            elif isinstance(o, (int, float)):
+                _add(o)
+
+        _walk(C)
+        for f in sorted((ROOT / "results").glob("qq_p*_summary.json")):
+            try:
+                _walk(json.loads(f.read_text(encoding="utf-8")))
+            except Exception:
+                pass
+        for name in ("dose_rates.json", "mainarm_axes.json"):
+            fp = ROOT / "results" / name
+            if fp.exists():
+                try:
+                    _walk(json.loads(fp.read_text(encoding="utf-8")))
+                except Exception:
+                    pass
+
+        # 白名单：DOI 里的数字、以及正文里**显式标为比值/举例**的派生数
+        WL = ("doi:", "0.0175/0.035", "同样是 0.0109")
+        pat4 = re.compile(r"[+\u2212-]?0\.\d{4}")
+        bad9 = []
+        for i, ln in enumerate(MAIN.read_text(encoding="utf-8").split("\n"), 1):
+            if any(w in ln for w in WL):
+                continue
+            for m in pat4.findall(ln):
+                v = m.replace("\u2212", "-")
+                if ("%+.4f" % float(v)) in pool or ("%.4f" % float(v)) in pool:
+                    continue
+                bad9.append("%d 行 %s" % (i, v))
+        ok(not bad9, "正文 4 位小数可溯源%s" % ("" if not bad9 else "，不可溯源 %s" % bad9[:6]))
+
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
         for m in fails:
