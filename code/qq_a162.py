@@ -18,27 +18,10 @@ ROOT = Path(__file__).resolve().parent.parent
 PAIRS = list(PB.PAIRS_DEFAULT)
 
 
-def twoway(rec: dict, treat: str, ctrl: str, n_boot: int = 4000, seed: int = 1620):
-    by: dict = {}
-    for r in rec.values():
-        by.setdefault((r["pair"], r["cond"]), {}).setdefault(r["item"], []).append(r["correct"])
-    rng = np.random.default_rng(seed)
-    out = np.empty(n_boot)
-    for b in range(n_boot):
-        tot = []
-        for pi in rng.integers(0, len(PAIRS), len(PAIRS)):
-            p = PAIRS[pi]
-            if (p, treat) not in by or (p, ctrl) not in by:
-                continue
-            gt, gc = by[(p, treat)], by[(p, ctrl)]
-            ks = [k for k in gt if k in gc]
-            if not ks:
-                continue
-            sel = [ks[i] for i in rng.integers(0, len(ks), len(ks))]
-            tot.append(np.mean([np.mean(gt[k]) for k in sel]) - np.mean([np.mean(gc[k]) for k in sel]))
-        out[b] = np.mean(tot)
-    lo, hi = np.percentile(out, [2.5, 97.5])
-    return float(lo), float(hi), float((hi - lo) / 2)
+def twoway(rec: dict, treat: str, ctrl: str, n_boot: int = 8000, seed: int = 0):
+    """双向聚类 CI——**复用唯一权威实现**（`plans/472`），不在此处另写一套。"""
+    from qq_recompute_all import twoway as _tw
+    return _tw(rec, treat, ctrl, n_boot=n_boot, seed=seed)
 
 
 def main() -> int:
@@ -52,7 +35,7 @@ def main() -> int:
         acc[cond] = float(np.mean(v))
         print("  %-7s acc %.4f (n=%d)" % (cond, acc[cond], len(v)))
 
-    r = PB.paired_ci(rec, treat="simlen", ctrl="simoff", pairs=PAIRS, seed=162)
+    r = PB.paired_ci(rec, treat="simlen", ctrl="simoff", pairs=PAIRS, n_boot=8000, seed=0)
     lo2, hi2, hw2 = twoway(rec, "simlen", "simoff")
     print()
     for p in PAIRS:
@@ -82,7 +65,7 @@ def main() -> int:
         ys.append(np.mean(by[(p, "simlen", i)]) - np.mean(by[(p, "simoff", i)]))
     xs, ys = np.array(xs), np.array(ys)
     rr = float(np.corrcoef(xs, ys)[0, 1])
-    rng = np.random.default_rng(162)
+    rng = np.random.default_rng(0)
     cnt = sum(1 for _ in range(4000) if abs(np.corrcoef(xs, rng.permutation(ys))[0, 1]) >= abs(rr))
     print("\n剂量：加上的 C 均值 %+.2f；corr(加 C 量, Δacc) = %+.3f  置换 p≈%.3f" % (xs.mean(), rr, cnt / 4000))
 
@@ -91,7 +74,7 @@ def main() -> int:
     if hot:
         sub = {k: v for k, v in rec.items()
                if "%s|%02d" % (v["pair"], v["item"]) not in hot}
-        rs = PB.paired_ci(sub, treat="simlen", ctrl="simoff", pairs=PAIRS, seed=162)
+        rs = PB.paired_ci(sub, treat="simlen", ctrl="simoff", pairs=PAIRS, n_boot=2000, seed=0)
         print("  去尖峰（%d 篇 C>12）后 Δ = %+.4f  CI [%+.4f,%+.4f]" % (
             len(hot), rs["delta"], rs["ci"][0], rs["ci"][1]))
 
