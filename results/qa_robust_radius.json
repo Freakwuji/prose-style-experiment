@@ -1,0 +1,806 @@
+{
+ "tag": "a_s2_f4",
+ "n_drafts": 20,
+ "rows": [
+  {
+   "pert": "P1删虚词",
+   "name": "s2c01",
+   "keep": true,
+   "len": 630,
+   "o3c": 39.2,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c02",
+   "keep": true,
+   "len": 644,
+   "o3c": 43.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c03",
+   "keep": true,
+   "len": 635,
+   "o3c": 39.7,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c04",
+   "keep": true,
+   "len": 709,
+   "o3c": 41.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c05",
+   "keep": true,
+   "len": 756,
+   "o3c": 53.6,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c06",
+   "keep": true,
+   "len": 676,
+   "o3c": 55.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c07",
+   "keep": true,
+   "len": 665,
+   "o3c": 40.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c08",
+   "keep": true,
+   "len": 641,
+   "o3c": 54.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c09",
+   "keep": true,
+   "len": 747,
+   "o3c": 55.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c10",
+   "keep": true,
+   "len": 622,
+   "o3c": 40.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c11",
+   "keep": true,
+   "len": 825,
+   "o3c": 44.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c12",
+   "keep": true,
+   "len": 703,
+   "o3c": 39.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c13",
+   "keep": true,
+   "len": 739,
+   "o3c": 40.2,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c14",
+   "keep": true,
+   "len": 658,
+   "o3c": 70.3,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c15",
+   "keep": true,
+   "len": 712,
+   "o3c": 49.4,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c16",
+   "keep": true,
+   "len": 620,
+   "o3c": 45.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c17",
+   "keep": true,
+   "len": 887,
+   "o3c": 45.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c18",
+   "keep": true,
+   "len": 771,
+   "o3c": 40.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c19",
+   "keep": true,
+   "len": 665,
+   "o3c": 44.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P1删虚词",
+   "name": "s2c20",
+   "keep": true,
+   "len": 670,
+   "o3c": 39.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c01",
+   "keep": true,
+   "len": 631,
+   "o3c": 40.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c02",
+   "keep": true,
+   "len": 645,
+   "o3c": 42.7,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c03",
+   "keep": true,
+   "len": 636,
+   "o3c": 40.3,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c04",
+   "keep": true,
+   "len": 710,
+   "o3c": 53.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c05",
+   "keep": true,
+   "len": 757,
+   "o3c": 54.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c06",
+   "keep": true,
+   "len": 677,
+   "o3c": 53.4,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c07",
+   "keep": true,
+   "len": 666,
+   "o3c": 44.3,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c08",
+   "keep": true,
+   "len": 642,
+   "o3c": 62.2,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c09",
+   "keep": true,
+   "len": 748,
+   "o3c": 61.7,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c10",
+   "keep": false,
+   "len": 623,
+   "o3c": 37.7,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c11",
+   "keep": true,
+   "len": 826,
+   "o3c": 46.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c12",
+   "keep": true,
+   "len": 704,
+   "o3c": 43.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c13",
+   "keep": true,
+   "len": 740,
+   "o3c": 42.3,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c14",
+   "keep": false,
+   "len": 659,
+   "o3c": 84.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c15",
+   "keep": true,
+   "len": 713,
+   "o3c": 59.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c16",
+   "keep": true,
+   "len": 621,
+   "o3c": 52.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c17",
+   "keep": true,
+   "len": 888,
+   "o3c": 45.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c18",
+   "keep": true,
+   "len": 772,
+   "o3c": 40.6,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c19",
+   "keep": true,
+   "len": 666,
+   "o3c": 41.3,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P2破句",
+   "name": "s2c20",
+   "keep": false,
+   "len": 671,
+   "o3c": 36.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c01",
+   "keep": true,
+   "len": 631,
+   "o3c": 39.2,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c02",
+   "keep": true,
+   "len": 645,
+   "o3c": 43.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c03",
+   "keep": true,
+   "len": 636,
+   "o3c": 39.7,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c04",
+   "keep": true,
+   "len": 710,
+   "o3c": 41.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c05",
+   "keep": true,
+   "len": 757,
+   "o3c": 53.6,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c06",
+   "keep": true,
+   "len": 677,
+   "o3c": 55.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c07",
+   "keep": true,
+   "len": 666,
+   "o3c": 40.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c08",
+   "keep": true,
+   "len": 642,
+   "o3c": 54.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c09",
+   "keep": true,
+   "len": 748,
+   "o3c": 55.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c10",
+   "keep": true,
+   "len": 623,
+   "o3c": 40.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c11",
+   "keep": true,
+   "len": 826,
+   "o3c": 44.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c12",
+   "keep": true,
+   "len": 704,
+   "o3c": 39.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c13",
+   "keep": true,
+   "len": 740,
+   "o3c": 40.2,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c14",
+   "keep": true,
+   "len": 659,
+   "o3c": 70.3,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c15",
+   "keep": true,
+   "len": 713,
+   "o3c": 49.4,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c16",
+   "keep": true,
+   "len": 621,
+   "o3c": 45.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c17",
+   "keep": true,
+   "len": 888,
+   "o3c": 45.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c18",
+   "keep": true,
+   "len": 772,
+   "o3c": 40.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c19",
+   "keep": true,
+   "len": 666,
+   "o3c": 44.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P3换了→着",
+   "name": "s2c20",
+   "keep": true,
+   "len": 671,
+   "o3c": 39.5,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c01",
+   "keep": false,
+   "len": 631,
+   "o3c": 34.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c02",
+   "keep": true,
+   "len": 645,
+   "o3c": 40.2,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c03",
+   "keep": false,
+   "len": 636,
+   "o3c": 35.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c04",
+   "keep": true,
+   "len": 710,
+   "o3c": 45.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c05",
+   "keep": true,
+   "len": 757,
+   "o3c": 52.6,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c06",
+   "keep": true,
+   "len": 677,
+   "o3c": 57.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c07",
+   "keep": true,
+   "len": 666,
+   "o3c": 44.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c08",
+   "keep": true,
+   "len": 642,
+   "o3c": 58.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c09",
+   "keep": true,
+   "len": 748,
+   "o3c": 54.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c10",
+   "keep": false,
+   "len": 623,
+   "o3c": 37.6,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c11",
+   "keep": true,
+   "len": 826,
+   "o3c": 45.4,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c12",
+   "keep": true,
+   "len": 704,
+   "o3c": 44.0,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c13",
+   "keep": true,
+   "len": 740,
+   "o3c": 39.7,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c14",
+   "keep": false,
+   "len": 659,
+   "o3c": 79.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c15",
+   "keep": true,
+   "len": 713,
+   "o3c": 57.9,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c16",
+   "keep": true,
+   "len": 621,
+   "o3c": 52.1,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c17",
+   "keep": true,
+   "len": 888,
+   "o3c": 42.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c18",
+   "keep": true,
+   "len": 772,
+   "o3c": 40.8,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": true
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c19",
+   "keep": false,
+   "len": 666,
+   "o3c": 38.4,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  },
+  {
+   "pert": "P4换句序",
+   "name": "s2c20",
+   "keep": false,
+   "len": 671,
+   "o3c": 36.6,
+   "c3": 0,
+   "len_ok": true,
+   "o3c_ok": false
+  }
+ ]
+}
