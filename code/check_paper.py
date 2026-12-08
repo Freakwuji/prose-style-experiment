@@ -207,6 +207,9 @@ def main() -> int:
     print("\n[4] main.md 的数值可溯源")
     if MAIN.exists():
         t4 = MAIN.read_text(encoding="utf-8")
+        # 参考文献节里的 DOI/arXiv 号不是「数据」：10.1007/s00146… 会被 nums() 切成 0.1007，
+        # 2306.05540 会被切成 2.0557 —— 这是标识符不是读数，扫数值前整块剔除。
+        t4 = re.sub(r"<!-- REFS:BEGIN.*?<!-- REFS:END -->", "", t4, flags=re.S)
         bad4 = {x for x in nums(t4)
                 if x not in cp and x.lstrip("+-") not in cp and abs(float(x)) > 1e-9
                 and not any((is_correction(ln) or is_display_example(ln))
@@ -319,7 +322,9 @@ def main() -> int:
               "其差 0.049、除 2 得 0.0245")   # 取整/校正阈值等显式举例的派生数
         pat4 = re.compile(r"[+\u2212-]?0\.\d{4}")
         bad9 = []
-        for i, ln in enumerate(MAIN.read_text(encoding="utf-8").split("\n"), 1):
+        _m9 = re.sub(r"<!-- REFS:BEGIN.*?<!-- REFS:END -->", "", MAIN.read_text(encoding="utf-8"),
+                     flags=re.S)   # 参考文献里的 DOI 片段（0.1007 / 0.1865）不是读数
+        for i, ln in enumerate(_m9.split("\n"), 1):
             if any(w in ln for w in WL):
                 continue
             for m in pat4.findall(ln):

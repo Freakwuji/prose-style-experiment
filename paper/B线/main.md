@@ -72,9 +72,44 @@ P163 +0.1317），按绝对值这是最大的效应**；与另一窗集的主效
 ② 这一臂只动了 C（+0.32 SD）与 C2（+0.20 SD），其余轴 ≤0.04 SD——**套话化与支撑结构在本文仪器上
 不可分离**，故本文一律写「**套话化喻体的效应**」，不写「支撑结构的因果效应」（§6 第 8 条）。
 
+
+**English title**: *Banning Metaphor (and Its Bundled Rewrites) Makes Machine Text Easier to Spot: On a Single Flash-Class Judge, Stock-Phrase Vehicles Yield the Largest Within-Window Effect*
+
+**Abstract.** We ask a falsifiable question: does changing metaphor density (axis C) alter an LLM judge's
+ability to detect machine-written text? The judge is fixed to `deepseek-flash` — a single judge whose
+self-preference is confounded with the effect (§6.1) — and every claim is scoped to it. Using Chinese
+science-fiction shorts in forced-choice 2AFC (machine text vs. human excerpts) we collect 8 batches x 2,400 =
+19,200 judgments; the unit is a judgment, not an independent replicate (2 reference authors x 6 fixed prompt
+families). **Main result:** a prompt-level intervention that bans metaphor (bundled with rewrites moving S1 by
+-0.27 SD and ci by +0.27 SD) raises detection accuracy by **+0.0911** (cluster 95% CI +0.0633 to +0.1200;
+two-way +0.0563 to +0.1308), with consistent signs under both reference authors — the same fixed stimuli, not
+six independent replicates. A length-matched single-axis manipulation (removing metaphor only) gives +0.0350
+(5/6; CI +0.0025 to +0.0667); we have no equal-strength control arm, so the remainder is unattributable and we
+do not decompose the main effect. Adding metaphor back with length held gives -0.0175 with both intervals
+spanning zero. A second judge failed its pre-registered gate (600 pilot judgments, delta -0.0067). **The largest
+within-window effect is not whether metaphors are present but which ones:** replacing vehicles with a few stock
+templates (metaphor spans 791 to 812, +2.7%) lifts accuracy from 0.6367 to **0.7683**, delta **+0.1317** (6/6;
+CIs +0.1033 to +0.1608 and +0.0883 to +0.1767). This direction matches Quinn (2026) at the stock-vehicle layer
+only; construct equivalence is untested, and the arm moves C and C2 together, so the ceiling is "effect of
+stock-phrase vehicles", not "causal effect of support structure".
+
 ---
 
 ## 1　问题与设计
+
+**本文贡献（三条，每条都指向具体表／节）**
+
+1. **在一个可证伪的 2AFC 设计里量出「禁比喻及其伴随改写」的判官效应**：单一 flash 级判官上识破率提高
+   **+0.0911**（篇聚类 +0.0633~+0.1200 / 双向 +0.0563~+0.1308，8 批 19 200 次判定，两位参照作者下族层 6/6 同号）
+   —— 见 §3.2 与**表 2**。这是本文证据最厚的一条，也是「比喻密度是否会改变判官识破能力」这一问题的正面回答。
+2. **发现同窗集内按绝对值最大的效应不在「有没有比喻」而在「比喻是不是套话」**：把喻体换成通用套话、
+   长度与位置近似按住（片段 791→812），识破率 0.6367→0.7683，**Δ +0.1317**（6/6，两口径 CI 均不含 0）
+   —— 见 §3.5 与**表 2**；该臂的操纵细节（语义贴切度同时下降、不可分离）与表述上限见 §3.5、§6 第 8 条。
+3. **把仪器、判据与不可主张之处一并公开**：七轴仪器（**表 4a/4b**）、20 条预注册判据的逐条结算
+   （**表 5**，2 ✅ / 13 ❌ / 5 其他）、以及一个可复用的判官体检（§3.6，`code/qq_judge_health.py`）
+   —— 后者证明「两顺序乙率一致」在本设计里是恒等式、不能当证据，并据此把 P165 判为位置依赖。
+   局限 12 条在 §6 逐条对号，不当结论用的黑名单在 §8 与 `docs/投稿清单.md`。
+
 
 ### 1.1 为什么这个问题值得问
 
@@ -883,7 +918,7 @@ python -X utf8 code/check_paper.py                                   # 对账（
 
 ---
 
-## 8　结论
+## 8　能主张的与不能主张的（逐条）
 
 **能主张的（四条，前两条是主结论）**
 
@@ -990,3 +1025,44 @@ P163 已经把这一问答到「方向明确、因果不净」的程度：**套�
    ⚠️ 这里的「最大」只是**逐臂读数的排序**：这五个臂是五组不同的文本对（不同基线准确率），
    本文**没有做臂间差的配对检验**，所以不能读作「P163 的效应显著大于其他臂」。
 至于「判官是不是先抓有无、再抓套话化」，**本文只把它写成假设**（§8 第 3 条），不写成机制结论。
+
+
+## 9　结论与展望
+
+本文站得住的只有两层：①「禁比喻及其伴随改写」整包操作使单一 flash 级判官识破率提高 **+0.0911**
+（两口径 CI 均不含 0，两位参照作者下 6/6 同号）；②喻体换成通用套话、长度与位置近似按住时识破率跳到
+**+0.1317**，是同窗集五臂里按绝对值最大。②只能说「**套话化喻体的效应**」——该臂同时动 C 与 C2，
+语义贴切度下降不可分离，与 Quinn (2026) 的一致只到**方向**层。
+
+三件事留给下一问：**(a) C 的独立贡献**需等强度对照臂，预注册见 `plans/480b`、**未跑**；
+**(b) 只动支撑结构的操纵**（喻体保持特异、只切断支撑网络）仪器无此维（§6-8）；
+**(c) 判官一般性**需换模型重试，600 次门控见待批清单。
+
+方法上最该带走的一句：力气不在造效应，而在把口径与不可主张处写清——20 条判据 13 条未过、
+12 条局限逐条对号；若被推翻，入口是 §3.6 与 §6-3。
+
+---
+
+<!-- REFS:BEGIN 由 code/qq_refs_build.py 生成，禁手改 -->
+
+## 参考文献
+
+[1] Richard Quinn (2026). Orphaned Sophistication: Detecting AI-Generated Prose Through Structurally Unsupported Figurative Language. Zenodo (preprint). https://zenodo.org/records/18735464
+[2] Rettberg, Jill Walker (2026). LLMs are metaphor machines: orbital argumentation, misaligned citations, and scientific fabrication in AI-generated writing. AI & Society. https://doi.org/10.1007/s00146-026-03310-4
+[3] Lai, Huiyuan, Toral, Antonio, Nissim, Malvina (2023). Multilingual Multi-Figurative Language Detection. ACL Findings. https://doi.org/10.18653/v1/2023.findings-acl.589
+[4] Wang Yichen, Feng Shangbin, Hou Abe, et al. (2024). Stumbling Blocks: Stress Testing the Robustness of Machine-Generated Text Detectors Under Attacks. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). https://doi.org/10.18653/v1/2024.acl-long.160
+[5] Dugan Liam, Hwang Alyssa, Trhlík Filip, et al. (2024). RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). https://doi.org/10.18653/v1/2024.acl-long.674
+[6] Wang Yuxia, Mansurov Jonibek, Ivanov Petar, et al. (2024). M4: Multi-generator, Multi-domain, and Multi-lingual Black-Box Machine-Generated Text Detection. Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers). https://doi.org/10.18653/v1/2024.eacl-long.83
+[7] Liang Weixin, Yuksekgonul Mert, Mao Yining, et al. (2023). GPT detectors are biased against non-native English writers. Patterns. https://doi.org/10.1016/j.patter.2023.100779
+[8] Liu Nelson F., Lin Kevin, Hewitt John, et al. (2024). Lost in the Middle: How Language Models Use Long Contexts. Transactions of the Association for Computational Linguistics. https://doi.org/10.1162/tacl_a_00638
+[9] Kestemont Mike (2014). Function Words in Authorship Attribution. From Black Magic to Theory?. Proceedings of the 3rd Workshop on Computational Linguistics for Literature (CLFL). https://doi.org/10.3115/v1/w14-0908
+[10] Wang Zhengxiang, Tripto Nafis Irtiza, Park Solha, et al. (2025). Catch Me If You Can? Not Yet: LLMs Still Struggle to Imitate the Implicit Writing Styles of Everyday Authors. Findings of the Association for Computational Linguistics: EMNLP 2025. https://doi.org/10.18653/v1/2025.findings-emnlp.532
+[11] Wang Shanshan, Wu Junchao, Ye Fengying, et al. (2025). Benchmarking the Detection of LLMs-Generated Modern Chinese Poetry. Findings of the Association for Computational Linguistics: EMNLP 2025. https://doi.org/10.18653/v1/2025.findings-emnlp.507
+[12] Aman Singh Thakur, Kartik Choudhary, Venkat Srinik Ramayapally, et al. (2024). Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges. arXiv. https://arxiv.org/abs/2406.12624
+[13] Haitao Li, Qian Dong, Junjie Chen, et al. (2024). LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods. arXiv. https://arxiv.org/abs/2412.05579
+[14] Jinyan Su, Terry Yue Zhuo, Di Wang, et al. (2023). DetectLLM: Leveraging Log Rank Information for Zero-Shot Detection of Machine-Generated Text. arXiv. https://arxiv.org/abs/2306.05540
+[15] Kimberly Le Truong, Riccardo Fogliato, Hoda Heidari, et al. (2025). Persona-Augmented Benchmarking: Evaluating LLMs Across Diverse Writing Styles. arXiv. https://arxiv.org/abs/2507.22168
+[16] Qing Yang, Zixiang Luo, Zhenyu Mao, et al. (2026). C-HAT-Bench: Benchmarking Chinese AI-Text Detection Beyond Fully Generated Text. arXiv. https://arxiv.org/abs/2609.32770
+[17] Souradip Chakraborty, Amrit Singh Bedi, Sicheng Zhu, et al. (2023). On the Possibilities of AI-Generated Text Detection. arXiv. https://arxiv.org/abs/2304.04736
+
+<!-- REFS:END -->
