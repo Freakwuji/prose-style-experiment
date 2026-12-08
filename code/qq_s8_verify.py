@@ -34,7 +34,11 @@ tx = json.loads((ROOT / "results" / "qq_p163_orphan_texts.json").read_text(encod
 chk("②P163 生成篇数", len(tx) == 120, "%d 篇" % len(tx))
 rec2 = json.loads((ROOT / "results" / "qq_p163_abs.json").read_text(encoding="utf-8"))
 chk("②P163 判定满额", len(rec2.get("records") or []) == 2400, "2400")
-chk("②二选一结算已写出", "二选一的结算" in main and "支撑层（喻体的套话化程度）才是关键" in main, "§3.5")
+chk("②落点结算已写出（三支口径）",
+    "落点的结算" in main
+    and "「数量」这一支不能单独解释它" in main
+    and "「套话化」与「贴切度下降」两支分不开" in main
+    and "一支被排除、两支合并成立" in main, "§3.5")
 chk("②Quinn 对照小节存在", "## 4　与 Quinn (2026) 的关系" in main and "18735463" in main, "§4 + DOI")
 
 # ── 3) qwen-flash 600 次试点 + 硬门控 + 判官特异性 ──
