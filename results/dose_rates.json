@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "definition": "剂量率 = Δacc / ΔC；ΔC 为 texts JSON 中 ax_new.C − ax_src.C 的均值",
+  "warning": "速率不是常数，只可报具体区间；'常数 0.011–0.015' 已撤回（plans/460）"
+ },
+ "arms": {
+  "P158": {
+   "label": "加比喻（lean6→sim，P157 生成）",
+   "texts_file": "results\\qq_p157_addsim_texts.json",
+   "n_text": 120,
+   "dC_mean": 2.843,
+   "C_from": 2.82,
+   "C_to": 5.66,
+   "delta": -0.0425,
+   "rate": -0.015,
+   "range": "C 2.82→5.66"
+  },
+  "P159": {
+   "label": "加回比喻（nosim→simback）",
+   "texts_file": "results\\qq_p159_simback_texts.json",
+   "n_text": 120,
+   "dC_mean": 6.314,
+   "C_from": 1.73,
+   "C_to": 8.04,
+   "delta": -0.0692,
+   "rate": -0.011,
+   "range": "C 1.73→8.04"
+  },
+  "P161": {
+   "label": "只拆比喻（simback→simoff）",
+   "texts_file": "results\\qq_p161_simoff_texts.json",
+   "n_text": 120,
+   "dC_mean": -7.67,
+   "C_from": 8.04,
+   "C_to": 0.37,
+   "delta": 0.035,
+   "rate": -0.0046,
+   "range": "C 8.04→0.37"
+  },
+  "P162": {
+   "label": "加回比喻·按住篇幅（simoff→simlen）",
+   "texts_file": "results\\qq_p162_simlen_texts.json",
+   "n_text": 120,
+   "dC_mean": 7.668,
+   "C_from": 0.37,
+   "C_to": 8.04,
+   "delta": -0.0175,
+   "rate": -0.0023,
+   "range": "C 0.37→8.04"
+  }
+ },
+ "summary": {
+  "n_arms": 4,
+  "rate_min": -0.015,
+  "rate_max": -0.0023,
+  "spread_ratio": 6.52,
+  "constant_rate": false,
+  "statement": "速率相差 6.5× ⇒ 只能分区间报，不得当作常数"
+ }
+}

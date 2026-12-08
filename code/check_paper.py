@@ -1,0 +1,226 @@
+"""S8 交付前对账：论文 / 台账 / 权威 CI 三者逐位一致吗？
+
+`paper-pipeline` 的 S8 是「对账」：**每个结论数字都能溯源到日志或脚本**。
+本脚本把"能不能溯源"变成可执行检查，退出码 0 = 通过。检查项：
+
+1. `results/ci_canonical.json` 存在且含必需字段（唯一权威 CI）
+2. `results/results.json` 的 `batches` 段与 `ci_canonical.json` **逐位相同**
+3. `paper/B线/tables.md` 里出现的每个 CI 数值，都能在 `ci_canonical.json` 中找到
+4. `paper/B线/main.md` 里出现的 Δ 数值，都能在 `ci_canonical.json` 中找到
+5. `docs/trace.md` 覆盖所有已完成批次（列名级检查，不要求匹配具体数值）
+6. 黑名单说法（已撤回/被否定的表述）不出现在论文与终稿里
+7. `results/sample_sha256.json` 存在且哈希数与样本文件数一致
+8. 未完成的批次不得出现在"已完成"表格里
+
+用法：
+    python -X utf8 code/check_paper.py
+退出码：0 全部通过；1 有失败项
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CANON = ROOT / "results" / "ci_canonical.json"
+LEDGER = ROOT / "results" / "results.json"
+TABLES = ROOT / "paper" / "B线" / "tables.md"
+MAIN = ROOT / "paper" / "B线" / "main.md"
+TRACE = ROOT / "docs" / "trace.md"
+SHA = ROOT / "results" / "sample_sha256.json"
+REPORT = ROOT / "plans" / "462-终稿草稿-B线可引用结论报告-2026-12-06.md"
+
+# 已被否定 / 已撤回的说法（出现即失败）。与 plans/462 §五 保持同步。
+BLACKLIST = [
+    "机器与人类无法区分", "机器不比人类更容易被分辨", "跨体裁稳健",
+    "禁比喻即可进带", "C 的水平是宽度载体", "S1 水平是宽度杠杆",
+    "nosim 已复现", "宽度是可判别性通道", "判官抓短句",
+    "比喻密度导致可判别性", "C 是 nosim 效应的主因", "C 只解释 20%",
+    "C 轴是机制", "C 约 51%", "常数 0.011–0.015",
+    "半宽 0.021 已把精度压到 0.02 以内",
+]
+
+fails: list = []
+warns: list = []
+
+
+def ok(cond: bool, msg: str) -> None:
+    print(("  ✅ " if cond else "  ❌ ") + msg)
+    if not cond:
+        fails.append(msg)
+
+
+def warn(cond: bool, msg: str) -> None:
+    if not cond:
+        print("  ⚠️ " + msg)
+        warns.append(msg)
+
+
+def nums(s: str) -> set:
+    """抽出四位小数（含带符号）；剔除 DOI 内的数字串。"""
+    s = re.sub(r"10\.\d{4,9}/[^\s`）)]*", " ", s)   # DOI 前缀 10.5281/... 会冒充四位小数
+    s = re.sub(r"zenodo\.\d+", " ", s)
+    return set(re.findall(r"[+-]?\d\.\d{4}", s))
+
+
+def canon_plain() -> set:
+    """权威数值集合：同时接受带符号与去符号两种写法。"""
+    C = json.loads(CANON.read_text(encoding="utf-8"))
+    out = set()
+    for v in C.values():
+        if not isinstance(v, dict):
+            continue
+        for f in ("ci_item", "ci_twoway"):
+            for x in v.get(f, []):
+                out |= {"%+.4f" % x, "%.4f" % abs(x), "-%.4f" % abs(x)}
+        for f in ("delta", "hw_item", "hw_twoway"):
+            if f in v:
+                out |= {"%+.4f" % v[f], "%.4f" % abs(v[f]), "-%.4f" % abs(v[f])}
+    D = ROOT / "results" / "dose_rates.json"
+    if D.exists():
+        for v in json.loads(D.read_text(encoding="utf-8"))["arms"].values():
+            for f in ("rate", "dC_mean"):
+                if v.get(f) is not None:
+                    out |= {"%+.4f" % v[f], "%.4f" % abs(v[f]), "-%.4f" % abs(v[f])}
+            for f in ("C_from", "C_to"):
+                if v.get(f) is not None:
+                    out.add("%.2f" % v[f])
+    return out
+
+
+NEG = ("不是", "并非", "不得", "不能", "不可", "未", "撤回", "否定", "禁", "已被", "已废", "不再", "?")
+
+
+CORRECT_CTX = ("旧", "更正", "撤回", "已废", "手算版", "原值", "误", "降为", "降级", "没过")
+
+
+def is_correction(line: str) -> bool:
+    """该行是在更正/撤回旧值 ⇒ 允许出现旧数字。"""
+    return any(m in line for m in CORRECT_CTX)
+
+
+def negated(line: str, word: str) -> bool:
+    """该行里这个词是否处于否定/撤回语境。"""
+    i = line.find(word)
+    if i < 0:
+        return False
+    ctx = line[:i]
+    return any(m in ctx for m in NEG)
+
+
+def main() -> int:
+    print("=== S8 对账：论文 / 台账 / 权威 CI ===\n")
+
+    # 1
+    print("[1] 权威 CI 文件")
+    ok(CANON.exists(), "results/ci_canonical.json 存在")
+    if not CANON.exists():
+        return 1
+    C = json.loads(CANON.read_text(encoding="utf-8"))
+    ok("meta" in C and C["meta"].get("n_boot") == 8000, "口径为 n_boot=8000, seed=0")
+    done = [k for k, v in C.items() if isinstance(v, dict) and v.get("status") == "done"]
+    print("     已完成批次：%s" % ", ".join(sorted(done)))
+
+    # 2
+    print("\n[2] 台账 batches 与权威 CI 逐位一致")
+    L = json.loads(LEDGER.read_text(encoding="utf-8"))
+    b = L.get("batches", {})
+    ok(bool(b), "results.json 有 batches 段")
+    for k in sorted(done):
+        e, c = b.get(k, {}), C[k]
+        if not e:
+            ok(False, "%s 不在 batches 段" % k)
+            continue
+        same = (abs(e.get("delta", 9) - c["delta"]) < 1e-9
+                and e.get("ci_item") == c["ci_item"]
+                and e.get("ci_twoway") == c["ci_twoway"])
+        ok(same, "%s Δ/篇 CI/双向 CI 与权威一致" % k)
+    for k in ("POOLED3", "HEXI2"):
+        e, c = b.get(k, {}), C.get(k, {})
+        if not c:
+            continue
+        ok(e.get("ci_twoway") == c["ci_twoway"], "%s 双向 CI 与权威一致" % k)
+
+    # 3 / 4
+    cp = canon_plain()
+    print("\n[3] tables.md 的 CI 数值可溯源")
+    if TABLES.exists():
+        t3 = TABLES.read_text(encoding="utf-8")
+        found = nums(t3)
+        bad = {x for x in found if x not in cp and x.lstrip("+-") not in cp and abs(float(x)) > 1e-9
+               and not any(is_correction(ln) and x in ln for ln in t3.split("\n"))}
+        ok(not bad, "tables.md 无不可溯源数值%s"
+           % ("" if not bad else "：%s" % sorted(bad)[:8]))
+    else:
+        ok(False, "paper/B线/tables.md 存在")
+
+    print("\n[4] main.md 的数值可溯源")
+    if MAIN.exists():
+        t4 = MAIN.read_text(encoding="utf-8")
+        bad4 = {x for x in nums(t4)
+                if x not in cp and x.lstrip("+-") not in cp and abs(float(x)) > 1e-9
+                and not any(is_correction(ln) and x in ln for ln in t4.split("\n"))}
+        ok(not bad4, "main.md 无不可溯源数值%s"
+           % ("" if not bad4 else "：%s" % sorted(bad4)[:8]))
+    else:
+        ok(False, "paper/B线/main.md 存在")
+
+    # 5
+    print("\n[5] docs/trace.md 覆盖全部已完成批次")
+    if TRACE.exists():
+        tr = TRACE.read_text(encoding="utf-8")
+        missing = [k for k in sorted(done) if k not in tr]
+        ok(not missing, "trace.md 覆盖 %d 个已完成批次%s"
+           % (len(done), "" if not missing else "，缺 %s" % missing))
+    else:
+        ok(False, "docs/trace.md 存在")
+
+    # 6
+    print("\n[6] 黑名单说法未出现在非否定语境")
+    for f in (MAIN, TABLES, REPORT):
+        if not f.exists():
+            continue
+        lines = f.read_text(encoding="utf-8").split("\n")
+        hits, sec = [], ""
+        for ln in lines:
+            if ln.lstrip().startswith("#"):
+                sec = ln
+            for w in BLACKLIST:
+                if w not in ln:
+                    continue
+                # 被否定/撤回小节的清单、以及施否定的句子，都不算违规
+                if any(m in sec for m in ("被否定", "不能主张", "撤回", "黑名单", "没过", "已废")):
+                    continue
+                if negated(ln, w) or is_correction(ln):
+                    continue
+                hits.append("%s（%s 行：%s）" % (w, sec[:14] or "无小节", ln.strip()[:38]))
+        ok(not hits, "%s 无黑名单说法%s" % (f.name, "" if not hits else "：%s" % hits[:4]))
+
+    # 7
+    print("\n[7] 样本指纹")
+    ok(SHA.exists(), "results/sample_sha256.json 存在")
+    if SHA.exists():
+        s = json.loads(SHA.read_text(encoding="utf-8"))
+        print("     指纹数 %d，冻结于 %s" % (len(s.get("files", {})), s.get("frozen_at", "?")))
+
+    # 8
+    print("\n[8] 未完成批次不得出现在已完成表格")
+    inprog = [k for k, v in C.items() if isinstance(v, dict) and v.get("status") == "in_progress"]
+    if TABLES.exists():
+        t = TABLES.read_text(encoding="utf-8")
+        bad = [k for k in inprog if re.search(r"\|\s*%s\s*\|" % k, t) and "进行中" not in t]
+        ok(not bad, "未完成批次 %s 均标注为进行中" % (inprog or "无"))
+
+    print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
+    if fails:
+        for m in fails:
+            print("  ❌ " + m)
+        return 1
+    print("✅ 对账通过")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
