@@ -1,0 +1,9 @@
+{
+ "paired_cluster_ci": [
+  0.0633,
+  0.12
+ ],
+ "half_width": 0.0283,
+ "pairlevel_t_ci_halfwidth": 0.0189,
+ "n_pair_deltas": 18
+}
