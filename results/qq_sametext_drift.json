@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "source": "results/ci_canonical.json（acc 字段）",
+  "what": "同一批文本被两个批次重复测量时的读数差（跨会话漂移量级，不是效应）",
+  "n_pairs": 3,
+  "all_negative": true,
+  "abs_min": 0.0109,
+  "abs_max": 0.0233,
+  "unidentifiable_below": "跨会话的差小于 abs_max 时不可与漂移区分"
+ },
+ "asymmetry": {
+  "what": "加/拆不对称 = Δ_add + Δ_sub（对称预测为 0）",
+  "delta_add_P162": -0.0175,
+  "delta_sub_P161": 0.035,
+  "sum": 0.0175,
+  "verdict": "不可识别：该和的绝对值小于同文本跨会话漂移的最大值，分不开「加与拆真的不同」与「后一批整体读得低」"
+ },
+ "pairs": [
+  {
+   "text": "simback",
+   "batch_a": "P159",
+   "acc_a": 0.665,
+   "side_a": "treat",
+   "batch_b": "P161",
+   "acc_b": 0.6417,
+   "side_b": "ctrl",
+   "diff_later_minus_earlier": -0.0233
+  },
+  {
+   "text": "simoff",
+   "batch_a": "P161",
+   "acc_a": 0.6767,
+   "side_a": "treat",
+   "batch_b": "P162",
+   "acc_b": 0.6658,
+   "side_b": "ctrl",
+   "diff_later_minus_earlier": -0.0109
+  },
+  {
+   "text": "simlen",
+   "batch_a": "P162",
+   "acc_a": 0.6483,
+   "side_a": "treat",
+   "batch_b": "P163",
+   "acc_b": 0.6367,
+   "side_b": "ctrl",
+   "diff_later_minus_earlier": -0.0116
+  }
+ ]
+}

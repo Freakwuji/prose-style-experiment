@@ -88,13 +88,15 @@ def canon_plain() -> set:
       - results/qq_p*_summary.json     （各批判官汇总）
       - results/qq_p163_qc.json        （操纵有效性）
       - results/qq_order_test.json     （顺序 × 条件交互 DiD 与置换 p）
+      - results/qq_sametext_drift.json （同一批文本跨会话重复测量的读数差）
     原则：论文里的每个数都必须能在某个**由脚本写出**的文件里找到，
     而不是"只能来自某一个文件"——后者会逼着人把派生量手算进文档。
     """
     out: set = set()
     srcs = [CANON, ROOT / "results" / "dose_rates.json",
             ROOT / "results" / "qq_p163_qc.json",
-            ROOT / "results" / "qq_order_test.json"]
+            ROOT / "results" / "qq_order_test.json",
+            ROOT / "results" / "qq_sametext_drift.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:
@@ -298,7 +300,8 @@ def main() -> int:
                 _walk(json.loads(f.read_text(encoding="utf-8")))
             except Exception:
                 pass
-        for name in ("dose_rates.json", "mainarm_axes.json", "qq_order_test.json"):
+        for name in ("dose_rates.json", "mainarm_axes.json", "qq_order_test.json",
+                     "qq_sametext_drift.json"):
             fp = ROOT / "results" / name
             if fp.exists():
                 try:
@@ -356,9 +359,10 @@ def main() -> int:
             rows11 = [ln for ln in tb if re.match(r"^\|\s*\d+\s*\|", ln)]
             n_ok = sum(1 for r in rows11 if "✅" in r.rstrip().rstrip("|").split("|")[-1])
             n_all = len(rows11)
-            mm = re.search(r"(\d+)\s*条判据里只有\s*(\d+)\s*条过", MAIN.read_text(encoding="utf-8"))
+            mm = re.search(r"(\d+)\s*条判据里(?:只有|有)\s*(\d+)\s*条过",
+                          MAIN.read_text(encoding="utf-8"))
             if not mm:
-                warns.append("§5 里找不到「N 条判据里只有 M 条过」的表述")
+                warns.append("§5 里找不到「N 条判据里有 M 条过」的表述")
                 print("  ⚠️ §5 表述未找到")
             else:
                 claim_all, claim_ok = int(mm.group(1)), int(mm.group(2))
