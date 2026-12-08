@@ -17,8 +17,8 @@
 | S4 代码执行 | ⚠️ | 脚本可续跑；缺 `results/logs/`、未冻结样本 sha256 |
 | S5 分析 | ⚠️ | 分析在 `plans/267/307/462`；缺 `docs/tables.md` |
 | S6 写作 | ⚠️ | `plans/462` 是成稿但不是论文结构 |
-| S7 评审 | ❌ **从未做** | B 线无独立上下文评审 |
-| S8 对账 | ❌ 未做 | 台账停在 12-05；已发现 1 处 summary 残留旧 CI（已修） |
+| S7 评审 | ✅ **已通过（三轮，12-08）** | `docs/review-B线-2026-12-08.md`；Reject(8改)→Reject(2条文本层)→**Accept** |
+| S8 对账 | ✅ 已做（12-08） | `results/results.json` 的 `batches` 段（7 批）+ `docs/trace.md` 阶段 III + `results/sample_sha256.json`；另修 1 处 summary 残留旧 CI |
 
 复盘全文：`plans/469`。下一步：`plans/470`。
 
