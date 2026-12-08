@@ -1085,15 +1085,39 @@
   "P162": {
    "date": "2026-12-08",
    "records_file": "results/qq_p162_abs.json",
-   "n_call": 1350,
-   "status": "in_progress",
-   "pairs_present": [
-    "A",
-    "B",
-    "C",
-    "D"
+   "n_call": 2400,
+   "model": "deepseek-flash",
+   "treat": "simlen",
+   "ctrl": "simoff",
+   "reference_author": "何夕",
+   "pre_reg": "plans/468-P162预注册-在simoff上加回比喻按住篇幅-判定P161是不对称假象否-2026-12-06.md",
+   "acc": {
+    "simlen": 0.6483,
+    "simoff": 0.6658
+   },
+   "delta": -0.0175,
+   "ci_item": [
+    -0.0392,
+    0.005
    ],
-   "pre_reg": "plans/468-P162预注册-在simoff上加回比喻按住篇幅-判定P161是不对称假象否-2026-12-06.md"
+   "hw_item": 0.0221,
+   "ci_twoway": [
+    -0.0442,
+    0.0092
+   ],
+   "hw_twoway": 0.0267,
+   "n_pos": 1,
+   "n_neg": 5,
+   "per_pair": {
+    "A": -0.02,
+    "B": 0.01,
+    "C": -0.02,
+    "D": -0.01,
+    "E": -0.05,
+    "F": -0.015
+   },
+   "verdict": "中间带（预注册）；但两口径 CI 均含 0 且效应仅存在于 HM 顺序 ⇒ 未检出可信对称效应",
+   "result_doc": "plans/473-P162结果-加回比喻按住篇幅-C对称性未成立-2026-12-08.md"
   },
   "POOLED3": {
    "batches": [

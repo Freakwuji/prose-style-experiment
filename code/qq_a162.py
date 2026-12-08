@@ -36,7 +36,8 @@ def main() -> int:
         print("  %-7s acc %.4f (n=%d)" % (cond, acc[cond], len(v)))
 
     r = PB.paired_ci(rec, treat="simlen", ctrl="simoff", pairs=PAIRS, n_boot=8000, seed=0)
-    lo2, hi2, hw2 = twoway(rec, "simlen", "simoff")
+    _t2 = twoway(rec, "simlen", "simoff")
+    lo2, hi2, hw2 = _t2["ci"][0], _t2["ci"][1], _t2["half_width"]
     print()
     for p in PAIRS:
         a = np.mean([x["correct"] for x in rec.values() if x["pair"] == p and x["cond"] == "simlen"])
