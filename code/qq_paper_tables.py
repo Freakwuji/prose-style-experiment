@@ -208,7 +208,8 @@ def table_specificity() -> list:
               % (json.loads(ma.read_text(encoding="utf-8"))["axes_delta"]["S1"],
                  json.loads(ma.read_text(encoding="utf-8"))["axes_delta"]["ci"],
                  json.loads(ma.read_text(encoding="utf-8"))["axes_delta"]["C"])]
-    L += ["", "> `S1`（句法）在 P161/P162/P163 三次生成式操纵中都**精确不变**（0.00）：",
+    L += ["", "> `S1`（句法）在生成式三臂里基本未动：**P161 与 P163 精确不变（0.00）**，",
+          "> **P162 为 −0.02**（标准化后 −0.00 SD；原始值不是零，按原始值报，不四舍五入成「精确不变」）。",
           "> 那三臂只改词汇层。**但主效应臂不是**——禁比喻是改提示词重新生成，",
           "> S1 动了 −0.27 SD、ci 动了 +0.27 SD，故主效应只能称「禁比喻及其伴随的改写」，",
           "> 不能称「仅 C 的效应」。", ""]
