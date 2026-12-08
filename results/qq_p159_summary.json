@@ -1,45 +1,35 @@
 {
  "acc": {
-  "nosim": 0.7342,
-  "simback": 0.665
+  "simback": 0.665,
+  "nosim": 0.7342
  },
  "per_pair": {
-  "A": {
-   "nosim": 0.735,
-   "simback": 0.68
-  },
-  "B": {
-   "nosim": 0.725,
-   "simback": 0.65
-  },
-  "C": {
-   "nosim": 0.725,
-   "simback": 0.65
-  },
-  "D": {
-   "nosim": 0.675,
-   "simback": 0.6
-  },
-  "E": {
-   "nosim": 0.765,
-   "simback": 0.735
-  },
-  "F": {
-   "nosim": 0.78,
-   "simback": 0.675
-  }
+  "A": -0.055,
+  "B": -0.075,
+  "C": -0.075,
+  "D": -0.075,
+  "E": -0.03,
+  "F": -0.105
  },
  "mean_delta": -0.0692,
  "n_neg": 6,
- "ci": [
-  -0.1342,
-  -0.0042
- ],
  "dC_mean": 6.3143,
  "dose_rate": -0.011,
  "corr": -0.1053,
  "perm_p": 0.2492,
  "W2": false,
  "W3": true,
- "W4": false
+ "W4": false,
+ "delta": -0.0692,
+ "ci_paired": [
+  -0.0908,
+  -0.0483
+ ],
+ "half_width": 0.0213,
+ "n_pos": 0,
+ "ci_note": "配对聚类重采样(plans/463)；旧 ci 字段若与 ci_paired 冲突以本字段为准",
+ "ci_old_unpaired": [
+  -0.1342,
+  -0.0042
+ ]
 }
