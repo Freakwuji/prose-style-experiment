@@ -1,0 +1,254 @@
+{
+ "meta": {
+  "n_boot": 8000,
+  "seed": 0,
+  "method": "paired cluster bootstrap (qq_paired_boot) + two-way (pair+item)",
+  "note": "任何文档中的 CI 必须与本文件逐位相同"
+ },
+ "P153": {
+  "status": "done",
+  "reference_author": "何夕(篇0-19)",
+  "treat": "nosim",
+  "ctrl": "lean6",
+  "n_call": 2400,
+  "acc": {
+   "nosim": 0.7392,
+   "lean6": 0.6525
+  },
+  "delta": 0.0867,
+  "ci_item": [
+   0.0317,
+   0.1433
+  ],
+  "hw_item": 0.0558,
+  "ci_twoway": [
+   0.0167,
+   0.1533
+  ],
+  "hw_twoway": 0.0683,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.06,
+   "B": 0.12,
+   "C": 0.07,
+   "D": 0.03,
+   "E": 0.18,
+   "F": 0.06
+  }
+ },
+ "P154": {
+  "status": "done",
+  "reference_author": "何夕(篇20-39)",
+  "treat": "nosim",
+  "ctrl": "lean6",
+  "n_call": 2400,
+  "acc": {
+   "nosim": 0.835,
+   "lean6": 0.735
+  },
+  "delta": 0.1,
+  "ci_item": [
+   0.0517,
+   0.1508
+  ],
+  "hw_item": 0.0496,
+  "ci_twoway": [
+   0.0442,
+   0.1558
+  ],
+  "hw_twoway": 0.0558,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.09,
+   "B": 0.13,
+   "C": 0.1,
+   "D": 0.035,
+   "E": 0.13,
+   "F": 0.115
+  }
+ },
+ "P155": {
+  "status": "done",
+  "reference_author": "王晋康",
+  "treat": "nosim",
+  "ctrl": "lean6",
+  "n_call": 2400,
+  "acc": {
+   "nosim": 0.8925,
+   "lean6": 0.8058
+  },
+  "delta": 0.0867,
+  "ci_item": [
+   0.0467,
+   0.1284
+  ],
+  "hw_item": 0.0408,
+  "ci_twoway": [
+   0.0425,
+   0.1333
+  ],
+  "hw_twoway": 0.0454,
+  "n_pos": 6,
+  "n_neg": 0,
+  "per_pair": {
+   "A": 0.11,
+   "B": 0.065,
+   "C": 0.105,
+   "D": 0.05,
+   "E": 0.095,
+   "F": 0.095
+  }
+ },
+ "P158": {
+  "status": "done",
+  "reference_author": "何夕",
+  "treat": "sim",
+  "ctrl": "lean6",
+  "n_call": 2400,
+  "acc": {
+   "sim": 0.6083,
+   "lean6": 0.6508
+  },
+  "delta": -0.0425,
+  "ci_item": [
+   -0.0658,
+   -0.0208
+  ],
+  "hw_item": 0.0225,
+  "ci_twoway": [
+   -0.0792,
+   -0.0092
+  ],
+  "hw_twoway": 0.035,
+  "n_pos": 1,
+  "n_neg": 5,
+  "per_pair": {
+   "A": -0.08,
+   "B": -0.015,
+   "C": -0.09,
+   "D": -0.025,
+   "E": 0.005,
+   "F": -0.05
+  }
+ },
+ "P159": {
+  "status": "done",
+  "reference_author": "何夕",
+  "treat": "simback",
+  "ctrl": "nosim",
+  "n_call": 2400,
+  "acc": {
+   "simback": 0.665,
+   "nosim": 0.7342
+  },
+  "delta": -0.0692,
+  "ci_item": [
+   -0.0917,
+   -0.0475
+  ],
+  "hw_item": 0.0221,
+  "ci_twoway": [
+   -0.0975,
+   -0.0408
+  ],
+  "hw_twoway": 0.0283,
+  "n_pos": 0,
+  "n_neg": 6,
+  "per_pair": {
+   "A": -0.055,
+   "B": -0.075,
+   "C": -0.075,
+   "D": -0.075,
+   "E": -0.03,
+   "F": -0.105
+  }
+ },
+ "P161": {
+  "status": "done",
+  "reference_author": "何夕",
+  "treat": "simoff",
+  "ctrl": "simback",
+  "n_call": 2400,
+  "acc": {
+   "simoff": 0.6767,
+   "simback": 0.6417
+  },
+  "delta": 0.035,
+  "ci_item": [
+   0.0092,
+   0.0608
+  ],
+  "hw_item": 0.0258,
+  "ci_twoway": [
+   0.0025,
+   0.0667
+  ],
+  "hw_twoway": 0.0321,
+  "n_pos": 5,
+  "n_neg": 1,
+  "per_pair": {
+   "A": 0.045,
+   "B": 0.055,
+   "C": 0.05,
+   "D": 0.055,
+   "E": 0.015,
+   "F": -0.01
+  }
+ },
+ "P162": {
+  "status": "in_progress",
+  "n_call": 1350,
+  "pairs_present": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "treat": "simlen",
+  "ctrl": "simoff"
+ },
+ "POOLED3": {
+  "batches": [
+   "P153",
+   "P154",
+   "P155"
+  ],
+  "n_call": 7200,
+  "delta": 0.0911,
+  "ci_item": [
+   0.0633,
+   0.12
+  ],
+  "hw_item": 0.0283,
+  "ci_twoway": [
+   0.0563,
+   0.1308
+  ],
+  "hw_twoway": 0.0373,
+  "per_batch": [
+   0.0867,
+   0.1,
+   0.0867
+  ]
+ },
+ "HEXI2": {
+  "batches": [
+   "P153",
+   "P154"
+  ],
+  "n_call": 4800,
+  "delta": 0.0933,
+  "ci_item": [
+   0.0571,
+   0.1321
+  ],
+  "hw_item": 0.0375,
+  "ci_twoway": [
+   0.045,
+   0.1421
+  ],
+  "hw_twoway": 0.0485
+ }
+}

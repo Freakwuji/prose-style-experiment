@@ -879,22 +879,25 @@
    "model": "deepseek-flash",
    "treat": "nosim",
    "ctrl": "lean6",
-   "reference_author": "何夕",
-   "pre_reg": "plans/453-*",
+   "reference_author": "何夕(篇0-19)",
+   "pre_reg": "plans/453",
    "acc": {
     "nosim": 0.7392,
     "lean6": 0.6525
    },
    "delta": 0.0867,
    "ci_item": [
-    0.0325,
+    0.0317,
     0.1433
    ],
-   "hw_item": 0.0554,
+   "hw_item": 0.0558,
    "ci_twoway": [
     0.0167,
-    0.1509
+    0.1533
    ],
+   "hw_twoway": 0.0683,
+   "n_pos": 6,
+   "n_neg": 0,
    "per_pair": {
     "A": 0.06,
     "B": 0.12,
@@ -902,9 +905,7 @@
     "D": 0.03,
     "E": 0.18,
     "F": 0.06
-   },
-   "n_pos": 6,
-   "n_neg": 0
+   }
   },
   "P154": {
    "date": "2026-12-05",
@@ -913,8 +914,8 @@
    "model": "deepseek-flash",
    "treat": "nosim",
    "ctrl": "lean6",
-   "reference_author": "何夕(items20-39)",
-   "pre_reg": "plans/454-*",
+   "reference_author": "何夕(篇20-39)",
+   "pre_reg": "plans/454",
    "acc": {
     "nosim": 0.835,
     "lean6": 0.735
@@ -922,13 +923,16 @@
    "delta": 0.1,
    "ci_item": [
     0.0517,
-    0.1492
+    0.1508
    ],
-   "hw_item": 0.0487,
+   "hw_item": 0.0496,
    "ci_twoway": [
-    0.0408,
-    0.1567
+    0.0442,
+    0.1558
    ],
+   "hw_twoway": 0.0558,
+   "n_pos": 6,
+   "n_neg": 0,
    "per_pair": {
     "A": 0.09,
     "B": 0.13,
@@ -936,9 +940,7 @@
     "D": 0.035,
     "E": 0.13,
     "F": 0.115
-   },
-   "n_pos": 6,
-   "n_neg": 0
+   }
   },
   "P155": {
    "date": "2026-12-05",
@@ -948,7 +950,7 @@
    "treat": "nosim",
    "ctrl": "lean6",
    "reference_author": "王晋康",
-   "pre_reg": "plans/455-*",
+   "pre_reg": "plans/455",
    "acc": {
     "nosim": 0.8925,
     "lean6": 0.8058
@@ -956,13 +958,16 @@
    "delta": 0.0867,
    "ci_item": [
     0.0467,
-    0.1292
+    0.1284
    ],
-   "hw_item": 0.0413,
+   "hw_item": 0.0408,
    "ci_twoway": [
     0.0425,
-    0.1325
+    0.1333
    ],
+   "hw_twoway": 0.0454,
+   "n_pos": 6,
+   "n_neg": 0,
    "per_pair": {
     "A": 0.11,
     "B": 0.065,
@@ -970,9 +975,7 @@
     "D": 0.05,
     "E": 0.095,
     "F": 0.095
-   },
-   "n_pos": 6,
-   "n_neg": 0
+   }
   },
   "P158": {
    "date": "2026-12-05",
@@ -981,22 +984,25 @@
    "model": "deepseek-flash",
    "treat": "sim",
    "ctrl": "lean6",
-   "reference_author": "加比喻到lean6",
-   "pre_reg": "plans/458-*",
+   "reference_author": "何夕",
+   "pre_reg": "plans/458",
    "acc": {
     "sim": 0.6083,
     "lean6": 0.6508
    },
    "delta": -0.0425,
    "ci_item": [
-    -0.065,
+    -0.0658,
     -0.0208
    ],
-   "hw_item": 0.0221,
+   "hw_item": 0.0225,
    "ci_twoway": [
-    -0.0783,
-    -0.01
+    -0.0792,
+    -0.0092
    ],
+   "hw_twoway": 0.035,
+   "n_pos": 1,
+   "n_neg": 5,
    "per_pair": {
     "A": -0.08,
     "B": -0.015,
@@ -1004,9 +1010,7 @@
     "D": -0.025,
     "E": 0.005,
     "F": -0.05
-   },
-   "n_pos": 1,
-   "n_neg": 5
+   }
   },
   "P159": {
    "date": "2026-12-06",
@@ -1015,8 +1019,8 @@
    "model": "deepseek-flash",
    "treat": "simback",
    "ctrl": "nosim",
-   "reference_author": "加比喻回nosim",
-   "pre_reg": "plans/459-*",
+   "reference_author": "何夕",
+   "pre_reg": "plans/459",
    "acc": {
     "simback": 0.665,
     "nosim": 0.7342
@@ -1024,13 +1028,16 @@
    "delta": -0.0692,
    "ci_item": [
     -0.0917,
-    -0.0483
+    -0.0475
    ],
-   "hw_item": 0.0217,
+   "hw_item": 0.0221,
    "ci_twoway": [
-    -0.0967,
-    -0.0417
+    -0.0975,
+    -0.0408
    ],
+   "hw_twoway": 0.0283,
+   "n_pos": 0,
+   "n_neg": 6,
    "per_pair": {
     "A": -0.055,
     "B": -0.075,
@@ -1038,9 +1045,7 @@
     "D": -0.075,
     "E": -0.03,
     "F": -0.105
-   },
-   "n_pos": 0,
-   "n_neg": 6
+   }
   },
   "P161": {
    "date": "2026-12-08",
@@ -1049,7 +1054,7 @@
    "model": "deepseek-flash",
    "treat": "simoff",
    "ctrl": "simback",
-   "reference_author": "只拆比喻",
+   "reference_author": "何夕",
    "pre_reg": "plans/465-P161预注册-从simback里只拆比喻的长度匹配单轴检验-2026-12-06.md",
    "acc": {
     "simoff": 0.6767,
@@ -1063,8 +1068,11 @@
    "hw_item": 0.0258,
    "ci_twoway": [
     0.0025,
-    0.0658
+    0.0667
    ],
+   "hw_twoway": 0.0321,
+   "n_pos": 5,
+   "n_neg": 1,
    "per_pair": {
     "A": 0.045,
     "B": 0.055,
@@ -1072,21 +1080,58 @@
     "D": 0.055,
     "E": 0.015,
     "F": -0.01
-   },
-   "n_pos": 5,
-   "n_neg": 1
+   }
   },
   "P162": {
    "date": "2026-12-08",
    "records_file": "results/qq_p162_abs.json",
-   "n_call": 500,
+   "n_call": 1350,
    "status": "in_progress",
    "pairs_present": [
     "A",
-    "B"
+    "B",
+    "C",
+    "D"
    ],
    "pre_reg": "plans/468-P162预注册-在simoff上加回比喻按住篇幅-判定P161是不对称假象否-2026-12-06.md"
+  },
+  "POOLED3": {
+   "batches": [
+    "P153",
+    "P154",
+    "P155"
+   ],
+   "n_call": 7200,
+   "delta": 0.0911,
+   "ci_item": [
+    0.0633,
+    0.12
+   ],
+   "hw_item": 0.0283,
+   "ci_twoway": [
+    0.0563,
+    0.1308
+   ],
+   "hw_twoway": 0.0373
+  },
+  "HEXI2": {
+   "batches": [
+    "P153",
+    "P154"
+   ],
+   "n_call": 4800,
+   "delta": 0.0933,
+   "ci_item": [
+    0.0571,
+    0.1321
+   ],
+   "hw_item": 0.0375,
+   "ci_twoway": [
+    0.045,
+    0.1421
+   ],
+   "hw_twoway": 0.0485
   }
  },
- "batches_note": "B 线阶段 III 批次台账（2026-12-08 补记）。CI 一律配对聚类重采样（plans/463）；同时给篇聚类与双向聚类（plans/466）。跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。"
+ "batches_note": "B 线阶段 III 批次台账。**唯一权威 CI**：`results/ci_canonical.json`（`code/qq_recompute_all.py`，n_boot=8000, seed=0）；本段由它同步而来，两者必须逐位相同。CI 一律配对聚类重采样（plans/463）；同时给篇与双向两种口径（plans/466）。跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。"
 }
