@@ -272,4 +272,7 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 剂量率 **−0.0150 / −0.0110 / −0.0046 / −0.0023**（6.5× / 4.8×） | `results/dose_rates.json` | `code/qq_dose_rates.py` | 四臂；P163 不入表（ΔC 仅 +0.47，分母太小） |
 | 臂绝对 acc（sim 0.6083 / lean6 0.6508 / simback 0.6650·0.6417 / simoff 0.6767·0.6658 / simlen 0.6483·0.6367 / orphan 0.7683） | `results/ci_canonical.json` 的 `acc` 字段 | `code/qq_recompute_all.py`（`n_boot=8000, seed=0`） | 跨批**不可相减** |
 | 两口径 CI（篇聚类 / 双向，全部 10 条） | 同上 | `code/qq_paired_boot.py` | 判定规则 = **两口径各自都不含 0** |
+| P163 片段数 **791 → 812**、原样保留 **25.5%（202/791）** | `results/qq_p163_qc.json` | `code/qq_p163_qc.py`（片段定义 `spans()`）；样例附录 `paper/B线/appendix_p163_replacements.md` 由 `code/qq_p163_examples.py` 生成 | 两脚本共用同一个 `spans()`，外审可重跑 |
+| 片段数相等的篇 **103/120**（其余 17 篇按起点最近配对） | 同上 | 同上 | 附录里逐条列出 |
+| Quinn 2026 的**版本 DOI** `10.5281/zenodo.18735464`（concept DOI 18735463） | `https://zenodo.org/api/records/18735463`（2026-12-09 取） | `docs/literature.json` | 版本 preprint-v1 / 发布 2026-02-22 / CC-BY-4.0 / Preprint. Under review. |
 | 表 5 的 **2 ✅ / 13 ❌ / 5 其他** | `paper/B线/tables.md` | `code/qq_paper_tables.py` | 逐行可数；第 8 条记 ⚪ 不可判定、第 9 条记 ⛔ |
