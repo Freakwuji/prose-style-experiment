@@ -113,8 +113,8 @@ def main() -> int:
         except SystemExit as e:
             print("  失败 %s：%s" % (name, e))
             bad += 1
-            if not dst.exists():
-                shutil.copyfile(f, dst)
+            if dst.exists():              # 失败不留残件，便于下次重试
+                dst.unlink()
             continue
         dst.write_text(out, encoding="utf-8")
         v2 = o3c(out)
