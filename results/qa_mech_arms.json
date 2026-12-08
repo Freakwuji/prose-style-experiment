@@ -1,0 +1,79 @@
+{
+ "arms": [
+  {
+   "tag": "a_s2_f4",
+   "n": 120,
+   "before": 109,
+   "after": 119,
+   "rate0": 90.8,
+   "rate1": 99.2,
+   "lift": 8.3
+  },
+  {
+   "tag": "a_qwf_w3b_s2",
+   "n": 120,
+   "before": 101,
+   "after": 117,
+   "rate0": 84.2,
+   "rate1": 97.5,
+   "lift": 13.3
+  },
+  {
+   "tag": "a_s1_w6",
+   "n": 120,
+   "before": 103,
+   "after": 113,
+   "rate0": 85.8,
+   "rate1": 94.2,
+   "lift": 8.3
+  },
+  {
+   "tag": "a_s4_w5",
+   "n": 120,
+   "before": 103,
+   "after": 115,
+   "rate0": 85.8,
+   "rate1": 95.8,
+   "lift": 10.0
+  },
+  {
+   "tag": "a_qwf_w3b_s3",
+   "n": 120,
+   "before": 103,
+   "after": 115,
+   "rate0": 85.8,
+   "rate1": 95.8,
+   "lift": 10.0
+  },
+  {
+   "tag": "a_q5_s3_cg36",
+   "n": 120,
+   "before": 34,
+   "after": 83,
+   "rate0": 28.3,
+   "rate1": 69.2,
+   "lift": 40.8
+  }
+ ],
+ "kendall_tau": 0.5,
+ "flips": [
+  [
+   "a_qwf_w3b_s2",
+   "a_s1_w6",
+   -1.6,
+   3.3
+  ],
+  [
+   "a_qwf_w3b_s2",
+   "a_s4_w5",
+   -1.6,
+   1.7
+  ],
+  [
+   "a_qwf_w3b_s2",
+   "a_qwf_w3b_s3",
+   -1.6,
+   1.7
+  ]
+ ]
+}
