@@ -1177,10 +1177,12 @@
    "Richard Quinn"
   ],
   "direction": "H-B线",
-  "verified": "openalex W7130941966 + 摘要全文（倒排索引）已读；Zenodo 落地页被 Cloudflare 拦截，PDF 未下载",
-  "url": "https://doi.org/10.5281/zenodo.18735463",
-  "claim_usable_for": "直接交锋：把「比喻/拟人/提喻缺少支撑网络」当 AI 文本信号（orphaned sophistication）；400 段文学小说、4 个模型族、标注 κ=0.81；纯打分逻辑回归 78.2% balanced acc，比文风基线 +4.3pp（p<0.01）。",
-  "evidence_grade": "预印本，非同行评审，0 引用，独立研究者；样本量 400 段，有标注信度与显著性检验"
+  "verified": "2026-12-09 从 Zenodo API 记录元数据核验通过：concept DOI 为 10.5281/zenodo.18735463，具体版本记录 10.5281/zenodo.18735464（版本 preprint-v1，发布 2026-02-22，CC-BY-4.0，状态 published / Preprint. Under review.）；标注指南+语料+打分代码见 github.com/raeq/latent-semantic-recruitment",
+  "url": "https://zenodo.org/records/18735464",
+  "claim_usable_for": "直接交锋：把「比喻/拟人/提喻缺少支撑网络」当 AI 文本信号（orphaned sophistication）；400 段（文学小说与四个模型族输出各半）、三组件标注（Structural Integration / Tonal Licensing / Lexical Ecosystem）、κ=0.81；纯打分逻辑回归 78.2% balanced acc，与现有文体学基线结合时 +4.3pp（p<0.01）。⚠️ 引用必须用版本 DOI 18735464，18735463 是概念 DOI。",
+  "evidence_grade": "预印本，非同行评审，0 引用，独立研究者；样本量 400 段，有标注信度与显著性检验",
+  "doi_version": "10.5281/zenodo.18735464",
+  "doi_concept": "10.5281/zenodo.18735463"
  },
  {
   "id": "10.1007/s00146-026-03310-4",
