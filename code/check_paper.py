@@ -331,6 +331,29 @@ def main() -> int:
             warns.append("第 10 项执行失败：%r" % (e,))
             print("  ⚠️ %r" % (e,))
 
+    # 11 — 表 5 的 ✅ 数必须等于 §5 声称的通过数（否则「诚实台账」是假的）
+    print("\n[11] 表 5 的 ✅ 计数与 §5 正文一致")
+    if TABLES.exists() and MAIN.exists():
+        try:
+            tb = TABLES.read_text(encoding="utf-8").split("\n")
+            rows11 = [ln for ln in tb if re.match(r"^\|\s*\d+\s*\|", ln)]
+            n_ok = sum(1 for r in rows11 if "✅" in r.rstrip().rstrip("|").split("|")[-1])
+            n_all = len(rows11)
+            mm = re.search(r"(\d+)\s*条判据里只有\s*(\d+)\s*条过", MAIN.read_text(encoding="utf-8"))
+            if not mm:
+                warns.append("§5 里找不到「N 条判据里只有 M 条过」的表述")
+                print("  ⚠️ §5 表述未找到")
+            else:
+                claim_all, claim_ok = int(mm.group(1)), int(mm.group(2))
+                ok(
+                    claim_all == n_all and claim_ok == n_ok,
+                    "§5 写 %d 条中 %d 条过，表 5 实为 %d 行 %d 个 ✅"
+                    % (claim_all, claim_ok, n_all, n_ok),
+                )
+        except Exception as e:
+            warns.append("第 11 项执行失败：%r" % (e,))
+            print("  ⚠️ %r" % (e,))
+
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
         for m in fails:
