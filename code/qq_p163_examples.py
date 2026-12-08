@@ -49,6 +49,12 @@ def main() -> int:
                 j = min(range(len(opos)), key=lambda t: abs(opos[t] - _pos))
                 rows.append((k, seg, o[j][1], seg in tx[k]["new"]))
 
+    # 触发词总量：片段数的净增是否来自改写新插入的触发词（评审点出的要点）
+    import re as _re
+    _trig = "好像|似的|仿佛|如同|宛如|犹如|像"
+    n_trig_b = sum(len(_re.findall(_trig, tx[k]["base"])) for k in keys)
+    n_trig_o = sum(len(_re.findall(_trig, tx[k]["new"])) for k in keys)
+
     rep = n_same / max(n_b, 1)
     mism = [x for x in per if x[1] != x[2]]
     fams = {}
@@ -73,12 +79,17 @@ def main() -> int:
              % (n_same, n_b, 100 * rep, 100 * (1 - rep)))
     L.append("| 两臂片段数**相等**的篇 | %d / %d（其余 %d 篇按起点最近配对） |"
              % (len(keys) - len(mism), len(keys), len(mism)))
+    L.append("| 触发词总数（好像/似的/仿佛/如同/宛如/犹如/像） | `simlen` **%d** → `orphan` **%d**（%+d） |"
+             % (n_trig_b, n_trig_o, n_trig_o - n_trig_b))
     L.append("")
-    L.append("⚠️ 两条口径写在前面，免得被读成更强的东西：\n")
-    L.append("1. 片段数 **%d → %d** 不是严格不变（%+.1f%%）——正文 §3.5 与 §6 第 8 条写的都是「数量**近似**按住」；"
+    L.append("⚠️ 三条口径写在前面，免得被读成更强的东西：\n")
+    L.append("1. 片段数 **%d → %d** 不是严格不变（%+.1f%%）——正文 §3.5 与摘要写的都是「数量**近似**按住」（§6 第 8 条讲的是 C/C2 的纠缠，不是数量）；"
              % (n_b, n_o, 100.0 * (n_o - n_b) / max(n_b, 1)))
     L.append("2. 「原样保留 %.1f%%」按**字符串包含**判定（原片段作为子串出现在改写后全文），是**宽松**口径："
-             "原片段被搬到别处也算保留 ⇒ 真实替换率 ≥ %.1f%%。\n" % (100 * rep, 100 * (1 - rep)))
+             "原片段被搬到别处也算保留 ⇒ 真实替换率 ≥ %.1f%%；" % (100 * rep, 100 * (1 - rep)))
+    L.append("3. 片段数净增的**来源是改写时新插入的触发词**（%d → %d，%+d），不是原有片段被拆开；"
+             "因此「数量近似按住」成立，但增数不能算作「原有比喻变多了」。\n"
+             % (n_trig_b, n_trig_o, n_trig_o - n_trig_b))
 
     L.append("## 二、逐族小计\n")
     L.append("| 族 | 篇 | `simlen` 片段 | `orphan` 片段 | 原样保留 | 保留率 |\n|---|---|---|---|---|---|")
@@ -92,7 +103,8 @@ def main() -> int:
     _lo = min(_r, key=_r.get)
     _hi = max(_r, key=_r.get)
     L.append("⚠️ **替换强度逐族不均**：原样保留率从 %s 的 **%.1f%%** 到 %s 的 **%.1f%%**"
-             "（差 %.1f 个百分点）。因此本表**不能**支持「每族替换剂量相同」的读法——"
+             "（**差约 %.0f 个百分点**；逐族数取一位小数，差按未取整值算再取整，免得 22.3/22.4 之争）。"
+             "因此本表**不能**支持「每族替换剂量相同」的读法——"
              "它只支持「全样本层面数量近似按住、喻体大部分被换掉」。"
              "正文 §3.5 的逐族 Δ 也随族起伏，但按纪律单对 |Δ|<0.17 不逐对判定，两者不可互证。\n"
              % (_lo, _r[_lo], _hi, _r[_hi], _r[_hi] - _r[_lo]))

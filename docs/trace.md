@@ -274,5 +274,9 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 两口径 CI（篇聚类 / 双向，全部 10 条） | 同上 | `code/qq_paired_boot.py` | 判定规则 = **两口径各自都不含 0** |
 | P163 片段数 **791 → 812**、原样保留 **25.5%（202/791）** | `results/qq_p163_qc.json` | `code/qq_p163_qc.py`（片段定义 `spans()`）；样例附录 `paper/B线/appendix_p163_replacements.md` 由 `code/qq_p163_examples.py` 生成 | 两脚本共用同一个 `spans()`，外审可重跑 |
 | 片段数相等的篇 **103/120**（其余 17 篇按起点最近配对） | 同上 | 同上 | 附录里逐条列出 |
+| 判官体检：各批 `acc_mean` / `acc_gap` / 乙率 / `positional` 判定 | `results/qq_judge_health.json` | `code/qq_judge_health.py`（阈值 FLIP_LARGE=0.15、NO_INFO_BAND=0.10 写死） | 正文 §3.6、§8；恒等式 P(乙|MH)≡acc(MH)、P(乙|HM)≡1−acc(HM) 已实测残差 0.000000 |
+| P163 逐篇全表（120 行）、逐族保留率（A 16.1%–B 38.5%） | `results/qq_p163_orphan_texts.json` | `code/qq_p163_examples.py`（与 `qq_p163_qc.py` 共用 `spans()`） | 附录 §二/§三；断言 791/812/25.5%/103 |
+| 等强度对照臂的方案（四档判据、V1 先行门、成本） | `plans/480`（**预注册、未执行**） | —（未跑） | 正文 §6 第 3 条、§8 下一问各一句指向它 |
+| 「能主张 6 条 / 不能主张 10 条 / 判据 2✅13❌5其他」的一页版 | `docs/投稿清单.md` | 人工维护（数字均来自 `ci_canonical.json` 与 `tables.md`） | 投稿前逐条核 |
 | Quinn 2026 的**版本 DOI** `10.5281/zenodo.18735464`（concept DOI 18735463） | `https://zenodo.org/api/records/18735463`（2026-12-09 取） | `docs/literature.json` | 版本 preprint-v1 / 发布 2026-02-22 / CC-BY-4.0 / Preprint. Under review. |
 | 表 5 的 **2 ✅ / 13 ❌ / 5 其他** | `paper/B线/tables.md` | `code/qq_paper_tables.py` | 逐行可数；第 8 条记 ⚪ 不可判定、第 9 条记 ⛔ |
