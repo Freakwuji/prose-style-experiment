@@ -69,6 +69,21 @@ def weak_block(src: str, cap: int = 12) -> tuple[str, int]:
     return "\n".join(out), len(rows[:cap])
 
 
+def valid_out(src: str, out: str) -> tuple[bool, str]:
+    """`plans/625` 的**输出合法性门**（`A189`/`A192`）：长度窗 ∧ 首句一致 ∧ `O3c ≤ 90`。"""
+    n = R.CJK(out)
+    if not (600 <= n <= 900):
+        return False, "长度 %d 出窗" % n
+    a, b = src.strip()[:12], out.strip()[:12]
+    same = sum(1 for x, y in zip(a, b) if x == y)
+    if same < max(4, len(a) - 4):
+        return False, "首句被改（首12字仅 %d 同）" % same
+    o = BS.feat(out)["O3c"]
+    if o > 90:
+        return False, "O3c %.1f > 90" % o
+    return True, ""
+
+
 def main() -> int:
     src_tag = opt("--src-tag", "")
     dst_tag = opt("--dst-tag", "")
@@ -125,6 +140,29 @@ def main() -> int:
             if dst.exists():
                 dst.unlink()
             continue
+        ok, why = valid_out(t, out)
+        if not ok:
+            out2, why2 = None, "调用失败"
+            try:
+                out2, _ = R.call(W3.TPL_WEAVE3.format(lo_soft=lo_soft, hi_soft=hi_soft, src=t,
+                                                     pairs=pairs, n_pair=npair)
+                                 + "\n注意：上次输出被判为不合格（%s）。请严格保持开头不变、"
+                                   "总字数在 %d–%d 汉字之间，只改需要承接的句对。\n" % (why, lo_soft, hi_soft))
+                calls += 1
+                ok2, why2 = valid_out(t, out2)
+            except SystemExit:
+                ok2 = False
+            if ok2:
+                out = out2
+            else:
+                shutil.copyfile(f, dst)            # 两发都不过门 ⇒ 保留原稿
+                (dst_dir / (f.name + ".meta.json")).write_text(
+                    json.dumps({"targeted": True, "mode": mode, "model": model,
+                                "reject": why, "reject2": why2}, ensure_ascii=False, indent=1),
+                    encoding="utf-8")
+                print("  拒收 %s：%s ／ %s" % (f.name, why, why2))
+                bad += 1
+                continue
         dst.write_text(out, encoding="utf-8")
         v2 = BS.feat(out)["O3c"]
         print("  %-11s %-4s O3c %5.1f → %5.1f ｜字 %4d → %4d"
