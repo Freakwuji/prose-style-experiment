@@ -375,6 +375,34 @@ def main() -> int:
             warns.append("第 11 项执行失败：%r" % (e,))
             print("  ⚠️ %r" % (e,))
 
+    # 12 — §5 的 ✅/❌/其他三分清点必须等于表 5 的实际行数（第十一类失败的机器闸）
+    print("\n[12] §5 的三分清点与表 5 逐行计数一致")
+    if TABLES.exists() and MAIN.exists():
+        try:
+            tb = TABLES.read_text(encoding="utf-8").split("\n")
+            rows12 = [ln for ln in tb if re.match(r"^\|\s*\d+\s*\|", ln)]
+            last = [r.rstrip().rstrip("|").split("|")[-1] for r in rows12]
+            c12_ok = sum(1 for x in last if "✅" in x)
+            c12_no = sum(1 for x in last if "❌" in x)
+            c12_ot = len(rows12) - c12_ok - c12_no
+            m12 = re.search(
+                r"(\d+)\s*✅\s*/\s*(\d+)\s*❌\s*/\s*(\d+)\s*既非通过也非失败",
+                MAIN.read_text(encoding="utf-8"),
+            )
+            if not m12:
+                warns.append("§5 里找不到「N ✅ / M ❌ / K 既非通过也非失败」的三分清点")
+                print("  ⚠️ 三分清点未找到")
+            else:
+                a, b, c = (int(m12.group(1)), int(m12.group(2)), int(m12.group(3)))
+                ok(
+                    (a, b, c) == (c12_ok, c12_no, c12_ot),
+                    "§5 写 %d ✅ / %d ❌ / %d 其他，表 5 实为 %d / %d / %d（共 %d 行）"
+                    % (a, b, c, c12_ok, c12_no, c12_ot, len(rows12)),
+                )
+        except Exception as e:
+            warns.append("第 12 项执行失败：%r" % (e,))
+            print("  ⚠️ %r" % (e,))
+
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
         for m in fails:
