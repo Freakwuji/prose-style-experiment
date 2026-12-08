@@ -445,6 +445,7 @@ P162（`simoff`→`simlen`，**按住篇幅**）为 **−0.0175**、两口径均
 方向上更支持「有漂移」；两处给同一个判断：**不可区分**（量级不够，方向不足以定论）。
 
 **操纵确实做到了**（`results/qq_p163_qc.json`）：
+**样例见 [`appendix_p163_replacements.md`](appendix_p163_replacements.md)**——40 条 before/after 喻体片段 + 计数规则 + 全量统计，由 `code/qq_p163_examples.py` 生成；片段定义与 `code/qq_p163_qc.py` **共用同一个 `spans()`**，外审可自己重跑这两条脚本复核下面每一个数。
 - 120/120 篇已生成；**篇幅变化的中位绝对值为 21 字**（不是「中位篇幅 21 字」：原文每篇约 800 字）；
 - 喻体片段数 791→812（**+2.7%**，位置按改写规则保持，数量并非严格不变）；
   原喻体**原样保留率 25.5%**（74.5% 被换成套话）；⚠️ 注意与「篇幅中位变化 21 字」是两个量：
@@ -771,6 +772,9 @@ python -X utf8 code/qq_recompute_all.py                              # 唯一权
 python -X utf8 code/qq_paper_tables.py                               # 表格
 python -X utf8 code/qq_fig_forest.py                                 # 主图
 python -X utf8 code/qq_s8_ledger.py                                  # 台账
+python -X utf8 code/qq_p163_qc.py                                    # P163 操纵检验（片段数/跨篇重复度）
+python -X utf8 code/qq_p163_examples.py                              # P163 替换样例附录
+python -X utf8 code/qq_s8_verify.py                                  # 六项完成判据自证
 python -X utf8 code/qq_mainarm_axes.py                               # 主效应臂七轴（表 4b）
 python -X utf8 code/check_paper.py                                   # 对账（须退出码 0）
 ```
