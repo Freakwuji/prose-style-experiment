@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """`plans/507`：**生成后**路线——把已有稿子「只补长度」地扩写到目标窗口，其余要求逐字不动。
 
 为什么需要（`plans/506`）：
@@ -128,8 +128,11 @@ TPL_C3 = (
 
 
 
+MODEL_NAME = G.MODEL          # 可用 --model 覆盖（换模型复现用，plans/533）
+
+
 def call(prompt: str, retries: int = 4) -> tuple[str, float]:
-    body = {"model": G.MODEL, "temperature": G.TEMP, "max_tokens": 3500,
+    body = {"model": MODEL_NAME, "temperature": G.TEMP, "max_tokens": 3500,
             "reasoning_effort": "none",
             "messages": [{"role": "user", "content": prompt}]}
     last = ""
@@ -161,6 +164,8 @@ def main() -> int:
     mode = opt("--mode", "lengthen")
     if mode not in ("lengthen", "c3", "c3list", "trim", "weave"):
         raise SystemExit("--mode 只能是 lengthen / c3 / c3list / trim / weave")
+    global MODEL_NAME
+    MODEL_NAME = opt("--model", MODEL_NAME)
     tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST,
            "trim": TPL_TRIM, "weave": TPL_WEAVE}[mode]
 
@@ -195,7 +200,7 @@ def main() -> int:
             continue
         (dst_dir / f.name).write_text(out, encoding="utf-8")
         meta = {"src_tag": src_tag, "src_md5": hashlib.md5(src.encode()).hexdigest()[:10],
-                "window": [lo, hi], "model": G.MODEL, "temp": G.TEMP,
+                "window": [lo, hi], "model": MODEL_NAME, "temp": G.TEMP,
                 "src_cjk": CJK(src), "out_cjk": CJK(out), "secs": round(dt, 2)}
         (dst_dir / (f.name + ".meta.json")).write_text(
             json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
