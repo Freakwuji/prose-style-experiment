@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import math
 import statistics as st
+import re
 import sys
 from pathlib import Path
 
@@ -75,7 +76,12 @@ def main() -> int:
     scene = opt("--scene", "s2")
 
     src_dir, dst_dir = POOL / src_tag, POOL / dst_tag
-    names = sorted(p.name for p in dst_dir.glob("%sc*.md" % scene))
+    def _numkey(nm):
+        mm = re.match(r"s(\d+)c(\d+)\.md", nm)
+        return (int(mm.group(1)), int(mm.group(2))) if mm else (99, 0)
+
+    # 半批切分必须按数值序（字典序会把 s4c100 排在 s4c11 之前 ⇒ 2026-12-13 修正）
+    names = sorted((p.name for p in dst_dir.glob("%sc*.md" % scene)), key=_numkey)
     if not names:
         raise SystemExit("!! 目的 tag 里没有 %s 的稿子" % scene)
 
