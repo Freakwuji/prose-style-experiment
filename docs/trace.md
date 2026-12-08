@@ -239,7 +239,10 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 加比喻到 lean6 −0.0425 | P158 | `plans/458` | `results/qq_p158_abs.json` | `code/qq_a158.py` |
 | 加比喻回 nosim −0.0692（6/6） | P159 | `plans/459` | `results/qq_p159_abs.json` | `code/qq_a159.py` |
 | 只拆比喻 +0.0350（5/6） | P161 | `plans/465`（判官前预注册） | `results/qq_p161_abs.json` | `code/qq_a161.py` |
-| 加比喻按住篇幅（**未完成**） | P162 | `plans/468`（判官前预注册） | `results/qq_p162_abs.json` | `code/qq_a162.py` |
+| 加比喻按住篇幅（**Δ −0.0175，两口径 CI 均含 0**） | P162 | `plans/468`（判官前预注册）→ `plans/473`（结果） | `results/qq_p162_abs.json` | `code/qq_a162.py` |
+| 孤立比喻·套话化喻体（**判官在跑**） | P163 | `plans/474`（判官前预注册） | `results/qq_p163_abs.json` | `code/qq_a163.py` |
+| qwen-flash 第二判官试点 600 次（**在跑**） | P165 | `plans/476`（启动前预注册） | `results/qq_p164_pilot_qwenflash.json` | `code/qq_pilot_qwen.py` |
+| 剂量率（**脚本计算，四臂**） | P158/159/161/162 | `plans/467`/`plans/475` | `results/dose_rates.json` | `code/qq_dose_rates.py` |
 | 剂量率 0.0084 / 0.0109 / 0.0046 | P158 / P159 / P161 | — | 同上 | 手算自三批 Δ 与 ΔC（`plans/467 §四`） |
 | 七轴 / 百分位仪器可复现 | — | — | — | `code/qq_repro_check.py feat pct disp l2`（三 seed 签名一致） |
 | 样本指纹冻结 | — | 硬约束 #11 | `results/sample_sha256.json` | `code/qq_s8_ledger.py` |

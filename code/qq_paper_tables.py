@@ -143,7 +143,14 @@ def table_dose() -> list:
 
 
 def table_specificity() -> list:
-    """表 4：干预特异性（七轴，单位 SD）——证明操纵只动了 C。"""
+    """表 4：干预特异性（七轴）。
+
+    两条**必须同时给**的视图：
+      4a 原始 Δ —— 各轴单位不同量纲，**不能据此跨轴排行**；
+      4b Δ / lean6 组内 SD —— 同一把尺子，四臂可比（含主效应臂）。
+    主效应臂（lean6→nosim）原先缺失，由 `code/qq_mainarm_axes.py` 补算，
+    读 `results/mainarm_axes.json`（禁手抄）。
+    """
     rows = []
     for f, arm in (("qq_p161_simoff_texts.json", "P161 拆比喻"),
                    ("qq_p162_simlen_texts.json", "P162 加回·按篇幅"),
@@ -154,20 +161,49 @@ def table_specificity() -> list:
         tx = json.loads(p.read_text(encoding="utf-8"))["texts"]
         d = {}
         for k in AX:
-            v = [t["ax_new"][k] - t["ax_src"][k] for t in tx.values()
-                 if k in t["ax_new"] and k in t["ax_src"]]
+            v = [x["ax_new"][k] - x["ax_src"][k] for x in tx.values()
+                 if k in x["ax_new"] and k in x["ax_src"]]
             d[k] = float(np.mean(v)) if v else float("nan")
-        newvals = [t["ax_new"]["C"] for t in tx.values()]
+        newvals = [x["ax_new"]["C"] for x in tx.values()]
         rows.append((arm, d, float(np.mean(newvals)), len(tx)))
-    L = ["### 表 4　干预特异性：各轴变化（括号内为相对基线 SD 的倍数）", "",
+
+    # 主效应臂
+    ma = ROOT / "results" / "mainarm_axes.json"
+    sd = None
+    if ma.exists():
+        m = json.loads(ma.read_text(encoding="utf-8"))
+        sd = m["sd_lean6"]
+        rows.insert(0, (m["arm"], {k: m["axes_delta"][k] for k in AX},
+                        m["C_after"], m["n_item_per_cond"] * m["n_pairs"]))
+
+    L = ["### 表 4　干预特异性：各轴变化", "",
+         "#### 4a 原始 Δ（**不可跨轴排行**：七轴量纲不同）", "",
          "| 臂 | C | S1 | ci | O3 | C2 | O3c | Bc | 处理后 C 均值 | 篇数 |",
          "|---|---|---|---|---|---|---|---|---|---|"]
     for arm, d, cmean, n in rows:
         cells = " | ".join("%+.2f" % d[k] for k in AX)
         L.append("| %s | %s | %.2f | %d |" % (arm, cells, cmean, n))
-    L += ["", "> `S1`（句法）在本系列两次操纵中都**精确不变**（0.00），是全套设计里最干净的保证：",
-          "> 变化只发生在词汇层（C），句法层未被牵动。", ""]
+    if sd:
+        L += ["", "#### 4b Δ / lean6 组内 SD（**同一把尺子**，四臂可比）", "",
+              "| 臂 | C | S1 | ci | O3 | C2 | O3c | Bc |", "|---|---|---|---|---|---|---|---|"]
+        for arm, d, _cmean, _n in rows:
+            cells = " | ".join("%+.2f" % (d[k] / sd[k] if sd[k] else float("nan")) for k in AX)
+            L.append("| %s | %s |" % (arm, cells))
+        m = json.loads(ma.read_text(encoding="utf-8"))["delta_over_sd"]
+        L += ["", "> **主效应臂在标准化尺度上是 C 主导的**：C = %+.2f SD，"
+              "次大的 S1 = %+.2f、ci = %+.2f，其余 |Δ| ≤ %.2f SD。"
+              % (m["C"], m["S1"], m["ci"], max(abs(m[k]) for k in ("O3c", "O3", "C2", "Bc"))),
+              "> 但在原始单位下 S1（%.2f）与 ci（%+.2f）的数值**大于** C（%.2f）——"
+              "两者量纲不同，这正是必须给 4b 的原因。"
+              % (json.loads(ma.read_text(encoding="utf-8"))["axes_delta"]["S1"],
+                 json.loads(ma.read_text(encoding="utf-8"))["axes_delta"]["ci"],
+                 json.loads(ma.read_text(encoding="utf-8"))["axes_delta"]["C"])]
+    L += ["", "> `S1`（句法）在 P161/P162/P163 三次生成式操纵中都**精确不变**（0.00）：",
+          "> 那三臂只改词汇层。**但主效应臂不是**——禁比喻是改提示词重新生成，",
+          "> S1 动了 −0.27 SD、ci 动了 +0.27 SD，故主效应只能称「禁比喻及其伴随的改写」，",
+          "> 不能称「仅 C 的效应」。", ""]
     return L
+
 
 
 def table_criteria() -> list:
