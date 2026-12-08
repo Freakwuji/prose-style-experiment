@@ -305,6 +305,32 @@ def main() -> int:
                 bad9.append("%d 行 %s" % (i, v))
         ok(not bad9, "正文 4 位小数可溯源%s" % ("" if not bad9 else "，不可溯源 %s" % bad9[:6]))
 
+    # 10 — 摘要里的「N 批共 M 次」必须等于台账里独立批次的真实计数
+    print("\n[10] 摘要批数/次数与台账一致（聚合项不计入）")
+    if MAIN.exists() and LEDGER.exists():
+        try:
+            lg = json.loads(LEDGER.read_text(encoding="utf-8"))["batches"]
+            AGG = ("POOLED3", "HEXI2")
+            indep = {k: v for k, v in lg.items() if k not in AGG}
+            n_batch = len(indep)
+            n_call = sum(int(v.get("n_call") or 0) for v in indep.values())
+            head = MAIN.read_text(encoding="utf-8")[:3000]
+            m = re.search(r"(\d+)\s*批共\s*([\d,\s]+?)\s*次", head)
+            if not m:
+                warns.append("摘要里找不到「N 批共 M 次」的表述，无法对账")
+                print("  ⚠️ 摘要无「N 批共 M 次」")
+            else:
+                claim_n = int(m.group(1))
+                claim_c = int(m.group(2).replace(",", "").replace(" ", ""))
+                ok(
+                    claim_n == n_batch and claim_c == n_call,
+                    "摘要写 %d 批 %d 次，台账独立批次为 %d 批 %d 次"
+                    % (claim_n, claim_c, n_batch, n_call),
+                )
+        except Exception as e:
+            warns.append("第 10 项执行失败：%r" % (e,))
+            print("  ⚠️ %r" % (e,))
+
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
         for m in fails:
