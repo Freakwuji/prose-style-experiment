@@ -25,6 +25,34 @@
  "n_neg": 5,
  "dose_corr": -0.1821,
  "dose_p": 0.0475,
+ "sens_excl_hot": {
+  "n_hot": 8,
+  "delta": -0.0125,
+  "ci_item": [
+   -0.0357,
+   0.0101
+  ],
+  "note": "剔除 C>12 的文本，仅作敏感性"
+ },
+ "order_MH": {
+  "delta": 0.0067,
+  "ci_item": [
+   -0.0233,
+   0.0383
+  ],
+  "n": 1200
+ },
+ "order_HM": {
+  "delta": -0.0417,
+  "ci_item": [
+   -0.0683,
+   -0.015
+  ],
+  "n": 1200
+ },
+ "order_gap": 0.0484,
+ "order_only_one_side": true,
+ "consistency_simoff_vs_p161": -0.0109,
  "sym": false,
  "fake": false,
  "verdict": "部分确认：对称性达成 ≈ 50%"

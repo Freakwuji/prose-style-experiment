@@ -100,10 +100,34 @@ def main() -> int:
     print("  P161 是不对称假象（|Δ|≤0.015）：%s" % ("✅" if fake else "❌"))
     print("  ⇒ %s" % verdict)
 
+    # ---- 顺序分裂（plans/473 §四：两批同向 MH > HM）----
+    def _by_order(o):
+        sub = {k: v for k, v in rec.items() if v["order"] == o}
+        rr2 = PB.paired_ci(sub, treat="simlen", ctrl="simoff", pairs=PAIRS, n_boot=8000, seed=0)
+        return {"delta": rr2["delta"], "ci_item": rr2["ci"], "n": len(sub)}
+    oMH, oHM = _by_order("MH"), _by_order("HM")
+    print("\n顺序分裂：MH %+.4f / HM %+.4f  （MH−HM %+.4f）"
+          % (oMH["delta"], oHM["delta"], oMH["delta"] - oHM["delta"]))
+    print("  两批同向？P161 MH−HM = +0.030（plans/473）；本批 %+.3f" % (oMH["delta"] - oHM["delta"]))
+    print("  效应只在一种顺序成立？%s" % ("是（判未成立）" if (oMH["delta"] > 0) != (oHM["delta"] > 0) else "否"))
+
+    # ---- 内建一致性：simoff 在两批里是同一批文本 ----
+    P161_SIMOFF = 0.6767   # plans/473 §六
+    cons = acc["simoff"] - P161_SIMOFF
+    print("\n内建一致性：本批 simoff %.4f vs P161 的 %.4f ⇒ 差 %+.4f（判官采样噪声 SD≈0.027）"
+          % (acc["simoff"], P161_SIMOFF, cons))
+
     out = {"acc": {k: round(v, 4) for k, v in acc.items()}, "delta": r["delta"], "ci_item": r["ci"],
            "ci_twoway": [round(lo2, 4), round(hi2, 4)], "hw_item": r["half_width"], "hw_twoway": round(hw2, 4),
            "per_pair": r["per_pair"], "n_neg": r["n_neg"],
            "dose_corr": round(rr, 4), "dose_p": round(cnt / 4000, 4),
+           "sens_excl_hot": {"n_hot": len(hot), "delta": round(rs["delta"], 4),
+                             "ci_item": [round(x, 4) for x in rs["ci"]],
+                             "note": "剔除 C>12 的文本，仅作敏感性"},
+           "order_MH": oMH, "order_HM": oHM,
+           "order_gap": round(oMH["delta"] - oHM["delta"], 4),
+           "order_only_one_side": bool((oMH["delta"] > 0) != (oHM["delta"] > 0)),
+           "consistency_simoff_vs_p161": round(cons, 4),
            "sym": bool(sym), "fake": bool(fake), "verdict": verdict}
     (ROOT / "results" / "qq_p162_summary.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -65,28 +65,44 @@ def nums(s: str) -> set:
     return set(re.findall(r"[+-]?\d\.\d{4}", s))
 
 
+def _walk_nums(obj, acc: set) -> None:
+    """递归收集 JSON 里所有可格式化为四位小数的数值。"""
+    if isinstance(obj, dict):
+        for v in obj.values():
+            _walk_nums(v, acc)
+    elif isinstance(obj, (list, tuple)):
+        for v in obj:
+            _walk_nums(v, acc)
+    elif isinstance(obj, (int, float)) and not isinstance(obj, bool):
+        x = float(obj)
+        acc |= {"%+.4f" % x, "%.4f" % abs(x), "-%.4f" % abs(x), "%.3f" % x, "%.2f" % x}
+
+
 def canon_plain() -> set:
-    """权威数值集合：同时接受带符号与去符号两种写法。"""
-    C = json.loads(CANON.read_text(encoding="utf-8"))
-    out = set()
-    for v in C.values():
-        if not isinstance(v, dict):
+    """可溯源数值集合：来自**所有脚本产物**，不是一个文件。
+
+    允许来源：
+      - results/ci_canonical.json      （唯一权威 CI）
+      - results/dose_rates.json        （剂量率，脚本计算）
+      - results/qq_p*_summary.json     （各批判官汇总）
+      - results/qq_p163_qc.json        （操纵有效性）
+    原则：论文里的每个数都必须能在某个**由脚本写出**的文件里找到，
+    而不是"只能来自某一个文件"——后者会逼着人把派生量手算进文档。
+    """
+    out: set = set()
+    srcs = [CANON, ROOT / "results" / "dose_rates.json",
+            ROOT / "results" / "qq_p163_qc.json"]
+    srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
+    used = []
+    for f in srcs:
+        if not f.exists():
             continue
-        for f in ("ci_item", "ci_twoway"):
-            for x in v.get(f, []):
-                out |= {"%+.4f" % x, "%.4f" % abs(x), "-%.4f" % abs(x)}
-        for f in ("delta", "hw_item", "hw_twoway"):
-            if f in v:
-                out |= {"%+.4f" % v[f], "%.4f" % abs(v[f]), "-%.4f" % abs(v[f])}
-    D = ROOT / "results" / "dose_rates.json"
-    if D.exists():
-        for v in json.loads(D.read_text(encoding="utf-8"))["arms"].values():
-            for f in ("rate", "dC_mean"):
-                if v.get(f) is not None:
-                    out |= {"%+.4f" % v[f], "%.4f" % abs(v[f]), "-%.4f" % abs(v[f])}
-            for f in ("C_from", "C_to"):
-                if v.get(f) is not None:
-                    out.add("%.2f" % v[f])
+        try:
+            _walk_nums(json.loads(f.read_text(encoding="utf-8")), out)
+            used.append(f.name)
+        except Exception:
+            continue
+    print("     可溯源来源 %d 个：%s" % (len(used), ", ".join(used)))
     return out
 
 
