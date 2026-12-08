@@ -56,8 +56,15 @@ for name,f,t,c,who,pre,date in BATCHES:
 path=Path("results/results.json")
 d=json.loads(path.read_text(encoding="utf-8"))
 d["batches"]=reg
-d["batches_note"]=("B 线阶段 III 批次台账（2026-12-08 补记）。CI 一律配对聚类重采样（plans/463）；"
-                   "同时给篇聚类与双向聚类（plans/466）。跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。")
+d["batches_note"]=(
+    "B 线阶段 III 批次台账。**唯一权威 CI**：`results/ci_canonical.json`"
+    "（`code/qq_recompute_all.py`，n_boot=8000, seed=0）；本段由它同步而来，两者必须逐位相同。"
+    "CI 一律配对聚类重采样（plans/463）；同时给篇与双向两种口径（plans/466）。"
+    "跨批绝对值不可相减；单对 |Δ|<0.17 不可逐对判定。\n\n"
+    "**聚合项不是独立批次**：`POOLED3` = P153+P154+P155（7200 次判定）、`HEXI2` = P153+P154"
+    "（4800 次）。它们的 CI 是把并集 records 重新做配对聚类重采样得到的，**不是**各批 Δ 的加权平均。"
+    "因此本段 `n_call` 直接相加为 **28 800**，但**独立批次数是 7、独立判定次数是 16 800**"
+    "（论文里报的是后者）。读到 28 800 不必当错——它含了两次聚合重复计数。")
 path.write_text(json.dumps(d,ensure_ascii=False,indent=1),encoding="utf-8")
 print("\nresults/results.json 已写入 batches（%d 批）" % len(reg))
 
