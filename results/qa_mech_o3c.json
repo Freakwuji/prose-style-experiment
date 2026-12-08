@@ -1,0 +1,37 @@
+[
+ {
+  "tag": "a_s2_f4",
+  "only_o3c": 3,
+  "fixed": 3,
+  "o3c_after_median": 48.6,
+  "names": [
+   "s2c57",
+   "s2c70",
+   "s2c102"
+  ]
+ },
+ {
+  "tag": "a_qwf_w3b_s2",
+  "only_o3c": 4,
+  "fixed": 3,
+  "o3c_after_median": 40.4,
+  "names": [
+   "s2c11",
+   "s2c70",
+   "s2c97",
+   "s2c110"
+  ]
+ },
+ {
+  "tag": "a_s1_w6",
+  "only_o3c": 4,
+  "fixed": 3,
+  "o3c_after_median": 41.2,
+  "names": [
+   "s1c11",
+   "s1c40",
+   "s1c65",
+   "s1c70"
+  ]
+ }
+]
