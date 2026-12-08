@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """`plans/507`：**生成后**路线——把已有稿子「只补长度」地扩写到目标窗口，其余要求逐字不动。
 
 为什么需要（`plans/506`）：
@@ -128,6 +128,22 @@ TPL_C3 = (
 
 
 
+TPL_C3WEAVE = (
+    "下面是一段中文小说片段，需要做两处修改（互相独立，一次做完）：\n\n"
+    "【A. 拆顶针】相邻小句之间，上一句结尾的词被下一句开头重复，检测器列出如下"
+    "（共 {n_seam} 处，列前 25 条）：\n{seams}\n"
+    "  ⇒ 让每个接缝处的后句开头不再重复前句结尾的字词。\n\n"
+    "【B. 补咬合】下面这些相邻句对**几乎不共享实字**（读起来跳），请在不改情节的前提下"
+    "让后句与前句有实质的词义承接（共用一两个实字、指代明确、动作连续）：\n{weave}\n\n"
+    "总要求：\n"
+    "1. 两条都做；**不要改变情节、人物、场景、顺序、语气**；不要加标题、说明、总结；\n"
+    "2. 保持全文 {lo_soft}–{hi_soft} 汉字；\n"
+    "3. 除上述两处外尽量逐字保留；**不要原样返回**。\n"
+    "只输出改后的正文，不要解释。\n\n"
+    "原稿如下：\n\n{src}\n"
+)
+
+
 MODEL_NAME = G.MODEL          # 可用 --model 覆盖（换模型复现用，plans/533）
 
 
@@ -162,12 +178,12 @@ def main() -> int:
     lo, hi = [int(x) for x in opt("--window", "700,900").split(",")]
     limit = int(opt("--n", "300"))
     mode = opt("--mode", "lengthen")
-    if mode not in ("lengthen", "c3", "c3list", "trim", "weave"):
-        raise SystemExit("--mode 只能是 lengthen / c3 / c3list / trim / weave")
+    if mode not in ("lengthen", "c3", "c3list", "trim", "weave", "c3weave"):
+        raise SystemExit("--mode 只能是 lengthen / c3 / c3list / trim / weave / c3weave")
     global MODEL_NAME
     MODEL_NAME = opt("--model", MODEL_NAME)
     tpl = {"lengthen": TPL, "c3": TPL_C3, "c3list": TPL_C3LIST,
-           "trim": TPL_TRIM, "weave": TPL_WEAVE}[mode]
+           "trim": TPL_TRIM, "weave": TPL_WEAVE, "c3weave": TPL_C3WEAVE}[mode]
 
     src_dir, dst_dir = BASE / src_tag, BASE / dst_tag
     if not src_dir.is_dir():
@@ -192,6 +208,10 @@ def main() -> int:
                                           seams=seam_block(src), n_seam=CD.cue_c3(src)[0]))
             elif mode == "weave":
                 out, dt = call(tpl.format(lo_soft=lo, hi_soft=hi, src=src, seams=weave_block(src)))
+            elif mode == "c3weave":
+                out, dt = call(tpl.format(lo_soft=lo, hi_soft=hi, src=src,
+                                          seams=seam_block(src), n_seam=CD.cue_c3(src)[0],
+                                          weave=weave_block(src, cap=12)))
             else:
                 out, dt = call(tpl.format(lo=lo, hi=hi, lo_soft=lo, hi_soft=hi, src=src))
         except SystemExit as e:
