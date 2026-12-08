@@ -81,6 +81,14 @@ def main() -> int:
              % (len(keys) - len(mism), len(keys), len(mism)))
     L.append("| 触发词总数（好像/似的/仿佛/如同/宛如/犹如/像） | `simlen` **%d** → `orphan` **%d**（%+d） |"
              % (n_trig_b, n_trig_o, n_trig_o - n_trig_b))
+    _ch_b = sum(len(tx[k]["base"]) for k in keys)
+    _ch_o = sum(len(tx[k]["new"]) for k in keys)
+    L.append("| 两臂总字数（分母） | `simlen` **%d** → `orphan` **%d**（%+d，%+.1f%%） |"
+             % (_ch_b, _ch_o, _ch_o - _ch_b, 100.0 * (_ch_o - _ch_b) / max(_ch_b, 1)))
+    _r_b = 1000.0 * n_trig_b / max(_ch_b, 1)
+    _r_o = 1000.0 * n_trig_o / max(_ch_o, 1)
+    L.append("| 触发词**每千字**率（⚠️ **本表口径**，与表 4a 的 N19 `C` 不是同一套定义、数值不可互换） | **%.2f** → **%.2f**（%+.1f%%） |"
+             % (_r_b, _r_o, 100.0 * (_r_o / max(_r_b, 1e-9) - 1)))
     L.append("")
     L.append("⚠️ 三条口径写在前面，免得被读成更强的东西：\n")
     L.append("1. 片段数 **%d → %d** 不是严格不变（%+.1f%%）——正文 §3.5 与摘要写的都是「数量**近似**按住」（§6 第 8 条讲的是 C/C2 的纠缠，不是数量）；"
@@ -108,6 +116,20 @@ def main() -> int:
              "它只支持「全样本层面数量近似按住、喻体大部分被换掉」。"
              "正文 §3.5 的逐族 Δ 也随族起伏，但按纪律单对 |Δ|<0.17 不逐对判定，两者不可互证。\n"
              % (_lo, _r[_lo], _hi, _r[_hi], _r[_hi] - _r[_lo]))
+
+    L.append("## 二·补　改写项频次（正文 §3.5 那五个数的出处）\n")
+    import collections as _c
+    _fc = _c.Counter()
+    for k in keys:
+        for _p, _s in spans(tx[k]["new"]):
+            _fc[_s] += 1
+    L.append("| 改写后片段 | 出现次数 |\n|---|---|")
+    for _s, _c2 in _fc.most_common(12):
+        L.append("| %s | %d |" % (_s, _c2))
+    L.append("")
+    L.append("> 正文 §3.5 引的就是本表前五行（一幅画 / 一场梦 / 隔着一层雾 / 时间静止 / 被什么东西击中）。"
+             "计法：把 `orphan` 全 120 篇按 `spans()` 切出的全部片段做频次统计——"
+             "**同一片段在不同篇里重复出现**，正是「套话化」在这里的操作含义。\n")
 
     L.append("## 三、逐篇全表（120 行，含不配对的 17 篇）\n")
     L.append("| # | 篇 | `simlen` 片段 | `orphan` 片段 | 差 | 原样保留 | 保留率 | 等数配对 |\n"
