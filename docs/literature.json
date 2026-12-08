@@ -1,1171 +1,1209 @@
 [
-    {
-        "id":  "arxiv:2506.01702",
-        "title":  "mdok of KInIT: Robustly Fine-tuned LLM for Binary and Multiclass AI-Generated Text Detection",
-        "year":  2025,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Dominik Macko"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2506.01702",
-        "claim_usable_for":  "在共享任务上做二分类/多分类 AI 文本检测，可用于说明当前检测器的多分类能力与数据集依赖。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.52202/079017-3186",
-        "title":  "DetectRL: Benchmarking LLM-Generated Text Detection in Real-World Scenarios",
-        "year":  2024,
-        "venue":  "Advances in Neural Information Processing Systems 37",
-        "authors":  [
-                        "Wu Junchao",
-                        "Zhan Runzhe",
-                        "Wong Derek",
-                        "Yang Shu",
-                        "Yang Xinyi",
-                        "Yuan Yulin",
-                        "Chao Lidia"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.52202/079017-3186",
-        "claim_usable_for":  "真实场景下的检测基准（含改写、对抗、混合），可用于说明实验室检测精度与真实场景的落差。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2406.12624",
-        "title":  "Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges",
-        "year":  2024,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Aman Singh Thakur",
-                        "Kartik Choudhary",
-                        "Venkat Srinik Ramayapally",
-                        "Sankaran Vaidyanathan",
-                        "Dieuwke Hupkes"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2406.12624",
-        "claim_usable_for":  "检验评审模型与人类对齐度及其脆弱性，可用于说明 LLM 评审作为文风测量的效度上限。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.eacl-long.83",
-        "title":  "M4: Multi-generator, Multi-domain, and Multi-lingual Black-Box Machine-Generated Text Detection",
-        "year":  2024,
-        "venue":  "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Wang Yuxia",
-                        "Mansurov Jonibek",
-                        "Ivanov Petar",
-                        "Su Jinyan",
-                        "Shelmanov Artem",
-                        "Tsvigun Akim",
-                        "Whitehouse Chenxi",
-                        "Mohammed Afzal Osama",
-                        "Mahmoud Tarek",
-                        "Sasaki Toru",
-                        "Arnold Thomas",
-                        "Aji Alham Fikri",
-                        "Habash Nizar",
-                        "Gurevych Iryna",
-                        "Nakov Preslav"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.eacl-long.83",
-        "claim_usable_for":  "多生成器多领域多语言黑箱检测数据集，可用于说明跨域泛化仍是检测的主要瓶颈。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.acl-long.674",
-        "title":  "RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors",
-        "year":  2024,
-        "venue":  "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Dugan Liam",
-                        "Hwang Alyssa",
-                        "Trhlík Filip",
-                        "Zhu Andrew",
-                        "Ludan Josh Magnus",
-                        "Xu Hainiu",
-                        "Ippolito Daphne",
-                        "Callison-Burch Chris"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.acl-long.674",
-        "claim_usable_for":  "RAID 基准覆盖多模型多域多攻击，可用于说明检测结论高度依赖生成模型与领域设定。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2412.05579",
-        "title":  "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
-        "year":  2024,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Haitao Li",
-                        "Qian Dong",
-                        "Junjie Chen",
-                        "Huixue Su",
-                        "Yujia Zhou",
-                        "Qingyao Ai",
-                        "Ziyi Ye",
-                        "Yiqun Liu"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2412.05579",
-        "claim_usable_for":  "LLM-as-judge 综述，可用于支撑用模型评审文风的合法性与其已知偏差。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.acl-long.160",
-        "title":  "Stumbling Blocks: Stress Testing the Robustness of Machine-Generated Text Detectors Under Attacks",
-        "year":  2024,
-        "venue":  "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Wang Yichen",
-                        "Feng Shangbin",
-                        "Hou Abe",
-                        "Pu Xiao",
-                        "Shen Chao",
-                        "Liu Xiaoming",
-                        "Tsvetkov Yulia",
-                        "He Tianxing"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.acl-long.160",
-        "claim_usable_for":  "系统压力测试检测器在攻击下的鲁棒性，可用于论证检测器性能对改写/扰动高度敏感。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2410.14259",
-        "title":  "Beyond Binary: Towards Fine-Grained LLM-Generated Text Detection via Role Recognition and Involvement Measurement",
-        "year":  2024,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Zihao Cheng",
-                        "Li Zhou",
-                        "Feng Jiang",
-                        "Benyou Wang",
-                        "Haizhou Li"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2410.14259",
-        "claim_usable_for":  "指出二分类人机判别过于粗糙、提出角色识别与参与度测量，可用于支持「AI味」是连续谱而非二值。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "arxiv:2306.04634",
-        "title":  "On the Reliability of Watermarks for Large Language Models",
-        "year":  2023,
-        "venue":  "arXiv",
-        "authors":  [
-                        "John Kirchenbauer",
-                        "Jonas Geiping",
-                        "Yuxin Wen",
-                        "Manli Shu",
-                        "Khalid Saifullah",
-                        "Kezhi Kong",
-                        "Kasun Fernando",
-                        "Aniruddha Saha",
-                        "Micah Goldblum",
-                        "Tom Goldstein"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2306.04634",
-        "claim_usable_for":  "水印可靠性研究，可用于说明水印在改写/翻译后失效，佐证检测路线的脆弱。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "arxiv:2304.04736",
-        "title":  "On the Possibilities of AI-Generated Text Detection",
-        "year":  2023,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Souradip Chakraborty",
-                        "Amrit Singh Bedi",
-                        "Sicheng Zhu",
-                        "Bang An",
-                        "Dinesh Manocha",
-                        "Furong Huang"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2304.04736",
-        "claim_usable_for":  "理论分析 AI 文本可检测性的边界，可用于论证「可检测性」取决于分布差异而非文风本身。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.1016/j.patter.2023.100779",
-        "title":  "GPT detectors are biased against non-native English writers",
-        "year":  2023,
-        "venue":  "Patterns",
-        "authors":  [
-                        "Liang Weixin",
-                        "Yuksekgonul Mert",
-                        "Mao Yining",
-                        "Wu Eric",
-                        "Zou James"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.1016/j.patter.2023.100779",
-        "claim_usable_for":  "实证检测器对非母语写作者存在系统性假阳性，可用于类比「中文非标准文风被误判」的偏差风险。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.52202/075280-1195",
-        "title":  "Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense",
-        "year":  2023,
-        "venue":  "Advances in Neural Information Processing Systems 36",
-        "authors":  [
-                        "Krishna Kalpesh",
-                        "Song Yixiao",
-                        "Karpinska Marzena",
-                        "Wieting John",
-                        "Iyyer Mohit"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.52202/075280-1195",
-        "claim_usable_for":  "证明改写即可逃避 AI 文本检测、检索式防御才有效，可用于支持「检测不等于文风识别」。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2023.emnlp-main.73",
-        "title":  "SeqXGPT: Sentence-Level AI-Generated Text Detection",
-        "year":  2023,
-        "venue":  "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
-        "authors":  [
-                        "Wang Pengyu",
-                        "Li Linyang",
-                        "Ren Ke",
-                        "Jiang Botian",
-                        "Zhang Dong",
-                        "Qiu Xipeng"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2023.emnlp-main.73",
-        "claim_usable_for":  "提出句级机器生成文本检测（SeqXGPT），可用于说明检测粒度已细到句级、但面向英文新闻/论文域而非中文小说。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2306.05540",
-        "title":  "DetectLLM: Leveraging Log Rank Information for Zero-Shot Detection of Machine-Generated Text",
-        "year":  2023,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Jinyan Su",
-                        "Terry Yue Zhuo",
-                        "Di Wang",
-                        "Preslav Nakov"
-                    ],
-        "direction":  "A",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2306.05540",
-        "claim_usable_for":  "零样本基于 log-rank 的检测方法，可用于说明检测可以不依赖训练而依赖模型内在概率特征。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.1057/s41599-025-06149-0",
-        "title":  "A stylometric analysis on authorship attribution of Marriage Bonds to Awaken the World",
-        "year":  2025,
-        "venue":  "Humanities and Social Sciences Communications",
-        "authors":  [
-                        "Yang Yang",
-                        "Lyu Guannan"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.1057/s41599-025-06149-0",
-        "claim_usable_for":  "《醒世姻缘传》作者归属的文体计量分析，可用于说明中文白话小说的作者判别仍可复现。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.4018/jcit.296716",
-        "title":  "State of the Art in Authorship Attribution With Impact Analysis of Stylometric Features on Style Breach Prediction",
-        "year":  2022,
-        "venue":  "Journal of Cases on Information Technology",
-        "authors":  [
-                        "Prasad Rajesh Shardanand",
-                        "Chakkaravarthy Midhun"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.4018/jcit.296716",
-        "claim_usable_for":  "文体特征对风格越界预测的影响分析，可用于支撑「同一作者不同文本间存在文风方差」。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1007/978-3-030-45442-5_66",
-        "title":  "Shared Tasks on Authorship Analysis at PAN 2020",
-        "year":  2020,
-        "venue":  "Lecture Notes in Computer Science",
-        "authors":  [
-                        "Bevendorff Janek",
-                        "Ghanem Bilal",
-                        "Giachanou Anastasia",
-                        "Kestemont Mike",
-                        "Manjavacas Enrique",
-                        "Potthast Martin",
-                        "Rangel Francisco",
-                        "Rosso Paolo",
-                        "Specht Günther",
-                        "Stamatatos Efstathios",
-                        "Stein Benno",
-                        "Wiegmann Matti",
-                        "Zangerle Eva"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.1007/978-3-030-45442-5_66",
-        "claim_usable_for":  "PAN 2020 作者分析共享任务综述，可用于说明跨域作者验证是长期公认难题。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1080/09296174.2020.1724677",
-        "title":  "Prose, Verse and Authorship in \u003ci\u003eDream of the Red Chamber\u003c/i\u003e: A Stylometric Analysis",
-        "year":  2020,
-        "venue":  "Journal of Quantitative Linguistics",
-        "authors":  [
-                        "Zhu Haoran",
-                        "Lei Lei",
-                        "Craig Hugh"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.1080/09296174.2020.1724677",
-        "claim_usable_for":  "对《红楼梦》诗词与散文做文体计量，可用于说明中文长篇小说内部文风可被量化区分。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.32614/rj-2016-007",
-        "title":  "Stylometry with R: A Package for Computational Text Analysis",
-        "year":  2016,
-        "venue":  "The R Journal",
-        "authors":  [
-                        "Eder Maciej",
-                        "Rybicki Jan",
-                        "Kestemont Mike"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.32614/rj-2016-007",
-        "claim_usable_for":  "stylometry 的标准工具与流程，可用于说明文体计量已有成熟可复现管线。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.3115/v1/w15-0709",
-        "title":  "Towards a better understanding of Burrows\u0027s Delta in literary authorship attribution",
-        "year":  2015,
-        "venue":  "Proceedings of the Fourth Workshop on Computational Linguistics for Literature",
-        "authors":  [
-                        "Evert Stefan",
-                        "Proisl Thomas",
-                        "Vitt Thorsten",
-                        "Schöch Christof",
-                        "Jannidis Fotis",
-                        "Pielström Steffen"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.3115/v1/w15-0709",
-        "claim_usable_for":  "厘清 Burrows Delta 的机制与适用条件，可用于支撑以 Delta 距离做作者/文风相似度度量。",
-        "evidence_grade":  "C"
-    },
-    {
-        "id":  "doi:10.3115/v1/w14-0908",
-        "title":  "Function Words in Authorship Attribution. From Black Magic to Theory?",
-        "year":  2014,
-        "venue":  "Proceedings of the 3rd Workshop on Computational Linguistics for Literature (CLFL)",
-        "authors":  [
-                        "Kestemont Mike"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.3115/v1/w14-0908",
-        "claim_usable_for":  "功能词在作者归属中的理论地位，可用于支撑用虚词/功能词作为文风指纹的做法。",
-        "evidence_grade":  "C"
-    },
-    {
-        "id":  "doi:10.1142/s1793536914500125",
-        "title":  "MULTIPLE AUTHORS DETECTION: A QUANTITATIVE ANALYSIS OF DREAM OF THE RED CHAMBER",
-        "year":  2014,
-        "venue":  "Advances in Adaptive Data Analysis",
-        "authors":  [
-                        "HU XIANFENG",
-                        "WANG YANG",
-                        "WU QIANG"
-                    ],
-        "direction":  "B",
-        "verified":  true,
-        "url":  "https://doi.org/10.1142/s1793536914500125",
-        "claim_usable_for":  "《红楼梦》多作者检测的定量分析，可用于支撑中文古典小说的作者/文体分层研究传统。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.2139/ssrn.7624976",
-        "title":  "Authorship Impersonation by Large Language Models: Mimicry, Textual Reuse, and Model-Specific Style",
-        "year":  2026,
-        "venue":  "",
-        "authors":  [
-                        "Gupta Harshit",
-                        "Ishihara Shunichi"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.2139/ssrn.7624976",
-        "claim_usable_for":  "研究 LLM 对作者身份的模仿与文本复用，可用于支撑模型模仿会滑向「模型特异的通用文体」。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.acl-long.353",
-        "title":  "Personalized Text Generation with Contrastive Activation Steering",
-        "year":  2025,
-        "venue":  "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Zhang Jinghao",
-                        "Liu Yuting",
-                        "Wang Wenjie",
-                        "Liu Qiang",
-                        "Wu Shu",
-                        "Wang Liang",
-                        "Chua Tat-Seng"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.acl-long.353",
-        "claim_usable_for":  "用对比激活引导做个性化文本生成，可用于说明文风控制可在表征层而非提示层实现。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2507.22168",
-        "title":  "Persona-Augmented Benchmarking: Evaluating LLMs Across Diverse Writing Styles",
-        "year":  2025,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Kimberly Le Truong",
-                        "Riccardo Fogliato",
-                        "Hoda Heidari",
-                        "Zhiwei Steven Wu"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2507.22168",
-        "claim_usable_for":  "指出基准本身缺乏文风多样性、提出人格增强评测，可用于支撑「评测偏差放大单一文风」。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.findings-emnlp.532",
-        "title":  "Catch Me If You Can? Not Yet: LLMs Still Struggle to Imitate the Implicit Writing Styles of Everyday Authors",
-        "year":  2025,
-        "venue":  "Findings of the Association for Computational Linguistics: EMNLP 2025",
-        "authors":  [
-                        "Wang Zhengxiang",
-                        "Tripto Nafis Irtiza",
-                        "Park Solha",
-                        "Li Zhenzhen",
-                        "Zhou Jiawei"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.findings-emnlp.532",
-        "claim_usable_for":  "发现 LLM 仍难以模仿普通作者的隐性文风，可用于直接支撑「形容词式文风指令无效」的核心论点。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.acl-long.828",
-        "title":  "Steering Llama 2 via Contrastive Activation Addition",
-        "year":  2024,
-        "venue":  "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Rimsky Nina",
-                        "Gabrieli Nick",
-                        "Schulz Julian",
-                        "Tong Meg",
-                        "Hubinger Evan",
-                        "Turner Alexander"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.acl-long.828",
-        "claim_usable_for":  "对比激活加法控制模型行为，可用于说明风格属性可被定向增强/削弱并测量。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.findings-emnlp.781",
-        "title":  "TinyStyler: Efficient Few-Shot Text Style Transfer with Authorship Embeddings",
-        "year":  2024,
-        "venue":  "Findings of the Association for Computational Linguistics: EMNLP 2024",
-        "authors":  [
-                        "Horvitz Zachary",
-                        "Patel Ajay",
-                        "Singh Kanishk",
-                        "Callison-Burch Chris",
-                        "McKeown Kathleen",
-                        "Yu Zhou"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.findings-emnlp.781",
-        "claim_usable_for":  "基于作者嵌入的少样本文风迁移，可用于说明「以作者样本为锚」比形容词更有效。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2308.10248",
-        "title":  "Steering Language Models With Activation Engineering",
-        "year":  2023,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Alexander Matt Turner",
-                        "Lisa Thiergart",
-                        "Gavin Leech",
-                        "David Udell",
-                        "Juan J. Vazquez",
-                        "Ulisse Mini",
-                        "Monte MacDiarmid"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2308.10248",
-        "claim_usable_for":  "激活工程引导语言模型，可用于支撑「风格是可由内部状态调节的连续量」。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2022.acl-long.514",
-        "title":  "Few-shot Controllable Style Transfer for Low-Resource Multilingual Settings",
-        "year":  2022,
-        "venue":  "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Krishna Kalpesh",
-                        "Nathani Deepak",
-                        "Garcia Xavier",
-                        "Samanta Bidisha",
-                        "Talukdar Partha"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2022.acl-long.514",
-        "claim_usable_for":  "低资源多语种少样本可控文风迁移，可用于说明风格迁移在非英语场景的效果衰减。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2022.acl-short.94",
-        "title":  "A Recipe for Arbitrary Text Style Transfer with Large Language Models",
-        "year":  2022,
-        "venue":  "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
-        "authors":  [
-                        "Reif Emily",
-                        "Ippolito Daphne",
-                        "Yuan Ann",
-                        "Coenen Andy",
-                        "Callison-Burch Chris",
-                        "Wei Jason"
-                    ],
-        "direction":  "C",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2022.acl-short.94",
-        "claim_usable_for":  "给出任意文风迁移的可操作配方，可用于说明提示式风格迁移的可行性与其短文本局限。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2026.findings-acl.441",
-        "title":  "What Prompts Don’t Say: Understanding and Managing Underspecification in LLM Prompts",
-        "year":  2026,
-        "venue":  "Findings of the Association for Computational Linguistics: ACL 2026",
-        "authors":  [
-                        "Yang Chenyang",
-                        "Shi Yike",
-                        "Ma Qianou",
-                        "Liu Michael Xieyang",
-                        "Kaestner Christian",
-                        "Wu Tongshuang"
-                    ],
-        "direction":  "D",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2026.findings-acl.441",
-        "claim_usable_for":  "研究提示欠定义如何被模型自行填补，可用于支撑「模糊的文风形容词会被模型默认先验接管」。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2610.36095",
-        "title":  "Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load",
-        "year":  2026,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Hennadii Kutomanov"
-                    ],
-        "direction":  "D",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2610.36095",
-        "claim_usable_for":  "受控负载下指令容量与行为退化研究，可用于量化「提示预算」与产出质量的关系。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "arxiv:2608.12426",
-        "title":  "Large Language Models Can Follow Instructions, But Not Many at Once: Phase Transitions in Compositional Constraint Satisfaction",
-        "year":  2026,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Mariya I. Vasileva"
-                    ],
-        "direction":  "D",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2608.12426",
-        "claim_usable_for":  "发现模型在多约束叠加下出现遵守率的相变式崩塌，可用于直接支撑「文风契约条目越多越失效」。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.findings-naacl.344",
-        "title":  "M-IFEval: Multilingual Instruction-Following Evaluation",
-        "year":  2025,
-        "venue":  "Findings of the Association for Computational Linguistics: NAACL 2025",
-        "authors":  [
-                        "Dussolle Antoine",
-                        "Cardeña A.",
-                        "Sato Shota",
-                        "Devine Peter"
-                    ],
-        "direction":  "D",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.findings-naacl.344",
-        "claim_usable_for":  "多语种可验证指令跟随评测，可用于说明指令跟随评测已扩展到中文等语言。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2308.10819",
-        "title":  "Evaluating the Instruction-Following Robustness of Large Language Models to Prompt Injection",
-        "year":  2023,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Zekun Li",
-                        "Baolin Peng",
-                        "Pengcheng He",
-                        "Xifeng Yan"
-                    ],
-        "direction":  "D",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2308.10819",
-        "claim_usable_for":  "评测模型对提示注入的稳健性，可用于说明长提示中后段约束容易被压制或覆盖。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "arxiv:2203.02155",
-        "title":  "Training language models to follow instructions with human feedback",
-        "year":  2022,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Long Ouyang",
-                        "Jeff Wu",
-                        "Xu Jiang",
-                        "Diogo Almeida",
-                        "Carroll L. Wainwright",
-                        "Pamela Mishkin",
-                        "Chong Zhang",
-                        "Sandhini Agarwal",
-                        "Katarina Slama",
-                        "Alex Ray",
-                        "John Schulman",
-                        "Jacob Hilton",
-                        "Fraser Kelton",
-                        "Luke Miller",
-                        "Maddie Simens",
-                        "Amanda Askell",
-                        "Peter Welinder",
-                        "Paul Christiano",
-                        "Jan Leike",
-                        "Ryan Lowe"
-                    ],
-        "direction":  "D",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2203.02155",
-        "claim_usable_for":  "InstructGPT 确立 RLHF 指令跟随范式，可用于说明当代模型的默认文风源自该对齐目标。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.1038/s41562-026-02550-0",
-        "title":  "The shrinking landscape of linguistic diversity in the age of large language models",
-        "year":  2026,
-        "venue":  "Nature Human Behaviour",
-        "authors":  [
-                        "Sourati Zhivar",
-                        "Karimi-Malekabadi Farzan",
-                        "Ozcan Meltem",
-                        "McDaniel Colin",
-                        "Ziabari Alireza",
-                        "Trager Jackson",
-                        "Tak Ala N.",
-                        "Chen Meng",
-                        "Morstatter Fred",
-                        "Dehghani Morteza"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://doi.org/10.1038/s41562-026-02550-0",
-        "claim_usable_for":  "记录 LLM 时代语言多样性收缩的宏观证据，可用于支撑「AI 味」是社会尺度现象。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.emnlp-main.381",
-        "title":  "Avoidance Decoding for Diverse Multi-Branch Story Generation",
-        "year":  2025,
-        "venue":  "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
-        "authors":  [
-                        "Park Kyeongman",
-                        "Yang Nakyeong",
-                        "Jung Kyomin"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.emnlp-main.381",
-        "claim_usable_for":  "用规避解码提升多分支故事的多样性，可用于说明多样性可在解码层回收、非模型固有。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1162/tacl.a.47",
-        "title":  "Benchmarking Linguistic Diversity of Large Language Models",
-        "year":  2025,
-        "venue":  "Transactions of the Association for Computational Linguistics",
-        "authors":  [
-                        "Guo Yanzhu",
-                        "Shang Guokan",
-                        "Clavel Chloé"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://doi.org/10.1162/tacl.a.47",
-        "claim_usable_for":  "对 LLM 语言多样性做基准化测量，可用于为「文风单一化」提供可量化指标范式。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.findings-emnlp.836",
-        "title":  "The Price of Format: Diversity Collapse in LLMs",
-        "year":  2025,
-        "venue":  "Findings of the Association for Computational Linguistics: EMNLP 2025",
-        "authors":  [
-                        "Yun Longfei",
-                        "An Chenyang",
-                        "Wang Zilong",
-                        "Peng Letian",
-                        "Shang Jingbo"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.findings-emnlp.836",
-        "claim_usable_for":  "提出格式约束引发多样性崩塌，可用于支撑「模板/格式指令是 AI 味的直接来源」。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.findings-naacl.228",
-        "title":  "The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text",
-        "year":  2024,
-        "venue":  "Findings of the Association for Computational Linguistics: NAACL 2024",
-        "authors":  [
-                        "Guo Yanzhu",
-                        "Shang Guokan",
-                        "Vazirgiannis Michalis",
-                        "Clavel Chloé"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.findings-naacl.228",
-        "claim_usable_for":  "训练于合成文本导致语言多样性递减，可用于论证「模型自生成语料回灌会加剧文风同质」。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2310.06452",
-        "title":  "Understanding the Effects of RLHF on LLM Generalisation and Diversity",
-        "year":  2023,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Robert Kirk",
-                        "Ishita Mediratta",
-                        "Christoforos Nalmpantis",
-                        "Jelena Luketina",
-                        "Eric Hambro",
-                        "Edward Grefenstette",
-                        "Roberta Raileanu"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2310.06452",
-        "claim_usable_for":  "实证 RLHF 提升泛化但降低输出多样性，可用于直接支撑「对齐导致文风收窄」。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2021.gem-1.16",
-        "title":  "Decoding Methods for Neural Narrative Generation",
-        "year":  2021,
-        "venue":  "Proceedings of the 1st Workshop on Natural Language Generation, Evaluation, and Metrics (GEM 2021)",
-        "authors":  [
-                        "DeLucia Alexandra",
-                        "Mueller Aaron",
-                        "Li Xiang Lisa",
-                        "Sedoc João"
-                    ],
-        "direction":  "E",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2021.gem-1.16",
-        "claim_usable_for":  "比较叙事生成的解码策略对多样性与质量的影响，可用于支撑采样设置即文风参数。",
-        "evidence_grade":  "C"
-    },
-    {
-        "id":  "doi:10.18653/v1/2026.findings-acl.410",
-        "title":  "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
-        "year":  2026,
-        "venue":  "Findings of the Association for Computational Linguistics: ACL 2026",
-        "authors":  [
-                        "Li Junjie",
-                        "Guo Xinrui",
-                        "Wu Yuhao",
-                        "Lee Roy Ka-Wei",
-                        "Li Hongzhi",
-                        "Xie Yutao"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2026.findings-acl.410",
-        "claim_usable_for":  "系统梳理长篇故事的一致性缺陷类型，可用于对照中文长篇的设定漂移问题。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2506.05760",
-        "title":  "Writing-RL: Advancing Long-form Writing via Adaptive Curriculum Reinforcement Learning",
-        "year":  2025,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Xuanyu Lei",
-                        "Chenliang Li",
-                        "Yuning Wu",
-                        "Kaiming Liu",
-                        "Weizhou Shen",
-                        "Peng Li",
-                        "Ming Yan",
-                        "Fei Huang",
-                        "Ya-Qin Zhang",
-                        "Yang Liu"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2506.05760",
-        "claim_usable_for":  "用自适应课程强化学习提升长文写作，可用于说明长文写作可通过后训练改善。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "arxiv:2506.16445",
-        "title":  "StoryWriter: A Multi-Agent Framework for Long Story Generation",
-        "year":  2025,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Haotian Xia",
-                        "Hao Peng",
-                        "Yunjia Qi",
-                        "Xiaozhi Wang",
-                        "Bin Xu",
-                        "Lei Hou",
-                        "Juanzi Li"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2506.16445",
-        "claim_usable_for":  "多智能体长篇故事框架，可用于说明分工式架构是长文可控性的工程方向。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.findings-emnlp.750",
-        "title":  "A Survey on LLMs for Story Generation",
-        "year":  2025,
-        "venue":  "Findings of the Association for Computational Linguistics: EMNLP 2025",
-        "authors":  [
-                        "Teleki Maria",
-                        "Bengali Vedangi",
-                        "Dong Xiangjue",
-                        "Janjur Sai Tejas",
-                        "Liu Haoran",
-                        "Liu Tian",
-                        "Wang Cong",
-                        "Liu Ting",
-                        "Zhang Yin",
-                        "Shipman Frank",
-                        "Caverlee James"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.findings-emnlp.750",
-        "claim_usable_for":  "故事生成 LLM 综述，可用于界定长篇生成在一致性与规划上的已知失败模式。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1162/tacl_a_00638",
-        "title":  "Lost in the Middle: How Language Models Use Long Contexts",
-        "year":  2024,
-        "venue":  "Transactions of the Association for Computational Linguistics",
-        "authors":  [
-                        "Liu Nelson F.",
-                        "Lin Kevin",
-                        "Hewitt John",
-                        "Paranjape Ashwin",
-                        "Bevilacqua Michele",
-                        "Petroni Fabio",
-                        "Liang Percy"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://doi.org/10.1162/tacl_a_00638",
-        "claim_usable_for":  "长上下文中间信息利用率下降，可用于解释「大型设定/前情提要放在提示中段会失效」。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2404.06654",
-        "title":  "RULER: What\u0027s the Real Context Size of Your Long-Context Language Models?",
-        "year":  2024,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Cheng-Ping Hsieh",
-                        "Simeng Sun",
-                        "Samuel Kriman",
-                        "Shantanu Acharya",
-                        "Dima Rekesh",
-                        "Fei Jia",
-                        "Yang Zhang",
-                        "Boris Ginsburg"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2404.06654",
-        "claim_usable_for":  "实测模型有效上下文远小于标称，可用于支撑「长篇一致性不能靠堆上下文解决」。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.1007/978-981-97-2253-2_15",
-        "title":  "LongStory: Coherent, Complete and Length Controlled Long Story Generation",
-        "year":  2024,
-        "venue":  "Lecture Notes in Computer Science",
-        "authors":  [
-                        "Park Kyeongman",
-                        "Yang Nakyeong",
-                        "Jung Kyomin"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://doi.org/10.1007/978-981-97-2253-2_15",
-        "claim_usable_for":  "长度可控的长故事生成，可用于说明长文长度控制与连贯性的权衡。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2412.13575",
-        "title":  "Generating Long-form Story Using Dynamic Hierarchical Outlining with Memory-Enhancement",
-        "year":  2024,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Qianyue Wang",
-                        "Jinwu Hu",
-                        "Zhengping Li",
-                        "Yufeng Wang",
-                        "daiyuan li",
-                        "Yu Hu",
-                        "Mingkui Tan"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2412.13575",
-        "claim_usable_for":  "动态层级大纲+记忆增强的长篇故事生成，可用于支撑「大纲控制」是长篇一致性的主要手段。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.emnlp-main.1046",
-        "title":  "Collective Critics for Creative Story Generation",
-        "year":  2024,
-        "venue":  "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
-        "authors":  [
-                        "Bae Minwook",
-                        "Kim Hyounghun"
-                    ],
-        "direction":  "F",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.emnlp-main.1046",
-        "claim_usable_for":  "多评审协同的创意故事生成框架，可用于说明「评审-修订」循环可提升叙事质量。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1609/aaai.v40i44.41072",
-        "title":  "EssayBench: Evaluating Large Language Models in Multi-Genre Chinese Essay Writing",
-        "year":  2026,
-        "venue":  "Proceedings of the AAAI Conference on Artificial Intelligence",
-        "authors":  [
-                        "Gao Fan",
-                        "Li Dongyuan",
-                        "Xia Ding",
-                        "Mi Fei",
-                        "Wang Yasheng",
-                        "Shang Lifeng",
-                        "Wang Baojun"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.1609/aaai.v40i44.41072",
-        "claim_usable_for":  "多体裁中文作文评测基准，可用于说明中文写作质量评测已有基准但侧重评分而非文风。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1371/journal.pone.0342696",
-        "title":  "Discovering mythorealism: A corpus stylistic analysis of Yan Lianke’s novels in English",
-        "year":  2026,
-        "venue":  "PLOS One",
-        "authors":  [
-                        "Zhang Yi",
-                        "Zhao Chaoyong"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.1371/journal.pone.0342696",
-        "claim_usable_for":  "阎连科小说英译的语料库文体分析，可用于示范中文作家文风的语料库测量路径。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "arxiv:2609.32770",
-        "title":  "C-HAT-Bench: Benchmarking Chinese AI-Text Detection Beyond Fully Generated Text",
-        "year":  2026,
-        "venue":  "arXiv",
-        "authors":  [
-                        "Qing Yang",
-                        "Zixiang Luo",
-                        "Zhenyu Mao",
-                        "Zezheng Wu",
-                        "Xinghe Cheng",
-                        "Haibo Chen",
-                        "Qinggang Zhang",
-                        "Jiapu Wang",
-                        "Jingwei Zhang"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://arxiv.org/abs/2609.32770",
-        "claim_usable_for":  "面向「非完全生成」中文文本的检测基准，可用于支撑中文人机混合文本的判别难度更高。",
-        "evidence_grade":  "B"
-    },
-    {
-        "id":  "doi:10.17576/gema-2026-2604-06",
-        "title":  "Translator Style in George Kao and Wu Ningkun’s Chinese Translations of American Fiction: A Corpus-Assisted Study of Cohesive Lexical Patterns",
-        "year":  2026,
-        "venue":  "GEMA Online® Journal of Language Studies",
-        "authors":  [
-                        "YUWEN SHI",
-                        "ABDUL RAHMAN WAN ROSE ELIZA"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.17576/gema-2026-2604-06",
-        "claim_usable_for":  "译者风格的中文语料库研究，可用于说明中文文本中存在可测的个体风格差异。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2025.findings-emnlp.507",
-        "title":  "Benchmarking the Detection of LLMs-Generated Modern Chinese Poetry",
-        "year":  2025,
-        "venue":  "Findings of the Association for Computational Linguistics: EMNLP 2025",
-        "authors":  [
-                        "Wang Shanshan",
-                        "Wu Junchao",
-                        "Ye Fengying",
-                        "Wong Derek F.",
-                        "Yao Jingming",
-                        "Chao Lidia S."
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2025.findings-emnlp.507",
-        "claim_usable_for":  "构建中文现代诗 AI 生成检测基准，可用于说明中文文类检测已被关注但限于诗歌。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1075/ts.24043.yao",
-        "title":  "Missing the human touch? A computational stylometric analysis of GPT-4 translations of online Chinese literature",
-        "year":  2025,
-        "venue":  "Translation Spaces",
-        "authors":  [
-                        "Yao Xiaofang",
-                        "Kang Yong-Bin",
-                        "McCosker Anthony"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.1075/ts.24043.yao",
-        "claim_usable_for":  "对 GPT-4 翻译中文网文的文体计量分析，可用于直接证明中文网文文风可量化且模型译文有系统偏移。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.18653/v1/2024.acl-long.624",
-        "title":  "AlignBench: Benchmarking Chinese Alignment of Large Language Models",
-        "year":  2024,
-        "venue":  "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-        "authors":  [
-                        "Liu Xiao",
-                        "Lei Xuanyu",
-                        "Wang Shengyuan",
-                        "Huang Yue",
-                        "Feng Andrew",
-                        "Wen Bosi",
-                        "Cheng Jiale",
-                        "Ke Pei",
-                        "Xu Yifan",
-                        "Tam Weng Lam",
-                        "Zhang Xiaohan",
-                        "Sun Lichao",
-                        "Gu Xiaotao",
-                        "Wang Hongning",
-                        "Zhang Jing",
-                        "Huang Minlie",
-                        "Dong Yuxiao",
-                        "Tang Jie"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.18653/v1/2024.acl-long.624",
-        "claim_usable_for":  "中文对齐评测基准，可用于说明中文场景下的模型行为评测体系已存在。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.53482/2024_57_421",
-        "title":  "Decoding online literature: A Quantitative Analysis of Language Features in Chinese Online Literature",
-        "year":  2024,
-        "venue":  "Glottometrics",
-        "authors":  [
-                        "Wang Yubo",
-                        "Wang Lüyuan",
-                        "Wang Xuanqi",
-                        "Xie Fang"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.53482/2024_57_421",
-        "claim_usable_for":  "中文网络文学语言特征的定量分析，可用于提供中文网文的文风基线特征。",
-        "evidence_grade":  "A"
-    },
-    {
-        "id":  "doi:10.1057/s41599-024-02763-6",
-        "title":  "Evol project: a comprehensive online platform for quantitative analysis of ancient literature",
-        "year":  2024,
-        "venue":  "Humanities and Social Sciences Communications",
-        "authors":  [
-                        "Wang Jun",
-                        "Duan Siyu",
-                        "Fu Binghao",
-                        "Gao Liangcai",
-                        "Su Qi"
-                    ],
-        "direction":  "G",
-        "verified":  true,
-        "url":  "https://doi.org/10.1057/s41599-024-02763-6",
-        "claim_usable_for":  "古汉语文本定量分析平台，可用于说明中文语料的计算文体学基础设施。",
-        "evidence_grade":  "A"
-    }
+ {
+  "id": "arxiv:2506.01702",
+  "title": "mdok of KInIT: Robustly Fine-tuned LLM for Binary and Multiclass AI-Generated Text Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Dominik Macko"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2506.01702",
+  "claim_usable_for": "在共享任务上做二分类/多分类 AI 文本检测，可用于说明当前检测器的多分类能力与数据集依赖。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.52202/079017-3186",
+  "title": "DetectRL: Benchmarking LLM-Generated Text Detection in Real-World Scenarios",
+  "year": 2024,
+  "venue": "Advances in Neural Information Processing Systems 37",
+  "authors": [
+   "Wu Junchao",
+   "Zhan Runzhe",
+   "Wong Derek",
+   "Yang Shu",
+   "Yang Xinyi",
+   "Yuan Yulin",
+   "Chao Lidia"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.52202/079017-3186",
+  "claim_usable_for": "真实场景下的检测基准（含改写、对抗、混合），可用于说明实验室检测精度与真实场景的落差。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2406.12624",
+  "title": "Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Aman Singh Thakur",
+   "Kartik Choudhary",
+   "Venkat Srinik Ramayapally",
+   "Sankaran Vaidyanathan",
+   "Dieuwke Hupkes"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2406.12624",
+  "claim_usable_for": "检验评审模型与人类对齐度及其脆弱性，可用于说明 LLM 评审作为文风测量的效度上限。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.eacl-long.83",
+  "title": "M4: Multi-generator, Multi-domain, and Multi-lingual Black-Box Machine-Generated Text Detection",
+  "year": 2024,
+  "venue": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Wang Yuxia",
+   "Mansurov Jonibek",
+   "Ivanov Petar",
+   "Su Jinyan",
+   "Shelmanov Artem",
+   "Tsvigun Akim",
+   "Whitehouse Chenxi",
+   "Mohammed Afzal Osama",
+   "Mahmoud Tarek",
+   "Sasaki Toru",
+   "Arnold Thomas",
+   "Aji Alham Fikri",
+   "Habash Nizar",
+   "Gurevych Iryna",
+   "Nakov Preslav"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.eacl-long.83",
+  "claim_usable_for": "多生成器多领域多语言黑箱检测数据集，可用于说明跨域泛化仍是检测的主要瓶颈。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.acl-long.674",
+  "title": "RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors",
+  "year": 2024,
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Dugan Liam",
+   "Hwang Alyssa",
+   "Trhlík Filip",
+   "Zhu Andrew",
+   "Ludan Josh Magnus",
+   "Xu Hainiu",
+   "Ippolito Daphne",
+   "Callison-Burch Chris"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.acl-long.674",
+  "claim_usable_for": "RAID 基准覆盖多模型多域多攻击，可用于说明检测结论高度依赖生成模型与领域设定。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2412.05579",
+  "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Haitao Li",
+   "Qian Dong",
+   "Junjie Chen",
+   "Huixue Su",
+   "Yujia Zhou",
+   "Qingyao Ai",
+   "Ziyi Ye",
+   "Yiqun Liu"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2412.05579",
+  "claim_usable_for": "LLM-as-judge 综述，可用于支撑用模型评审文风的合法性与其已知偏差。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.acl-long.160",
+  "title": "Stumbling Blocks: Stress Testing the Robustness of Machine-Generated Text Detectors Under Attacks",
+  "year": 2024,
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Wang Yichen",
+   "Feng Shangbin",
+   "Hou Abe",
+   "Pu Xiao",
+   "Shen Chao",
+   "Liu Xiaoming",
+   "Tsvetkov Yulia",
+   "He Tianxing"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.acl-long.160",
+  "claim_usable_for": "系统压力测试检测器在攻击下的鲁棒性，可用于论证检测器性能对改写/扰动高度敏感。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2410.14259",
+  "title": "Beyond Binary: Towards Fine-Grained LLM-Generated Text Detection via Role Recognition and Involvement Measurement",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Zihao Cheng",
+   "Li Zhou",
+   "Feng Jiang",
+   "Benyou Wang",
+   "Haizhou Li"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2410.14259",
+  "claim_usable_for": "指出二分类人机判别过于粗糙、提出角色识别与参与度测量，可用于支持「AI味」是连续谱而非二值。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "arxiv:2306.04634",
+  "title": "On the Reliability of Watermarks for Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "John Kirchenbauer",
+   "Jonas Geiping",
+   "Yuxin Wen",
+   "Manli Shu",
+   "Khalid Saifullah",
+   "Kezhi Kong",
+   "Kasun Fernando",
+   "Aniruddha Saha",
+   "Micah Goldblum",
+   "Tom Goldstein"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2306.04634",
+  "claim_usable_for": "水印可靠性研究，可用于说明水印在改写/翻译后失效，佐证检测路线的脆弱。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "arxiv:2304.04736",
+  "title": "On the Possibilities of AI-Generated Text Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Souradip Chakraborty",
+   "Amrit Singh Bedi",
+   "Sicheng Zhu",
+   "Bang An",
+   "Dinesh Manocha",
+   "Furong Huang"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2304.04736",
+  "claim_usable_for": "理论分析 AI 文本可检测性的边界，可用于论证「可检测性」取决于分布差异而非文风本身。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.1016/j.patter.2023.100779",
+  "title": "GPT detectors are biased against non-native English writers",
+  "year": 2023,
+  "venue": "Patterns",
+  "authors": [
+   "Liang Weixin",
+   "Yuksekgonul Mert",
+   "Mao Yining",
+   "Wu Eric",
+   "Zou James"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.1016/j.patter.2023.100779",
+  "claim_usable_for": "实证检测器对非母语写作者存在系统性假阳性，可用于类比「中文非标准文风被误判」的偏差风险。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.52202/075280-1195",
+  "title": "Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense",
+  "year": 2023,
+  "venue": "Advances in Neural Information Processing Systems 36",
+  "authors": [
+   "Krishna Kalpesh",
+   "Song Yixiao",
+   "Karpinska Marzena",
+   "Wieting John",
+   "Iyyer Mohit"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.52202/075280-1195",
+  "claim_usable_for": "证明改写即可逃避 AI 文本检测、检索式防御才有效，可用于支持「检测不等于文风识别」。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2023.emnlp-main.73",
+  "title": "SeqXGPT: Sentence-Level AI-Generated Text Detection",
+  "year": 2023,
+  "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+  "authors": [
+   "Wang Pengyu",
+   "Li Linyang",
+   "Ren Ke",
+   "Jiang Botian",
+   "Zhang Dong",
+   "Qiu Xipeng"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2023.emnlp-main.73",
+  "claim_usable_for": "提出句级机器生成文本检测（SeqXGPT），可用于说明检测粒度已细到句级、但面向英文新闻/论文域而非中文小说。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2306.05540",
+  "title": "DetectLLM: Leveraging Log Rank Information for Zero-Shot Detection of Machine-Generated Text",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Jinyan Su",
+   "Terry Yue Zhuo",
+   "Di Wang",
+   "Preslav Nakov"
+  ],
+  "direction": "A",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2306.05540",
+  "claim_usable_for": "零样本基于 log-rank 的检测方法，可用于说明检测可以不依赖训练而依赖模型内在概率特征。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.1057/s41599-025-06149-0",
+  "title": "A stylometric analysis on authorship attribution of Marriage Bonds to Awaken the World",
+  "year": 2025,
+  "venue": "Humanities and Social Sciences Communications",
+  "authors": [
+   "Yang Yang",
+   "Lyu Guannan"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.1057/s41599-025-06149-0",
+  "claim_usable_for": "《醒世姻缘传》作者归属的文体计量分析，可用于说明中文白话小说的作者判别仍可复现。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.4018/jcit.296716",
+  "title": "State of the Art in Authorship Attribution With Impact Analysis of Stylometric Features on Style Breach Prediction",
+  "year": 2022,
+  "venue": "Journal of Cases on Information Technology",
+  "authors": [
+   "Prasad Rajesh Shardanand",
+   "Chakkaravarthy Midhun"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.4018/jcit.296716",
+  "claim_usable_for": "文体特征对风格越界预测的影响分析，可用于支撑「同一作者不同文本间存在文风方差」。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1007/978-3-030-45442-5_66",
+  "title": "Shared Tasks on Authorship Analysis at PAN 2020",
+  "year": 2020,
+  "venue": "Lecture Notes in Computer Science",
+  "authors": [
+   "Bevendorff Janek",
+   "Ghanem Bilal",
+   "Giachanou Anastasia",
+   "Kestemont Mike",
+   "Manjavacas Enrique",
+   "Potthast Martin",
+   "Rangel Francisco",
+   "Rosso Paolo",
+   "Specht Günther",
+   "Stamatatos Efstathios",
+   "Stein Benno",
+   "Wiegmann Matti",
+   "Zangerle Eva"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.1007/978-3-030-45442-5_66",
+  "claim_usable_for": "PAN 2020 作者分析共享任务综述，可用于说明跨域作者验证是长期公认难题。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1080/09296174.2020.1724677",
+  "title": "Prose, Verse and Authorship in <i>Dream of the Red Chamber</i>: A Stylometric Analysis",
+  "year": 2020,
+  "venue": "Journal of Quantitative Linguistics",
+  "authors": [
+   "Zhu Haoran",
+   "Lei Lei",
+   "Craig Hugh"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.1080/09296174.2020.1724677",
+  "claim_usable_for": "对《红楼梦》诗词与散文做文体计量，可用于说明中文长篇小说内部文风可被量化区分。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.32614/rj-2016-007",
+  "title": "Stylometry with R: A Package for Computational Text Analysis",
+  "year": 2016,
+  "venue": "The R Journal",
+  "authors": [
+   "Eder Maciej",
+   "Rybicki Jan",
+   "Kestemont Mike"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.32614/rj-2016-007",
+  "claim_usable_for": "stylometry 的标准工具与流程，可用于说明文体计量已有成熟可复现管线。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.3115/v1/w15-0709",
+  "title": "Towards a better understanding of Burrows's Delta in literary authorship attribution",
+  "year": 2015,
+  "venue": "Proceedings of the Fourth Workshop on Computational Linguistics for Literature",
+  "authors": [
+   "Evert Stefan",
+   "Proisl Thomas",
+   "Vitt Thorsten",
+   "Schöch Christof",
+   "Jannidis Fotis",
+   "Pielström Steffen"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.3115/v1/w15-0709",
+  "claim_usable_for": "厘清 Burrows Delta 的机制与适用条件，可用于支撑以 Delta 距离做作者/文风相似度度量。",
+  "evidence_grade": "C"
+ },
+ {
+  "id": "doi:10.3115/v1/w14-0908",
+  "title": "Function Words in Authorship Attribution. From Black Magic to Theory?",
+  "year": 2014,
+  "venue": "Proceedings of the 3rd Workshop on Computational Linguistics for Literature (CLFL)",
+  "authors": [
+   "Kestemont Mike"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.3115/v1/w14-0908",
+  "claim_usable_for": "功能词在作者归属中的理论地位，可用于支撑用虚词/功能词作为文风指纹的做法。",
+  "evidence_grade": "C"
+ },
+ {
+  "id": "doi:10.1142/s1793536914500125",
+  "title": "MULTIPLE AUTHORS DETECTION: A QUANTITATIVE ANALYSIS OF DREAM OF THE RED CHAMBER",
+  "year": 2014,
+  "venue": "Advances in Adaptive Data Analysis",
+  "authors": [
+   "HU XIANFENG",
+   "WANG YANG",
+   "WU QIANG"
+  ],
+  "direction": "B",
+  "verified": true,
+  "url": "https://doi.org/10.1142/s1793536914500125",
+  "claim_usable_for": "《红楼梦》多作者检测的定量分析，可用于支撑中文古典小说的作者/文体分层研究传统。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.2139/ssrn.7624976",
+  "title": "Authorship Impersonation by Large Language Models: Mimicry, Textual Reuse, and Model-Specific Style",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Gupta Harshit",
+   "Ishihara Shunichi"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.2139/ssrn.7624976",
+  "claim_usable_for": "研究 LLM 对作者身份的模仿与文本复用，可用于支撑模型模仿会滑向「模型特异的通用文体」。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.acl-long.353",
+  "title": "Personalized Text Generation with Contrastive Activation Steering",
+  "year": 2025,
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Zhang Jinghao",
+   "Liu Yuting",
+   "Wang Wenjie",
+   "Liu Qiang",
+   "Wu Shu",
+   "Wang Liang",
+   "Chua Tat-Seng"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.acl-long.353",
+  "claim_usable_for": "用对比激活引导做个性化文本生成，可用于说明文风控制可在表征层而非提示层实现。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2507.22168",
+  "title": "Persona-Augmented Benchmarking: Evaluating LLMs Across Diverse Writing Styles",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Kimberly Le Truong",
+   "Riccardo Fogliato",
+   "Hoda Heidari",
+   "Zhiwei Steven Wu"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2507.22168",
+  "claim_usable_for": "指出基准本身缺乏文风多样性、提出人格增强评测，可用于支撑「评测偏差放大单一文风」。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.findings-emnlp.532",
+  "title": "Catch Me If You Can? Not Yet: LLMs Still Struggle to Imitate the Implicit Writing Styles of Everyday Authors",
+  "year": 2025,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "authors": [
+   "Wang Zhengxiang",
+   "Tripto Nafis Irtiza",
+   "Park Solha",
+   "Li Zhenzhen",
+   "Zhou Jiawei"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.532",
+  "claim_usable_for": "发现 LLM 仍难以模仿普通作者的隐性文风，可用于直接支撑「形容词式文风指令无效」的核心论点。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.acl-long.828",
+  "title": "Steering Llama 2 via Contrastive Activation Addition",
+  "year": 2024,
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Rimsky Nina",
+   "Gabrieli Nick",
+   "Schulz Julian",
+   "Tong Meg",
+   "Hubinger Evan",
+   "Turner Alexander"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.acl-long.828",
+  "claim_usable_for": "对比激活加法控制模型行为，可用于说明风格属性可被定向增强/削弱并测量。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.findings-emnlp.781",
+  "title": "TinyStyler: Efficient Few-Shot Text Style Transfer with Authorship Embeddings",
+  "year": 2024,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+  "authors": [
+   "Horvitz Zachary",
+   "Patel Ajay",
+   "Singh Kanishk",
+   "Callison-Burch Chris",
+   "McKeown Kathleen",
+   "Yu Zhou"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.781",
+  "claim_usable_for": "基于作者嵌入的少样本文风迁移，可用于说明「以作者样本为锚」比形容词更有效。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2308.10248",
+  "title": "Steering Language Models With Activation Engineering",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Alexander Matt Turner",
+   "Lisa Thiergart",
+   "Gavin Leech",
+   "David Udell",
+   "Juan J. Vazquez",
+   "Ulisse Mini",
+   "Monte MacDiarmid"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2308.10248",
+  "claim_usable_for": "激活工程引导语言模型，可用于支撑「风格是可由内部状态调节的连续量」。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2022.acl-long.514",
+  "title": "Few-shot Controllable Style Transfer for Low-Resource Multilingual Settings",
+  "year": 2022,
+  "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Krishna Kalpesh",
+   "Nathani Deepak",
+   "Garcia Xavier",
+   "Samanta Bidisha",
+   "Talukdar Partha"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2022.acl-long.514",
+  "claim_usable_for": "低资源多语种少样本可控文风迁移，可用于说明风格迁移在非英语场景的效果衰减。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2022.acl-short.94",
+  "title": "A Recipe for Arbitrary Text Style Transfer with Large Language Models",
+  "year": 2022,
+  "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
+  "authors": [
+   "Reif Emily",
+   "Ippolito Daphne",
+   "Yuan Ann",
+   "Coenen Andy",
+   "Callison-Burch Chris",
+   "Wei Jason"
+  ],
+  "direction": "C",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2022.acl-short.94",
+  "claim_usable_for": "给出任意文风迁移的可操作配方，可用于说明提示式风格迁移的可行性与其短文本局限。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2026.findings-acl.441",
+  "title": "What Prompts Don’t Say: Understanding and Managing Underspecification in LLM Prompts",
+  "year": 2026,
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+  "authors": [
+   "Yang Chenyang",
+   "Shi Yike",
+   "Ma Qianou",
+   "Liu Michael Xieyang",
+   "Kaestner Christian",
+   "Wu Tongshuang"
+  ],
+  "direction": "D",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2026.findings-acl.441",
+  "claim_usable_for": "研究提示欠定义如何被模型自行填补，可用于支撑「模糊的文风形容词会被模型默认先验接管」。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2610.36095",
+  "title": "Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Hennadii Kutomanov"
+  ],
+  "direction": "D",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2610.36095",
+  "claim_usable_for": "受控负载下指令容量与行为退化研究，可用于量化「提示预算」与产出质量的关系。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "arxiv:2608.12426",
+  "title": "Large Language Models Can Follow Instructions, But Not Many at Once: Phase Transitions in Compositional Constraint Satisfaction",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Mariya I. Vasileva"
+  ],
+  "direction": "D",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2608.12426",
+  "claim_usable_for": "发现模型在多约束叠加下出现遵守率的相变式崩塌，可用于直接支撑「文风契约条目越多越失效」。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.findings-naacl.344",
+  "title": "M-IFEval: Multilingual Instruction-Following Evaluation",
+  "year": 2025,
+  "venue": "Findings of the Association for Computational Linguistics: NAACL 2025",
+  "authors": [
+   "Dussolle Antoine",
+   "Cardeña A.",
+   "Sato Shota",
+   "Devine Peter"
+  ],
+  "direction": "D",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.findings-naacl.344",
+  "claim_usable_for": "多语种可验证指令跟随评测，可用于说明指令跟随评测已扩展到中文等语言。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2308.10819",
+  "title": "Evaluating the Instruction-Following Robustness of Large Language Models to Prompt Injection",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Zekun Li",
+   "Baolin Peng",
+   "Pengcheng He",
+   "Xifeng Yan"
+  ],
+  "direction": "D",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2308.10819",
+  "claim_usable_for": "评测模型对提示注入的稳健性，可用于说明长提示中后段约束容易被压制或覆盖。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "arxiv:2203.02155",
+  "title": "Training language models to follow instructions with human feedback",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Long Ouyang",
+   "Jeff Wu",
+   "Xu Jiang",
+   "Diogo Almeida",
+   "Carroll L. Wainwright",
+   "Pamela Mishkin",
+   "Chong Zhang",
+   "Sandhini Agarwal",
+   "Katarina Slama",
+   "Alex Ray",
+   "John Schulman",
+   "Jacob Hilton",
+   "Fraser Kelton",
+   "Luke Miller",
+   "Maddie Simens",
+   "Amanda Askell",
+   "Peter Welinder",
+   "Paul Christiano",
+   "Jan Leike",
+   "Ryan Lowe"
+  ],
+  "direction": "D",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2203.02155",
+  "claim_usable_for": "InstructGPT 确立 RLHF 指令跟随范式，可用于说明当代模型的默认文风源自该对齐目标。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.1038/s41562-026-02550-0",
+  "title": "The shrinking landscape of linguistic diversity in the age of large language models",
+  "year": 2026,
+  "venue": "Nature Human Behaviour",
+  "authors": [
+   "Sourati Zhivar",
+   "Karimi-Malekabadi Farzan",
+   "Ozcan Meltem",
+   "McDaniel Colin",
+   "Ziabari Alireza",
+   "Trager Jackson",
+   "Tak Ala N.",
+   "Chen Meng",
+   "Morstatter Fred",
+   "Dehghani Morteza"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://doi.org/10.1038/s41562-026-02550-0",
+  "claim_usable_for": "记录 LLM 时代语言多样性收缩的宏观证据，可用于支撑「AI 味」是社会尺度现象。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.emnlp-main.381",
+  "title": "Avoidance Decoding for Diverse Multi-Branch Story Generation",
+  "year": 2025,
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "authors": [
+   "Park Kyeongman",
+   "Yang Nakyeong",
+   "Jung Kyomin"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.emnlp-main.381",
+  "claim_usable_for": "用规避解码提升多分支故事的多样性，可用于说明多样性可在解码层回收、非模型固有。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1162/tacl.a.47",
+  "title": "Benchmarking Linguistic Diversity of Large Language Models",
+  "year": 2025,
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "authors": [
+   "Guo Yanzhu",
+   "Shang Guokan",
+   "Clavel Chloé"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://doi.org/10.1162/tacl.a.47",
+  "claim_usable_for": "对 LLM 语言多样性做基准化测量，可用于为「文风单一化」提供可量化指标范式。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.findings-emnlp.836",
+  "title": "The Price of Format: Diversity Collapse in LLMs",
+  "year": 2025,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "authors": [
+   "Yun Longfei",
+   "An Chenyang",
+   "Wang Zilong",
+   "Peng Letian",
+   "Shang Jingbo"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.836",
+  "claim_usable_for": "提出格式约束引发多样性崩塌，可用于支撑「模板/格式指令是 AI 味的直接来源」。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.findings-naacl.228",
+  "title": "The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text",
+  "year": 2024,
+  "venue": "Findings of the Association for Computational Linguistics: NAACL 2024",
+  "authors": [
+   "Guo Yanzhu",
+   "Shang Guokan",
+   "Vazirgiannis Michalis",
+   "Clavel Chloé"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.findings-naacl.228",
+  "claim_usable_for": "训练于合成文本导致语言多样性递减，可用于论证「模型自生成语料回灌会加剧文风同质」。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2310.06452",
+  "title": "Understanding the Effects of RLHF on LLM Generalisation and Diversity",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Robert Kirk",
+   "Ishita Mediratta",
+   "Christoforos Nalmpantis",
+   "Jelena Luketina",
+   "Eric Hambro",
+   "Edward Grefenstette",
+   "Roberta Raileanu"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2310.06452",
+  "claim_usable_for": "实证 RLHF 提升泛化但降低输出多样性，可用于直接支撑「对齐导致文风收窄」。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2021.gem-1.16",
+  "title": "Decoding Methods for Neural Narrative Generation",
+  "year": 2021,
+  "venue": "Proceedings of the 1st Workshop on Natural Language Generation, Evaluation, and Metrics (GEM 2021)",
+  "authors": [
+   "DeLucia Alexandra",
+   "Mueller Aaron",
+   "Li Xiang Lisa",
+   "Sedoc João"
+  ],
+  "direction": "E",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2021.gem-1.16",
+  "claim_usable_for": "比较叙事生成的解码策略对多样性与质量的影响，可用于支撑采样设置即文风参数。",
+  "evidence_grade": "C"
+ },
+ {
+  "id": "doi:10.18653/v1/2026.findings-acl.410",
+  "title": "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
+  "year": 2026,
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+  "authors": [
+   "Li Junjie",
+   "Guo Xinrui",
+   "Wu Yuhao",
+   "Lee Roy Ka-Wei",
+   "Li Hongzhi",
+   "Xie Yutao"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2026.findings-acl.410",
+  "claim_usable_for": "系统梳理长篇故事的一致性缺陷类型，可用于对照中文长篇的设定漂移问题。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2506.05760",
+  "title": "Writing-RL: Advancing Long-form Writing via Adaptive Curriculum Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Xuanyu Lei",
+   "Chenliang Li",
+   "Yuning Wu",
+   "Kaiming Liu",
+   "Weizhou Shen",
+   "Peng Li",
+   "Ming Yan",
+   "Fei Huang",
+   "Ya-Qin Zhang",
+   "Yang Liu"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2506.05760",
+  "claim_usable_for": "用自适应课程强化学习提升长文写作，可用于说明长文写作可通过后训练改善。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "arxiv:2506.16445",
+  "title": "StoryWriter: A Multi-Agent Framework for Long Story Generation",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Haotian Xia",
+   "Hao Peng",
+   "Yunjia Qi",
+   "Xiaozhi Wang",
+   "Bin Xu",
+   "Lei Hou",
+   "Juanzi Li"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2506.16445",
+  "claim_usable_for": "多智能体长篇故事框架，可用于说明分工式架构是长文可控性的工程方向。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.findings-emnlp.750",
+  "title": "A Survey on LLMs for Story Generation",
+  "year": 2025,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "authors": [
+   "Teleki Maria",
+   "Bengali Vedangi",
+   "Dong Xiangjue",
+   "Janjur Sai Tejas",
+   "Liu Haoran",
+   "Liu Tian",
+   "Wang Cong",
+   "Liu Ting",
+   "Zhang Yin",
+   "Shipman Frank",
+   "Caverlee James"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.750",
+  "claim_usable_for": "故事生成 LLM 综述，可用于界定长篇生成在一致性与规划上的已知失败模式。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1162/tacl_a_00638",
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "year": 2024,
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "authors": [
+   "Liu Nelson F.",
+   "Lin Kevin",
+   "Hewitt John",
+   "Paranjape Ashwin",
+   "Bevilacqua Michele",
+   "Petroni Fabio",
+   "Liang Percy"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://doi.org/10.1162/tacl_a_00638",
+  "claim_usable_for": "长上下文中间信息利用率下降，可用于解释「大型设定/前情提要放在提示中段会失效」。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2404.06654",
+  "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Cheng-Ping Hsieh",
+   "Simeng Sun",
+   "Samuel Kriman",
+   "Shantanu Acharya",
+   "Dima Rekesh",
+   "Fei Jia",
+   "Yang Zhang",
+   "Boris Ginsburg"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2404.06654",
+  "claim_usable_for": "实测模型有效上下文远小于标称，可用于支撑「长篇一致性不能靠堆上下文解决」。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.1007/978-981-97-2253-2_15",
+  "title": "LongStory: Coherent, Complete and Length Controlled Long Story Generation",
+  "year": 2024,
+  "venue": "Lecture Notes in Computer Science",
+  "authors": [
+   "Park Kyeongman",
+   "Yang Nakyeong",
+   "Jung Kyomin"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://doi.org/10.1007/978-981-97-2253-2_15",
+  "claim_usable_for": "长度可控的长故事生成，可用于说明长文长度控制与连贯性的权衡。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2412.13575",
+  "title": "Generating Long-form Story Using Dynamic Hierarchical Outlining with Memory-Enhancement",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Qianyue Wang",
+   "Jinwu Hu",
+   "Zhengping Li",
+   "Yufeng Wang",
+   "daiyuan li",
+   "Yu Hu",
+   "Mingkui Tan"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2412.13575",
+  "claim_usable_for": "动态层级大纲+记忆增强的长篇故事生成，可用于支撑「大纲控制」是长篇一致性的主要手段。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.emnlp-main.1046",
+  "title": "Collective Critics for Creative Story Generation",
+  "year": 2024,
+  "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+  "authors": [
+   "Bae Minwook",
+   "Kim Hyounghun"
+  ],
+  "direction": "F",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.emnlp-main.1046",
+  "claim_usable_for": "多评审协同的创意故事生成框架，可用于说明「评审-修订」循环可提升叙事质量。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1609/aaai.v40i44.41072",
+  "title": "EssayBench: Evaluating Large Language Models in Multi-Genre Chinese Essay Writing",
+  "year": 2026,
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "authors": [
+   "Gao Fan",
+   "Li Dongyuan",
+   "Xia Ding",
+   "Mi Fei",
+   "Wang Yasheng",
+   "Shang Lifeng",
+   "Wang Baojun"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.1609/aaai.v40i44.41072",
+  "claim_usable_for": "多体裁中文作文评测基准，可用于说明中文写作质量评测已有基准但侧重评分而非文风。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1371/journal.pone.0342696",
+  "title": "Discovering mythorealism: A corpus stylistic analysis of Yan Lianke’s novels in English",
+  "year": 2026,
+  "venue": "PLOS One",
+  "authors": [
+   "Zhang Yi",
+   "Zhao Chaoyong"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.1371/journal.pone.0342696",
+  "claim_usable_for": "阎连科小说英译的语料库文体分析，可用于示范中文作家文风的语料库测量路径。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "arxiv:2609.32770",
+  "title": "C-HAT-Bench: Benchmarking Chinese AI-Text Detection Beyond Fully Generated Text",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Qing Yang",
+   "Zixiang Luo",
+   "Zhenyu Mao",
+   "Zezheng Wu",
+   "Xinghe Cheng",
+   "Haibo Chen",
+   "Qinggang Zhang",
+   "Jiapu Wang",
+   "Jingwei Zhang"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://arxiv.org/abs/2609.32770",
+  "claim_usable_for": "面向「非完全生成」中文文本的检测基准，可用于支撑中文人机混合文本的判别难度更高。",
+  "evidence_grade": "B"
+ },
+ {
+  "id": "doi:10.17576/gema-2026-2604-06",
+  "title": "Translator Style in George Kao and Wu Ningkun’s Chinese Translations of American Fiction: A Corpus-Assisted Study of Cohesive Lexical Patterns",
+  "year": 2026,
+  "venue": "GEMA Online® Journal of Language Studies",
+  "authors": [
+   "YUWEN SHI",
+   "ABDUL RAHMAN WAN ROSE ELIZA"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.17576/gema-2026-2604-06",
+  "claim_usable_for": "译者风格的中文语料库研究，可用于说明中文文本中存在可测的个体风格差异。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2025.findings-emnlp.507",
+  "title": "Benchmarking the Detection of LLMs-Generated Modern Chinese Poetry",
+  "year": 2025,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "authors": [
+   "Wang Shanshan",
+   "Wu Junchao",
+   "Ye Fengying",
+   "Wong Derek F.",
+   "Yao Jingming",
+   "Chao Lidia S."
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.507",
+  "claim_usable_for": "构建中文现代诗 AI 生成检测基准，可用于说明中文文类检测已被关注但限于诗歌。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1075/ts.24043.yao",
+  "title": "Missing the human touch? A computational stylometric analysis of GPT-4 translations of online Chinese literature",
+  "year": 2025,
+  "venue": "Translation Spaces",
+  "authors": [
+   "Yao Xiaofang",
+   "Kang Yong-Bin",
+   "McCosker Anthony"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.1075/ts.24043.yao",
+  "claim_usable_for": "对 GPT-4 翻译中文网文的文体计量分析，可用于直接证明中文网文文风可量化且模型译文有系统偏移。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.18653/v1/2024.acl-long.624",
+  "title": "AlignBench: Benchmarking Chinese Alignment of Large Language Models",
+  "year": 2024,
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": [
+   "Liu Xiao",
+   "Lei Xuanyu",
+   "Wang Shengyuan",
+   "Huang Yue",
+   "Feng Andrew",
+   "Wen Bosi",
+   "Cheng Jiale",
+   "Ke Pei",
+   "Xu Yifan",
+   "Tam Weng Lam",
+   "Zhang Xiaohan",
+   "Sun Lichao",
+   "Gu Xiaotao",
+   "Wang Hongning",
+   "Zhang Jing",
+   "Huang Minlie",
+   "Dong Yuxiao",
+   "Tang Jie"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.18653/v1/2024.acl-long.624",
+  "claim_usable_for": "中文对齐评测基准，可用于说明中文场景下的模型行为评测体系已存在。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.53482/2024_57_421",
+  "title": "Decoding online literature: A Quantitative Analysis of Language Features in Chinese Online Literature",
+  "year": 2024,
+  "venue": "Glottometrics",
+  "authors": [
+   "Wang Yubo",
+   "Wang Lüyuan",
+   "Wang Xuanqi",
+   "Xie Fang"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.53482/2024_57_421",
+  "claim_usable_for": "中文网络文学语言特征的定量分析，可用于提供中文网文的文风基线特征。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "doi:10.1057/s41599-024-02763-6",
+  "title": "Evol project: a comprehensive online platform for quantitative analysis of ancient literature",
+  "year": 2024,
+  "venue": "Humanities and Social Sciences Communications",
+  "authors": [
+   "Wang Jun",
+   "Duan Siyu",
+   "Fu Binghao",
+   "Gao Liangcai",
+   "Su Qi"
+  ],
+  "direction": "G",
+  "verified": true,
+  "url": "https://doi.org/10.1057/s41599-024-02763-6",
+  "claim_usable_for": "古汉语文本定量分析平台，可用于说明中文语料的计算文体学基础设施。",
+  "evidence_grade": "A"
+ },
+ {
+  "id": "10.5281/zenodo.18735463",
+  "title": "Orphaned Sophistication: Detecting AI-Generated Prose Through Structurally Unsupported Figurative Language",
+  "year": 2026,
+  "venue": "Zenodo (preprint)",
+  "authors": [
+   "Richard Quinn"
+  ],
+  "direction": "H-B线",
+  "verified": "openalex W7130941966 + 摘要全文（倒排索引）已读；Zenodo 落地页被 Cloudflare 拦截，PDF 未下载",
+  "url": "https://doi.org/10.5281/zenodo.18735463",
+  "claim_usable_for": "直接交锋：把「比喻/拟人/提喻缺少支撑网络」当 AI 文本信号（orphaned sophistication）；400 段文学小说、4 个模型族、标注 κ=0.81；纯打分逻辑回归 78.2% balanced acc，比文风基线 +4.3pp（p<0.01）。",
+  "evidence_grade": "预印本，非同行评审，0 引用，独立研究者；样本量 400 段，有标注信度与显著性检验"
+ },
+ {
+  "id": "10.1007/s00146-026-03310-4",
+  "title": "LLMs are metaphor machines: orbital argumentation, misaligned citations, and scientific fabrication in AI-generated writing",
+  "year": 2026,
+  "venue": "AI & Society",
+  "authors": [],
+  "direction": "H-B线",
+  "verified": "openalex 检索命中，摘要可用，DOI 可解析",
+  "url": "https://doi.org/10.1007/s00146-026-03310-4",
+  "claim_usable_for": "把「LLM 高产比喻」作为其文体特征来批评（论述性文本，非检测任务）；可用于说明「比喻多寡被当成机器特征」这一直觉在文献中已存在。",
+  "evidence_grade": "期刊论文（观点/批评类），未见量化实验"
+ },
+ {
+  "id": "10.18653/v1/2023.findings-acl.589",
+  "title": "Multilingual Multi-Figurative Language Detection",
+  "year": 2023,
+  "venue": "ACL Findings",
+  "authors": [],
+  "direction": "H-B线",
+  "verified": "openalex 命中，DOI 可解析（ACL Anthology）",
+  "url": "https://doi.org/10.18653/v1/2023.findings-acl.589",
+  "claim_usable_for": "比喻/反讽等修辞的自动识别在 2023 年已成熟到多语种多类别 ⇒ 「C 轴可被自动测量」有先例，我们不必自证测量可行性。",
+  "evidence_grade": "同行评审（ACL Findings 2023）"
+ }
 ]

@@ -1,0 +1,16 @@
+{
+ "frozen_at": "2026-12-08T16:59:10",
+ "files": {
+  "results/qq_p153_rank5.json": "02b3178f6ae5e411",
+  "results/qq_p154_items20.json": "d0d62d03be2325cb",
+  "results/qq_p155_xauthor.json": "1a60c13e95ec2905",
+  "results/qq_p158_abs.json": "cc8dbc5c6bdf3497",
+  "results/qq_p159_abs.json": "d9a080342203b4e0",
+  "results/qq_p161_abs.json": "e26e7e96f291bf96",
+  "results/qq_p162_abs.json": "cc8cafbda5629422",
+  "results/qq_p161_simoff_texts.json": "23d00fbff05a0169",
+  "results/qq_p162_simlen_texts.json": "2ff532791e794cb3",
+  "results/qq_p159_simback_texts.json": "1e149283b9b29483",
+  "docs/literature.json": "1c4ca41f758ddbdf"
+ }
+}

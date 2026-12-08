@@ -222,3 +222,27 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 - 任何判据变更，**先补 §三 再执行**（顺序不能反）；
 - 任何数字进结论，**必须能在 §五 找到一行**；找不到就写「无据可查」；
 - 每轮结束检查 §六 有没有新增行——**§六 只增不减是正常状态，缩短才是问题**。
+
+---
+
+## 阶段 III（2026-12-05 → 12-08，B 线判官侧）：数字 → 批次 / 脚本 / 文件
+
+> 补记于 2026-12-08（`plans/469` 复盘 #18）。此前本表只覆盖「42 轮实验」，P153–P162 未入表。
+> 机器可读版本：`results/results.json` 的 `batches` 段（由 `code/qq_s8_ledger.py` 从 records 生成）。
+
+| 数字（写进结论的） | 批次 | 判据来源 | records | 分析脚本 |
+|---|---|---|---|---|
+| 何夕 +0.0867 | P153 | `plans/453` | `results/qq_p153_rank5.json` | `code/qq_p153_rank5.py` |
+| 何夕(items20–39) +0.1000 | P154 | `plans/454` | `results/qq_p154_items20.json` | `code/qq_p154_*.py` |
+| 王晋康 +0.0867 | P155 | `plans/455` | `results/qq_p155_xauthor.json` | `code/qq_p155_xauthor.py` |
+| 三批合并 +0.0911（篇 [+0.0628,+0.1197] / 双向 [+0.0583,+0.1242]） | P153+P154+P155 | — | 同上三文件 | `code/qq_paired_boot.py`（`paired_ci_multi`） |
+| 加比喻到 lean6 −0.0425 | P158 | `plans/458` | `results/qq_p158_abs.json` | `code/qq_a158.py` |
+| 加比喻回 nosim −0.0692（6/6） | P159 | `plans/459` | `results/qq_p159_abs.json` | `code/qq_a159.py` |
+| 只拆比喻 +0.0350（5/6） | P161 | `plans/465`（判官前预注册） | `results/qq_p161_abs.json` | `code/qq_a161.py` |
+| 加比喻按住篇幅（**未完成**） | P162 | `plans/468`（判官前预注册） | `results/qq_p162_abs.json` | `code/qq_a162.py` |
+| 剂量率 0.0084 / 0.0109 / 0.0046 | P158 / P159 / P161 | — | 同上 | 手算自三批 Δ 与 ΔC（`plans/467 §四`） |
+| 七轴 / 百分位仪器可复现 | — | — | — | `code/qq_repro_check.py feat pct disp l2`（三 seed 签名一致） |
+| 样本指纹冻结 | — | 硬约束 #11 | `results/sample_sha256.json` | `code/qq_s8_ledger.py` |
+
+**人类窗来源**：`作品/何夕科幻小说合集（TXT）`，由 `qq_arrangement_axes.chroma` 抽取并过滤目录/访谈类段落；
+每批取 20 篇 × 5 窗。**同一批次内**人类窗固定，跨批不保证同一窗 ⇒ 跨批绝对值不可相减。
