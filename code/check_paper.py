@@ -31,6 +31,7 @@ MAIN = ROOT / "paper" / "B线" / "main.md"
 TRACE = ROOT / "docs" / "trace.md"
 SHA = ROOT / "results" / "sample_sha256.json"
 REPORT = ROOT / "plans" / "462-终稿草稿-B线可引用结论报告-2026-12-06.md"
+LEDGER_MD = ROOT / "plans" / "267-结论台账-B线可引用结论-2026-12-05.md"
 
 # 已被否定 / 已撤回的说法（出现即失败）。与 plans/462 §五 保持同步。
 BLACKLIST = [
@@ -108,6 +109,9 @@ def canon_plain() -> set:
 
 NEG = ("不是", "并非", "不得", "不能", "不可", "未", "撤回", "否定", "禁", "已被", "已废", "不再", "?")
 
+# 强标记：出现在行内任意位置都算"这句在禁它/否它"（表格行常见，禁写在词后面）
+FORBID_ANYWHERE = ("禁写", "不可判定", "禁用", "❌ 禁", "已作废", "不许写")
+
 
 CORRECT_CTX = ("旧", "更正", "撤回", "已废", "手算版", "原值", "误", "降为", "降级", "没过")
 
@@ -118,12 +122,21 @@ def is_correction(line: str) -> bool:
 
 
 def negated(line: str, word: str) -> bool:
-    """该行里这个词是否处于否定/撤回语境。"""
+    """该行里这个词是否处于否定/撤回语境。
+
+    两类语境分开处理：
+    ① **强标记**（「禁写」「不可判定」「禁用」等）：出现在行内任何位置都算——
+       台账里有「| 「跨体裁稳健」 | ❌ 禁写 |」这种表格行，禁写在词**后面**，
+       只查前缀会把它们误判成违规（曾因此产生 4 条假阴性失败）。
+    ② **弱标记**（不是/并非/未…）：仍只查词前的前缀，避免「不是 A」与「A 不是 B」混淆。
+    """
     i = line.find(word)
     if i < 0:
         return False
-    ctx = line[:i]
-    return any(m in ctx for m in NEG)
+    for m in FORBID_ANYWHERE:
+        if m in line:
+            return True
+    return any(m in line[:i] for m in NEG)
 
 
 def main() -> int:
@@ -195,19 +208,32 @@ def main() -> int:
 
     # 6
     print("\n[6] 黑名单说法未出现在非否定语境")
-    for f in (MAIN, TABLES, REPORT):
+    # LEDGER（plans/267「可引用结论台账」）也必须扫：它是被判为"可引用"的那份文档，
+    # 却曾挂着旧手算值（0.0084 / 差 2.4× / 回收 51%），属"数字改在分析里没改在台账里"那一类。
+    for f in (MAIN, TABLES, REPORT, LEDGER_MD):
         if not f.exists():
             continue
         lines = f.read_text(encoding="utf-8").split("\n")
-        hits, sec = [], ""
+        hits, sec, forbid_tbl = [], "", False
         for ln in lines:
             if ln.lstrip().startswith("#"):
                 sec = ln
+                forbid_tbl = False
+            # 表头继承：这两份文档大量用「| ❌ 不能写 | ✅ 应当写 |」这种两列表，
+            # 否定标记在**表头**、被禁说法在**数据行**。表格结束（遇到非 | 开头的行）即撤销。
+            s = ln.strip()
+            if s.startswith("|"):
+                if ("不能写" in s or "禁写" in s or "❌" in s) and ("应当写" in s or "可以写" in s or "✅" in s):
+                    forbid_tbl = True
+            else:
+                forbid_tbl = False
             for w in BLACKLIST:
                 if w not in ln:
                     continue
                 # 被否定/撤回小节的清单、以及施否定的句子，都不算违规
                 if any(m in sec for m in ("被否定", "不能主张", "撤回", "黑名单", "没过", "已废")):
+                    continue
+                if forbid_tbl:
                     continue
                 if negated(ln, w) or is_correction(ln):
                     continue
