@@ -1,0 +1,24 @@
+[
+ {
+  "tag": "a_lenctl",
+  "n": 30,
+  "o3c_med": 20.5,
+  "o3c_mean": 24.09,
+  "o3c_sd": 9.29,
+  "band": 0.1,
+  "len_med": 870,
+  "c3": 0.633,
+  "strict": 0.0
+ },
+ {
+  "tag": "a_pairglue",
+  "n": 30,
+  "o3c_med": 39.7,
+  "o3c_mean": 41.5,
+  "o3c_sd": 15.43,
+  "band": 0.5,
+  "len_med": 870,
+  "c3": 0.533,
+  "strict": 0.2
+ }
+]
