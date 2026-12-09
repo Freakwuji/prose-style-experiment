@@ -1,0 +1,15 @@
+{
+ "file": "s1c20.md",
+ "tag": "a_s1k4",
+ "k": 4,
+ "arms": [
+  "a_pairglue_lo",
+  "a_s1f3",
+  "a_s1f4",
+  "a_s1f5"
+ ],
+ "picked_from": "a_pairglue_lo",
+ "target": 786,
+ "len_picked": 776,
+ "selected_at": "2026-12-09T15:17:29+0800"
+}
