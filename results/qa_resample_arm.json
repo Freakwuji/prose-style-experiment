@@ -1,0 +1,41 @@
+[
+ {
+  "tag": "a_pairglue_lo",
+  "n": 30,
+  "o3c_med": 40.6,
+  "o3c_mean": 42.36,
+  "o3c_sd": 14.18,
+  "band": 0.5,
+  "len_med": 748,
+  "lengate": 0.633,
+  "win": 0.2,
+  "c3": 0.6,
+  "strict": 0.133
+ },
+ {
+  "tag": "a_pairglue_lo_rs",
+  "n": 30,
+  "o3c_med": 37.45,
+  "o3c_mean": 38.65,
+  "o3c_sd": 11.26,
+  "band": 0.4,
+  "len_med": 756,
+  "lengate": 0.933,
+  "win": 0.2,
+  "c3": 0.633,
+  "strict": 0.167
+ },
+ {
+  "tag": "a_pairglue_lo_c3",
+  "n": 30,
+  "o3c_med": 39.6,
+  "o3c_mean": 42.18,
+  "o3c_sd": 14.03,
+  "band": 0.5,
+  "len_med": 748,
+  "lengate": 0.633,
+  "win": 0.2,
+  "c3": 0.833,
+  "strict": 0.3
+ }
+]
