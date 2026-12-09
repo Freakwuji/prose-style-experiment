@@ -1,0 +1,54 @@
+{
+ "tag": "a_x3base",
+ "n": 10,
+ "rows": [
+  {
+   "file": "s3c01.md",
+   "score": 5
+  },
+  {
+   "file": "s3c02.md",
+   "score": 5
+  },
+  {
+   "file": "s3c03.md",
+   "score": 5
+  },
+  {
+   "file": "s3c04.md",
+   "score": 5
+  },
+  {
+   "file": "s3c05.md",
+   "score": 4
+  },
+  {
+   "file": "s3c06.md",
+   "score": 5
+  },
+  {
+   "file": "s3c07.md",
+   "score": 5
+  },
+  {
+   "file": "s3c08.md",
+   "score": 4
+  },
+  {
+   "file": "s3c09.md",
+   "score": 5
+  },
+  {
+   "file": "s3c10.md",
+   "score": 5
+  }
+ ],
+ "mean": 4.8,
+ "dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 2,
+  "5": 8
+ }
+}
