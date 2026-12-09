@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=610 uniq=610"
+   "detail": "rows=612 uniq=612"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=610"
+   "detail": "max=612"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "610/610"
+   "detail": "612/612"
   },
   {
    "name": "① 9 格齐",
@@ -55,7 +55,7 @@
   {
    "name": "② retro:false 预注册全部有 ACK 落进报告",
    "ok": true,
-   "detail": "配对 18 组，缺 ACK 0 组：[]"
+   "detail": "配对 19 组，缺 ACK 0 组：[]"
   },
   {
    "name": "③ 判官四条结论入表",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 610 行"
+   "detail": "主表 612 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 295, '工程': 84, '边界': 235}"
+   "detail": "{'统计': 295, '工程': 85, '边界': 236}"
   },
   {
    "name": "④ 主表每行有证据",

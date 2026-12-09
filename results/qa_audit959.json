@@ -2,7 +2,7 @@
  "X0": true,
  "X1": false,
  "Y1": true,
- "n_decimals": 749,
+ "n_decimals": 781,
  "coverage": [
   46,
   46
@@ -51,7 +51,7 @@
  "pools": [
   671,
   442091,
-  1709145
+  1709231
  ],
  "mw_p": 0.5112,
  "mw_z": 0.657
