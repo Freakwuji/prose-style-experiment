@@ -1,0 +1,124 @@
+{
+ "cells": [
+  {
+   "cell": "p1m1",
+   "tag": "a_mat2_p1",
+   "n": 60,
+   "affected": 52,
+   "o3_band_before": 90.0,
+   "o3_band_after": 90.0,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 88.3,
+   "sw_after": 88.3
+  },
+  {
+   "cell": "p1m2",
+   "tag": "a_m2_p1m2",
+   "n": 60,
+   "affected": 45,
+   "o3_band_before": 90.0,
+   "o3_band_after": 90.0,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 71.7,
+   "sw_after": 71.7
+  },
+  {
+   "cell": "p1m3",
+   "tag": "a_m2_p1m3",
+   "n": 60,
+   "affected": 40,
+   "o3_band_before": 88.3,
+   "o3_band_after": 88.3,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 68.3,
+   "sw_after": 68.3
+  },
+  {
+   "cell": "p2m1",
+   "tag": "a_mat2_p2",
+   "n": 60,
+   "affected": 44,
+   "o3_band_before": 83.3,
+   "o3_band_after": 83.3,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 75.0,
+   "sw_after": 75.0
+  },
+  {
+   "cell": "p2m2",
+   "tag": "a_m2_p2m2",
+   "n": 60,
+   "affected": 45,
+   "o3_band_before": 81.7,
+   "o3_band_after": 81.7,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 71.7,
+   "sw_after": 71.7
+  },
+  {
+   "cell": "p2m3",
+   "tag": "a_m2_p2m3",
+   "n": 60,
+   "affected": 42,
+   "o3_band_before": 96.7,
+   "o3_band_after": 96.7,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 86.7,
+   "sw_after": 86.7
+  },
+  {
+   "cell": "p3m1",
+   "tag": "a_mat2_p3",
+   "n": 60,
+   "affected": 53,
+   "o3_band_before": 86.7,
+   "o3_band_after": 86.7,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 83.3,
+   "sw_after": 83.3
+  },
+  {
+   "cell": "p3m2",
+   "tag": "a_m2_p3m2",
+   "n": 60,
+   "affected": 39,
+   "o3_band_before": 66.7,
+   "o3_band_after": 66.7,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 48.3,
+   "sw_after": 48.3
+  },
+  {
+   "cell": "p3m3",
+   "tag": "a_m2_p3m3",
+   "n": 60,
+   "affected": 42,
+   "o3_band_before": 50.0,
+   "o3_band_after": 50.0,
+   "c3_before": 100.0,
+   "c3_after": 100.0,
+   "sw_before": 41.7,
+   "sw_after": 41.7
+  }
+ ],
+ "subset": {
+  "o3": 0,
+  "c3": 0,
+  "sw": 0,
+  "n": 402,
+  "total": 540,
+  "affected": 402
+ },
+ "dsw_mean_cell": 0.0,
+ "m1_fail": 0,
+ "m2_bad": 0,
+ "verdict": "safe"
+}
