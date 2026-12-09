@@ -31,8 +31,11 @@ WIDEN = (
 )
 
 
+CAP = [44]
+
+
 def pipe(raw: str) -> str:
-    t, _, _ = merge(raw, 44)
+    t, _, _ = merge(raw, CAP[0])
     t, _, _ = c3fix(t)
     return trim(t)
 
@@ -51,7 +54,9 @@ def main() -> int:
     ap.add_argument("--sfx", default="t950")
     ap.add_argument("--tg", type=int, default=950)
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--cap", type=int, default=44)
     a = ap.parse_args()
+    CAP[0] = a.cap
 
     d = os.path.join(POOL, "a_s%d_sent%d%s" % (a.scene, a.tg, a.sfx))
     pref = "s%dc" % a.scene
@@ -119,9 +124,9 @@ def main() -> int:
                    delta=round(pb - pa, 4), trig=trig, fixed=fixed,
                    calls=calls, calls_per=(calls / n), b_only=b_only, c_only=c_only,
                    p=round(p, 5), mde=round(mde, 4)),
-              open(os.path.join(ROOT, "results", "qa_adaptive_s%d.json" % a.scene), "w", encoding="utf-8"),
+              open(os.path.join(ROOT, "results", "qa_adaptive_s%d_cap%d.json" % (a.scene, a.cap)), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
-    print("→ results/qa_adaptive_s%d.json" % a.scene)
+    print("→ results/qa_adaptive_s%d_cap%d.json" % (a.scene, a.cap))
     return 0
 
 
