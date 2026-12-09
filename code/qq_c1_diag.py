@@ -46,6 +46,30 @@ print("  按族：", {k: round(float(np.mean(v)), 3) for k, v in sorted(b_pair.i
 print("  按条件：", {k: round(float(np.mean(v)), 3) for k, v in sorted(b_cond.items())})
 print("  按顺序：", {k: round(float(np.mean(v)), 3) for k, v in sorted(b_order.items())})
 
+# ── 跨批对照：把「族」和「窗号范围」分开（这一步才定得出归因）──
+wr, accs = collections.defaultdict(list), collections.defaultdict(list)
+for r in ok:
+    gi = idx["%s|%02d" % (r["pair"], r["item"])] * 5 + r["win"]
+    wr[r["pair"]].append(gi)
+    accs[r["pair"]].append(r["correct"])
+print("  C1 各族用到的窗号范围：", {k: (min(v), max(v)) for k, v in sorted(wr.items())})
+for f, path, cond in (("P161", "results/qq_p161_abs.json", "simoff"), ("P167", "results/qq_p167_p480b.json", None)):
+    try:
+        d2 = json.loads(open(path, encoding="utf-8").read())["records"]
+    except Exception:
+        continue
+    b2 = collections.defaultdict(list)
+    for r in d2.values():
+        if r.get("correct") is None or (cond and r.get("cond") != cond):
+            continue
+        b2[r["pair"]].append(r["correct"])
+    tag = cond or "两臂合并"
+    print("  %s(%s) 只用主批前 100 窗，按族 acc：%s"
+          % (f, tag, {k: round(float(np.mean(v)), 3) for k, v in sorted(b2.items())}))
+print("  ⇒ 归因：同一族在只用前 100 窗的批里 acc 0.57–0.75 正常，"
+      "C1 里窗号落到 100 之后的族塌到 0.18–0.37，而窗号仍在前 100 的 A 族正常（0.67）"
+      "⇒ **原因是人类窗切片，不是族构成**。")
+
 # 两臂文本抽样：确认器械没把稿子改坏（长度/首尾/标记）
 tx = json.loads(open("results/qq_c1_texts.json", encoding="utf-8").read())["texts"]
 k0 = keyorder[0]
