@@ -9,8 +9,18 @@
 git clone [REPO_URL] && git checkout [TAG]      # 先取仓库，再在仓库根目录执行
 python -X utf8 code/qq_repro_check.py feat      # 1) 跨进程一致性：派生量可复现（最快一道闸）
 python -X utf8 code/qq_recompute_all.py         # 2) 从逐次判定重算 Δ 与两种 95%CI（n_boot=8000, seed=0）
-python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在 results/*.json 找到（13 项）
+python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在 results/*.json 找到（14 项）
 ```
+
+**或者一条命令跑完全部闸门**（推荐；顺序已按依赖排好，退出码 = 失败闸门数）：
+
+```bash
+python -X utf8 code/verify_all.py          # 全量（含文献实访，约 7 分钟）
+python -X utf8 code/verify_all.py --fast   # 跳过需联网的文献实访
+```
+
+它依次做：重算权威 CI → 渲染表 1–5 → 判官体检 → 正文对账（14 项）→ 结构闸门 →
+预印本重建与逐字节一致性 → §8 自证 → key 护卫 →（可选）文献实访，日志写到 `_agent/runs/<日期>-verify/`。
 
 ## 包内文件
 

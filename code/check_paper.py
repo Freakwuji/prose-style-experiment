@@ -495,6 +495,38 @@ def main() -> int:
             warns.append("第 13 项执行失败：%r" % (e,))
             print("  ⚠️ %r" % (e,))
 
+    # 14 — 引用与结果状态必须同现：正文提到某个已跑完的实验，就不能同时说它「未跑/不跑」，
+    #      也不能只引用不给状态（这一条是 P167/P166 并入正文后专门加的：§6-3 曾一直写着「本文不跑 480b」）
+    print("\n[14] 正文引用与实测状态一致（480b / glm / qwen）")
+    if MAIN.exists():
+        try:
+            txt14 = MAIN.read_text(encoding="utf-8")
+            txt14 = re.sub(r"<!-- REFS:BEGIN.*?<!-- REFS:END -->", "", txt14, flags=re.S)
+            # 段落切分：空行分隔；表格行单独成段（按行扫）
+            blocks = [b for b in re.split(r"\n\s*\n", txt14)]
+            # (触发词, 必须出现的状态词之一（None = 只查禁止词）, 禁止同现的旧状态词)
+            RULES = [
+                ("480b", ("跑完", "未检出", "第 21 条", "2400 次"),
+                 ("未执行", "本文不跑", "未跑", "只写不跑")),
+                ("glm", None, ("未跑", "未执行")),
+                ("P166", None, ("未跑", "未执行")),
+            ]
+            bad14 = []
+            for trig, must, forbid in RULES:
+                for b in blocks:
+                    if trig not in b:
+                        continue
+                    line = b.replace("\n", " ")[:40]
+                    hit_forbid = [f for f in forbid if f in b]
+                    if hit_forbid:
+                        bad14.append("%s 段落仍写「%s」：%s…" % (trig, hit_forbid[0], line))
+                    elif must is not None and not any(m in b for m in must):
+                        bad14.append("%s 段落只引用不给状态：%s…" % (trig, line))
+            ok(not bad14, "引用与状态一致%s" % ("" if not bad14 else "，问题 %s" % bad14[:4]))
+        except Exception as e:
+            warns.append("第 14 项执行失败：%r" % (e,))
+            print("  ⚠️ %r" % (e,))
+
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
         for m in fails:
