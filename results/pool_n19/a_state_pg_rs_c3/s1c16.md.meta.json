@@ -1,0 +1,6 @@
+{
+ "c3fix": true,
+ "model": "qwen-flash",
+ "c3_before": 6,
+ "c3_after": 1
+}

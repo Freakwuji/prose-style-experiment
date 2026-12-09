@@ -1,0 +1,28 @@
+[
+ {
+  "tag": "a_state_pg",
+  "n": 30,
+  "med": 45.9,
+  "mean": 47.95,
+  "sd": 13.12,
+  "band": 0.633,
+  "len_med": 831,
+  "lengate": 0.467,
+  "win": 0.1,
+  "c3": 0.4,
+  "strict": 0.133
+ },
+ {
+  "tag": "a_pairglue",
+  "n": 30,
+  "med": 39.7,
+  "mean": 41.5,
+  "sd": 15.43,
+  "band": 0.5,
+  "len_med": 870,
+  "lengate": 0.633,
+  "win": 0.1,
+  "c3": 0.533,
+  "strict": 0.2
+ }
+]

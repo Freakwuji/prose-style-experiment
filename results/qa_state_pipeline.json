@@ -1,0 +1,41 @@
+[
+ {
+  "tag": "a_state_pg",
+  "n": 30,
+  "med": 45.9,
+  "mean": 47.95,
+  "sd": 13.12,
+  "band": 0.633,
+  "len_med": 831,
+  "lengate": 0.467,
+  "win": 0.1,
+  "c3": 0.4,
+  "strict": 0.133
+ },
+ {
+  "tag": "a_state_pg_rs",
+  "n": 30,
+  "med": 38.7,
+  "mean": 43.47,
+  "sd": 15.16,
+  "band": 0.467,
+  "len_med": 786,
+  "lengate": 0.9,
+  "win": 0.133,
+  "c3": 0.467,
+  "strict": 0.167
+ },
+ {
+  "tag": "a_state_pg_rs_c3",
+  "n": 30,
+  "med": 38.35,
+  "mean": 42.33,
+  "sd": 13.36,
+  "band": 0.467,
+  "len_med": 786,
+  "lengate": 0.9,
+  "win": 0.133,
+  "c3": 0.933,
+  "strict": 0.367
+ }
+]
