@@ -1,0 +1,37 @@
+{
+ "arms": [
+  {
+   "tag": "a_x2base",
+   "n": 10,
+   "o3c_med": 27.55,
+   "o3c_mean": 29.44,
+   "o3c_sd": 7.54,
+   "band": 0.2,
+   "len_med": 918,
+   "lengate": 0.5,
+   "win": 0.0,
+   "c3": 0.6,
+   "strict": 0.1
+  },
+  {
+   "tag": "a_x2pg",
+   "n": 10,
+   "o3c_med": 49.75,
+   "o3c_mean": 51.34,
+   "o3c_sd": 16.16,
+   "band": 0.6,
+   "len_med": 912,
+   "lengate": 0.4,
+   "win": 0.0,
+   "c3": 0.3,
+   "strict": 0.2
+  }
+ ],
+ "delta_mean": 21.9,
+ "se": 5.64,
+ "ci": [
+  10.85,
+  32.95
+ ],
+ "mde_2samp_n10": 15.79
+}
