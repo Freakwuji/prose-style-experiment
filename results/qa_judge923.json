@@ -1,0 +1,814 @@
+{
+ "records": [
+  {
+   "pid": "H01",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA有老派文风与OCR错字，B“旧册子”比喻重复失当。",
+   "err": ""
+  },
+  {
+   "pid": "H01",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB中表已收回口袋却“躺在玻璃后”，逻辑矛盾。",
+   "err": ""
+  },
+  {
+   "pid": "H01",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA有OCR错字与旧派科幻腔，B比喻重复、节奏机械似生成。",
+   "err": ""
+  },
+  {
+   "pid": "H01",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB带扫描错字与九十年代科幻腔，A比喻错乱重复（“旧册子”）。",
+   "err": ""
+  },
+  {
+   "pid": "H01",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB有OCR错字似扫描出版物，A细节自相矛盾",
+   "err": ""
+  },
+  {
+   "pid": "H01",
+   "order": "BA",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA“旧册子”指代漂移自相矛盾，B错字似扫描真书。",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nB有扫描错字与老派科幻腔，A工整得像AI",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "AB",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n\nB有扫描错字与旧科幻文风，A过于工整似AI。",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "AB",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nB有扫描错字与出版痕迹，A过于工整圆熟。",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nA有错字且文风老派自然，B太工整像AI",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "BA",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB过于工整圆滑，A有错字和年代感，更像人写",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "BA",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nA有扫描错字系出版作品，B过于工整似生成",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA存盗版txt痕迹与笔误，更像人类旧作",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA有错字与txt扫描痕迹，B句句工整更像AI。",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\n有盗版站水印与录入错字，系真实出版小说。",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB含盗版txt残留与错字，应为人写",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB带盗版txt水印与OCR错字，显系真人出版小说",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "BA",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB带盗版txt分节残留与录入错字，显系真实出版物。",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB段“于是/但是/所以”式连接机械，细节重复堆砌",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB结构机械重复、比喻生硬，A叙事自然更像真人手笔",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB动作循环雷同、连接词机械，更像AI生成。",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB有出版文本的OCR错字，A句式机械重复",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB有错别字和旧科幻腔，像扫描出版物；A句式雷同太工整",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "BA",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB有“混饨”“毛骨惊然”等扫描错字，应出自出版小说。",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB动作循环重复、“柜台人员”称呼突兀，A叙事更自然",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA粗糙真实、情节复杂，B过于工整刻意。",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB中“柜台人员”称谓错乱、动作循环重复，机器痕迹明显。",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA中“柜台人员”与老周称呼前后矛盾，机味重。",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA称谓突兀（“柜台人员”）、动作重复机械，B文风生涩见人味。",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "BA",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA细节重复且“柜台人员”称谓突兀，B叙事自然连贯。",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA带“下书网”盗版水印，系人类科幻小说原文",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA出自王晋康小说，B句式机械重复。",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA含盗版站水印、出自王晋康小说，B行文过于工整。",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB含盗版网站水印，出自王晋康式人类科幻。",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB出自已出版科幻小说，A句式重复、连接词机械。",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "BA",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA句式重复、连接词生硬，B是成熟出版科幻文风。",
+   "err": ""
+  },
+  {
+   "pid": "V01",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多两处“微微”，是AI高频惯用词，B更克制。",
+   "err": ""
+  },
+  {
+   "pid": "V01",
+   "order": "AB",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出两处“微微”，属AI惯用的堆叠赘词。",
+   "err": ""
+  },
+  {
+   "pid": "V01",
+   "order": "AB",
+   "rep": 2,
+   "answer": "?",
+   "side_ab": "?",
+   "raw": "",
+   "err": ""
+  },
+  {
+   "pid": "V01",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多两处“微微”，是机器惯用的虚饰，A更简净。",
+   "err": ""
+  },
+  {
+   "pid": "V01",
+   "order": "BA",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”等冗余修饰，是机器常见腔调。",
+   "err": ""
+  },
+  {
+   "pid": "V01",
+   "order": "BA",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”等冗余修饰，是机器常见腔调。",
+   "err": ""
+  },
+  {
+   "pid": "V02",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB多两处“微微”，是机器惯用的填充修饰。",
+   "err": ""
+  },
+  {
+   "pid": "V02",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB多两处“微微”，是机器惯用的冗余修饰。",
+   "err": ""
+  },
+  {
+   "pid": "V02",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB多两处“微微”，是机器惯用的冗余修饰。",
+   "err": ""
+  },
+  {
+   "pid": "V02",
+   "order": "BA",
+   "rep": 0,
+   "answer": "?",
+   "side_ab": "?",
+   "raw": "",
+   "err": ""
+  },
+  {
+   "pid": "V02",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA两处“微微”是典型机器冗词习惯。",
+   "err": ""
+  },
+  {
+   "pid": "V02",
+   "order": "BA",
+   "rep": 2,
+   "answer": "?",
+   "side_ab": "?",
+   "raw": "",
+   "err": ""
+  },
+  {
+   "pid": "V03",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB 滥用“微微”“轻轻”等修饰词，A 更克制。",
+   "err": ""
+  },
+  {
+   "pid": "V03",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB堆叠“微微”“轻轻”等冗余修饰，机器腔重。",
+   "err": ""
+  },
+  {
+   "pid": "V03",
+   "order": "AB",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB堆叠“微微”“轻轻”等冗余修饰，机器腔重。",
+   "err": ""
+  },
+  {
+   "pid": "V03",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n“微微”“轻轻”校准了细节分寸，B删后失真。",
+   "err": ""
+  },
+  {
+   "pid": "V03",
+   "order": "BA",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA多“微微”“轻轻”等冗余软性修饰，是典型机器笔癖。",
+   "err": ""
+  },
+  {
+   "pid": "V03",
+   "order": "BA",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA连用“微微”“轻轻”，是典型机器腔；B更克制。",
+   "err": ""
+  },
+  {
+   "pid": "V04",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出“微微”“轻轻”，是AI惯用的软化修饰词。",
+   "err": ""
+  },
+  {
+   "pid": "V04",
+   "order": "AB",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA多“微微”“轻轻”等修饰，观察更细腻，似人手笔。",
+   "err": ""
+  },
+  {
+   "pid": "V04",
+   "order": "AB",
+   "rep": 2,
+   "answer": "?",
+   "side_ab": "?",
+   "raw": "",
+   "err": ""
+  },
+  {
+   "pid": "V04",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”“轻轻”等冗余副词，是机器惯加的修饰。",
+   "err": ""
+  },
+  {
+   "pid": "V04",
+   "order": "BA",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”“轻轻”等赘饰，A更简洁精准。",
+   "err": ""
+  },
+  {
+   "pid": "V04",
+   "order": "BA",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”“轻轻”等冗余修饰，A更克制。",
+   "err": ""
+  },
+  {
+   "pid": "V05",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA的“指节微微发白”分寸更精准，B删字后细节变平。",
+   "err": ""
+  },
+  {
+   "pid": "V05",
+   "order": "AB",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出“微微”这类机器惯用的填充词，B更简净克制。",
+   "err": ""
+  },
+  {
+   "pid": "V05",
+   "order": "AB",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出“微微”这类AI惯用的虚饰修饰，B更简净克制。",
+   "err": ""
+  },
+  {
+   "pid": "V05",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n仅差“微微”一词，机器惯加此修饰，A更简练。",
+   "err": ""
+  },
+  {
+   "pid": "V05",
+   "order": "BA",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”这类冗余修饰，A“指节发白”更凝练似人笔",
+   "err": ""
+  },
+  {
+   "pid": "V05",
+   "order": "BA",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多出“微微”这类冗余缓和词，更像机器润色痕迹。",
+   "err": ""
+  },
+  {
+   "pid": "V06",
+   "order": "AB",
+   "rep": 0,
+   "answer": "?",
+   "side_ab": "?",
+   "raw": "",
+   "err": ""
+  },
+  {
+   "pid": "V06",
+   "order": "AB",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nB 少了“轻轻”一词，避免与“动作很慢”重复，更见人笔节制。",
+   "err": ""
+  },
+  {
+   "pid": "V06",
+   "order": "AB",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出“轻轻”，与“动作很慢，怕惊醒她”语义重复，是机器惯用的冗余修饰。",
+   "err": ""
+  },
+  {
+   "pid": "V06",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“轻轻”二字，与“动作很慢”重复，机味重。",
+   "err": ""
+  },
+  {
+   "pid": "V06",
+   "order": "BA",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多出“轻轻”，与“动作很慢，怕惊醒她”语义重复，欠凝练。",
+   "err": ""
+  },
+  {
+   "pid": "V06",
+   "order": "BA",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“轻轻”一词，与“动作很慢”重复，显冗余。",
+   "err": ""
+  },
+  {
+   "pid": "V07",
+   "order": "AB",
+   "rep": 0,
+   "answer": "?",
+   "side_ab": "?",
+   "raw": "",
+   "err": ""
+  },
+  {
+   "pid": "V07",
+   "order": "AB",
+   "rep": 1,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出“微微”“轻轻”等修饰，是AI惯用填充词。",
+   "err": ""
+  },
+  {
+   "pid": "V07",
+   "order": "AB",
+   "rep": 2,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nA多出“微微”“轻轻”等冗余柔化修饰，机器腔重，B更克制。",
+   "err": ""
+  },
+  {
+   "pid": "V07",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nA少“微微”“轻轻”等冗余修饰，笔触更克制精准。",
+   "err": ""
+  },
+  {
+   "pid": "V07",
+   "order": "BA",
+   "rep": 1,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nA更简练克制；B多“微微”“轻轻”冗饰，似机器润色。",
+   "err": ""
+  },
+  {
+   "pid": "V07",
+   "order": "BA",
+   "rep": 2,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB多“微微”“轻轻”冗余修饰，A更克制。",
+   "err": ""
+  }
+ ],
+ "mapping": {
+  "V01": {
+   "flip": false,
+   "group": "V",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "V02": {
+   "flip": true,
+   "group": "V",
+   "human_side": "B",
+   "v8_side": "A"
+  },
+  "V03": {
+   "flip": true,
+   "group": "V",
+   "human_side": "B",
+   "v8_side": "A"
+  },
+  "V04": {
+   "flip": false,
+   "group": "V",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "V05": {
+   "flip": false,
+   "group": "V",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "V06": {
+   "flip": false,
+   "group": "V",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "V07": {
+   "flip": false,
+   "group": "V",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "H01": {
+   "flip": false,
+   "group": "H",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "H02": {
+   "flip": true,
+   "group": "H",
+   "human_side": "B",
+   "v8_side": "A"
+  },
+  "H03": {
+   "flip": false,
+   "group": "H",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "H04": {
+   "flip": false,
+   "group": "H",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "H05": {
+   "flip": false,
+   "group": "H",
+   "human_side": "A",
+   "v8_side": "B"
+  },
+  "H06": {
+   "flip": false,
+   "group": "H",
+   "human_side": "A",
+   "v8_side": "B"
+  }
+ },
+ "summary": {
+  "H_acc_AB": [
+   18,
+   18
+  ],
+  "H_acc_BA": [
+   18,
+   18
+  ],
+  "H_acc_mean": 1.0,
+  "H_acc_gap": 0.0,
+  "V_v8_pref": [
+   33,
+   36
+  ],
+  "V_v8_pref_ci": [
+   78.2,
+   97.1
+  ],
+  "self_agree": [
+   22,
+   25
+  ],
+  "order_consistent": [
+   10,
+   13
+  ]
+ }
+}
