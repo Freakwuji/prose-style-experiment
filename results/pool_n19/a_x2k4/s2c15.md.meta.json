@@ -1,0 +1,15 @@
+{
+ "file": "s2c15.md",
+ "tag": "a_x2k4",
+ "k": 4,
+ "arms": [
+  "a_x2full",
+  "a_x2ext",
+  "a_x2d3",
+  "a_x2d4"
+ ],
+ "picked_from": "a_x2d3",
+ "target": 786,
+ "len_picked": 775,
+ "selected_at": "2026-12-09T14:45:07+0800"
+}
