@@ -328,3 +328,17 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 - **⑤ 新闸**：`check_paper` 第 [15] 项（`ci_canonical.json` 的 P166/P167 与各自 summary **逐位一致**）；
   `qq_recompute_all.py` 追加 P166/P167 两键（**不进八批台账**，只供 CI 溯源）。
 - 状态：`python -X utf8 code/verify_all.py --fast` → **9/9 通过**。
+## 冷启动演练 + 投稿包收口 2026-12-09（第二轮自主目标 ①–④）
+
+- **冷启动**：git worktree add --detach _agent/runs/2026-12-09-coldstart/wt HEAD 取 HEAD 的干净副本，
+  在新目录直接 python -X utf8 code/verify_all.py --fast ⇒ **10/10 通过，耗时 435s**；
+  跑完 git status **0 变更** ⇒ 重算产物（	ables.md、ci_canonical.json、preprint/*）与分析提交**逐字节一致**，
+  「一条命令」不依赖本会话状态。日志 _agent/runs/2026-12-09-coldstart/wt/_agent/runs/2026-12-09-verify/。
+- **第 10 道闸 code/qq_doc_check.py**：12 个现行文件 × 10 条规则（表 5 行数、来源拆分、三分计数、glm 行号、
+  ΔC 单值、P166 单分母、格式服从率、饱和闸时点、P155 独立、判定量账）。**只扫现行文档**——
+  plans/、docs/review-*、docs/redteam-*、协作/ 保留旧数字（当时快照，改它等于篡改记录）。
+  修复 12 处：rebuttal R3/R12 的 20→22 条、投稿清单两处计数、待批清单 glm 改第 22 条并补 585 分母、
+  trace 验收表、PROJECT 的历史条目补「现值」注、main.md 事后登记 6→7、§6-1 补 585 口径。
+- **占位符收口**：全仓 6 个 [...]（AUTHOR_NAME/AFFILIATION/REPO_URL/TAG/PREPRINT_DOI/
+  TARGET_VENUE_AND_TRACK）逐个给出「谁填/何时/前置条件/本地候选值」，写进 docs/投稿清单.md §六之二。
+  REPO_URL 的候选从 git remote 读出（Freakwuji/prose-style-experiment），但**未验证是否 public ⇒ 不代填**。
