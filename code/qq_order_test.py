@@ -96,7 +96,7 @@ def run(tag: str, fname: str, treat: str, ctrl: str) -> dict | None:
         null[b] = float(np.mean(vals))
     p = float((np.abs(null) >= abs(obs)).mean())
 
-    # 逐族 DiD 只为描述（单族不判定：|Δ|<0.17 不可逐对判，见 §2.4）
+    # 逐族 DiD 只为描述（单族不判定：单格二项 SE 0.13–0.20，逐对不可判，见 §2.4）
     per_pair = {}
     for k in keys:
         per_pair.setdefault(k[0], []).append(did_of_table(tab[k], treat, ctrl))

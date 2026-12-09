@@ -89,6 +89,7 @@ def canon_plain() -> set:
       - results/qq_p163_qc.json        （操纵有效性）
       - results/qq_order_test.json     （顺序 × 条件交互 DiD 与置换 p）
       - results/qq_sametext_drift.json （同一批文本跨会话重复测量的读数差）
+ - results/qq_layer_dispersion.json （逐对门槛的分层实测：单格/篇/族三层散度与二项 SE）
       - results/qq_judge_health.json   （判官体检：acc_mean / acc_gap / 乙率，以及机器判定 positional——由 code/qq_judge_health.py 写出）
     原则：论文里的每个数都必须能在某个**由脚本写出**的文件里找到，
     而不是"只能来自某一个文件"——后者会逼着人把派生量手算进文档。
@@ -100,7 +101,8 @@ def canon_plain() -> set:
             ROOT / "results" / "qq_sametext_drift.json",
             ROOT / "results" / "qq_p165_order.json",
             ROOT / "results" / "qq_judge_health.json",
-            ROOT / "results" / "qq_did_163_vs_arms.json"]
+            ROOT / "results" / "qq_did_163_vs_arms.json",
+    ROOT / "results" / "qq_layer_dispersion.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:
@@ -313,7 +315,8 @@ def main() -> int:
                 pass
         for name in ("dose_rates.json", "mainarm_axes.json", "qq_order_test.json",
                      "qq_sametext_drift.json", "qq_p165_order.json", "qq_judge_health.json",
-                     "qq_p163_qc.json", "qq_did_163_vs_arms.json"):
+                     "qq_p163_qc.json", "qq_did_163_vs_arms.json",
+ "qq_layer_dispersion.json"):
             fp = ROOT / "results" / name
             if fp.exists():
                 try:
