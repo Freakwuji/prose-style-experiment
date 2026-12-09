@@ -51,6 +51,11 @@ def human_pool(n: int):
     """与 P161/P167 逐字相同的取窗函数（同一批窗）。"""
     import qq_arrangement_axes as Q
     d = ROOT / "作品" / "何夕科幻小说合集（TXT）"
+    # ⚠️ 偏离（写在代码里而不是只写在日志里）：候选量 want=max(240, n*8) 随 n 变。
+    # 本批 n = 可用篇数 × 5 = 420（主批 100）⇒ 取到的是**另一个人类窗切片**。
+    # 实测：本批绝对 acc 同时受窗切片与族构成影响（两者在本批共线，分不开），
+    #       所以绝对 acc 不可与主批互读；Δ 是同窗两臂配对，不受影响。详见 plans/930 §七。
+    # 未来批次若要复用主批窗：显式传 n=100，并按 (族序 × NITEM + 篇序) × 5 + 窗序 取。
     raw = Q.chroma(sorted(d.glob("*.txt")), want=max(240, n * 8))
     return [x for x in raw if is_fiction(x)][:n]
 
