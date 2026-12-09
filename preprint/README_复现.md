@@ -35,7 +35,7 @@ python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在
 ## 不随包分发的东西
 
 人类参照片段因版权**不再分发原文**，只发派生量与文件指纹（`results/sample_sha256.json`，
-11 个文件的 SHA-256 前 16 位 = 10 个 `results/*.json` + `docs/literature.json`，以文件内 `frozen_at` 为准）。若需核对特定条目，可在同版本文本上
+12 个文件的 SHA-256 前 16 位 = 11 个 `results/*.json` + `docs/literature.json`，以文件内 `frozen_at` 为准）。若需核对特定条目，可在同版本文本上
 复算七轴指纹后比对。
 
 ## 边界（读之前先看）
