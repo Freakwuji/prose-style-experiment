@@ -104,9 +104,12 @@ def main() -> int:
     if all(k in recs for k in ("P153", "P154", "P155")):
         tri = [recs["P153"], recs["P154"], recs["P155"]]
         pooled = PB.paired_ci_multi(tri, "nosim", "lean6", pairs=PAIRS, n_boot=NB, seed=SEED)
+        # ⚠️ 键必须加批次命名空间：P153 / P154 / P155 的记录键同为 A|lean6|00|0|MH，
+        # 直接 update 会让后一批覆盖前一批（曾把 7200 条算成 4800 条，双向 CI 因此偏窄）。
         merged: dict = {}
-        for r in tri:
-            merged.update(r)
+        for bi, r in enumerate(tri):
+            for k, v in r.items():
+                merged["%d|%s" % (bi, k)] = v
         tt = twoway(merged, "nosim", "lean6")
         res["POOLED3"] = {"batches": ["P153", "P154", "P155"], "n_call": sum(len(r) for r in tri),
                           "delta": pooled["delta"], "ci_item": pooled["ci"],
@@ -116,7 +119,11 @@ def main() -> int:
             pooled["delta"], pooled["ci"], pooled["half_width"], tt["ci"], tt["half_width"]))
 
         hx = PB.paired_ci_multi(tri[:2], "nosim", "lean6", pairs=PAIRS, n_boot=NB, seed=SEED)
-        hxt = twoway({**tri[0], **tri[1]}, "nosim", "lean6")
+        _m2 = {}
+        for bi, r in enumerate(tri[:2]):
+            for k, v in r.items():
+                _m2["%d|%s" % (bi, k)] = v
+        hxt = twoway(_m2, "nosim", "lean6")
         res["HEXI2"] = {"batches": ["P153", "P154"], "n_call": len(tri[0]) + len(tri[1]),
 
                         "delta": hx["delta"], "ci_item": hx["ci"], "hw_item": hx["half_width"],

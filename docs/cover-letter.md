@@ -17,8 +17,8 @@ readings**, not the text.
 **What it finds, in one paragraph.** In a forced-choice (2AFC) design on Chinese science-fiction shorts
 (8 batches, 19,200 judgments in total; the headline comparison pools three batches, 7,200 judgments), a
 prompt-level intervention that bans metaphor — together with the rewrites it
-drags along — raises detection accuracy by **+0.0911** (cluster 95% CI +0.0633 to +0.1200; two-way +0.0563 to
-+0.1308). Length-matched removal of metaphor alone gives +0.0350 (item-cluster +0.0092 to +0.0608; two-way +0.0025 to
+drags along — raises detection accuracy by **+0.0911** (cluster 95% CI +0.0633 to +0.1200; two-way +0.0525 to
++0.1340). Length-matched removal of metaphor alone gives +0.0350 (item-cluster +0.0092 to +0.0608; two-way +0.0025 to
 +0.0667), from a different stimulus window — we do not read its gap to the headline number as a decomposition. The largest effect in
 any single stimulus window is not *whether* metaphors are present but *which*: replacing vehicles with a few stock
 templates lifts accuracy from 0.6367 to **0.7683**, Δ **+0.1317** (+0.1033 to +0.1608 and +0.0883 to +0.1767).
@@ -29,7 +29,7 @@ labelled as such) and **14 of the 22 failed**, all printed with their thresholds
 undecidable, never run, hit-but-not-adopted, or not triggered. (ii) We publish a **judge-health diagnostic**
 (`code/qq_judge_health.py`) that shows the widely used "two presentation orders agree" statistic is an *identity*
 in this design and therefore cannot be evidence; on that basis our second judge is reported as **undecidable rather
-than null**. (iii) We ship the **per-judgment raw records** (19,200 + 1,080 calls) so every Δ and both
+than null**. (iii) We ship the **per-judgment raw records** (19,200 + 4,080 calls; 23,280 in total) so every Δ and both
 intervals can be recomputed, not trusted from a table. The contribution is that combination — falsifiable
 manipulation, failure ledger, identity-level correction — not any single number.
 

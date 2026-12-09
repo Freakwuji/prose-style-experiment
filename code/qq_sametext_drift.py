@@ -22,6 +22,10 @@ OUT = ROOT / "results" / "qq_sametext_drift.json"
 
 # (文本状态, 批甲, 批乙, 在批甲里它是哪一侧, 在批乙里它是哪一侧)
 PAIRS = [
+    # 基座两态在 P153 与 P158/P159 里被重复测量（同一批 120 篇的同一批文本），
+    # 漏掉这两对会让「漂移下限 = 0.0109」这句话假成立——实际最小是 0.0017。
+    ("lean6", "P153", "P158", "treat", "ctrl"),
+    ("nosim", "P153", "P159", "treat", "ctrl"),
     ("simback", "P159", "P161", "treat", "ctrl"),
     ("simoff", "P161", "P162", "treat", "ctrl"),
     ("simlen", "P162", "P163", "treat", "ctrl"),
@@ -54,6 +58,9 @@ def main() -> int:
             "abs_min": round(min(diffs), 4) if diffs else None,
             "abs_max": round(max(diffs), 4) if diffs else None,
             "unidentifiable_below": "跨会话的差小于 abs_max 时不可与漂移区分",
+            # 正文会以**量级**（正值）引用这些差，所以把绝对值也落盘一次，避免正文写 0.0109
+            # 而 JSON 里只有 -0.0109 这种「只在符号上对不上」的假失败。
+            "abs_each": sorted({round(abs(x), 4) for x in diffs}),
         },
         "asymmetry": {
             "what": "加/拆不对称 = Δ_add + Δ_sub（对称预测为 0）",
@@ -70,7 +77,7 @@ def main() -> int:
         print("%-8s %s %.4f → %s %.4f  差 %+.4f"
               % (r["text"], r["batch_a"], r["acc_a"], r["batch_b"], r["acc_b"],
                  r["diff_later_minus_earlier"]))
-    print("三对全负=%s　|差| 范围 %.4f–%.4f" % (res["meta"]["all_negative"],
+    print("五对全负=%s　|差| 范围 %.4f–%.4f" % (res["meta"]["all_negative"],
                                               res["meta"]["abs_min"], res["meta"]["abs_max"]))
     print("\n已写 %s" % OUT)
     return 0

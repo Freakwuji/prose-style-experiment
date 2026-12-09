@@ -53,7 +53,12 @@ def _human_texts(n: int = N_HUMAN) -> list[str]:
     import qq_arrangement_axes as Q
     d = ROOT / "作品" / "何夕科幻小说合集（TXT）"
     if not d.exists():
-        return []
+        # 缺语料时**不能**返回空列表：下游会把「没算」当成「算过且一致」而静默通过。
+        raise SystemExit(
+            "[qq_repro_check] 人类语料目录不存在：%s\n"
+            "该目录不随仓库分发（人类原文按 §7.1 不再分发）。\n"
+            "因此 d1/d2p 两个分支在仓库副本上无法运行——请只用 `feat` 分支，"
+            "人类侧七轴比对请改用 results/qq_human_vs_gen.json 的派生量。" % d)
     return Q.chroma(sorted(d.glob("*.txt")), want=n)
 
 

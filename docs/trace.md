@@ -322,7 +322,7 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
   修掉 12 项数字侧 + 17 项主张侧问题，明确**不照办 2 条**并给理由。要点：
   表 5 由 21 行 → **22 行**（qwen 与 glm 拆行；glm 记 ⚪ 不可判定）、三处账本计数统一为 **2 ✅ / 14 ❌ / 6 其他**、
   P155「独立生成」降级（机器文本与 P153 逐字相同）、P166 **两个分母并列**（585 ⇒ Δ −0.0033；600 ⇒ Δ +0.0067，**符号相反**）、
-  ΔC = −1.23 落成可核产物 `results/qq_p160_v1.json`（均值 −1.24 / 中位 −1.02）、
+  ΔC = **−1.24**（产物 `results/qq_p160_v1.json`：均值 −1.2415 / 中位 −1.02）——本文按四位显示约定写 −1.24，此前一处误记 −1.23 已改、
   P167 加**行内偏离登记**（`v1_pass=false`、ΔC 出带 +29%、D1 第五节只作探索性）、
   饱和闸措辞改为「读数后、结算前」。
 - **⑤ 新闸**：`check_paper` 第 [15] 项（`ci_canonical.json` 的 P166/P167 与各自 summary **逐位一致**）；
@@ -342,3 +342,27 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 - **占位符收口**：全仓 6 个 [...]（AUTHOR_NAME/AFFILIATION/REPO_URL/TAG/PREPRINT_DOI/
   TARGET_VENUE_AND_TRACK）逐个给出「谁填/何时/前置条件/本地候选值」，写进 docs/投稿清单.md §六之二。
   REPO_URL 的候选从 git remote 读出（Freakwuji/prose-style-experiment），但**未验证是否 public ⇒ 不代填**。
+
+## 第二轮对抗评审（2026-12-09 深夜）
+
+三个只读子代理（统计学家 / 期刊 AE / 复现者）独立复审，原判 REJECT / MINOR_BEFORE_SEND / WITH_AUTHOR_HELP，
+逐条处置见 docs/redteam-round2-2026-12-09.md。要点：
+
+| 项 | 原 | 现 | 产物 |
+|---|---|---|---|
+| 三批合并双向 CI | [+0.0563,+0.1308]（实际只算 4800 条） | **[+0.0525,+0.1340]**（7200 条，命名空间合并） | 
+esults/ci_canonical.json |
+| 三批双向半宽 | 0.0373 | **0.0407** | 同上 |
+| 「五臂里最大」 | 仅排序 | **配对 DiD + Holm p ≤ 0.0006**（+0.0892/+0.0625/+0.0967/+0.1142） | 
+esults/qq_did_163_vs_arms.json ← code/qq_did_163_vs_161.py |
+| 同文本跨会话漂移 | 3 对，0.0109–0.0233 | **5 对，0.0017–0.0233** | 
+esults/qq_sametext_drift.json |
+| 八批 acc 极值 | 0.6083–0.7683 | **0.6083–0.8925**（P155 
+osim 逼近饱和闸） | 
+esults/ci_canonical.json |
+| 闸门数 | 15 | **16**（新增「聚合守恒」code/qq_agg_guard.py） | code/verify_all.py |
+
+新增闸门的判据：聚合项的 
+_call 必须等于成员批次记录条数之和，且以批次命名空间合并后重跑
+	woway 必须与权威逐位相同；同名键只告警。这道闸封的是「区间由少于声称的条数算出」这一类错误——
+点估计、方向、是否含 0 全都看不出来。
