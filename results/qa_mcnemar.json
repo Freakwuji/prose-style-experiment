@@ -1,0 +1,246 @@
+[
+ {
+  "scene": 1,
+  "base": "a_pairglue_lo",
+  "tail": "a_s1k4_c3",
+  "n": 30,
+  "strict": {
+   "base": 4,
+   "tail": 13,
+   "base_rate": 0.133,
+   "tail_rate": 0.433,
+   "ci": 0.274,
+   "ci_hi": 0.608,
+   "gain": 10,
+   "loss": 1,
+   "p_mcnemar": 0.01172
+  },
+  "len_ok": {
+   "base": 19,
+   "tail": 29,
+   "base_rate": 0.633,
+   "tail_rate": 0.967,
+   "ci": 0.833,
+   "ci_hi": 0.994,
+   "gain": 10,
+   "loss": 0,
+   "p_mcnemar": 0.00195
+  },
+  "c3_ok": {
+   "base": 18,
+   "tail": 26,
+   "base_rate": 0.6,
+   "tail_rate": 0.867,
+   "ci": 0.703,
+   "ci_hi": 0.947,
+   "gain": 12,
+   "loss": 4,
+   "p_mcnemar": 0.07681
+  },
+  "band_ok": {
+   "base": 15,
+   "tail": 15,
+   "base_rate": 0.5,
+   "tail_rate": 0.5,
+   "ci": 0.332,
+   "ci_hi": 0.668,
+   "gain": 7,
+   "loss": 7,
+   "p_mcnemar": 1.0
+  },
+  "win": {
+   "base": 6,
+   "tail": 14,
+   "base_rate": 0.2,
+   "tail_rate": 0.467,
+   "ci": 0.302,
+   "ci_hi": 0.639,
+   "gain": 8,
+   "loss": 0,
+   "p_mcnemar": 0.00781
+  }
+ },
+ {
+  "scene": 2,
+  "base": "a_x2full",
+  "tail": "a_x2k6_c3",
+  "n": 30,
+  "strict": {
+   "base": 5,
+   "tail": 17,
+   "base_rate": 0.167,
+   "tail_rate": 0.567,
+   "ci": 0.392,
+   "ci_hi": 0.726,
+   "gain": 14,
+   "loss": 2,
+   "p_mcnemar": 0.00418
+  },
+  "len_ok": {
+   "base": 10,
+   "tail": 28,
+   "base_rate": 0.333,
+   "tail_rate": 0.933,
+   "ci": 0.787,
+   "ci_hi": 0.982,
+   "gain": 18,
+   "loss": 0,
+   "p_mcnemar": 1e-05
+  },
+  "c3_ok": {
+   "base": 8,
+   "tail": 27,
+   "base_rate": 0.267,
+   "tail_rate": 0.9,
+   "ci": 0.744,
+   "ci_hi": 0.965,
+   "gain": 20,
+   "loss": 1,
+   "p_mcnemar": 2e-05
+  },
+  "band_ok": {
+   "base": 16,
+   "tail": 18,
+   "base_rate": 0.533,
+   "tail_rate": 0.6,
+   "ci": 0.423,
+   "ci_hi": 0.754,
+   "gain": 9,
+   "loss": 7,
+   "p_mcnemar": 0.80362
+  },
+  "win": {
+   "base": 3,
+   "tail": 16,
+   "base_rate": 0.1,
+   "tail_rate": 0.533,
+   "ci": 0.361,
+   "ci_hi": 0.698,
+   "gain": 13,
+   "loss": 0,
+   "p_mcnemar": 0.00024
+  }
+ },
+ {
+  "scene": 3,
+  "base": "a_x3full_rs",
+  "tail": "a_x3k6_c3",
+  "n": 30,
+  "strict": {
+   "base": 5,
+   "tail": 22,
+   "base_rate": 0.167,
+   "tail_rate": 0.733,
+   "ci": 0.556,
+   "ci_hi": 0.858,
+   "gain": 17,
+   "loss": 0,
+   "p_mcnemar": 2e-05
+  },
+  "len_ok": {
+   "base": 18,
+   "tail": 27,
+   "base_rate": 0.6,
+   "tail_rate": 0.9,
+   "ci": 0.744,
+   "ci_hi": 0.965,
+   "gain": 9,
+   "loss": 0,
+   "p_mcnemar": 0.00391
+  },
+  "c3_ok": {
+   "base": 13,
+   "tail": 30,
+   "base_rate": 0.433,
+   "tail_rate": 1.0,
+   "ci": 0.886,
+   "ci_hi": 1.0,
+   "gain": 17,
+   "loss": 0,
+   "p_mcnemar": 2e-05
+  },
+  "band_ok": {
+   "base": 24,
+   "tail": 25,
+   "base_rate": 0.8,
+   "tail_rate": 0.833,
+   "ci": 0.664,
+   "ci_hi": 0.927,
+   "gain": 3,
+   "loss": 2,
+   "p_mcnemar": 1.0
+  },
+  "win": {
+   "base": 6,
+   "tail": 13,
+   "base_rate": 0.2,
+   "tail_rate": 0.433,
+   "ci": 0.274,
+   "ci_hi": 0.608,
+   "gain": 7,
+   "loss": 0,
+   "p_mcnemar": 0.01562
+  }
+ },
+ {
+  "scene": 4,
+  "base": "a_x4pgsoft",
+  "tail": "a_x4k4_c3",
+  "n": 30,
+  "strict": {
+   "base": 4,
+   "tail": 19,
+   "base_rate": 0.133,
+   "tail_rate": 0.633,
+   "ci": 0.455,
+   "ci_hi": 0.781,
+   "gain": 15,
+   "loss": 0,
+   "p_mcnemar": 6e-05
+  },
+  "len_ok": {
+   "base": 14,
+   "tail": 28,
+   "base_rate": 0.467,
+   "tail_rate": 0.933,
+   "ci": 0.787,
+   "ci_hi": 0.982,
+   "gain": 14,
+   "loss": 0,
+   "p_mcnemar": 0.00012
+  },
+  "c3_ok": {
+   "base": 11,
+   "tail": 26,
+   "base_rate": 0.367,
+   "tail_rate": 0.867,
+   "ci": 0.703,
+   "ci_hi": 0.947,
+   "gain": 16,
+   "loss": 1,
+   "p_mcnemar": 0.00027
+  },
+  "band_ok": {
+   "base": 21,
+   "tail": 23,
+   "base_rate": 0.7,
+   "tail_rate": 0.767,
+   "ci": 0.591,
+   "ci_hi": 0.882,
+   "gain": 6,
+   "loss": 4,
+   "p_mcnemar": 0.75391
+  },
+  "win": {
+   "base": 2,
+   "tail": 11,
+   "base_rate": 0.067,
+   "tail_rate": 0.367,
+   "ci": 0.219,
+   "ci_hi": 0.545,
+   "gain": 9,
+   "loss": 0,
+   "p_mcnemar": 0.00391
+  }
+ }
+]
