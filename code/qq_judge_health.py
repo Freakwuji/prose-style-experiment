@@ -124,8 +124,19 @@ def main() -> int:
         return 1
     if n_pos != 1:
         print("⚠️ 有 %d 个批次被判 positional（正文只主张 P165）——请核对 §3.6 与 §8" % n_pos)
-    print("✅ P165 = positional；其余 %d 批（含换族 P166=glm，acc_mean 0.9600 已天花板）"
-          "acc_mean 均明显高于 0.5 ⇒ 与正文一致" % (len(rows) - 1))
+    # 其余批次逐批报，不写死「都明显高于 0.5」：新批次（如 C1 单标记剂量）可能 acc_mean 贴近 0.5，
+    # 那不是位置作答，但也**不能**说它读出了信息——两件事必须分开说。
+    low, high = [], []
+    for r in rows:
+        if r[0] == "P165":
+            continue
+        (low if abs(r[5] - 0.5) <= NO_INFO_BAND else high).append((r[0], round(r[5], 4)))
+    print("✅ P165 = positional。其余 %d 批：acc_mean 明显高于 0.5 者 %d 批 %s；"
+          "acc_mean 落在无信息带（|acc_mean−0.5| ≤ %.2f）但未判位置作答者 %d 批 %s"
+          % (len(rows) - 1, len(high), high or "无", NO_INFO_BAND, len(low), low or "无"))
+    if low:
+        print("   ⇒ 后一类只能写「该批未检出信号」，不得写「判官读出了文本」，"
+              "也不得反过来说成「按位置作答」（体检未触发 ≠ 体检通过）")
     return 0
 
 
