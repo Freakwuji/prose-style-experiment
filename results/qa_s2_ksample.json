@@ -1,0 +1,55 @@
+{
+ "pair": 30,
+ "x2full": {
+  "n": 30,
+  "med": 45.1,
+  "o3sd": 17.7,
+  "band": 0.533,
+  "len_med": 988,
+  "len_mu": 956.2,
+  "len_sd": 213.2,
+  "lengate": 0.333,
+  "c3": 0.267,
+  "strict": 0.167,
+  "n_strict": 5
+ },
+ "x2ext": {
+  "n": 30,
+  "med": 48.6,
+  "o3sd": 13.6,
+  "band": 0.7,
+  "len_med": 858,
+  "len_mu": 917.1,
+  "len_sd": 181.2,
+  "lengate": 0.6,
+  "c3": 0.133,
+  "strict": 0.033,
+  "n_strict": 1
+ },
+ "k1": {
+  "n": 60,
+  "med": 47.7,
+  "o3sd": 15.8,
+  "band": 0.617,
+  "len_med": 905,
+  "len_mu": 936.7,
+  "len_sd": 198.8,
+  "lengate": 0.467,
+  "c3": 0.2,
+  "strict": 0.1,
+  "n_strict": 6
+ },
+ "k2": {
+  "n": 30,
+  "med": 50.0,
+  "o3sd": 16.3,
+  "band": 0.6,
+  "len_med": 809,
+  "len_mu": 840.6,
+  "len_sd": 140.1,
+  "lengate": 0.7,
+  "c3": 0.2,
+  "strict": 0.167,
+  "n_strict": 5
+ }
+}
