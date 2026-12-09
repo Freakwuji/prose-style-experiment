@@ -23,7 +23,7 @@ BAND = (39.13, 78.26)
 HUMAN_CV = 0.592
 MAX_OPS = 8
 SENT_END = "。！？"
-TAG = "a_w1_fin"
+TAG = sys.argv[1] if len(sys.argv) > 1 else "a_w1_fin"
 SEED = 20261213
 
 
@@ -182,7 +182,7 @@ def main() -> int:
         ci = [round(bs[10], 3), round(bs[389], 3)]
         res[k] = dict(before=round(a0, 3), after=round(a1, 3), delta=round(a1 - a0, 3), ci=ci)
         print("%-8s %10.3f %10.3f %+10.3f   CI[%.3f,%.3f]" % (k, a0, a1, a1 - a0, ci[0], ci[1]))
-    p = os.path.join(ROOT, "results", "qa_after_m7m8p.json")
+    p = os.path.join(ROOT, "results", "qa_after_m7m8p_" + TAG + ".json")
     with open(p, "w", encoding="utf-8") as fh:
         json.dump(dict(hits=hits, n=n, strict=sok / n, feats=res), fh, ensure_ascii=False, indent=1)
     print("→ %s" % os.path.relpath(p, ROOT))
