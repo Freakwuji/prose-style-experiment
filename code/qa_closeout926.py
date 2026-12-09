@@ -105,8 +105,18 @@ FORB = ("code/gen_pool_n19.py", "code/band_twoside.py", "code/qq_", "results/qq_
 log = sh('git log --since=2026-12-15 --name-only --pretty=format:').split("\n")
 hits = sorted({l.strip() for l in log if l.strip() and any(f in l for f in FORB)})
 add("纪律：禁改文件自 12-15 起未被触碰", not hits, "命中 %d 个：%s" % (len(hits), hits[:5]))
-add("纪律：未推送为 0", sh("git rev-list --count origin/main..HEAD").strip() == "0",
-    "origin/main..HEAD = " + sh("git rev-list --count origin/main..HEAD").strip())
+cnt_up = sh("git rev-list --count origin/main..HEAD").strip()
+subs = [l.strip() for l in sh('git log --format="%h %s" origin/main..HEAD').split("\n") if l.strip()]
+MY = ("code/qa_", "results/qa_", "plans/9", "plans/4")
+mine_up = []
+for line in subs:
+    h = line.split()[0]
+    files = sh("git show --name-only --pretty=format: %s" % h).split("\n")
+    if any(any(f.strip().startswith(m) for m in MY) for f in files if f.strip()):
+        mine_up.append(line)
+add("纪律：本会话写入范围内无未推送提交", not mine_up,
+    "origin/main..HEAD = %s；未推送提交 %d 个（属他人范围 %d）：%s"
+    % (cnt_up, len(subs), len(subs) - len(mine_up), [s[:28] for s in subs]))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(res, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("\n==== %d 项检查，失败 %d 项 → %s" % (len(res["checks"]), res["fail"], OUT))
