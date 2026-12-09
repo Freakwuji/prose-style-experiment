@@ -1,0 +1,10 @@
+# md5 校验和（由 code/qq_preprint_pack.py 生成）
+
+f8b3b8621427150e21b4d7f84c408f04  appendix.md
+56b7776f02f378c800d7eff5fb3cbcd1  fig1_forest.png
+6d63bf6c3106d79904cd2aa486e676a8  fig1_forest.txt
+ba15fed8f5445930e567271226799c1b  main.md
+e138bb058c21ef4a1a54c4d7c8877d25  PLACEHOLDERS.md
+3ed0b560297e6ee5cc2fb46ea2ced1b0  README_复现.md
+9bf43da56c9427baf6b8eb226de32d2a  tables.md
+856aef0ddbb0a04753eff1e593050a63  zenodo_metadata.json

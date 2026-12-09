@@ -96,6 +96,51 @@ def main() -> int:
     else:
         chk("results/qq_refs_verify.json 存在", False, "先跑 code/qq_refs_check.py")
 
+    # ── 判据 3：两页外审摘要 ──
+    print("\n[S8] 两页外审摘要")
+    WJ = ROOT / "docs" / "外审摘要-两页.md"
+    chk("docs/外审摘要-两页.md 存在", WJ.exists())
+    if WJ.exists():
+        wt = WJ.read_text(encoding="utf-8")
+        c = len(re.sub(r"\s", "", wt))
+        chk("篇幅 ≤ 两页代理（≤3200 非空白字符）", c <= 3200, "%d" % c)
+        claims = re.findall(r"^\| \d \| ", wt, re.M)
+        chk("可主张条目 = 6 条", len(claims) == 6, "%d" % len(claims))
+        chk("每条主张都带两个 CI 表头", "篇聚类 95%CI" in wt and "双向聚类 95%CI" in wt)
+        chk("有「不能主张」清单 ≥10 条", wt.count("\n1. ") >= 1 and len(re.findall(r"^\d+\. ", wt, re.M)) >= 10,
+            "%d 条编号" % len(re.findall(r"^\d+\. ", wt, re.M)))
+        chk("有复现三步", "复现三步" in wt and "qq_recompute_all.py" in wt and "check_paper.py" in wt)
+        lm = re.search(r"## 四、八条局限(.*?)(?:\n## |\Z)", wt, re.S)
+        chk("有八条局限且恰 8 条", bool(lm) and len(re.findall(r"^\d+\. ", lm.group(1), re.M)) == 8,
+            "%d 条" % (len(re.findall(r"^\d+\. ", lm.group(1), re.M)) if lm else -1))
+
+    # ── 判据 4a：cover letter ≤600 词 ──
+    print("\n[S9] cover letter")
+    CL = ROOT / "docs" / "cover-letter.md"
+    chk("docs/cover-letter.md 存在", CL.exists())
+    if CL.exists():
+        ct = CL.read_text(encoding="utf-8")
+        body = ct.split("\n---\n")[1] if ct.count("\n---\n") >= 1 else ct
+        w = len(re.findall(r"[A-Za-z][A-Za-z'\-]*", body))
+        chk("英文主体 ≤600 词", w <= 600, "%d 词" % w)
+        chk("含「为何不是增量」", "not an incremental" in ct or "Why it is not" in ct)
+        chk("含数据与代码可得性声明", "Data and code availability" in ct)
+        chk("占位符已显式标为必改", "[REPO_URL]" in ct and "占位符" in ct)
+
+    # ── 判据 4b：rebuttal ≥12 条，每条四段 ──
+    print("\n[S10] rebuttal 预案")
+    RB = ROOT / "docs" / "rebuttal预案.md"
+    chk("docs/rebuttal预案.md 存在", RB.exists())
+    if RB.exists():
+        rt = RB.read_text(encoding="utf-8")
+        items = re.findall(r"^## R(\d+) ", rt, re.M)
+        chk("条数 ≥12", len(items) >= 12, "%d 条" % len(items))
+        blocks = re.split(r"^## R\d+ ", rt, flags=re.M)[1:]
+        need = ("**攻击原话**", "**我们的证据位置**", "**可承认的边界**", "**不接受的部分**")
+        missing = [b.split("\n")[0][:24] for b in blocks if not all(k in b for k in need)]
+        chk("每条都含四段（攻击/证据/可承认/不接受）", not missing,
+            "缺段条目 %d" % len(missing))
+
     print("\n=== 结果：%d 项失败 ===" % len(fails))
     return 0 if not fails else 1
 
