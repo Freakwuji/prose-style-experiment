@@ -1,0 +1,64 @@
+{
+ "src_tag": "a_x4pgsoft",
+ "dst_tag": "a_x4soft_rs_c3",
+ "n": 10,
+ "rows": [
+  {
+   "file": "s4c01.md",
+   "src": 4,
+   "dst": 4
+  },
+  {
+   "file": "s4c02.md",
+   "src": 4,
+   "dst": 4
+  },
+  {
+   "file": "s4c03.md",
+   "src": 4,
+   "dst": 4
+  },
+  {
+   "file": "s4c04.md",
+   "src": 5,
+   "dst": 4
+  },
+  {
+   "file": "s4c05.md",
+   "src": 4,
+   "dst": 4
+  },
+  {
+   "file": "s4c06.md",
+   "src": 5,
+   "dst": 5
+  },
+  {
+   "file": "s4c07.md",
+   "src": 5,
+   "dst": 4
+  },
+  {
+   "file": "s4c08.md",
+   "src": 4,
+   "dst": 4
+  },
+  {
+   "file": "s4c09.md",
+   "src": 4,
+   "dst": 5
+  },
+  {
+   "file": "s4c10.md",
+   "src": 4,
+   "dst": 4
+  }
+ ],
+ "mean_src": 4.3,
+ "mean_dst": 4.2,
+ "mean_diff": -0.1,
+ "n_worse": 2,
+ "n_better": 1,
+ "n_tie": 7,
+ "n_pairs": 10
+}
