@@ -45,6 +45,7 @@ STEPS = [
     ("引用存在", ["code/qq_cite_check.py"], False),
     ("plans 引用", ["code/qq_plans_check.py"], False),
     ("小数溯源", ["code/qq_number_audit.py"], False),
+    ("§8 禁令", ["code/qq_claims_guard.py"], False),
     ("文献实访", ["code/qq_refs_check.py"], True),
 ]
 
