@@ -1,0 +1,11 @@
+{
+ "file": "s1c07.md",
+ "tag": "a_s1W8",
+ "skel": "conn1h",
+ "fill": "dense,charhook,nobare,nb2,holdobj,zeroana,lema3,seam2",
+ "model": "deepseek-flash",
+ "temperature": 0.85,
+ "n_cjk": 411,
+ "seconds": 7.2,
+ "generated_at": "2026-12-09T16:18:35+0800"
+}
