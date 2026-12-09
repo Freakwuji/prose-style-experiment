@@ -1,0 +1,108 @@
+{
+ "arms": 367,
+ "dup_families": 12,
+ "max_batch_delta_strict": 50.0,
+ "max_batch_delta_c3": 63.3,
+ "finals": [
+  {
+   "scene": 4,
+   "tag": "a_x4soft_rs_c3",
+   "n": 30,
+   "k": 16,
+   "strict": 0.533,
+   "ci": [
+    0.361,
+    0.698
+   ],
+   "lengate": 0.867,
+   "c3": 0.933,
+   "band": 0.667
+  },
+  {
+   "scene": 1,
+   "tag": "a_pairglue_lo_rs_c3",
+   "n": 30,
+   "k": 12,
+   "strict": 0.4,
+   "ci": [
+    0.246,
+    0.577
+   ],
+   "lengate": 0.933,
+   "c3": 1.0,
+   "band": 0.4
+  },
+  {
+   "scene": 3,
+   "tag": "a_x3full_rs_c3",
+   "n": 30,
+   "k": 12,
+   "strict": 0.4,
+   "ci": [
+    0.246,
+    0.577
+   ],
+   "lengate": 0.567,
+   "c3": 0.867,
+   "band": 0.8
+  },
+  {
+   "scene": 2,
+   "tag": "a_x2full_rs_c3b",
+   "n": 30,
+   "k": 10,
+   "strict": 0.333,
+   "ci": [
+    0.192,
+    0.512
+   ],
+   "lengate": 0.467,
+   "c3": 0.9,
+   "band": 0.5
+  }
+ ],
+ "pairs": [
+  {
+   "a": 4,
+   "b": 1,
+   "diff": 13.3,
+   "mde": 35.7,
+   "decidable": false
+  },
+  {
+   "a": 4,
+   "b": 3,
+   "diff": 13.3,
+   "mde": 35.7,
+   "decidable": false
+  },
+  {
+   "a": 4,
+   "b": 2,
+   "diff": 20.0,
+   "mde": 35.1,
+   "decidable": false
+  },
+  {
+   "a": 1,
+   "b": 3,
+   "diff": 0.0,
+   "mde": 35.4,
+   "decidable": false
+  },
+  {
+   "a": 1,
+   "b": 2,
+   "diff": 6.7,
+   "mde": 34.8,
+   "decidable": false
+  },
+  {
+   "a": 3,
+   "b": 2,
+   "diff": 6.7,
+   "mde": 34.8,
+   "decidable": false
+  }
+ ]
+}
