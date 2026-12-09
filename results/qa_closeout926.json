@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=584 uniq=584"
+   "detail": "rows=589 uniq=589"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=584"
+   "detail": "max=589"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "584/584"
+   "detail": "589/589"
   },
   {
    "name": "① 9 格齐",
@@ -55,7 +55,7 @@
   {
    "name": "② retro:false 预注册全部有 ACK 落进报告",
    "ok": true,
-   "detail": "配对 9 组，缺 ACK 0 组：[]"
+   "detail": "配对 10 组，缺 ACK 0 组：[]"
   },
   {
    "name": "③ 判官四条结论入表",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 584 行"
+   "detail": "主表 589 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 279, '工程': 80, '边界': 229}"
+   "detail": "{'统计': 283, '工程': 80, '边界': 230}"
   },
   {
    "name": "④ 主表每行有证据",
@@ -90,7 +90,7 @@
   {
    "name": "纪律：本会话写入范围内无未推送提交",
    "ok": true,
-   "detail": "origin/main..HEAD = 1；未推送提交 1 个（属他人范围 1）：['55d9a5e89 C1 偏离归因改由跨批对照定案（人类']"
+   "detail": "origin/main..HEAD = 0；未推送提交 0 个（属他人范围 0）：[]"
   }
  ],
  "fail": 0
