@@ -1,0 +1,26 @@
+[
+ {
+  "tag": "a_x4pgsoft",
+  "n": 30,
+  "med": 43.8,
+  "band": 0.7,
+  "len_med": 874,
+  "lengate": 0.467,
+  "c3": 0.367,
+  "clean": 0.2,
+  "strict": 0.133,
+  "n_strict": 4
+ },
+ {
+  "tag": "a_x4ext_soft",
+  "n": 30,
+  "med": 49.6,
+  "band": 0.7,
+  "len_med": 798,
+  "lengate": 0.633,
+  "c3": 0.367,
+  "clean": 0.267,
+  "strict": 0.167,
+  "n_strict": 5
+ }
+]

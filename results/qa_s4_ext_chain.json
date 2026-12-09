@@ -1,0 +1,53 @@
+[
+ {
+  "tag": "a_x4ext_soft",
+  "n": 30,
+  "med": 49.6,
+  "band": 0.7,
+  "len_med": 798,
+  "lengate": 0.633,
+  "c3": 0.367,
+  "clean": 0.267,
+  "strict": 0.167,
+  "n_strict": 5,
+  "n_short": 2,
+  "short": [
+   [
+    "s4c03.md",
+    598
+   ],
+   [
+    "s4c21.md",
+    596
+   ]
+  ]
+ },
+ {
+  "tag": "a_x4ext_soft_rs",
+  "n": 30,
+  "med": 51.4,
+  "band": 0.6,
+  "len_med": 779,
+  "lengate": 0.933,
+  "c3": 0.333,
+  "clean": 0.3,
+  "strict": 0.2,
+  "n_strict": 6,
+  "n_short": 0,
+  "short": []
+ },
+ {
+  "tag": "a_x4ext_soft_rs_c3",
+  "n": 27,
+  "med": 52.3,
+  "band": 0.63,
+  "len_med": 785,
+  "lengate": 0.963,
+  "c3": 0.889,
+  "clean": 0.852,
+  "strict": 0.556,
+  "n_strict": 15,
+  "n_short": 0,
+  "short": []
+ }
+]
