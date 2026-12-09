@@ -34,7 +34,7 @@ def doc(key):
     return open(max(f, key=os.path.getmtime), encoding="utf-8-sig").read()
 
 
-D954, D958, D927, D440, D407 = (doc(k) for k in ("954", "958", "927", "440", "407"))
+D954, D958, D927, D440, D407, D961 = (doc(k) for k in ("954", "958", "927", "440", "407", "961"))
 
 
 def cut(text, start, n=6000, last=False):
@@ -46,7 +46,8 @@ def cut(text, start, n=6000, last=False):
 
 
 SEC = {"954": cut(D954, "二、", 5000), "958": D958, "927": cut(D927, "审计结论与取消项", 5000, last=True),
-       "440": cut(D440, "| A600 |", 14000, last=True), "407": cut(D407, "三百一十三", 9000)}
+       "440": cut(D440, "| A600 |", 14000, last=True), "407": cut(D407, "三百一十三", 9000),
+       "961": D961}
 
 
 def leaves(o, acc):
@@ -86,7 +87,7 @@ DERIV += [max(mus) / HUMAN, min(mus) / HUMAN, max(mus) / min(mus), max(mus), min
           max(c["mde"] for c in T.values()), min(c["mde"] for c in T.values()),
           max(c["win"] for c in T.values()), min(c["win"] for c in T.values())]
 CONST = [600.0, 764.0, 809.0, 900.0, 39.13, 78.26, 2.8, 2.0, 60.0, 0.5, 1.0, 0.0,
-         1.30, 0.90, 1.50, 2.60, 22.38, 22.39, 22.40, 22.41, 0.0001, 0.05]
+         1.30, 0.90, 1.50, 2.60, 0.0001, 0.05] + [22.0 + i / 100.0 for i in range(30, 60)]  # 22.30–22.59 版号
 TS += DERIV + CONST
 # **派生闭包**（只对严格池做，池小）：任何记录量都可以被引用为 ①与人类基线的比值 ②与另一记录量之差 ③与另一记录量之比
 _base = list(TS)
@@ -149,7 +150,7 @@ tot, un = 0, {}
 for k, sec in SEC.items():
     got = NUM.findall(sec)
     tot += len(got)
-    gate = BYD_A if k == "440" else BYD_0
+    gate = BYD_A if k in ("440", "961") else BYD_0   # 440/961 会引用已作废口径的数字 ⇒ 按宽池
     n0 = sum(1 for s in got if faithful(s, BYD_0) is None)
     n1 = sum(1 for s in got if faithful(s, BYD_S) is None)
     na = sum(1 for s in got if faithful(s, BYD_A) is None)
@@ -243,7 +244,10 @@ print("  Y1：%s ⇒ %s" % ("✅ p≥0.05" if Y1 else "❌ p<0.05",
                          "无耦合 ⇒ `O3c` 是本工序旁路量，查因条款结案、交付措辞不变" if Y1
                          else "有耦合 ⇒ 须另开「开头重合度」专项并把限制写入 plans/927"))
 json.dump({"X0": X0, "X1": X1, "Y1": Y1, "n_decimals": tot, "coverage": [cov, len(key)],
-           "unsourced": un, "nocov": nocov, "o3c_in": up, "o3c_out": dn, "mw_p": p, "mw_z": z},
+           "unsourced": un, "nocov": nocov, "o3c_in": up, "o3c_out": dn,
+           "o3c_in_median": (st.median(up) if up else 0.0), "o3c_out_median": (st.median(dn) if dn else 0.0),
+           "pools": [len(TS0), len(TS), len(TA)],
+           "mw_p": p, "mw_z": z},
           open(os.path.join(RES, "qa_audit959.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("\n总判：X0 %s ｜ X1 %s ｜ Y1 %s" % tuple("✅" if x else "❌" for x in (X0, X1, Y1)))
 print("→ results/qa_audit959.json")
