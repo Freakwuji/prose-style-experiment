@@ -60,9 +60,12 @@ def cred(name):
     return ""
 
 
-def call(model, user, retries=6):
+def call(model, user, retries=6, max_tokens=None, want_len=False):
+    """`max_tokens`：默认沿用 MAXTOK（历史批次行为不变）；`want_len=True` 时额外返回
+    (content 长度, reasoning 长度) —— `plans/955` 用于区分「正文」与「推理流撑满」。"""
     key = cred("WHU_ACTIVITY_API_KEY")
-    body = json.dumps({"model": model, "temperature": 0, "max_tokens": MAXTOK.get(model, 512),
+    body = json.dumps({"model": model, "temperature": 0,
+                       "max_tokens": max_tokens or MAXTOK.get(model, 512),
                        "messages": [{"role": "system", "content": SYS},
                                     {"role": "user", "content": user}]},
                       ensure_ascii=False).encode("utf-8")
@@ -75,7 +78,11 @@ def call(model, user, retries=6):
             with urllib.request.urlopen(req, timeout=300) as r:
                 d = json.loads(r.read().decode("utf-8"))
             m = d["choices"][0]["message"]
-            t = (m.get("content") or "").strip() or (m.get("reasoning_content") or "").strip()
+            ct = (m.get("content") or "").strip()
+            rt = (m.get("reasoning_content") or "").strip()
+            t = ct or rt
+            if want_len:
+                return t, ("" if t else "EMPTY"), len(ct), len(rt)
             return t, ("" if t else "EMPTY")
         except urllib.error.HTTPError as e:
             last = "HTTP %s" % e.code
