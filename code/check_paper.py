@@ -269,6 +269,10 @@ def main() -> int:
     if SHA.exists():
         s = json.loads(SHA.read_text(encoding="utf-8"))
         print("     指纹数 %d，冻结于 %s" % (len(s.get("files", {})), s.get("frozen_at", "?")))
+        # 正文 §7.1 引用的冻结时间必须与产物字段一致（否则是最容易漏过的一处错数字）
+        fz = s.get("frozen_at", "")
+        ok(bool(fz) and fz in MAIN.read_text(encoding="utf-8"),
+           "正文 §7.1 引用的 frozen_at 与 JSON 一致（%s）" % fz)
 
     # 8
     print("\n[8] 未完成批次不得出现在已完成表格")

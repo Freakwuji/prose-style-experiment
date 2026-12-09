@@ -282,3 +282,5 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 「能主张 6 条 / 不能主张 10 条 / 判据 2✅13❌5其他」的一页版 | `docs/投稿清单.md` | 人工维护（数字均来自 `ci_canonical.json` 与 `tables.md`） | 投稿前逐条核 |
 | Quinn 2026 的**版本 DOI** `10.5281/zenodo.18735464`（concept DOI 18735463） | `https://zenodo.org/api/records/18735463`（2026-12-09 取） | `docs/literature.json` | 版本 preprint-v1 / 发布 2026-02-22 / CC-BY-4.0 / Preprint. Under review. |
 | 表 5 的 **2 ✅ / 13 ❌ / 5 其他** | `paper/B线/tables.md` | `code/qq_paper_tables.py` | 逐行可数；第 8 条记 ⚪ 不可判定、第 9 条记 ⛔ |
+
+- 2026-12-09（第三轮整改）：§1 贡献基数与引用、英文摘要重写（249 词/空格分词）、§9 精度限定、rebuttal R2/R3/R4/R9/R15、两页摘要元信息与 P165 口径、Zenodo 合法字段 + deposit payload、附录文件名、§7.1 时间戳与指纹措辞、待批清单门控阈值 —— 全部不改任何效应量与 CI，只改对外表述与包装；对应断言见 `code/qq_paper_struct_check.py` S11–S15 与 `code/check_paper.py [7]`。

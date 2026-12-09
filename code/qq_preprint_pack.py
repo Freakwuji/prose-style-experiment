@@ -2,24 +2,27 @@
 """预印本材料包生成器 + 自检（goal 判据 5）。
 
 一键生成 `preprint/` ：
-    main.md            论文正文（含英文标题/摘要、§9、参考文献）
-    tables.md          表 1–5（脚本渲染，禁止手改）
-    appendix.md        P163 附录（全 120 篇逐篇表 + 频次表）
-    fig1_forest.png    主图
-    fig1_forest.txt    主图数值（可复算）
-    zenodo_metadata.json   Zenodo 著录项
-    README_复现.md      三步复现
-    md5.txt            校验和（对上面每个文件）
-    PLACEHOLDERS.md    上传前必须替换的占位符清单
+    main.md                      论文正文（含英文标题/摘要、§9、参考文献）
+    tables.md                    表 1–5（脚本渲染，禁止手改）
+    appendix_p163_replacements.md P163 附录（全 120 篇逐篇表 + 频次表；文件名与正文链接一致）
+    fig1_forest.png              主图
+    fig1_forest.txt              主图数值（可复算）
+    zenodo_metadata.json         著录项（人读版：判据要求的字段全在，另含 Zenodo 合法字段）
+    zenodo_deposit_payload.json  上传用 payload（纯 API 合法字段，可直接 PUT）
+    README_复现.md                三步复现 + 包内文件 + 取代码的地方
+    md5.txt                      校验和（对上面每个内容文件）
+    PLACEHOLDERS.md              上传前必须替换的占位符清单
 
 自检（`--check`，默认也跑一次）：
-  P1 文件齐全（9 个）
-  P2 md5 与源一致、且 md5.txt 自身覆盖全部 8 个内容文件
-  P3 metadata 必填字段非空（title / upload_type / publication_date / creators[].name / description /
-     keywords / license / related_doi）
-  P4 摘要字数：英文 ≤250 词；中文摘要存在
+  P1 文件齐全（11 个）
+  P2 md5 与文件内容一致、且 md5.txt 覆盖全部内容文件
+  P3 著录项：判据要求的字段非空（title/upload_type/publication_date/creators/description/keywords/
+     license/related_doi）；license 两面（人读 "CC-BY-4.0"、API "cc-by-4.0"）；
+     `zenodo_deposit_payload.json` 只用 Zenodo 合法字段（access_right/version/related_identifiers）
+  P4 摘要：英文按**空格分词** ≤250 词；中文摘要存在
   P5 正文 §9 / 参考文献标记区 / 表 5 计数行 存在（防止拿旧稿打包）
-  P6 占位符清单完整（[AUTHOR_NAME]、[REPO_URL] 等仍有未填项时必须登记）
+  P6 占位符清单完整（含 cover letter 的 [TARGET_VENUE_AND_TRACK]、[PREPRINT_DOI]）
+  P7 包内 `main.md` 的附录链接指向包内真实文件
 
 退出码 0 全过；1 有失败项。
 用法：
@@ -33,17 +36,18 @@ import json
 import re
 import shutil
 import sys
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PAPER = ROOT / "paper" / "B线"
 OUT = ROOT / "preprint"
 
+APPENDIX = "appendix_p163_replacements.md"
+
 CONTENT = {
     "main.md": PAPER / "main.md",
     "tables.md": PAPER / "tables.md",
-    "appendix.md": PAPER / "appendix_p163_replacements.md",
+    APPENDIX: PAPER / APPENDIX,
     "fig1_forest.png": PAPER / "fig1_forest.png",
     "fig1_forest.txt": PAPER / "fig1_forest.txt",
 }
@@ -57,41 +61,53 @@ META = {
     "publication_date": "2026-12-09",
     "creators": [{"name": "[AUTHOR_NAME]", "affiliation": "[AFFILIATION]"}],
     "description": "在中文科幻短篇上用 2AFC 判定问一个可证伪的问题：比喻密度（C 轴）的变化会不会改变 LLM 判官的"
-                   "识破率。8 批 19 200 次判定；主效应 +0.0911；同窗集内读数最大的是把喻体换成通用套话（+0.1317）。"
-                   "20 条预注册判据中 13 条未过，逐条披露。单判官、无等强度对照臂、最强臂为复合操纵，均在正文与"
-                   "本著录项中限定。",
+                   "识破率。8 批 19 200 次判定；主效应来自 P153–P155 三批合并（7 200 次），+0.0911；同窗集内读数"
+                   "最大的是把喻体换成通用套话（+0.1317，复合操纵）。20 条判据（预注册 14 条 + 事后登记 6 条）中"
+                   "13 条未过，14 条预注册里只过 1 条，逐条披露。单判官、无等强度对照臂、最强臂为复合操纵，均在"
+                   "正文与本文中限定。",
     "keywords": ["machine-generated text detection", "LLM-as-judge", "2AFC", "metaphor",
                  "stylometry", "reproducibility", "pre-registration"],
+    "access_right": "open",
+    "version": "preprint-v1",
     "license": "CC-BY-4.0",
-    "related_doi": "10.5281/zenodo.18735463",
+    "license_id": "cc-by-4.0",
+    "related_doi": "10.5281/zenodo.18735464",
     "related_relation": "references",
-    "related_note": "Richard Quinn (2026) 的构念对照对象；本文与其只主张「方向一致」，构念等价性未检验（正文 §4）。",
+    "related_note": "Richard Quinn (2026) 的构念对照对象（版本 DOI；概念 DOI 为 10.5281/zenodo.18735463）；"
+                    "本文与其只主张「方向一致」，构念等价性未检验（正文 §4）。",
+    "related_identifiers": [
+        {"identifier": "10.5281/zenodo.18735464", "relation": "references",
+         "scheme": "doi", "resource_type": "publication-preprint"},
+    ],
     "language": "zho",
-    "notes": "本预印本不主张跨判官稳健性、不主张 C 的独立贡献可识别、不主张「支撑结构的因果效应」。",
+    "notes": "英文标题：见 title_en。本预印本不主张跨判官稳健性、不主张 C 的独立贡献可识别、"
+             "不主张「支撑结构的因果效应」。",
+    "_api_field_note": "上传时用 zenodo_deposit_payload.json；本文件里的 title_en / license_id / "
+                       "related_doi / related_relation / related_note / _api_field_note 不是 Zenodo 字段，"
+                       "留在这里只为人工与判据核对。",
 }
 
 PLACEHOLDERS = {
     "[AUTHOR_NAME]": "作者真实姓名（必填，Zenodo 会公开）",
     "[AFFILIATION]": "作者单位（必填）",
-    "[REPO_URL]": "代码仓库地址（cover letter 与 README 各一处）",
+    "[REPO_URL]": "代码仓库地址（README 顶部、cover letter、正文声明与 §7.1）",
     "[TAG]": "仓库 tag/commit（预印本与代码版本必须绑定）",
+    "[PREPRINT_DOI]": "预印本 DOI（上线后回填到 cover letter 与正文声明）",
+    "[TARGET_VENUE_AND_TRACK]": "目标刊与栏目（cover letter 必改）",
 }
 
 README = """# README · 复现（B 线·判官侧预印本包）
 
-本目录是论文的一次性快照。**所有数字都能从 `results/*.json` 的逐次判定记录重算**，不需要联系我们。
+> **代码与逐次判定原始记录：[REPO_URL]，tag `[TAG]`**（与本预印本同版）。
+> 本包（Zenodo）只含成品文件，**不含 `code/` 与 `results/`**；下面三步须在仓库根目录执行。
 
 ## 三步复现
 
 ```bash
-# 1) 跨进程一致性：派生量可复现（最快的一道闸）
-python -X utf8 code/qq_repro_check.py feat
-
-# 2) 从逐次判定原始记录重算 Δ 与两种 95%CI（篇聚类 / 双向聚类，n_boot=8000, seed=0）
-python -X utf8 code/qq_recompute_all.py     # 产出 results/ci_canonical.json
-
-# 3) 正文每个数字必须能在 results/*.json 找到（13 项，含表 5 的 2 ✅/13 ❌/5 其他 计数）
-python -X utf8 code/check_paper.py
+git clone [REPO_URL] && git checkout [TAG]      # 先取仓库，再在仓库根目录执行
+python -X utf8 code/qq_repro_check.py feat      # 1) 跨进程一致性：派生量可复现（最快一道闸）
+python -X utf8 code/qq_recompute_all.py         # 2) 从逐次判定重算 Δ 与两种 95%CI（n_boot=8000, seed=0）
+python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在 results/*.json 找到（13 项）
 ```
 
 ## 包内文件
@@ -100,13 +116,14 @@ python -X utf8 code/check_paper.py
 |---|---|---|
 | `main.md` | 正文（英文标题/摘要、§9 结论与展望、参考文献 17 条） | 否（正文手写，数字受 `check_paper.py` 约束） |
 | `tables.md` | 表 1–5 | **是**（`code/qq_paper_tables.py`，禁手改） |
-| `appendix.md` | P163 附录：全 120 篇逐篇表 + 改写项频次表 + 口径警告 | **是**（`code/qq_p163_examples.py`） |
+| `appendix_p163_replacements.md` | P163 附录：全 120 篇逐篇表 + 改写项频次表 + 口径警告 | **是**（`code/qq_p163_examples.py`） |
 | `fig1_forest.png` / `.txt` | 主图与其数值 | **是**（`code/qq_fig_forest.py`） |
-| `zenodo_metadata.json` | 著录项 | **是**（`code/qq_preprint_pack.py`） |
-| `md5.txt` | 上面每个文件的校验和 | **是** |
+| `zenodo_metadata.json` | 著录项（人读版，含判据要求的全部字段） | **是**（`code/qq_preprint_pack.py`） |
+| `zenodo_deposit_payload.json` | 上传用 payload（纯 Zenodo 合法字段） | **是** |
+| `md5.txt` | 上面每个内容文件的校验和 | **是** |
 | `PLACEHOLDERS.md` | 上传前必须替换的占位符 | **是** |
 
-## 原始记录在哪
+## 原始记录在哪（仓库内）
 
 - 主批八档：`results/qq_p153_rank5.json`、`qq_p154_items20.json`、`qq_p155_xauthor.json`、`qq_p158_abs.json`、
   `qq_p159_abs.json`、`qq_p161_abs.json`、`qq_p162_abs.json`、`qq_p163_abs.json`（19 200 次判定）
@@ -115,15 +132,23 @@ python -X utf8 code/check_paper.py
 
 ## 不随包分发的东西
 
-人类参照片段因版权**不再分发原文**，只发派生量与指纹（`results/sample_sha256.json`）。若需核对特定条目，
-可在同版本文本上复算七轴指纹后比对。
+人类参照片段因版权**不再分发原文**，只发派生量与结果文件指纹（`results/sample_sha256.json`，
+11 个结果文件的 SHA-256 前 16 位，以文件内 `frozen_at` 为准）。若需核对特定条目，可在同版本文本上
+复算七轴指纹后比对。
 
 ## 边界（读之前先看）
 
 单判官（`deepseek-flash`）；无跨判官稳健性；**无等强度对照臂** ⇒ C 的独立贡献不可识别；
 最强臂（P163）是**复合操纵**（喻体通用化 ＋ 不可分离的语义贴切度下降）⇒ 只写「套话化喻体的效应」。
-完整清单见正文 §6（12 条局限）与 §8（能主张/不能主张逐条）。
+正文 §6 有 **12 条**局限、§8 是「能主张/不能主张」逐条；`docs/外审摘要-两页.md` 的八条是这 12 条的摘录
+（未摘 §6-2 非单轴、§6-7 剂量率、§6-11 三批无具名预注册、§6-12 2AFC 边界）。
+正文里 `../plans/480b-…md` 的链接指向仓库 `plans/`（本包不含），离线读时请按 README 顶部地址取仓库。
 """
+
+# 上传用 payload：只用 Zenodo deposit schema 里的字段名
+DEPOSIT_KEYS = ["title", "upload_type", "publication_type", "publication_date", "creators",
+                "description", "keywords", "access_right", "version", "license",
+                "related_identifiers", "language", "notes"]
 
 
 def md5(path: Path) -> str:
@@ -134,27 +159,41 @@ def md5(path: Path) -> str:
     return h.hexdigest()
 
 
+def deposit_payload(meta: dict) -> dict:
+    p = {k: meta[k] for k in DEPOSIT_KEYS}
+    p["license"] = meta["license_id"]          # API 词表用小写 id
+    p["title"] = meta["title_en"] + " / " + meta["title"]   # 检索友好：英文在前
+    return {"metadata": p}
+
+
 def build() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     for name, src in CONTENT.items():
         if not src.exists():
             raise SystemExit("缺源文件：" + str(src))
         shutil.copy2(src, OUT / name)
+    old = OUT / "appendix.md"
+    if old.exists():
+        old.unlink()
     (OUT / "zenodo_metadata.json").write_text(
         json.dumps(META, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "zenodo_deposit_payload.json").write_text(
+        json.dumps(deposit_payload(META), ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "README_复现.md").write_text(README, encoding="utf-8")
     lines = ["# 上传前必须替换（否则不要上传）", "",
              "| 占位符 | 说明 | 出现位置 |", "|---|---|---|"]
     for k, v in PLACEHOLDERS.items():
         where = []
         scan = [f for f in sorted(OUT.iterdir()) if f.is_file()]
-        scan += [ROOT / "docs" / "cover-letter.md", ROOT / "docs" / "投稿清单.md"]
+        scan += [ROOT / "docs" / "cover-letter.md", ROOT / "docs" / "投稿清单.md",
+                 PAPER / "main.md"]
         for f in scan:
             if not f.exists():
                 continue
             try:
                 if k in f.read_text(encoding="utf-8"):
-                    where.append(f.name if f.parent == OUT else "docs/" + f.name)
+                    where.append(f.name if f.parent == OUT else
+                                 ("docs/" + f.name if f.parent.name == "docs" else "paper/B线/" + f.name))
             except Exception:
                 pass
         lines.append("| `%s` | %s | %s |" % (k, v, "、".join(where) or "—"))
@@ -164,7 +203,7 @@ def build() -> None:
         if f.is_file() and f.name != "md5.txt":
             checks.append("%s  %s" % (md5(f), f.name))
     (OUT / "md5.txt").write_text("\n".join(checks) + "\n", encoding="utf-8")
-    print("已生成 %s（%d 个内容文件 + metadata/README/md5/PLACEHOLDERS）"
+    print("已生成 %s（%d 个内容文件 + metadata/payload/README/md5/PLACEHOLDERS）"
           % (OUT, len(CONTENT)))
 
 
@@ -177,9 +216,11 @@ def check() -> int:
             fails.append(name)
 
     print("\n[P1] 文件齐全")
-    need = list(CONTENT) + ["zenodo_metadata.json", "README_复现.md", "md5.txt", "PLACEHOLDERS.md"]
+    need = list(CONTENT) + ["zenodo_metadata.json", "zenodo_deposit_payload.json",
+                            "README_复现.md", "md5.txt", "PLACEHOLDERS.md"]
     missing = [n for n in need if not (OUT / n).exists()]
-    chk("9 个文件齐全", not missing, "缺 %s" % missing if missing else "%d 个" % len(need))
+    chk("%d 个文件齐全" % len(need), not missing,
+        "缺 %s" % missing if missing else "%d 个" % len(need))
 
     print("\n[P2] 校验和")
     if (OUT / "md5.txt").exists():
@@ -190,45 +231,70 @@ def check() -> int:
         chk("md5 与文件内容一致", not bad, "不符 %d 个" % len(bad))
         chk("md5.txt 覆盖全部内容文件", set(CONTENT) <= covered, "缺 %s" % sorted(set(CONTENT) - covered))
 
-    print("\n[P3] 著录项必填")
+    print("\n[P3] 著录项")
     if (OUT / "zenodo_metadata.json").exists():
         m = json.loads((OUT / "zenodo_metadata.json").read_text(encoding="utf-8"))
         req = ["title", "upload_type", "publication_date", "creators", "description", "keywords",
                "license", "related_doi"]
         empty = [k for k in req if not m.get(k)]
-        chk("必填字段非空", not empty, "空 %s" % empty if empty else "、".join(req))
-        chk("license = CC-BY-4.0", m.get("license") == "CC-BY-4.0")
+        chk("判据要求的字段非空", not empty, "空 %s" % empty if empty else "、".join(req))
+        chk('license = "CC-BY-4.0"（人读）', m.get("license") == "CC-BY-4.0")
+        chk('license_id = "cc-by-4.0"（API 词表）', m.get("license_id") == "cc-by-4.0")
         chk("creators 至少 1 人且含 name", bool(m.get("creators")) and all("name" in c for c in m["creators"]))
-    else:
-        chk("zenodo_metadata.json 存在", False)
+        chk("access_right = open", m.get("access_right") == "open")
+        chk("version 非空", bool(m.get("version")))
+        ri = m.get("related_identifiers") or []
+        chk("related_identifiers 为对象数组且含 identifier/relation",
+            bool(ri) and all(isinstance(x, dict) and x.get("identifier") and x.get("relation") for x in ri),
+            "%d 条" % len(ri))
+        illegal = [k for k in ("related_doi", "related_relation", "related_note", "title_en", "license_id",
+                               "_api_field_note") if k in m]
+        chk("非 API 字段已在 _api_field_note 里声明（不上传）", bool(m.get("_api_field_note")) and bool(illegal),
+            "人读版特有 %d 个键" % len(illegal))
+    if (OUT / "zenodo_deposit_payload.json").exists():
+        p = json.loads((OUT / "zenodo_deposit_payload.json").read_text(encoding="utf-8"))
+        md = p.get("metadata", {})
+        extra = [k for k in md if k not in DEPOSIT_KEYS]
+        chk("payload 只用 Zenodo 合法字段", not extra, "多出 %s" % extra if extra else "、".join(sorted(md)))
+        chk("payload 必填齐全", all(md.get(k) for k in ("title", "upload_type", "creators",
+                                                        "description", "access_right")))
 
-    print("\n[P4] 摘要字数")
+    print("\n[P4] 摘要")
     if (OUT / "main.md").exists():
         t = (OUT / "main.md").read_text(encoding="utf-8")
         am = re.search(r"\*\*Abstract\.\*\*(.*?)(?:\n\n|\n---)", t, re.S)
-        w = len(re.findall(r"[A-Za-z][A-Za-z'\-]*", am.group(1))) if am else 0
-        chk("英文摘要 ≤250 词", 0 < w <= 250, "%d 词" % w)
+        w = len(am.group(1).split()) if am else 0     # 空格分词口径（比字母词计数更严）
+        chk("英文摘要 ≤250 词（空格分词）", 0 < w <= 250, "%d 词" % w)
         chk("中文摘要存在", "## 摘要" in t)
 
         print("\n[P5] 不是旧稿")
         chk("含 §9 结论与展望", "## 9　结论与展望" in t)
         chk("含参考文献标记区", "<!-- REFS:BEGIN" in t)
         chk("含英文标题", "**English title**" in t)
+        chk("含关键词与声明块", "**关键词**" in t and "## 声明" in t)
     if (OUT / "tables.md").exists():
         tb = (OUT / "tables.md").read_text(encoding="utf-8")
         sec5 = tb[tb.find("表 5　判据逐条结算"):] if "表 5　判据逐条结算" in tb else ""
         rows5 = [ln for ln in sec5.split("\n") if re.match(r"^\| \d+ \|", ln)]
-        chk("表 5 为 20 行且 ✅ ≥2", len(rows5) == 20 and sec5.count("✅") >= 2,
-            "行数 %d、✅ %d" % (len(rows5), sec5.count("✅")))
+        n_ok = len([ln for ln in rows5 if "✅" in ln])   # 结果列含 ✅ 即计入（第 1 条带事后补立注记）
+        chk("表 5 为 20 行且 ✅ 行 = 2", len(rows5) == 20 and n_ok == 2,
+            "行数 %d、✅ 行 %d" % (len(rows5), n_ok))
 
     print("\n[P6] 占位符登记")
     if (OUT / "PLACEHOLDERS.md").exists():
         ph = (OUT / "PLACEHOLDERS.md").read_text(encoding="utf-8")
-        left = [k for k in PLACEHOLDERS if k in ph]   # 只查名字是否登记，不依赖反引号样式
+        left = [k for k in PLACEHOLDERS if k in ph]
         chk("全部占位符已登记", len(left) == len(PLACEHOLDERS), "%d / %d" % (len(left), len(PLACEHOLDERS)))
         chk("明确写了「否则不要上传」", "否则不要上传" in ph)
     else:
         chk("PLACEHOLDERS.md 存在", False)
+
+    print("\n[P7] 包内链接")
+    if (OUT / "main.md").exists():
+        t = (OUT / "main.md").read_text(encoding="utf-8")
+        links = set(re.findall(r"\]\((appendix[^)]*\.md)\)", t))
+        dead = [x for x in links if not (OUT / x).exists()]
+        chk("附录链接指向包内真实文件", links and not dead, "链接 %s，死链 %s" % (sorted(links), dead))
 
     print("\n=== 结果：%d 项失败 ===" % len(fails))
     return 0 if not fails else 1

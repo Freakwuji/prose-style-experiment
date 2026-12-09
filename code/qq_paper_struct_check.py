@@ -68,8 +68,8 @@ def main() -> int:
     am = re.search(r"\*\*Abstract\.\*\*(.*?)(?:\n\n|\n---)", t, re.S)
     chk("英文摘要存在", bool(am))
     if am:
-        w = len(re.findall(r"[A-Za-z][A-Za-z'\-]*", am.group(1)))
-        chk("英文摘要 ≤250 词", w <= 250, "%d 词" % w)
+        w = len(am.group(1).split())     # 空格分词口径：数字、公式、引号内词一并计入（比字母词更严）
+        chk("英文摘要 ≤250 词（空格分词）", w <= 250, "%d 词" % w)
 
     print("\n[S5] §9 结论与展望")
     s9 = re.search(r"## 9　结论与展望\n(.*?)(?:\n---|\n## )", t, re.S)
@@ -120,12 +120,15 @@ def main() -> int:
     chk("docs/cover-letter.md 存在", CL.exists())
     if CL.exists():
         ct = CL.read_text(encoding="utf-8")
-        body = ct.split("\n---\n")[1] if ct.count("\n---\n") >= 1 else ct
-        w = len(re.findall(r"[A-Za-z][A-Za-z'\-]*", body))
-        chk("英文主体 ≤600 词", w <= 600, "%d 词" % w)
+        body = ct.split("## 中文对照")[0]        # 中文对照属内部核对，不计入投稿信词数
+        w = len(body.split())
+        chk("英文主体 ≤600 词（空格分词）", w <= 600, "%d 词" % w)
         chk("含「为何不是增量」", "not an incremental" in ct or "Why it is not" in ct)
         chk("含数据与代码可得性声明", "Data and code availability" in ct)
         chk("占位符已显式标为必改", "[REPO_URL]" in ct and "占位符" in ct)
+        chk("含「为什么重要」（stakes）", "Why it matters" in ct)
+        chk("含预印本披露", "preprint" in ct)
+        chk("含未一稿多投声明", "not under consideration" in ct)
 
     # ── 判据 4b：rebuttal ≥12 条，每条四段 ──
     print("\n[S10] rebuttal 预案")
@@ -140,6 +143,84 @@ def main() -> int:
         missing = [b.split("\n")[0][:24] for b in blocks if not all(k in b for k in need)]
         chk("每条都含四段（攻击/证据/可承认/不接受）", not missing,
             "缺段条目 %d" % len(missing))
+
+    # ── 判据 7 附加：悬空路径（引用必须真的存在） ──
+    print("\n[S11] 新增材料引用的路径真的存在")
+    import os
+
+    docs = [MAIN, ROOT / "docs" / "外审摘要-两页.md", ROOT / "docs" / "rebuttal预案.md",
+            ROOT / "docs" / "cover-letter.md", ROOT / "docs" / "待批实验清单.md"]
+    pat = re.compile(r"`([A-Za-z_][\w./\-]*\.(?:py|json|md|png|txt))`")
+    missing = {}
+    for f in docs:
+        if not f.exists():
+            continue
+        _txt = f.read_text(encoding="utf-8")
+        for tok in sorted(set(pat.findall(_txt))):
+            if "*" in tok or "[" in tok:
+                continue
+            if os.path.exists(tok):
+                continue
+            if any(os.path.exists(os.path.join(d, tok))
+                   for d in ("code", "results", "docs", "paper/B线", "plans", "preprint")):
+                continue
+            if os.path.exists(os.path.join("paper", "B线", tok)) or os.path.exists(os.path.join("preprint", tok)):
+                continue
+            missing.setdefault(f.name, []).append(tok)
+    chk("无悬空路径引用", not missing,
+        "缺 %d 处" % sum(len(v) for v in missing.values()) if missing else "%d 个文件已扫" % len(docs))
+
+    # ── §6 条目引用必须指向真实条目 ──
+    print("\n[S12] 「§6 第 N 条」引用有效")
+    _tm = MAIN.read_text(encoding="utf-8")   # S11 的循环把 t 覆盖了，这里重新取正文
+    sec6 = _tm.split("## 6　局限")[1].split("## 7　复现")[0] if "## 6　局限" in _tm else ""
+    n_items = len(re.findall(r"^\d+\. \*\*", sec6, re.M))
+    cited = set()
+    for f in docs:
+        if f.exists():
+            cited |= {int(x) for x in re.findall(r"§6 第 (\d+) 条", f.read_text(encoding="utf-8"))}
+    chk("§6 条目数 = 12", n_items == 12, "%d 条" % n_items)
+    chk("所有被引条目号 ≤ 12 且 ≥1", bool(cited) and max(cited) <= n_items and min(cited) >= 1,
+        "被引 %s" % sorted(cited))
+
+    # ── 判据 5 附加：Zenodo 著录项合法性 ──
+    print("\n[S13] Zenodo 著录项（合法性，不只是非空）")
+    ZM = ROOT / "preprint" / "zenodo_metadata.json"
+    ZP = ROOT / "preprint" / "zenodo_deposit_payload.json"
+    chk("两个 JSON 都在", ZM.exists() and ZP.exists())
+    if ZM.exists() and ZP.exists():
+        m = json.loads(ZM.read_text(encoding="utf-8"))
+        pay = json.loads(ZP.read_text(encoding="utf-8")).get("metadata", {})
+        chk("access_right = open", m.get("access_right") == "open")
+        chk("version 非空", bool(m.get("version")))
+        chk('license 两面一致（CC-BY-4.0 / cc-by-4.0）',
+            m.get("license") == "CC-BY-4.0" and m.get("license_id") == "cc-by-4.0"
+            and pay.get("license") == "cc-by-4.0")
+        ri = m.get("related_identifiers") or []
+        chk("related_identifiers 为对象数组", bool(ri) and all(
+            isinstance(x, dict) and x.get("identifier") and x.get("relation") for x in ri), "%d 条" % len(ri))
+        legal = {"title", "upload_type", "publication_type", "publication_date", "creators", "description",
+                 "keywords", "access_right", "version", "license", "related_identifiers", "language", "notes"}
+        chk("payload 无非法字段", not (set(pay) - legal), "多出 %s" % sorted(set(pay) - legal))
+        chk("人读版的非 API 键已声明", bool(m.get("_api_field_note")))
+
+    # ── 正文 §7.1 的冻结时间必须等于产物字段 ──
+    print("\n[S14] §7.1 指纹时间戳")
+    sha = ROOT / "results" / "sample_sha256.json"
+    if sha.exists():
+        fz = json.loads(sha.read_text(encoding="utf-8")).get("frozen_at", "")
+        chk("正文已引用的 frozen_at 与 JSON 一致", bool(fz) and fz in _tm, "JSON = %s" % fz)
+        chk("正文不再出现旧时间戳", "2026-12-08T16:59:10" not in _tm)
+
+    # ── 两页摘要：元信息 / 四问 / P165 例外 ──
+    print("\n[S15] 两页摘要")
+    WS = ROOT / "docs" / "外审摘要-两页.md"
+    if WS.exists():
+        w = WS.read_text(encoding="utf-8")
+        chk("含稿件元信息段", "## 〇、稿件" in w)
+        chk("含「请在意见里打这四处」", "请在意见里打这四处" in w)
+        chk("标了 P165 不在 canonical", "唯一例外是门控批 P165" in w)
+        chk("局限与 §6 十二条的对应写明", "§6 十二条的摘录" in w)
 
     print("\n=== 结果：%d 项失败 ===" % len(fails))
     return 0 if not fails else 1

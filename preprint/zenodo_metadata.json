@@ -10,7 +10,7 @@
    "affiliation": "[AFFILIATION]"
   }
  ],
- "description": "在中文科幻短篇上用 2AFC 判定问一个可证伪的问题：比喻密度（C 轴）的变化会不会改变 LLM 判官的识破率。8 批 19 200 次判定；主效应 +0.0911；同窗集内读数最大的是把喻体换成通用套话（+0.1317）。20 条预注册判据中 13 条未过，逐条披露。单判官、无等强度对照臂、最强臂为复合操纵，均在正文与本著录项中限定。",
+ "description": "在中文科幻短篇上用 2AFC 判定问一个可证伪的问题：比喻密度（C 轴）的变化会不会改变 LLM 判官的识破率。8 批 19 200 次判定；主效应来自 P153–P155 三批合并（7 200 次），+0.0911；同窗集内读数最大的是把喻体换成通用套话（+0.1317，复合操纵）。20 条判据（预注册 14 条 + 事后登记 6 条）中13 条未过，14 条预注册里只过 1 条，逐条披露。单判官、无等强度对照臂、最强臂为复合操纵，均在正文与本文中限定。",
  "keywords": [
   "machine-generated text detection",
   "LLM-as-judge",
@@ -20,10 +20,22 @@
   "reproducibility",
   "pre-registration"
  ],
+ "access_right": "open",
+ "version": "preprint-v1",
  "license": "CC-BY-4.0",
- "related_doi": "10.5281/zenodo.18735463",
+ "license_id": "cc-by-4.0",
+ "related_doi": "10.5281/zenodo.18735464",
  "related_relation": "references",
- "related_note": "Richard Quinn (2026) 的构念对照对象；本文与其只主张「方向一致」，构念等价性未检验（正文 §4）。",
+ "related_note": "Richard Quinn (2026) 的构念对照对象（版本 DOI；概念 DOI 为 10.5281/zenodo.18735463）；本文与其只主张「方向一致」，构念等价性未检验（正文 §4）。",
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.18735464",
+   "relation": "references",
+   "scheme": "doi",
+   "resource_type": "publication-preprint"
+  }
+ ],
  "language": "zho",
- "notes": "本预印本不主张跨判官稳健性、不主张 C 的独立贡献可识别、不主张「支撑结构的因果效应」。"
+ "notes": "英文标题：见 title_en。本预印本不主张跨判官稳健性、不主张 C 的独立贡献可识别、不主张「支撑结构的因果效应」。",
+ "_api_field_note": "上传时用 zenodo_deposit_payload.json；本文件里的 title_en / license_id / related_doi / related_relation / related_note / _api_field_note 不是 Zenodo 字段，留在这里只为人工与判据核对。"
 }
