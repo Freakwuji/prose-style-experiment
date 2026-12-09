@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=591 uniq=591"
+   "detail": "rows=596 uniq=596"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=591"
+   "detail": "max=596"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "591/591"
+   "detail": "596/596"
   },
   {
    "name": "① 9 格齐",
@@ -55,7 +55,7 @@
   {
    "name": "② retro:false 预注册全部有 ACK 落进报告",
    "ok": true,
-   "detail": "配对 11 组，缺 ACK 0 组：[]"
+   "detail": "配对 13 组，缺 ACK 0 组：[]"
   },
   {
    "name": "③ 判官四条结论入表",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 591 行"
+   "detail": "主表 596 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 284, '工程': 80, '边界': 231}"
+   "detail": "{'统计': 288, '工程': 80, '边界': 232}"
   },
   {
    "name": "④ 主表每行有证据",
@@ -90,7 +90,7 @@
   {
    "name": "纪律：本会话写入范围内无未推送提交",
    "ok": true,
-   "detail": "origin/main..HEAD = 0；未推送提交 0 个（属他人范围 0）：[]"
+   "detail": "origin/main..HEAD = 2；未推送提交 2 个（属他人范围 2）：['5cbf99a3e 第 19 道闸「插删自查」+ 三处硬', '0e5a078ef C1 跑完并结算：Δ −0.0024']"
   }
  ],
  "fail": 0

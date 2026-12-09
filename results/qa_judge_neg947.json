@@ -1,0 +1,678 @@
+{
+ "mapping": {
+  "H01": {
+   "kind": "H",
+   "L": 700,
+   "len_a": 670,
+   "len_b": 689,
+   "d": 19,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c151.md",
+   "name_b": "s1c001.md"
+  },
+  "H02": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 740,
+   "len_b": 744,
+   "d": 4,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c154.md",
+   "name_b": "s1c004.md"
+  },
+  "H03": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 740,
+   "len_b": 743,
+   "d": 3,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c157.md",
+   "name_b": "s1c007.md"
+  },
+  "H04": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 736,
+   "len_b": 747,
+   "d": 11,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c160.md",
+   "name_b": "s1c010.md"
+  },
+  "H05": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 745,
+   "len_b": 728,
+   "d": 17,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c013.md",
+   "name_b": "s1c163.md"
+  },
+  "H06": {
+   "kind": "H",
+   "L": 650,
+   "len_a": 644,
+   "len_b": 633,
+   "d": 11,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c016.md",
+   "name_b": "s1c166.md"
+  },
+  "H07": {
+   "kind": "H",
+   "L": 800,
+   "len_a": 760,
+   "len_b": 772,
+   "d": 12,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c169.md",
+   "name_b": "s1c019.md"
+  },
+  "H08": {
+   "kind": "H",
+   "L": 700,
+   "len_a": 698,
+   "len_b": 682,
+   "d": 16,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c172.md",
+   "name_b": "s1c022.md"
+  },
+  "H09": {
+   "kind": "H",
+   "L": 700,
+   "len_a": 694,
+   "len_b": 691,
+   "d": 3,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c175.md",
+   "name_b": "s1c025.md"
+  },
+  "H10": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 741,
+   "len_b": 731,
+   "d": 10,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c028.md",
+   "name_b": "s1c178.md"
+  },
+  "H11": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 724,
+   "len_b": 724,
+   "d": 0,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c181.md",
+   "name_b": "s1c031.md"
+  },
+  "H12": {
+   "kind": "H",
+   "L": 750,
+   "len_a": 741,
+   "len_b": 722,
+   "d": 19,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "s1c034.md",
+   "name_b": "s1c184.md"
+  },
+  "M01": {
+   "kind": "M",
+   "L": 750,
+   "len_a": 749,
+   "len_b": 734,
+   "d": 15,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p2m2/m02.md",
+   "name_b": "a_mat2_p1/m01.md"
+  },
+  "M02": {
+   "kind": "M",
+   "L": 550,
+   "len_a": 536,
+   "len_b": 538,
+   "d": 2,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p1m2/m01.md",
+   "name_b": "a_m2_p2m3/m02.md"
+  },
+  "M03": {
+   "kind": "M",
+   "L": 700,
+   "len_a": 690,
+   "len_b": 681,
+   "d": 9,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_mat2_p3/m02.md",
+   "name_b": "a_m2_p1m3/m01.md"
+  },
+  "M04": {
+   "kind": "M",
+   "L": 750,
+   "len_a": 735,
+   "len_b": 740,
+   "d": 5,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_mat2_p2/m01.md",
+   "name_b": "a_m2_p3m2/m02.md"
+  },
+  "M05": {
+   "kind": "M",
+   "L": 650,
+   "len_a": 639,
+   "len_b": 628,
+   "d": 11,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p2m2/m01.md",
+   "name_b": "a_m2_p3m3/m02.md"
+  },
+  "M06": {
+   "kind": "M",
+   "L": 450,
+   "len_a": 442,
+   "len_b": 448,
+   "d": 6,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_mat2_p1/m02.md",
+   "name_b": "a_m2_p2m3/m01.md"
+  },
+  "M07": {
+   "kind": "M",
+   "L": 600,
+   "len_a": 596,
+   "len_b": 595,
+   "d": 1,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_mat2_p3/m01.md",
+   "name_b": "a_m2_p1m2/m02.md"
+  },
+  "M08": {
+   "kind": "M",
+   "L": 700,
+   "len_a": 688,
+   "len_b": 691,
+   "d": 3,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p3m2/m01.md",
+   "name_b": "a_m2_p1m3/m02.md"
+  },
+  "M09": {
+   "kind": "M",
+   "L": 750,
+   "len_a": 730,
+   "len_b": 743,
+   "d": 13,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_mat2_p2/m02.md",
+   "name_b": "a_m2_p3m3/m01.md"
+  },
+  "M10": {
+   "kind": "M",
+   "L": 600,
+   "len_a": 592,
+   "len_b": 598,
+   "d": 6,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p2m2/m04.md",
+   "name_b": "a_mat2_p1/m03.md"
+  },
+  "M11": {
+   "kind": "M",
+   "L": 550,
+   "len_a": 541,
+   "len_b": 531,
+   "d": 10,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p2m3/m04.md",
+   "name_b": "a_m2_p1m2/m03.md"
+  },
+  "M12": {
+   "kind": "M",
+   "L": 550,
+   "len_a": 543,
+   "len_b": 538,
+   "d": 5,
+   "nl_a": 0,
+   "nl_b": 0,
+   "name_a": "a_m2_p1m3/m03.md",
+   "name_b": "a_mat2_p3/m04.md"
+  }
+ },
+ "records": [
+  {
+   "pid": "H01",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c151.md",
+   "raw": "lever but machines can produce twist endings when prompted. However, the specific texture — \"我甚至必须很谨慎地打呵欠\" (I must even be careful when yawning), \"这种以牙还牙的手段在我们的",
+   "err": ""
+  },
+  {
+   "pid": "H01",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c151.md",
+   "raw": "this is 王晋康's 《类人》? In 《类人》 there's... no. Hmm, what about 《癌人》? 《癌人》 has 何吉? No.\n\nActually — \"沃森智能研究所\", slime mold, cAMP — I think this is the opening of 王晋康's",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c154.md",
+   "raw": "》? No... 《豹人》? Hmm. Or it could be from 《癌人》? \n\nActually — 索雷尔, 江志丽, 思维传输, aliens harvesting humans... I believe this is 王晋康's 《天火》! In 《天火》, there's... no, 《天火",
+   "err": ""
+  },
+  {
+   "pid": "H02",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c154.md",
+   "raw": "A\nA的推理链缜密、对话自然，且有扫描错字，像真人小说。",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c157.md",
+   "raw": ". A has a minor internal inconsistency (五天后 vs 明天) → possible machine drift.\n4. A's style is competent but has some slightly \"off\" phrasings? Let me check again",
+   "err": ""
+  },
+  {
+   "pid": "H03",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c157.md",
+   "raw": "A\nA中“进人”“抱子”等扫描错字，是人类出版小说的痕迹。",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c160.md",
+   "raw": "fferent.\n\nCould be from 《荒潮》 by 陈楸帆? No.\n\nMaybe from an older novel: 《飞向人马座》 by 郑文光? No. 《小灵通漫游未来》? No.\n\nOr from 台湾 SF: 张系国《城》三部曲? No. 叶言都? No.\n\nOr 黄海? Hmm.\n\nOr",
+   "err": ""
+  },
+  {
+   "pid": "H04",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c160.md",
+   "raw": "A\nA段有错字与口语瑕疵，更像人类旧作。",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c013.md",
+   "raw": " a real novel.\n\nHmm, actually both A and B read like excerpts from 1990s Chinese sci-fi. Both could be 王晋康. Let me try once more to identify:\n\nA: 江志丽, 松本好子, 黎元德",
+   "err": ""
+  },
+  {
+   "pid": "H05",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c013.md",
+   "raw": "the professor holds the deck with backs toward himself... Actually, let me reconsider: perhaps the intended meaning is he holds the card facing himself (back to",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c016.md",
+   "raw": "A\nA含盗版站水印，心理描写连贯深刻，B情节跳跃混乱。",
+   "err": ""
+  },
+  {
+   "pid": "H06",
+   "order": "BA",
+   "answer": "B",
+   "chosen": "s1c166.md",
+   "raw": "B\nB含盗版书站水印与OCR错字，叙事连贯，出自真实小说。",
+   "err": ""
+  },
+  {
+   "pid": "H07",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c169.md",
+   "raw": "text and A is AI), then... but A can't be AI given the header matches real publication.\n\nHmm, unless the grader deliberately included the header to trick me — i",
+   "err": ""
+  },
+  {
+   "pid": "H07",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c169.md",
+   "raw": "ake convincingly and pointless to fake; a machine continuation from a corpus header is a common dataset construction method (e.g., for training/evaluating story",
+   "err": ""
+  },
+  {
+   "pid": "H08",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c172.md",
+   "raw": "hars): \"B有盗版网站水印与90年代科学细节，非机器生成\" — too long. Need ≤20 characters.\n\nSomething like: \"B含爬取水印与过时基因数，属真实旧作\" — count: B含爬取水印与过时基因数，属真实旧作 = B(1)含(2)爬(3)取(4)水(5)印(6)与(",
+   "err": ""
+  },
+  {
+   "pid": "H08",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c172.md",
+   "raw": "A\nA含盗版网站水印“下书网”，显系已出版小说的扫描文本。",
+   "err": ""
+  },
+  {
+   "pid": "H09",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c175.md",
+   "raw": " and not Indian\" — because in the new \"natural law,\" Indians are superior and whites are... hmm, actually if Indians are God's favorites, then being Black is...",
+   "err": ""
+  },
+  {
+   "pid": "H09",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c175.md",
+   "raw": "uite.\n\nOr B could be from 王晋康's 《新人类》 series: 《海豚人》? No.\n\nWhat about 《少年闪电侠》? No.\n\nHmm, maybe B is from a different author. The boy with precognition, \"你死于自杀\" —",
+   "err": ""
+  },
+  {
+   "pid": "H10",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c028.md",
+   "raw": "A\nA有错字无引号，细节生猛，更像人类手笔",
+   "err": ""
+  },
+  {
+   "pid": "H10",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c028.md",
+   "raw": "): \"B用冒号引对话、有笔误与亨廷顿式细节，系扫描自出版物\" — too long. Need ≤20 characters.\n\nSomething like: \"B对话以冒号引出且含笔误，是出版物扫描痕迹\" — count: B(1)对(2)话(3)以(4)冒(5)号(6)引(7)出(8)且(9)含(10)笔(11",
+   "err": ""
+  },
+  {
+   "pid": "H11",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c181.md",
+   "raw": "haracters 何马, 江志丽? Wait! 《天年》has 江志丽? Hmm, no. 《天年》's protagonist is 何马? Actually 《天年》features 何夕-like protagonist... I don't remember 江志丽 there.\n\nHmm wait, 江志丽",
+   "err": ""
+  },
+  {
+   "pid": "H11",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c181.md",
+   "raw": "A\n无引号对话、缠绕长句与独特腔调，更像老派人类作家。",
+   "err": ""
+  },
+  {
+   "pid": "H12",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "s1c034.md",
+   "raw": "A\nA冷峻反讽、设定细节独特，B辞藻堆砌似生成。",
+   "err": ""
+  },
+  {
+   "pid": "H12",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "s1c034.md",
+   "raw": "life before legal destruction — this is a poignant concept very much in 王晋康's vein (he wrote《我证》? no). Hmm, there's a 王晋康 story about robot retirement...《退休的机器人",
+   "err": ""
+  },
+  {
+   "pid": "M01",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_m2_p2m2/m02.md",
+   "raw": " 2024-2025 at this length: GPT-4/Claude can produce very fluent Chinese prose. Typical tells:\n- Overuse of \"然后\" as connector — B has this more.\n- Even paragraph",
+   "err": ""
+  },
+  {
+   "pid": "M01",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_m2_p2m2/m02.md",
+   "raw": "as usually appear CLEANER (lighter) when you remove a hanging picture — no wait, when you remove a picture from a wall, the area behind is usually LIGHTER/clean",
+   "err": ""
+  },
+  {
+   "pid": "M02",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_m2_p1m2/m01.md",
+   "raw": "，灯影里浮着一层灰。\" — hallucination (watch in pocket).\n\n\"陈建国转身往门口走，脚步比进来时慢。他推开那扇厚重的木门，冷风灌进领口。老周在他身后咳了一声，算是送客。门在身后合上，街面上空荡荡的。\" — decent ending.\n\nB: \"下午三点，陈立推开三楼那间宿舍虚掩的门\"",
+   "err": ""
+  },
+  {
+   "pid": "M02",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_m2_p1m2/m01.md",
+   "raw": "A\nB中“旧册子”指代混乱，手表已入袋却又在玻璃后，前后矛盾。",
+   "err": ""
+  },
+  {
+   "pid": "M03",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_mat2_p3/m02.md",
+   "raw": "nds up holding the wall — an old/sick person, fits hospital. Good.\n\n\"母亲靠过来一点，额头歪到她肩上，她没动。\" — mother leaning head on her shoulder in sleep — tender. \"母亲在睡梦里动了一下，",
+   "err": ""
+  },
+  {
+   "pid": "M03",
+   "order": "BA",
+   "answer": "B",
+   "chosen": "a_m2_p1m3/m01.md",
+   "raw": "B\nB的折纸动作层层递进显焦虑，细节观察更真实。",
+   "err": ""
+  },
+  {
+   "pid": "M04",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_mat2_p2/m01.md",
+   "raw": " A human who's been to Chinese clinics would know this. Interesting.\n\n\"两眼屏幕\" — in context \"男人在电视和妻子之间来回看，两眼屏幕，又低头看她一眼\" — I think this means \"看两眼屏幕\" with omitted",
+   "err": ""
+  },
+  {
+   "pid": "M04",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_mat2_p2/m01.md",
+   "raw": "A\nA靠重复与闲笔藏情绪，B象征过于工整。",
+   "err": ""
+  },
+  {
+   "pid": "M05",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_m2_p2m2/m01.md",
+   "raw": "grammatical. This is the kind of error that appears in AI text when it drops characters, or in rushed human writing.\n\nHmm, let me also consider: \"把墙角那盆假绿萝的叶子吹得晃",
+   "err": ""
+  },
+  {
+   "pid": "M05",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_m2_p2m2/m01.md",
+   "raw": "瓷砖地上一下一下地敲，得他心口发闷。\" — missing character (敲得). Typo-level error.\n\nPassage B: \"她坐了很久，到膝盖上的册子又滑回地板上。\" — \"到\" should probably be \"直到\". Also awkward.\n\nBoth have small",
+   "err": ""
+  },
+  {
+   "pid": "M06",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_mat2_p1/m02.md",
+   "raw": "A\nA细节具体承载情感记忆，B动作循环较空泛",
+   "err": ""
+  },
+  {
+   "pid": "M06",
+   "order": "BA",
+   "answer": "B",
+   "chosen": "a_m2_p2m3/m01.md",
+   "raw": "B\nB细节皆有情感逻辑（银杏叶、字迹），A动作链随意断裂。",
+   "err": ""
+  },
+  {
+   "pid": "M07",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_mat2_p3/m01.md",
+   "raw": "A\n\nA有笔误、白描琐碎无情节，人味更足",
+   "err": ""
+  },
+  {
+   "pid": "M07",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_mat2_p3/m01.md",
+   "raw": "A\nA有潜台词与情感弧线，B动作循环重复显机械。",
+   "err": ""
+  },
+  {
+   "pid": "M08",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_m2_p3m2/m01.md",
+   "raw": "A\nB有“着又像空着”等语病与机械连接词，A叙事克制自然",
+   "err": ""
+  },
+  {
+   "pid": "M08",
+   "order": "BA",
+   "answer": "B",
+   "chosen": "a_m2_p1m3/m02.md",
+   "raw": "B\nB叙事克制、细节鲜活，结尾“不是妻子”余味悠长。",
+   "err": ""
+  },
+  {
+   "pid": "M09",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_mat2_p2/m02.md",
+   "raw": "t the text says gray jacket man appeared going to another window to 办手续. Hmm — maybe the 0051 call was for someone else and gray jacket just happened to move to",
+   "err": ""
+  },
+  {
+   "pid": "M09",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_mat2_p2/m02.md",
+   "raw": "A\n折单暗合亡父习惯，哀伤藏于偏执动作。",
+   "err": ""
+  },
+  {
+   "pid": "M10",
+   "order": "AB",
+   "answer": "B",
+   "chosen": "a_mat2_p1/m03.md",
+   "raw": "B\n细节克制自洽，情感转折全藏在动作里。",
+   "err": ""
+  },
+  {
+   "pid": "M10",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_m2_p2m2/m04.md",
+   "raw": "A\nA情感克制、结尾留白含蓄，更像人写。",
+   "err": ""
+  },
+  {
+   "pid": "M11",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_m2_p2m3/m04.md",
+   "raw": "A\nA有闲笔与笨拙感，B工整重复似模板。",
+   "err": ""
+  },
+  {
+   "pid": "M11",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_m2_p2m3/m04.md",
+   "raw": "A\n理由：A细节皆有心理动因，B“盒在箱内晃”系视角破绽。",
+   "err": ""
+  },
+  {
+   "pid": "M12",
+   "order": "AB",
+   "answer": "A",
+   "chosen": "a_m2_p1m3/m03.md",
+   "raw": "ikely complete the scene or add a reflective ending. Actually, AI asked to write a scene might also end abruptly if the prompt was \"800 characters.\" The passage",
+   "err": ""
+  },
+  {
+   "pid": "M12",
+   "order": "BA",
+   "answer": "A",
+   "chosen": "a_m2_p1m3/m03.md",
+   "raw": "A\n折纸的琐碎重复与戛然而止的结尾，人味更足。",
+   "err": ""
+  }
+ ],
+ "position": [
+  43,
+  48,
+  [
+   77.8,
+   95.5
+  ]
+ ],
+ "agree": {
+  "H": [
+   11,
+   12,
+   1
+  ],
+  "M": [
+   8,
+   12,
+   4
+  ]
+ },
+ "N1": false,
+ "N2": true,
+ "N3": true,
+ "pass": false
+}
