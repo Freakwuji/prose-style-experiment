@@ -1,0 +1,20 @@
+[
+ {
+  "tag": "a_x4base",
+  "n": 10,
+  "strict": 0.1,
+  "clean": 0.2
+ },
+ {
+  "tag": "a_x4pgsoft",
+  "n": 30,
+  "strict": 0.133,
+  "clean": 0.2
+ },
+ {
+  "tag": "a_x4pg",
+  "n": 10,
+  "strict": 0.0,
+  "clean": 0.0
+ }
+]

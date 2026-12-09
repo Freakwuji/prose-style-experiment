@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.join(ROOT, "code"))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 import gen_pool_n19 as G          # noqa: E402
+import qa_gen_len as GL           # noqa: E402
 import qa_gen_pairglue as PG      # noqa: E402
 
 SOFT = (
@@ -56,8 +57,14 @@ def main() -> int:
         else:
             missing.append(k)
     if missing:
-        print("缺骨架：", missing, "（本脚本不生成骨架）", flush=True)
-        return 2
+        print("补 %d 个骨架：%s" % (len(missing), missing), flush=True)
+        with ThreadPoolExecutor(max_workers=a.workers) as ex:
+            futs = {ex.submit(GL.make_skeleton, sc, k, skel, "base", a.seed0): k
+                    for k in missing}
+            for f in as_completed(futs):
+                k = futs[f]
+                skels[k] = f.result()
+                print("  skel s%dc%02d ok（%d 字）" % (sc, k, len(skels[k])), flush=True)
     print("骨架齐（%d 个）；填充软版 %d 篇" % (len(skels), len(skels)), flush=True)
 
     def one(k):
