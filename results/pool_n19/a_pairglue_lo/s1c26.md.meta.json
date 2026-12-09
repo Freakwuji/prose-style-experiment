@@ -1,0 +1,10 @@
+{
+ "file": "s1c26.md",
+ "tag": "a_pairglue_lo",
+ "skel": "chain",
+ "fill": "base",
+ "pairglue": true,
+ "len_line": "全文不少于 780 字，不超过 900 字",
+ "n_cjk": 707,
+ "generated_at": "2026-12-09T09:57:48+0800"
+}
