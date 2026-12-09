@@ -1,0 +1,41 @@
+[
+ {
+  "tag": "a_x3pg",
+  "n": 30,
+  "med": 64.5,
+  "mean": 60.22,
+  "sd": 17.39,
+  "band": 0.767,
+  "len_med": 919,
+  "lengate": 0.467,
+  "c3": 0.433,
+  "clean": 0.233,
+  "strict": 0.167
+ },
+ {
+  "tag": "a_x3full_rs",
+  "n": 30,
+  "med": 62.65,
+  "mean": 59.57,
+  "sd": 16.9,
+  "band": 0.8,
+  "len_med": 846,
+  "lengate": 0.6,
+  "c3": 0.433,
+  "clean": 0.267,
+  "strict": 0.167
+ },
+ {
+  "tag": "a_x3full_rs_c3",
+  "n": 30,
+  "med": 65.7,
+  "mean": 60.0,
+  "sd": 17.02,
+  "band": 0.8,
+  "len_med": 844,
+  "lengate": 0.567,
+  "c3": 0.867,
+  "clean": 0.5,
+  "strict": 0.4
+ }
+]
