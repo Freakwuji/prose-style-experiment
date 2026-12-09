@@ -39,6 +39,7 @@ BATCHES = [
     ("P162", "results/qq_p162_abs.json"),
     ("P163", "results/qq_p163_abs.json"),
     ("P165", "results/qq_p165_pilot_qwenflash.json"),
+    ("P166", "results/qq_p166_pilot_glm.json"),   # 换族第三判官（glm，天花板）
 ]
 
 FLIP_LARGE = 0.15     # |acc(MH)−acc(HM)| ≥ 0.15 ⇒ 答案主要是位置的函数
@@ -123,7 +124,8 @@ def main() -> int:
         return 1
     if n_pos != 1:
         print("⚠️ 有 %d 个批次被判 positional（正文只主张 P165）——请核对 §3.6 与 §8" % n_pos)
-    print("✅ P165 = positional；其余 8 批 acc_mean 均明显高于 0.5 ⇒ 与正文一致")
+    print("✅ P165 = positional；其余 %d 批（含换族 P166=glm，acc_mean 0.9600 已天花板）"
+          "acc_mean 均明显高于 0.5 ⇒ 与正文一致" % (len(rows) - 1))
     return 0
 
 

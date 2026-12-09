@@ -171,15 +171,34 @@
    ],
    "verdict": "positional",
    "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "P166": {
+   "file": "results/qq_p166_pilot_glm.json",
+   "n": 600,
+   "n_mh": 300,
+   "n_hm": 300,
+   "acc_mh": 0.9367,
+   "acc_hm": 0.9833,
+   "acc_gap_mh_minus_hm": -0.0467,
+   "acc_mean": 0.96,
+   "pick_yi_mh": 0.9367,
+   "pick_yi_hm": 0.0033,
+   "pick_yi_all": 0.47,
+   "identity_residual": [
+    0.0,
+    0.013333
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
   }
  },
  "summary": {
-  "n_batches": 9,
+  "n_batches": 10,
   "n_positional": 1,
   "positional_batches": [
    "P165"
   ],
-  "max_identity_residual": 0.0,
+  "max_identity_residual": 0.013333,
   "identity_check": "pass"
  }
 }

@@ -177,12 +177,28 @@ def stage_report() -> int:
     d_ = r["delta"]
     excl = (r["ci"][0] > 0 or r["ci"][1] < 0)
     excl2 = (t["ci"][0] > 0 or t["ci"][1] < 0)
-    if d_ >= 0.05 and excl and excl2:
+
+    # —— 天花板/地板闸（读数前写进 plans/476-补充二）——
+    # 两臂准确率都逼近 1（或都逼近 0.5 以下）时，本设计**没有分辨区间**，
+    # 此时 Δ 的符号与量级都不能读作「效应有/无」，只能读作「该判官在本任务上饱和」。
+    _mh0 = [x["correct"] for x in rec.values() if x["order"] == "MH"]
+    _hm0 = [x["correct"] for x in rec.values() if x["order"] == "HM"]
+    _am = (float(np.mean(_mh0)) + float(np.mean(_hm0))) / 2
+    ceil_arm = max(a_b, a_o)
+    saturated = ceil_arm >= 0.95 or _am >= 0.90
+
+    if saturated:
+        verdict = ("不可判定（天花板）：两臂准确率 %.3f / %.3f ⇒ 该判官在本任务上饱和，"
+                   "本设计没有分辨区间；Δ 与 CI 只能记为「读不出差异」，**不得**写成"
+                   "「拆比喻的效应是该模型特有的」" % (a_b, a_o))
+    elif d_ >= 0.05 and excl and excl2:
         verdict = "买 2400：第二判官成立，为最弱效应做跨模型背书"
     elif d_ > 0:
         verdict = "不买：方向一致但量级不足，只在局限里写「第二判官方向一致」"
-    else:
+    elif excl and excl2:
         verdict = "不买，且必须写进论文：拆比喻的弱效应是 deepseek-flash 特异的"
+    else:
+        verdict = "不可判定：区间含 0，既不能说方向一致也不能说模型特异"
 
     _mh = [x["correct"] for x in rec.values() if x["order"] == "MH"]
     _hm = [x["correct"] for x in rec.values() if x["order"] == "HM"]
@@ -197,6 +213,7 @@ def stage_report() -> int:
            "hw_item": r["half_width"], "hw_twoway": t["half_width"],
            "n_pos": r["n_pos"], "n_neg": r["n_neg"], "per_pair": r["per_pair"],
            "acc_mean": round(acc_mean, 4), "acc_gap": round(acc_gap, 4),
+           "ceiling_arm_max": round(ceil_arm, 4), "saturated": bool(saturated),
            "health_verdict": "positional" if positional else "not_positional",
            "deepseek_p161_delta": DS_ACC, "verdict": verdict}
     p2 = ROOT / "results" / ("qq_p166_pilot_%s_summary.json" % TAG)

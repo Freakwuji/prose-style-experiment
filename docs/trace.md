@@ -297,3 +297,13 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 - 读数：acc(c_lo) 0.6467 / acc(c_hi) 0.6525，Δ **+0.0058**，篇聚类 [−0.0100,+0.0225]、双向 [−0.0158,+0.0267]，
   族同号 2/6 ⇒ **H3 未检出**（plans/480b §四：只能说「在 ΔC≈1.27/千字 等强度操纵下未检出」，不得说 C 无作用）
 - 汇总：`results/qq_p167_p480b_summary.json`；权威 CI 见 `results/ci_canonical.json`
+
+### P166（换族第二判官 · glm）2026-12-09
+
+- 判据：`plans/476`（表 5 第 15 条：Δ ≥ +0.05 且 CI 不含 0）+ `plans/476-补充`（解析口径）+ `plans/476-补充二`（**饱和闸**，读数前登记）
+- 器械：`code/qq_p166_pilot_glm.py`（`MODEL="glm"`，cap=2048，尾部倒查 甲/乙）；600 次 = 6 族 × 5 篇 × 2 条件 × 2 顺序 × 5 窗
+- 产物：`results/qq_p166_pilot_glm.json`（600，有效 585）、`results/qq_p166_pilot_glm_summary.json`
+- 读数：acc(simback) 0.9863 / acc(simoff) 0.9830，Δ **−0.0033**，篇 [−0.0185,+0.0115]、双向 [−0.0278,+0.0233]；
+  体检 `acc_mean` **0.9600**、`acc_gap` −0.0467 ⇒ `not_positional`（`results/qq_judge_health.json`，10 批里唯一 positional 仍是 P165）
+- 判定：**不可判定（天花板）**——两臂 ≥0.98 已饱和，按补充二只记「读不出差异」；
+  正文落点：§3.6 新增第三判官段、§6 第 1 条、§9 (c)、表 5 第 15 条（并入 glm，行数仍 21）
