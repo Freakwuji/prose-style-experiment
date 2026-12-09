@@ -1,0 +1,28 @@
+[
+ {
+  "tag": "a_pairglue_lo",
+  "n": 30,
+  "o3c_med": 40.6,
+  "o3c_mean": 42.36,
+  "o3c_sd": 14.18,
+  "band": 0.5,
+  "len_med": 748,
+  "lengate": 0.633,
+  "win": 0.2,
+  "c3": 0.6,
+  "strict": 0.133
+ },
+ {
+  "tag": "a_pairglue_hi",
+  "n": 30,
+  "o3c_med": 31.45,
+  "o3c_mean": 32.25,
+  "o3c_sd": 13.43,
+  "band": 0.267,
+  "len_med": 760,
+  "lengate": 0.667,
+  "win": 0.133,
+  "c3": 0.667,
+  "strict": 0.1
+ }
+]
