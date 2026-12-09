@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-09T19:46:13Z",
+ "checked_at_utc": "2026-12-09T20:02:39Z",
  "policy": "DOI: curl 走 doi.org 取 302+Location，失败回落 hdl.handle.net（doi.org 背后的 handle 系统）；元数据 Crossref/DataCite；arXiv 走 export API；题名相似度 <0.60 视为未核到",
  "note": "doi.org 对脚本 UA 会返回 403，故用 curl 带浏览器 UA；任何一条只有 403 而 handle 也未给出 URL，才记为未核到",
  "summary": {

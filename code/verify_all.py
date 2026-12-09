@@ -50,6 +50,10 @@ STEPS = [
     ("聚合守恒", ["code/qq_agg_guard.py"], False),
     ("主张有臂", ["code/qq_strength_guard.py"], False),
     ("原文可核", ["code/qq_raw_guard.py"], False),
+    # 第 20 道闸：插删型批次的**器械与结算自查**（plans/930）。它管四件最容易静默坏掉的事：
+    # 两臂是不是只差插入的触发词、correct 字段语义有没有写反、raw_head 有没有落盘、
+    # Δ/CI 与 canonical 是否同源。本闸在 C1 上抓出过两次**自查脚本自己**的错，故留在闸门里。
+    ("插删自查", ["code/qq_c1_selfcheck.py"], False),
     ("文献实访", ["code/qq_refs_check.py"], True),
 ]
 
