@@ -1,0 +1,26 @@
+[
+ {
+  "cell": "a_pairglue",
+  "n": 10,
+  "med": 44.1,
+  "mean": 48.57,
+  "sd": 16.84,
+  "band": 0.5,
+  "len_med": 862,
+  "lengate": 0.7,
+  "win": 0.1,
+  "c3": 0.5
+ },
+ {
+  "cell": "a_state_pg",
+  "n": 10,
+  "med": 45.9,
+  "mean": 47.43,
+  "sd": 8.68,
+  "band": 0.7,
+  "len_med": 860,
+  "lengate": 0.4,
+  "win": 0.1,
+  "c3": 0.3
+ }
+]
