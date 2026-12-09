@@ -1,0 +1,29 @@
+{
+ "o3c": {
+  "icc": -0.033,
+  "means": {
+   "a_lenctl": 24.09,
+   "a_len780": 23.39,
+   "a_lockin": 23.41
+  }
+ },
+ "len": {
+  "icc": 0.327,
+  "means": {
+   "a_lenctl": 896.37,
+   "a_len780": 722.27,
+   "a_lockin": 701.67
+  }
+ },
+ "c3": {
+  "icc": 0.104,
+  "means": {
+   "a_lenctl": 0.43,
+   "a_len780": 0.07,
+   "a_lockin": 0.2
+  }
+ },
+ "rho_chars": 0.326,
+ "rho_lines": 0.0,
+ "rho_dup2": 0.356
+}
