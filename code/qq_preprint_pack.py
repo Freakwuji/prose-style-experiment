@@ -100,6 +100,16 @@ README = """# README · 复现（B 线·判官侧预印本包）
 
 > **代码与逐次判定原始记录：[REPO_URL]，tag `[TAG]`**（与本预印本同版）。
 > 本包（Zenodo）只含成品文件，**不含 `code/` 与 `results/`**；下面三步须在仓库根目录执行。
+>
+> ⚠️ **两处预期内的失败，不是复现失败**：①`[REPO_URL]`/`[TAG]` 待作者填（仓库转公开后同批填）；
+> ②`verify_all` 的 `key 护卫` 需要 `~/.dsh/.credentials.yaml` 里的 `WHU_ACTIVITY_API_KEY`，
+> **没有凭据时该闸必红**，判据是其余 **17** 道闸——它们全绿即复现成立。
+>
+> ⚠️ **可复核到哪一层**：统计层（Δ / 两种 95%CI / 符号 / 族层一致性）可由 `records` 逐位重算；
+> **判官行为层**（判官当时回的是什么、解析有没有吃掉内容）在八批主设计上**不可复核**——
+> 原始响应当时未落盘，逐文件登记在 `docs/判官原文不可复核登记.md`，由 `code/qq_raw_guard.py`
+> （第 18 道闸）机器执行；P165/P166/P167 三批带 `raw_head`，可直接复核。
+> 新批次一律走 `code/qq_asklog.py` 落盘原文，缺口不会再增加。
 
 ## 三步复现
 
@@ -107,7 +117,7 @@ README = """# README · 复现（B 线·判官侧预印本包）
 git clone [REPO_URL] && git checkout [TAG]      # 先取仓库，再在仓库根目录执行
 python -X utf8 code/qq_repro_check.py feat      # 1) 跨进程一致性：派生量可复现（最快一道闸）
 python -X utf8 code/qq_recompute_all.py         # 2) 从逐次判定重算 Δ 与两种 95%CI（n_boot=8000, seed=0）
-python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在 results/*.json 找到（14 项）
+python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在 results/*.json 找到（15 项）
 ```
 
 **或者一条命令跑完全部闸门**（推荐；顺序已按依赖排好，退出码 = 失败闸门数）：
@@ -117,8 +127,10 @@ python -X utf8 code/verify_all.py          # 全量（含文献实访，约 7 �
 python -X utf8 code/verify_all.py --fast   # 跳过需联网的文献实访
 ```
 
-它依次做：重算权威 CI → 渲染表 1–5 → 判官体检 → 正文对账（14 项）→ 结构闸门 →
-预印本重建与逐字节一致性 → §8 自证 → key 护卫 →（可选）文献实访，日志写到 `_agent/runs/<日期>-verify/`。
+它依次做 **18 道闸**：重算权威 CI → 渲染表 1–5 → 判官体检 → 正文对账（15 项）→ 结构闸门 →
+预印本重建与逐字节一致性 → §8 自证 → key 护卫 → 文档口径 → 引用存在 → plans 引用 → 小数溯源 →
+§8 禁令 → A线引用 → 聚合守恒 → 主张有臂 → 原文可核 →（可选）文献实访，
+日志写到 `_agent/runs/<日期>-verify/`。
 
 ## 包内文件
 
