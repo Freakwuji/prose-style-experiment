@@ -1,0 +1,30 @@
+[
+ {
+  "tag": "a_pairglue",
+  "n": 30,
+  "med": 39.7,
+  "mean": 41.5,
+  "sd": 15.43,
+  "band": 0.5,
+  "len_med": 870,
+  "lengate": 0.633,
+  "win": 0.1,
+  "c3": 0.533,
+  "clean": 0.4,
+  "strict": 0.2
+ },
+ {
+  "tag": "a_s1pgsoft",
+  "n": 30,
+  "med": 23.7,
+  "mean": 26.59,
+  "sd": 14.88,
+  "band": 0.1,
+  "len_med": 874,
+  "lengate": 0.467,
+  "win": 0.067,
+  "c3": 0.533,
+  "clean": 0.3,
+  "strict": 0.033
+ }
+]
