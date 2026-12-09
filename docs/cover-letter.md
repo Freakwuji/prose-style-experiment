@@ -24,8 +24,8 @@ any single stimulus window is not *whether* metaphors are present but *which*: r
 templates lifts accuracy from 0.6367 to **0.7683**, Δ **+0.1317** (+0.1033 to +0.1608 and +0.0883 to +0.1767).
 This direction matches Quinn (2026) at the stock-vehicle layer; we do not claim construct equivalence.
 
-**Why it is not an incremental addition.** (i) **14 of the 20 criteria we report are pre-registered** (6 are post-hoc,
-labelled as such) and **13 of the 20 failed**, all printed with their thresholds — only 2 passed; the other 5 were
+**Why it is not an incremental addition.** (i) **15 of the 21 criteria we report are pre-registered** (6 are post-hoc,
+labelled as such) and **14 of the 21 failed**, all printed with their thresholds — only 2 passed; the other 5 were
 undecidable, never run, hit-but-not-adopted, or not triggered. (ii) We publish a **judge-health diagnostic**
 (`code/qq_judge_health.py`) that shows the widely used "two presentation orders agree" statistic is an *identity*
 in this design and therefore cannot be evidence; on that basis our second judge is reported as **undecidable rather
@@ -63,7 +63,7 @@ Sincerely,
 ## 中文对照（内部核对用，不随投稿发出）
 
 同上七段（问题／发现／为何非增量／为何重要／定位／数据可得性／不主张）：① 问的是**判官的读数**会否随比喻变化，不是文本属性本身；② 一段话讲完三个效应量与两个 CI；
-③ 不是增量：20 条判据过 2 条（真预注册只过 1 条）且**全部失败项写在正文**、判官体检证明「两顺序一致」是恒等式、
+③ 不是增量：21 条判据过 2 条（真预注册只过 1 条）且**全部失败项写在正文**、判官体检证明「两顺序一致」是恒等式、
 逐次判定原始记录全公开；④ 定位为方法/测量类论文；⑤ 数据与代码可得性（附录含 **120 篇全表**，人类参照只发派生量＋指纹）；
 ⑥ 明确不主张：单判官、无跨判官稳健、无等强度对照臂、最强臂是**复合操纵**。
 

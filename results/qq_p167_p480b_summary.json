@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "model": "deepseek-flash",
+  "design": "plans/480b: c_hi vs c_lo, 20 items/pair",
+  "n_item": 20,
+  "n_cap": 5,
+  "pre_reg": "plans/480b",
+  "model_family": "deepseek"
+ },
+ "n_all": 2400,
+ "n_valid": 2400,
+ "format_rate": 1.0,
+ "acc": {
+  "simback": 0.6467,
+  "simoff": 0.6525
+ },
+ "delta": 0.0058,
+ "ci_item": [
+  -0.01,
+  0.0225
+ ],
+ "ci_twoway": [
+  -0.0158,
+  0.0267
+ ],
+ "hw_item": 0.0163,
+ "hw_twoway": 0.0212,
+ "n_pos": 3,
+ "n_neg": 2,
+ "per_pair": {
+  "A": 0.0,
+  "B": -0.01,
+  "C": 0.025,
+  "D": 0.02,
+  "E": -0.02,
+  "F": 0.02
+ },
+ "cond_treat": "c_hi",
+ "cond_ctrl": "c_lo",
+ "n_families_same_sign": 2,
+ "v1_ref": "results/qq_p480b_v1.json",
+ "verdict": "H3 未检出：只能说『在 ΔC≈1.27/千字 等强度操纵下未检出』，不得说 C 无作用"
+}

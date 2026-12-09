@@ -286,3 +286,14 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 - 2026-12-09（第三轮整改）：§1 贡献基数与引用、英文摘要重写（249 词/空格分词）、§9 精度限定、rebuttal R2/R3/R4/R9/R15、两页摘要元信息与 P165 口径、Zenodo 合法字段 + deposit payload、附录文件名、§7.1 时间戳与指纹措辞、待批清单门控阈值 —— 全部不改任何效应量与 CI，只改对外表述与包装；对应断言见 `code/qq_paper_struct_check.py` S11–S15 与 `code/check_paper.py [7]`。
 
 - 2026-12-09（第三轮收口）：外审双视角 **Accept**。新增 `qq_preprint_pack.py` **P8**（临时目录 rebuild 两遍后逐字节比对，封住「改生成物、被常量覆盖」这条链路）；英文摘要词数统一 248 并在 `struct_check` S15 加「自报数 == 实测」断言；`sample_sha256.json` 重新冻结 11 条（`frozen_at` 2026-12-09T09:15:25）；「11 个文件」口径三处统一。效应量、CI、表 1–5、判据台账零改动。
+
+### P167（plans/480b 等强度对照臂）2026-12-09
+
+- 器械：`code/qq_p480b_edit.py`（同一基座 `simback` 保留 k / k+1 个计数标记，其余等长替换「似乎／如」）
+  → `results/qq_p480b_texts.json`（120 篇 × 两档）、`results/qq_p480b_edit_report.json`
+- 先行门控 V1：`code/qq_p480b_v1.py` → `results/qq_p480b_v1.json`（六轴 |Δ/SD| ≤ 0.002、C +0.853 SD、篇幅 0 字；
+  ΔC = 1.266/千字出预注册带 [0.74,1.23] 2.9%，成因是仪器粒度，已登记 `plans/480b-偏离说明-D1`）
+- 判定：`code/qq_p480b_judge.py`（deepseek-flash，2400 次，格式服从率 100%）→ `results/qq_p167_p480b.json`
+- 读数：acc(c_lo) 0.6467 / acc(c_hi) 0.6525，Δ **+0.0058**，篇聚类 [−0.0100,+0.0225]、双向 [−0.0158,+0.0267]，
+  族同号 2/6 ⇒ **H3 未检出**（plans/480b §四：只能说「在 ΔC≈1.27/千字 等强度操纵下未检出」，不得说 C 无作用）
+- 汇总：`results/qq_p167_p480b_summary.json`；权威 CI 见 `results/ci_canonical.json`

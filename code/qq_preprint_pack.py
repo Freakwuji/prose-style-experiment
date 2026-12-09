@@ -277,7 +277,7 @@ def check() -> int:
         sec5 = tb[tb.find("表 5　判据逐条结算"):] if "表 5　判据逐条结算" in tb else ""
         rows5 = [ln for ln in sec5.split("\n") if re.match(r"^\| \d+ \|", ln)]
         n_ok = len([ln for ln in rows5 if "✅" in ln])   # 结果列含 ✅ 即计入（第 1 条带事后补立注记）
-        chk("表 5 为 20 行且 ✅ 行 = 2", len(rows5) == 20 and n_ok == 2,
+        chk("表 5 为 21 行且 ✅ 行 = 2", len(rows5) == 21 and n_ok == 2,
             "行数 %d、✅ 行 %d" % (len(rows5), n_ok))
 
     print("\n[P6] 占位符登记")
