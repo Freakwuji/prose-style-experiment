@@ -16,7 +16,7 @@ CAP = int(sys.argv[1]) if len(sys.argv) > 1 else 60
 AD.CAP[0] = CAP
 POOL = os.path.join(ROOT, "results", "pool_n19")
 out = {}
-for sc in (2, 3, 4):
+for sc in (1, 2, 3, 4):
     d = os.path.join(POOL, "a_s%d_sent950t950" % sc)
     pref = "s%dc" % sc
     n = win = c3 = band = sw = 0
