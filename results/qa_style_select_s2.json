@@ -1,0 +1,82 @@
+{
+ "k1": {
+  "t950": {
+   "qe": 0.0092,
+   "head_share": 0.5111,
+   "cliche": 6.2652,
+   "TTR_chars": 0.3896,
+   "sw": 0.9833,
+   "n": 60
+  },
+  "tone": {
+   "qe": 0.0134,
+   "head_share": 0.4962,
+   "cliche": 6.348,
+   "TTR_chars": 0.3921,
+   "sw": 0.9833,
+   "n": 60
+  },
+  "forb": {
+   "qe": 0.0078,
+   "head_share": 0.5307,
+   "cliche": 2.2404,
+   "TTR_chars": 0.3877,
+   "sw": 0.9667,
+   "n": 60
+  },
+  "hd2": {
+   "qe": 0.0087,
+   "head_share": 0.5233,
+   "cliche": 6.4111,
+   "TTR_chars": 0.3925,
+   "sw": 1.0,
+   "n": 60
+  }
+ },
+ "k2": {
+  "qe": 0.0126,
+  "head_share": 0.5129,
+  "cliche": 5.6201,
+  "TTR_chars": 0.3909,
+  "sw": 0.9805,
+  "n": 60
+ },
+ "k3": {
+  "qe": 0.0146,
+  "head_share": 0.513,
+  "cliche": 6.2296,
+  "TTR_chars": 0.3915,
+  "sw": 0.9833,
+  "n": 60
+ },
+ "k4": {
+  "qe": 0.0164,
+  "head_share": 0.5161,
+  "cliche": 6.2227,
+  "TTR_chars": 0.3919,
+  "sw": 0.9833,
+  "n": 60
+ },
+ "head_best": {
+  "qe": 0.0104,
+  "head_share": 0.4645,
+  "cliche": 5.8629,
+  "TTR_chars": 0.3891,
+  "sw": 0.9667,
+  "n": 60
+ },
+ "gate_first": {
+  "qe": 0.0161,
+  "head_share": 0.5163,
+  "cliche": 6.1839,
+  "TTR_chars": 0.3928,
+  "sw": 1.0,
+  "n": 60
+ },
+ "picked_k4": {
+  "t950": 42,
+  "tone": 11,
+  "hd2": 4,
+  "forb": 3
+ }
+}
