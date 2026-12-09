@@ -31,11 +31,10 @@
   {
    "identifier": "10.5281/zenodo.18735464",
    "relation": "references",
-   "scheme": "doi",
-   "resource_type": "publication-preprint"
+   "scheme": "doi"
   }
  ],
  "language": "zho",
- "notes": "英文标题：见 title_en。本预印本不主张跨判官稳健性、不主张 C 的独立贡献可识别、不主张「支撑结构的因果效应」。",
+ "notes": "本预印本不主张跨判官稳健性、不主张 C 的独立贡献可识别、不主张「支撑结构的因果效应」。",
  "_api_field_note": "上传时用 zenodo_deposit_payload.json；本文件里的 title_en / license_id / related_doi / related_relation / related_note / _api_field_note 不是 Zenodo 字段，留在这里只为人工与判据核对。"
 }

@@ -3,7 +3,7 @@
 
 > 状态：**定稿**（2026-12-08，八批判官全部跑满）。所有数字由 `code/qq_recompute_all.py` → `results/ci_canonical.json`
 > 生成，表格由 `code/qq_paper_tables.py` → `tables.md` 渲染，**正文数字必须与两者逐位相同**。
-> 表与图的交叉引用写作「表 N」/「图 N」。**全文无占位符**；表 1–5 由脚本渲染在 `tables.md`（同一仓库），
+> 表与图的交叉引用写作「表 N」/「图 N」。**正文无占位符**；§声明 里的三个待回填项（`[REPO_URL]`／`[TAG]`／`[PREPRINT_DOI]`）已登记在 `preprint/PLACEHOLDERS.md`；表 1–5 由脚本渲染在 `tables.md`（同一仓库），
 > 正文报的每个数字都必须能在 `results/*.json` 里找到（`code/check_paper.py` 第 9 项强制）。
 
 ---
@@ -882,7 +882,7 @@ python -X utf8 code/check_paper.py                                   # 对账（
 ### 7.1 数据与素材
 - **人类参照片段**：取自何夕、王晋康已发表的公开作品，仅用于本研究的内部对照，
   **不在仓库中再分发原文**；仓库只保留由片段算出的七轴特征（`results/pool_n19/` 的派生量）
-  与结果文件指纹（`results/sample_sha256.json`，11 个结果文件的 sha256 前 16 位，以文件内 `frozen_at` 为准：2026-12-09T00:44:10）。
+  与结果文件指纹（`results/sample_sha256.json`，11 个文件（10 个 `results/*.json` + `docs/literature.json`）的 sha256 前 16 位，以文件内 `frozen_at` 为准：2026-12-09T09:15:25）。
   需要复核者可依指纹定位版本后自行获取原书。
 - **生成文本**：全部由 `deepseek-flash` 经活动 key 生成，提示词原文与温度见各 `plans/` 预注册文件：
   P161 `plans/465-P161预注册-从simback里只拆比喻的长度匹配单轴检验-2026-12-06.md`、
@@ -1041,6 +1041,7 @@ P163 已经把这一问答到「方向明确、因果不净」的程度：**套�
 
 方法上最该带走一句：力气不在造效应，而在把口径与不可主张处写清——13 条判据未过；
 若被推翻，入口是 §3.6 与 §6-3。
+
 ---
 
 <!-- REFS:BEGIN 由 code/qq_refs_build.py 生成，禁手改 -->
