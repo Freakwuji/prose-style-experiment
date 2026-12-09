@@ -1,0 +1,101 @@
+{
+ "scene": 2,
+ "holdout": "odd",
+ "n_cand": 26,
+ "A": {
+  "k": 4,
+  "add": "a_sk_conn1h_s2_4800",
+  "n_idx": 20,
+  "strict": 0.7,
+  "win": 0.45,
+  "sw": 0.35,
+  "mu": 791.8
+ },
+ "B": {
+  "n_idx": 21,
+  "strict": 0.5714285714285714,
+  "win": 0.23809523809523808,
+  "sw": 0.09523809523809523,
+  "mu": 784.2857142857143
+ },
+ "chosen": [
+  "a_qwf_w1_weave_c3list_s2",
+  "a_qwf_chainh_s2",
+  "a_p17_s2_base",
+  "a_sk_conn1h_s2_4800"
+ ],
+ "path": [
+  {
+   "k": 1,
+   "add": "a_qwf_w1_weave_c3list_s2",
+   "n_idx": 60,
+   "strict": 0.3833,
+   "win": 0.2,
+   "sw": 0.1333,
+   "mu": 875.8
+  },
+  {
+   "k": 2,
+   "add": "a_qwf_chainh_s2",
+   "n_idx": 20,
+   "strict": 0.7,
+   "win": 0.35,
+   "sw": 0.25,
+   "mu": 780
+  },
+  {
+   "k": 3,
+   "add": "a_p17_s2_base",
+   "n_idx": 20,
+   "strict": 0.65,
+   "win": 0.4,
+   "sw": 0.3,
+   "mu": 790.9
+  },
+  {
+   "k": 4,
+   "add": "a_sk_conn1h_s2_4800",
+   "n_idx": 20,
+   "strict": 0.7,
+   "win": 0.45,
+   "sw": 0.35,
+   "mu": 791.8
+  },
+  {
+   "k": 5,
+   "add": "a_c3list3_s2",
+   "n_idx": 20,
+   "strict": 0.8,
+   "win": 0.45,
+   "sw": 0.35,
+   "mu": 793.1
+  },
+  {
+   "k": 6,
+   "add": "a_lenG_s2_1800",
+   "n_idx": 20,
+   "strict": 0.75,
+   "win": 0.55,
+   "sw": 0.35,
+   "mu": 782.1
+  },
+  {
+   "k": 7,
+   "add": "a_lenL_s2_600",
+   "n_idx": 20,
+   "strict": 0.7,
+   "win": 0.6,
+   "sw": 0.35,
+   "mu": 780.5
+  },
+  {
+   "k": 8,
+   "add": "a_q5_s2_c",
+   "n_idx": 20,
+   "strict": 0.7,
+   "win": 0.6,
+   "sw": 0.35,
+   "mu": 780.5
+  }
+ ]
+}
