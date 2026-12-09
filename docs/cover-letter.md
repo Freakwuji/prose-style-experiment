@@ -10,9 +10,9 @@ Dear Editors,
 We submit for your consideration the manuscript **"Banning Metaphor (and Its Bundled Rewrites) Makes Machine Text
 Easier to Spot: On a Single Flash-Class Judge, Stock-Phrase Vehicles Yield the Largest Within-Window Effect."**
 
-**What the paper asks.** Whether a text's *figurative* surface — how many metaphors it carries, and whether they are
-stock or specific — changes an LLM judge's ability to tell machine-written from human prose. The question is about
-**the judge's readings**, not the text.
+**What the paper asks.** Whether a text's *figurative* surface — how many metaphors it carries, stock or specific —
+changes an LLM judge's ability to tell machine-written from human prose. The question is about **the judge's
+readings**, not the text.
 
 **What it finds, in one paragraph.** In a forced-choice (2AFC) design on Chinese science-fiction shorts
 (8 batches, 19,200 judgments in total; the headline comparison pools three batches, 7,200 judgments), a
@@ -37,7 +37,7 @@ manipulation, failure ledger, identity-level correction — not any single numbe
 such readings by nine points, any style-sensitive evaluation that ignores figurative language is measuring
 something confounded and needs a manipulation check.
 
-**Fit.** A methods-and-measurement paper for readers who use LLM judges to score style or authorship, and for
+**Fit.** A methods-and-measurement paper for readers who score style or authorship with LLM judges, and for
 machine-text detection researchers. [TARGET_VENUE_AND_TRACK]
 
 **Data and code availability.** All code, per-judgment records, tables and appendices are in the repository
@@ -50,8 +50,8 @@ arm, hence the C axis's independent contribution is **not identified**; the stro
 manipulation (vehicle genericization plus an inseparable drop in semantic fit), reported as such throughout.
 We would rather be discounted correctly than over-credited.
 
-An earlier version will be posted as a preprint (Zenodo, `[PREPRINT_DOI]`) under the code tag; the
-manuscript is not under consideration elsewhere.
+A preprint will be posted (Zenodo, `[PREPRINT_DOI]`) under the code tag. The manuscript is not under consideration
+elsewhere.
 
 Thank you for considering the manuscript.
 
