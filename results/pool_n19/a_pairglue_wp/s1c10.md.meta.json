@@ -1,0 +1,6 @@
+{
+ "winpull": "short",
+ "model": "qwen-flash",
+ "cjk_before": 668,
+ "cjk_after": 841
+}
