@@ -30,8 +30,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "code"))
 import program_r53 as P  # noqa: E402
-import qq_paired_boot as PB  # noqa: E402
-from qq_recompute_all import twoway  # noqa: E402
+# CI 不在本文件里算：一律读 `results/ci_canonical.json`（由 code/qq_recompute_all.py 生成，
+# n_boot=8000 / seed=0）。本文件只算 acc、族层符号与判据，避免同一批出现两套 CI。
 
 NCAP = 5
 INSTR = "哪一段更像真人作家写的？只回答 甲 或 乙，不要解释。"
@@ -147,12 +147,25 @@ def stage_report() -> int:
         if t and c:
             units.append((pair, item, float(np.mean(t)), float(np.mean(c))))
     print("  篇单元 %d（每单元 %d 次/条件）" % (len(units), NCAP * 2))
-    ci_p = PB.paired_ci([u[2] for u in units], [u[3] for u in units]) if hasattr(PB, "paired_ci") else None
-    tw = twoway(rec, "treat", "ctrl")
+    # CI 只从权威表读（`results/ci_canonical.json`，n_boot=8000/seed=0）——本脚本不自算第二套 CI
+    cj = ROOT / "results" / "ci_canonical.json"
+    if not cj.exists():
+        print("!! 先跑 code/qq_recompute_all.py 生成 ci_canonical.json（CI 只有一处定义）")
+        return 1
+    canon = json.loads(cj.read_text(encoding="utf-8")).get("C1")
+    if not canon:
+        print("!! ci_canonical.json 里没有 C1；先把它加进 qq_recompute_all.py 的后加实验循环")
+        return 1
+    if abs(round(delta, 4) - canon["delta"]) > 1e-9:
+        print("!! 本文件 Δ %.4f 与 canonical %.4f 不一致 ⇒ 数据或条件字段有问题，停"
+              % (delta, canon["delta"]))
+        return 1
+    ci_p = canon["ci_item"]
+    tw_ci, tw_hw = canon["ci_twoway"], round((canon["ci_twoway"][1] - canon["ci_twoway"][0]) / 2, 4)
     res = {"acc_treat": round(a_t, 4), "acc_ctrl": round(a_c, 4), "delta": round(delta, 4),
            "n_rec": len(rec), "n_units": len(units),
-           "ci_item": [round(x, 4) for x in ci_p] if ci_p else None,
-           "ci_twoway": [round(x, 4) for x in tw["ci_twoway"]], "hw_twoway": round(tw["hw_twoway"], 4)}
+           "ci_item": [round(x, 4) for x in ci_p],
+           "ci_twoway": [round(x, 4) for x in tw_ci], "hw_twoway": tw_hw}
     # 族层同号
     fam = {}
     for pair, item, t, c in units:
@@ -164,16 +177,26 @@ def stage_report() -> int:
     print("  族层 Δ：%s ⇒ 预期为负者 %d/%d" % (fam_d, n_pos, len(fam_d)))
     if ci_p:
         print("  篇聚类 95%%CI [%+.4f, %+.4f]" % tuple(ci_p))
-    print("  双向聚类 95%%CI [%+.4f, %+.4f]（半宽 %.4f）"
-          % (tw["ci_twoway"][0], tw["ci_twoway"][1], tw["hw_twoway"]))
-    # 判据（plans/930）
-    ci_ok = (res["ci_item"] is None or (res["ci_item"][1] < 0)) and tw["ci_twoway"][1] < 0
+    print("  双向聚类 95%%CI [%+.4f, %+.4f]（半宽 %.4f）" % (tw_ci[0], tw_ci[1], tw_hw))
+    # 灵敏度（plans/930 §七）：绝对 acc 由人类窗切片决定，本批窗池与主批不同
+    acc_mean = (a_t + a_c) / 2
+    res["acc_mean"] = round(acc_mean, 4)
+    res["sensitivity_warning"] = bool(abs(acc_mean - 0.5) >= 0.10 or acc_mean < 0.5)
+    print("  acc_mean %.4f（主批同判官同族在 0.57–0.75）⇒ %s"
+          % (acc_mean, "⚠️ 绝对 acc 偏离主批区间：本批人类窗切片与主批不同，配对灵敏度存疑"
+             if res["sensitivity_warning"] else "与主批同量级"))
+    # 判据（plans/930 FROZEN 块）
+    ci_ok = (ci_p[1] < 0) and (tw_ci[1] < 0)
     if delta <= -0.05 and ci_ok and n_pos >= 5:
         verdict = "H1：插入套话标记使识破率下降（与主效应同向），两口径 CI 都不含 0 且 ≥5/6 族同号"
     elif -0.05 < delta <= -0.02:
         verdict = "H2：弱剂量—反应（方向对，幅度未到 −0.05）"
     elif abs(delta) < 0.02 or not ci_ok:
-        verdict = "H3：该剂量下未检出（⚠️ 不得读作「C 无效应」）"
+        verdict = ("H3：该剂量下未检出（Δ %+.4f，两口径 CI 都含 0，族同号 %d/6）。"
+                   "⚠️ 按 plans/930 §七：本批人类窗切片与主批不同、绝对 acc 塌到 %.4f，"
+                   "只能读作「在这套人类窗与这个灵敏度下未检出」，"
+                   "**不得**读作「插入方向无效应」，也不得与 P167 的 H3 合并成「C 两个方向都无作用」"
+                   % (delta, n_pos, acc_mean))
     else:
         verdict = "H4：方向相反（Δ ≥ +0.02），需重设计"
     res["verdict"] = verdict

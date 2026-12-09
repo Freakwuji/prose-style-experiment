@@ -338,5 +338,23 @@
    0.0267
   ],
   "note": "后加实验，不进八批台账；与 results/qq_p167_p480b.json 的主字段须逐位一致"
+ },
+ "C1": {
+  "batches": [
+   "C1"
+  ],
+  "n_call": 1680,
+  "treat": "treat",
+  "ctrl": "ctrl",
+  "delta": -0.0024,
+  "ci_item": [
+   -0.02,
+   0.0112
+  ],
+  "ci_twoway": [
+   -0.0294,
+   0.0219
+  ],
+  "note": "后加实验，不进八批台账；与 results/qq_c1_judge.json 的主字段须逐位一致"
  }
 }

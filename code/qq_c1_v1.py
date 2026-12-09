@@ -55,6 +55,7 @@ def main() -> int:
     verdict = {
         "n_texts": len(rows),
         "dC_median_per_k": round(st.median(dC), 4),
+        "dC_band": [TARGET[0], TARGET[1]],
         "dC_in_band": TARGET[0] <= st.median(dC) <= TARGET[1],
         "C_sd_median": round(med_sd["C"], 3),
         "C_gate": abs(med_sd["C"]) >= 0.5 and med_sd["C"] > 0,

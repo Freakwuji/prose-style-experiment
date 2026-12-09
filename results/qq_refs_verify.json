@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-09T08:27:58Z",
+ "checked_at_utc": "2026-12-09T19:46:13Z",
  "policy": "DOI: curl 走 doi.org 取 302+Location，失败回落 hdl.handle.net（doi.org 背后的 handle 系统）；元数据 Crossref/DataCite；arXiv 走 export API；题名相似度 <0.60 视为未核到",
  "note": "doi.org 对脚本 UA 会返回 403，故用 curl 带浏览器 UA；任何一条只有 403 而 handle 也未给出 URL，才记为未核到",
  "summary": {
@@ -215,8 +215,8 @@
    "resolver": "arxiv",
    "resolved_url": "https://arxiv.org/abs/2412.05579",
    "meta_title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
-   "meta_year": "",
-   "meta_source": "arxiv-abs",
+   "meta_year": "2024",
+   "meta_source": "arxiv-api",
    "title_sim": 1.0,
    "ok": true
   },

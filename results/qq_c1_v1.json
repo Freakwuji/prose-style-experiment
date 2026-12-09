@@ -2,6 +2,10 @@
  "verdict": {
   "n_texts": 84,
   "dC_median_per_k": 1.2634,
+  "dC_band": [
+   0.74,
+   1.23
+  ],
   "dC_in_band": false,
   "C_sd_median": 0.851,
   "C_gate": true,

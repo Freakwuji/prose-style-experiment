@@ -132,9 +132,10 @@ def main() -> int:
             hx["delta"], hx["ci"], hx["half_width"], hxt["ci"], hxt["half_width"]))
 
 
-    # 两批后加实验也走同一入口（**不进八批台账**，只供 CI 溯源）
+    # 后加实验也走同一入口（**不进八批台账**，只供 CI 溯源）
     for _key, _f, _treat, _ctrl in (("P166", "qq_p166_pilot_glm.json", "simoff", "simback"),
-                                    ("P167", "qq_p167_p480b.json", "c_hi", "c_lo")):
+                                    ("P167", "qq_p167_p480b.json", "c_hi", "c_lo"),
+                                    ("C1", "qq_c1_judge.json", "treat", "ctrl")):
         _p = ROOT / "results" / _f
         if not _p.exists():
             continue

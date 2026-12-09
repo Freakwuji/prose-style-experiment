@@ -102,7 +102,12 @@ def canon_plain() -> set:
             ROOT / "results" / "qq_p165_order.json",
             ROOT / "results" / "qq_judge_health.json",
             ROOT / "results" / "qq_did_163_vs_arms.json",
-    ROOT / "results" / "qq_layer_dispersion.json"]
+    ROOT / "results" / "qq_layer_dispersion.json",
+    # C1（文本层等长插删，plans/930）：Δ/CI 在 canonical，族层符号与 acc 在判官产物，
+    # V1 门控与剂量实测各一处
+    ROOT / "results" / "qq_c1_judge.json",
+    ROOT / "results" / "qq_c1_v1.json",
+    ROOT / "results" / "qq_c2_doses.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:

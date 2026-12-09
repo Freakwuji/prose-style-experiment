@@ -190,10 +190,29 @@
    ],
    "verdict": "not_positional",
    "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
+  },
+  "C1": {
+   "file": "results/qq_c1_judge.json",
+   "n": 1680,
+   "n_mh": 840,
+   "n_hm": 840,
+   "acc_mh": 0.3262,
+   "acc_hm": 0.4381,
+   "acc_gap_mh_minus_hm": -0.1119,
+   "acc_mean": 0.3821,
+   "pick_yi_mh": 0.3262,
+   "pick_yi_hm": 0.5619,
+   "pick_yi_all": 0.444,
+   "identity_residual": [
+    0.0,
+    0.0
+   ],
+   "verdict": "not_positional",
+   "verdict_rule": "positional ⇔ |acc(MH)−acc(HM)| ≥ 0.15 且 |acc_mean − 0.5| ≤ 0.10"
   }
  },
  "summary": {
-  "n_batches": 10,
+  "n_batches": 11,
   "n_positional": 1,
   "positional_batches": [
    "P165"

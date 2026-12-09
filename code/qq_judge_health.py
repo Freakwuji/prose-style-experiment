@@ -39,7 +39,9 @@ BATCHES = [
     ("P162", "results/qq_p162_abs.json"),
     ("P163", "results/qq_p163_abs.json"),
     ("P165", "results/qq_p165_pilot_qwenflash.json"),
-    ("P166", "results/qq_p166_pilot_glm.json"),   # 换族第三判官（glm，天花板）
+    ("P166", "results/qq_p166_pilot_glm.json",  # 换族第三判官（glm，天花板）
+     ),
+    ("C1", "results/qq_c1_judge.json"),          # 文本层等长插删（plans/930，非八批）
 ]
 
 FLIP_LARGE = 0.15     # |acc(MH)−acc(HM)| ≥ 0.15 ⇒ 答案主要是位置的函数
@@ -124,19 +126,32 @@ def main() -> int:
         return 1
     if n_pos != 1:
         print("⚠️ 有 %d 个批次被判 positional（正文只主张 P165）——请核对 §3.6 与 §8" % n_pos)
-    # 其余批次逐批报，不写死「都明显高于 0.5」：新批次（如 C1 单标记剂量）可能 acc_mean 贴近 0.5，
-    # 那不是位置作答，但也**不能**说它读出了信息——两件事必须分开说。
-    low, high = [], []
+    # 其余批次逐批报，不写死「都明显高于 0.5」：acc_mean 可能高于、贴着、或**低于** 0.5，
+    # 三者是三种不同的事，一律分开报（低于 0.5 意味着判官更常把机稿判成更像真人，
+    # 那既不是「读出了文本」也不是「按位置作答」，别混）。
+    high, band, below = [], [], []
     for r in rows:
         if r[0] == "P165":
             continue
-        (low if abs(r[5] - 0.5) <= NO_INFO_BAND else high).append((r[0], round(r[5], 4)))
-    print("✅ P165 = positional。其余 %d 批：acc_mean 明显高于 0.5 者 %d 批 %s；"
-          "acc_mean 落在无信息带（|acc_mean−0.5| ≤ %.2f）但未判位置作答者 %d 批 %s"
-          % (len(rows) - 1, len(high), high or "无", NO_INFO_BAND, len(low), low or "无"))
-    if low:
-        print("   ⇒ 后一类只能写「该批未检出信号」，不得写「判官读出了文本」，"
+        item = (r[0], round(r[5], 4))
+        if abs(r[5] - 0.5) <= NO_INFO_BAND:
+            band.append(item)
+        elif r[5] > 0.5:
+            high.append(item)
+        else:
+            below.append(item)
+    print("✅ P165 = positional。其余 %d 批分三类：" % (len(rows) - 1))
+    print("   ① acc_mean 明显高于 0.5（%d 批）：%s" % (len(high), high or "无"))
+    print("   ② acc_mean 落在无信息带 |acc_mean−0.5| ≤ %.2f（%d 批）：%s"
+          % (NO_INFO_BAND, len(band), band or "无"))
+    print("   ③ acc_mean 明显**低于** 0.5（%d 批）：%s ⇒ 判官更常把机稿判为更像真人，"
+          "说明该批的人类对照段有问题（窗池/配对），不是文本没差别" % (len(below), below or "无"))
+    if band:
+        print("   ⇒ 第②类只能写「该批未检出信号」，不得写「判官读出了文本」，"
               "也不得反过来说成「按位置作答」（体检未触发 ≠ 体检通过）")
+    if below:
+        print("   ⇒ 第③类的 Δ 仍是同窗配对，但**绝对 acc 不可与其他批互读**，"
+              "且该批的灵敏度须先在校准批里查")
     return 0
 
 
