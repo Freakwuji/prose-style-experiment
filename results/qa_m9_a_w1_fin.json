@@ -1,0 +1,12 @@
+{
+ "tag": "a_w1_fin",
+ "n": 120,
+ "hits": 74,
+ "strict": 0.9,
+ "blocks": {
+  "len": 100,
+  "c3": 0,
+  "o3c": 1052
+ },
+ "gate_calls": 1921
+}
