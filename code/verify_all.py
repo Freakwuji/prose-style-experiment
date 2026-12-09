@@ -48,6 +48,7 @@ STEPS = [
     ("§8 禁令", ["code/qq_claims_guard.py"], False),
     ("A线引用", ["code/qq_aline_refs.py"], False),
     ("聚合守恒", ["code/qq_agg_guard.py"], False),
+    ("主张有臂", ["code/qq_strength_guard.py"], False),
     ("文献实访", ["code/qq_refs_check.py"], True),
 ]
 
