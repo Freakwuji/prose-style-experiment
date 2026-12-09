@@ -284,3 +284,5 @@ reg 系列逐批（全表见 `results/trace_inventory.json`）：
 | 表 5 的 **2 ✅ / 13 ❌ / 5 其他** | `paper/B线/tables.md` | `code/qq_paper_tables.py` | 逐行可数；第 8 条记 ⚪ 不可判定、第 9 条记 ⛔ |
 
 - 2026-12-09（第三轮整改）：§1 贡献基数与引用、英文摘要重写（249 词/空格分词）、§9 精度限定、rebuttal R2/R3/R4/R9/R15、两页摘要元信息与 P165 口径、Zenodo 合法字段 + deposit payload、附录文件名、§7.1 时间戳与指纹措辞、待批清单门控阈值 —— 全部不改任何效应量与 CI，只改对外表述与包装；对应断言见 `code/qq_paper_struct_check.py` S11–S15 与 `code/check_paper.py [7]`。
+
+- 2026-12-09（第三轮收口）：外审双视角 **Accept**。新增 `qq_preprint_pack.py` **P8**（临时目录 rebuild 两遍后逐字节比对，封住「改生成物、被常量覆盖」这条链路）；英文摘要词数统一 248 并在 `struct_check` S15 加「自报数 == 实测」断言；`sample_sha256.json` 重新冻结 11 条（`frozen_at` 2026-12-09T09:15:25）；「11 个文件」口径三处统一。效应量、CI、表 1–5、判据台账零改动。

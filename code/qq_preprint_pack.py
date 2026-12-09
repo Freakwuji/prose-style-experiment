@@ -31,7 +31,9 @@
 """
 from __future__ import annotations
 
+import contextlib
 import hashlib
+import io
 import json
 import re
 import shutil
@@ -164,25 +166,25 @@ def deposit_payload(meta: dict) -> dict:
     return {"metadata": p}
 
 
-def build() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
+def build(out: Path = OUT) -> None:
+    out.mkdir(parents=True, exist_ok=True)
     for name, src in CONTENT.items():
         if not src.exists():
             raise SystemExit("缺源文件：" + str(src))
-        shutil.copy2(src, OUT / name)
-    old = OUT / "appendix.md"
+        shutil.copy2(src, out / name)
+    old = out / "appendix.md"
     if old.exists():
         old.unlink()
-    (OUT / "zenodo_metadata.json").write_text(
+    (out / "zenodo_metadata.json").write_text(
         json.dumps(META, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "zenodo_deposit_payload.json").write_text(
+    (out / "zenodo_deposit_payload.json").write_text(
         json.dumps(deposit_payload(META), ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "README_复现.md").write_text(README, encoding="utf-8")
+    (out / "README_复现.md").write_text(README, encoding="utf-8")
     lines = ["# 上传前必须替换（否则不要上传）", "",
              "| 占位符 | 说明 | 出现位置 |", "|---|---|---|"]
     for k, v in PLACEHOLDERS.items():
         where = []
-        scan = [f for f in sorted(OUT.iterdir()) if f.is_file()]
+        scan = [f for f in sorted(out.iterdir()) if f.is_file()]
         scan += [ROOT / "docs" / "cover-letter.md", ROOT / "docs" / "投稿清单.md",
                  PAPER / "main.md"]
         for f in scan:
@@ -190,19 +192,19 @@ def build() -> None:
                 continue
             try:
                 if k in f.read_text(encoding="utf-8"):
-                    where.append(f.name if f.parent == OUT else
+                    where.append(f.name if f.parent == out else
                                  ("docs/" + f.name if f.parent.name == "docs" else "paper/B线/" + f.name))
             except Exception:
                 pass
         lines.append("| `%s` | %s | %s |" % (k, v, "、".join(where) or "—"))
-    (OUT / "PLACEHOLDERS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (out / "PLACEHOLDERS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     checks = ["# md5 校验和（由 code/qq_preprint_pack.py 生成）", ""]
-    for f in sorted(OUT.iterdir()):
+    for f in sorted(out.iterdir()):
         if f.is_file() and f.name != "md5.txt":
             checks.append("%s  %s" % (md5(f), f.name))
-    (OUT / "md5.txt").write_text("\n".join(checks) + "\n", encoding="utf-8")
+    (out / "md5.txt").write_text("\n".join(checks) + "\n", encoding="utf-8")
     print("已生成 %s（%d 个内容文件 + metadata/payload/README/md5/PLACEHOLDERS）"
-          % (OUT, len(CONTENT)))
+          % (out, len(CONTENT)))
 
 
 def check() -> int:
@@ -293,6 +295,23 @@ def check() -> int:
         links = set(re.findall(r"\]\((appendix[^)]*\.md)\)", t))
         dead = [x for x in links if not (OUT / x).exists()]
         chk("附录链接指向包内真实文件", links and not dead, "链接 %s，死链 %s" % (sorted(links), dead))
+
+    print("\n[P8] 生成物与常量同步（防「改生成物、被 rebuild 覆盖」）")
+    import tempfile
+    gen = ["zenodo_metadata.json", "zenodo_deposit_payload.json", "README_复现.md",
+           "PLACEHOLDERS.md", "md5.txt"]
+    try:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                build(tmp)
+                build(tmp)      # 第二遍：PLACEHOLDERS 的「出现位置」列会扫到自身，需与包内同态
+            diff = [n for n in gen
+                    if not (tmp / n).exists() or (tmp / n).read_bytes() != (OUT / n).read_bytes()]
+        chk("生成物与当前常量逐字节一致", not diff, "不一致 %s" % diff)
+    except Exception as e:      # 生成失败本身也是失败
+        chk("临时目录 rebuild 成功", False, repr(e)[:80])
 
     print("\n=== 结果：%d 项失败 ===" % len(fails))
     return 0 if not fails else 1

@@ -221,6 +221,12 @@ def main() -> int:
         chk("含「请打这四处」", "请打这四处" in w)
         chk("标了 P165 不在 canonical", "唯一例外是门控批 P165" in w)
         chk("局限与 §6 十二条的对应写明", "§6 十二条的摘录" in w)
+        _am = re.search(r"\*\*Abstract\.\*\*(.*?)(?=\n\n)", _tm, re.S)
+        _em = re.search(r"英文题摘 \*\*(\d+) 词\*\*", w)
+        _real = len(_am.group(1).split()) if _am else -1
+        chk("两页自报词数 = 实测（自报数易与仪器差 1）",
+            bool(_em) and int(_em.group(1)) == _real,
+            "自报 %s / 实测 %d" % (_em.group(1) if _em else "?", _real))
 
     print("\n=== 结果：%d 项失败 ===" % len(fails))
     return 0 if not fails else 1

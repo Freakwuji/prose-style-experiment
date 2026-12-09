@@ -80,7 +80,7 @@ Single judge (`deepseek-flash`), self-preference inseparable (§6 item 1); claim
 sci-fi shorts: 8 x 2,400 = 19,200 judgments; unit = judgment, not replicate. **Main result (3 pooled
 batches, 7,200 judgments):** banning metaphor with its bundled rewrites raises detection accuracy by **+0.0911**
 (item-cluster +0.0633 to +0.1200; two-way +0.0563 to +0.1308), family-level signs consistent under both authors —
-fixed stimuli, not replicate. Length-matched removal alone gives +0.0350 (5/6; +0.0092 to +0.0608; +0.0025 to
+fixed stimuli, not replicates. Length-matched removal alone gives +0.0350 (5/6; +0.0092 to +0.0608; +0.0025 to
 +0.0667), lower bound 0.0025 from zero; no equal-strength arm leaves the remainder unattributable — we do not
 decompose. Adding metaphor back, length held: -0.0175, intervals spanning zero, orders of opposite sign — **no
 detected effect, not no effect**. Unregulated, both additions are negative, both intervals excluding zero
