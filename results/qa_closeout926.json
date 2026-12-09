@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=596 uniq=596"
+   "detail": "rows=597 uniq=597"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=596"
+   "detail": "max=597"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "596/596"
+   "detail": "597/597"
   },
   {
    "name": "① 9 格齐",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 596 行"
+   "detail": "主表 597 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 288, '工程': 80, '边界': 232}"
+   "detail": "{'统计': 288, '工程': 81, '边界': 232}"
   },
   {
    "name": "④ 主表每行有证据",
@@ -90,7 +90,7 @@
   {
    "name": "纪律：本会话写入范围内无未推送提交",
    "ok": true,
-   "detail": "origin/main..HEAD = 2；未推送提交 2 个（属他人范围 2）：['5cbf99a3e 第 19 道闸「插删自查」+ 三处硬', '0e5a078ef C1 跑完并结算：Δ −0.0024']"
+   "detail": "origin/main..HEAD = 1；未推送提交 1 个（属他人范围 1）：['341b36b8b 483b 校准批：预注册冻结 + 三']"
   }
  ],
  "fail": 0
