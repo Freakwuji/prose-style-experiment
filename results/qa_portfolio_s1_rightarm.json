@@ -1,0 +1,84 @@
+{
+ "A: w1_fin+dose11": {
+  "arms": [
+   "a_w1_fin",
+   "a_s1_dose11"
+  ],
+  "src": {
+   "a_w1_fin": 12,
+   "a_s1_dose11": 18
+  },
+  "mu": 773.2,
+  "strict": 0.867,
+  "win": 0.333,
+  "sw": 0.3
+ },
+ "B: A+soft_g12": {
+  "arms": [
+   "a_w1_fin",
+   "a_s1_dose11",
+   "a_s1soft_g12"
+  ],
+  "src": {
+   "a_w1_fin": 8,
+   "a_s1_dose11": 16,
+   "a_s1soft_g12": 6
+  },
+  "mu": 771.4,
+  "strict": 0.8,
+  "win": 0.4,
+  "sw": 0.333
+ },
+ "C: A+soft_g12+soft_w20": {
+  "arms": [
+   "a_w1_fin",
+   "a_s1_dose11",
+   "a_s1soft_g12",
+   "a_s1soft_w20"
+  ],
+  "src": {
+   "a_w1_fin": 7,
+   "a_s1_dose11": 16,
+   "a_s1soft_g12": 3,
+   "a_s1soft_w20": 5
+  },
+  "mu": 772.8,
+  "strict": 0.767,
+  "win": 0.433,
+  "sw": 0.367
+ },
+ "D: A+pairglue": {
+  "arms": [
+   "a_w1_fin",
+   "a_s1_dose11",
+   "a_pairglue"
+  ],
+  "src": {
+   "a_w1_fin": 9,
+   "a_s1_dose11": 12,
+   "a_pairglue": 9
+  },
+  "mu": 787.8,
+  "strict": 0.7,
+  "win": 0.4,
+  "sw": 0.3
+ },
+ "E: A+soft_g12+pairglue": {
+  "arms": [
+   "a_w1_fin",
+   "a_s1_dose11",
+   "a_s1soft_g12",
+   "a_pairglue"
+  ],
+  "src": {
+   "a_w1_fin": 7,
+   "a_s1_dose11": 11,
+   "a_s1soft_g12": 5,
+   "a_pairglue": 7
+  },
+  "mu": 779.4,
+  "strict": 0.667,
+  "win": 0.467,
+  "sw": 0.333
+ }
+}
