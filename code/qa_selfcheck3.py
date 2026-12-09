@@ -83,7 +83,7 @@ def main() -> int:
     ap.add_argument("--rounds", type=int, default=2)
     ap.add_argument("--workers", type=int, default=3)
     a = ap.parse_args()
-    out = os.path.join(POOL, "a_s4_sent%d" % a.target)
+    out = os.path.join(POOL, "a_s%d_sent%d" % (a.scene, a.target))
     os.makedirs(out, exist_ok=True)
 
     cur = {}
@@ -117,14 +117,9 @@ def main() -> int:
 
     fin = res["steps"]["R%d" % a.rounds]
     base = res["steps"]["R0"]["win"]
-    sd_d = st.pstdev([(1.0 if gates(t)[2] else 0.0) for t in cur.values()] +
-                     [-(1.0 if x else 0.0) for x in [gates(t)[2] for t in
-                                                     [open(os.path.join(POOL, a.arm,
-                                                                        "s%dc%02d.md" % (a.scene, i)),
-                                                           encoding="utf-8-sig").read().strip()
-                                                      for i in range(1, a.n + 1)]]])
-    print("\n⇒ 落窗 %.1f%% → %.1f%%（**%+.1fpp**）｜σ 90.3 → %.1f｜|μ−786| 25.0 → %.1f"
-          % (100 * base, 100 * fin["win"], 100 * (fin["win"] - base), fin["sd"], fin["off"]))
+    print("\n⇒ 落窗 %.1f%% → %.1f%%（**%+.1fpp**）｜σ %.1f → %.1f｜|μ−786| %.1f → %.1f"
+          % (100 * base, 100 * fin["win"], 100 * (fin["win"] - base),
+             res["steps"]["R0"]["sd"], fin["sd"], res["steps"]["R0"]["off"], fin["off"]))
     res["delta_win"] = round(fin["win"] - base, 4)
     json.dump(res, open(os.path.join(ROOT, "results", "qa_selfcheck_sent%d_s%d.json" % (a.target, a.scene)),
                         "w", encoding="utf-8"), ensure_ascii=False, indent=1)
