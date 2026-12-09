@@ -48,6 +48,13 @@ def parse(row):
                   if c not in (claim, rating, ev)
                   and re.search(r"\d+\s*(篇|格|目录|次|calls|新题面)", c) and len(c) < 40), "—")
     others = [c for c in rest if c not in (claim, rating, ev, scale) and c]
+    if ev == "—":
+        # 老条目把路径写在正文里（没有反引号）：兜底抽取并补反引号
+        found = re.findall(r"(?:plans|results|code)/[A-Za-z0-9_.\-/]+", " ".join(rest))
+        found = [f.rstrip("、，。；/") for f in found]
+        uniq = list(dict.fromkeys(found))[:3]
+        if uniq:
+            ev = "、".join("`%s`" % u for u in uniq)
     return aid, claim, others, ev, rating
 
 

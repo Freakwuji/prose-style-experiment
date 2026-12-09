@@ -20,6 +20,11 @@ import sys
 ROOT = os.getcwd()
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 CELLS = ["p1m1", "p1m2", "p1m3", "p2m1", "p2m2", "p2m3", "p3m1", "p3m2", "p3m3"]
+DEFAULT_MAP = {
+    "p1m1": "a_m2p1m1_base", "p1m2": "a_m2_p1m2", "p1m3": "a_m2_p1m3",
+    "p2m1": "a_mat2_p2_s", "p2m2": "a_m2_p2m2_s", "p2m3": "a_m2_p2m3_s",
+    "p3m1": "a_m2p3m1_s", "p3m2": "a_m2_p3m2_s", "p3m3": "a_m2_p3m3_s",
+}
 
 
 def load_tag(tag):
@@ -39,10 +44,11 @@ for spec in a.cells:
     k, v = spec.split("=", 1)
     mapping[k] = v
 if a.auto or not mapping:
+    mapping = dict(DEFAULT_MAP)
     for f in glob.glob("results/qa_run912_*.json"):
         base = os.path.basename(f)[len("qa_run912_"):-len(".json")]
         for c in CELLS:
-            if c in base:
+            if c in base and c not in mapping:
                 mapping[c] = base
 
 rows = {}

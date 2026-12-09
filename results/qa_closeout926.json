@@ -1,0 +1,97 @@
+{
+ "checks": [
+  {
+   "name": "registry 无重复",
+   "ok": true,
+   "detail": "rows=568 uniq=568"
+  },
+  {
+   "name": "registry 无断号",
+   "ok": true,
+   "detail": "max=568"
+  },
+  {
+   "name": "registry 无乱码",
+   "ok": true,
+   "detail": "U+FFFD 0 处"
+  },
+  {
+   "name": "registry 每条有证据路径",
+   "ok": true,
+   "detail": "568/568"
+  },
+  {
+   "name": "① 9 格齐",
+   "ok": true,
+   "detail": "实测 9 格：p1m1,p1m2,p1m3,p2m1,p2m2,p2m3,p3m1,p3m2,p3m3"
+  },
+  {
+   "name": "① 逐格 MDE 已报",
+   "ok": true,
+   "detail": "MDE_density 行 9 条"
+  },
+  {
+   "name": "① 两因素分解已产出",
+   "ok": true,
+   "detail": [
+    "  平均材料极差 1.733 / 平均题面极差 1.742 / 交互残差 RMS 0.515"
+   ]
+  },
+  {
+   "name": "② 一键入口存在",
+   "ok": true,
+   "detail": "code/qa_run912.py"
+  },
+  {
+   "name": "② 冻结块校验器存在",
+   "ok": true,
+   "detail": "code/qa_frozen.py"
+  },
+  {
+   "name": "② 0 calls 复核可跑且读数不变",
+   "ok": true,
+   "detail": "∧ 90.0% / v8 1.7697 复现"
+  },
+  {
+   "name": "② retro:false 预注册全部有 ACK 落进报告",
+   "ok": true,
+   "detail": "配对 4 组，缺 ACK 0 组：[]"
+  },
+  {
+   "name": "③ 判官四条结论入表",
+   "ok": true,
+   "detail": "{'A564': True, 'A565': True, 'A566': True, 'A567': True}"
+  },
+  {
+   "name": "③ 判官读数落盘",
+   "ok": true,
+   "detail": "results/qa_judge923.json"
+  },
+  {
+   "name": "④ 主表编号都在 440 里",
+   "ok": true,
+   "detail": "主表 346 行"
+  },
+  {
+   "name": "④ 类型三分齐",
+   "ok": true,
+   "detail": "{'统计': 171, '工程': 46, '边界': 133}"
+  },
+  {
+   "name": "④ 主表每行有证据",
+   "ok": true,
+   "detail": "缺证据 0 行"
+  },
+  {
+   "name": "纪律：禁改文件自 12-15 起未被触碰",
+   "ok": true,
+   "detail": "命中 0 个：[]"
+  },
+  {
+   "name": "纪律：未推送为 0",
+   "ok": true,
+   "detail": "origin/main..HEAD = 0"
+  }
+ ],
+ "fail": 0
+}
