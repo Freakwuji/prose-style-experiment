@@ -60,22 +60,30 @@ def report(tag, texts):
                 o3band=round(p(8), 1))
 
 
-ap = argparse.ArgumentParser()
-ap.add_argument("--tag", default="a_mat2_p3")
-ap.add_argument("--n", type=int, default=20)
-a = ap.parse_args()
-d = os.path.join(POOL, a.tag)
-texts = []
-for k in range(1, a.n + 1):
-    f = os.path.join(d, "m%02d.md" % k)
-    f2 = os.path.join(d, "m%02d_r2.md" % k)
-    src = f2 if (os.path.exists(f2) and os.path.getsize(f2) > 100) else f
-    if not os.path.exists(src):
-        continue
-    raw = open(src, encoding="utf-8-sig").read().strip()
-    if raw:
-        texts.append(AD.pipe(raw))
-out = {a.tag: report(a.tag, texts)}
-json.dump(out, open(os.path.join(ROOT, "results", "qa_banscrub_%s.json" % a.tag), "w",
-                    encoding="utf-8"), ensure_ascii=False, indent=1)
-print("→ results/qa_banscrub_%s.json" % a.tag)
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--tag", default="a_mat2_p3")
+    ap.add_argument("--n", type=int, default=20)
+    ap.add_argument("--pref", default="m")
+    ap.add_argument("--start", type=int, default=1)
+    ap.add_argument("--suf", default="")
+    a = ap.parse_args()
+    d = os.path.join(POOL, a.tag)
+    texts = []
+    for k in range(a.start, a.start + a.n):
+        f = os.path.join(d, "%s%02d%s.md" % (a.pref, k, a.suf))
+        f2 = os.path.join(d, "%s%02d_r2.md" % (a.pref, k))
+        src = f2 if (os.path.exists(f2) and os.path.getsize(f2) > 100) else f
+        if not os.path.exists(src):
+            continue
+        raw = open(src, encoding="utf-8-sig").read().strip()
+        if raw:
+            texts.append(AD.pipe(raw))
+    out = {a.tag: report(a.tag, texts)}
+    json.dump(out, open(os.path.join(ROOT, "results", "qa_banscrub_%s.json" % a.tag), "w",
+                        encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("→ results/qa_banscrub_%s.json" % a.tag)
+
+
+if __name__ == "__main__":
+    main()
