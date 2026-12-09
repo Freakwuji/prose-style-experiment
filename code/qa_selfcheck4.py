@@ -93,14 +93,18 @@ def main() -> int:
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--extra", default="")
     ap.add_argument("--suffix", default="")
+    ap.add_argument("--start", type=int, default=1)
+    ap.add_argument("--stop", type=int, default=0)
     a = ap.parse_args()
     out = os.path.join(POOL, "a_s%d_sent%d%s" % (a.scene, a.target, a.suffix))
     os.makedirs(out, exist_ok=True)
     cur = {}
-    for i in range(1, a.n + 1):
+    stop = a.stop if a.stop else (a.start + a.n - 1)
+    for i in range(a.start, stop + 1):
         with open(os.path.join(POOL, a.arm, "s%dc%02d.md" % (a.scene, i)), encoding="utf-8-sig") as fh:
             cur[i] = fh.read().strip()
-    res = {"scene": a.scene, "arm": a.arm, "n": a.n, "target": a.target,
+    res = {"scene": a.scene, "arm": a.arm, "n": a.n, "start": a.start, "stop": stop,
+           "target": a.target,
            "extra": a.extra, "suffix": a.suffix, "steps": {}}
     print("目标 %d ｜补丁 %s ｜起稿 %s × %d\n" % (a.target, a.suffix or "（无）", a.arm, a.n))
     print("%-4s %5s |%7s |%6s |%6s |%8s |%7s |%7s |%7s" %

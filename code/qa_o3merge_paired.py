@@ -37,12 +37,19 @@ def wilson(k: int, n: int):
     return ((c - h) / d, (c + h) / d)
 
 
+import argparse
+ap = argparse.ArgumentParser()
+ap.add_argument('--suffix', default='')
+ap.add_argument('--scenes', default='1,2,3,4')
+ap.add_argument('--cap', type=int, default=44)
+ap.add_argument('--out', default='qa_o3merge_paired.json')
+_a = ap.parse_args()
 out = {}
 print("%-5s %4s |%7s |%7s |%6s |%6s |%7s |%8s |%8s" %
       ("场景", "篇", "A(基线)", "B(合并)", "b_only", "c_only", "Δpp", "精确p", "MDE≈"))
 print("-" * 74)
-for sc in (1, 2, 3, 4):
-    d = os.path.join(POOL, "a_s%d_sent880" % sc)
+for sc in [int(x) for x in _a.scenes.split(',')]:
+    d = os.path.join(POOL, "a_s%d_sent880%s" % (sc, _a.suffix))
     if not os.path.isdir(d):
         continue
     pref = "s%dc" % sc
@@ -57,7 +64,7 @@ for sc in (1, 2, 3, 4):
             continue
         a, _, _ = c3fix(trim(raw))
         ga = gates(a)["sw"]
-        t2, _, _ = merge(raw, 44)
+        t2, _, _ = merge(raw, _a.cap)
         t2, _, _ = c3fix(t2)
         gb = gates(trim(t2))["sw"]
         n += 1
@@ -76,6 +83,6 @@ for sc in (1, 2, 3, 4):
     out["s%d" % sc] = dict(n=n, A=round(pa, 4), B=round(pb, 4), b_only=b_only, c_only=c_only,
                            delta=round(pb - pa, 4), p=round(p, 5), mde=round(mde, 4),
                            approx_ci=[round(lo, 3), round(hi, 3)])
-json.dump(out, open(os.path.join(ROOT, "results", "qa_o3merge_paired.json"), "w", encoding="utf-8"),
+json.dump(out, open(os.path.join(ROOT, "results", _a.out), "w", encoding="utf-8"),
           ensure_ascii=False, indent=1)
-print("→ results/qa_o3merge_paired.json")
+print("→ results/%s" % _a.out)
