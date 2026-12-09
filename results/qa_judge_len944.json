@@ -1,0 +1,658 @@
+{
+ "mapping": {
+  "M01": {
+   "tier": "high",
+   "L": 500,
+   "len_a": 473,
+   "len_b": 493,
+   "d": 20,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M02": {
+   "tier": "high",
+   "L": 700,
+   "len_a": 698,
+   "len_b": 687,
+   "d": 11,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "B"
+  },
+  "M03": {
+   "tier": "high",
+   "L": 650,
+   "len_a": 649,
+   "len_b": 632,
+   "d": 17,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M04": {
+   "tier": "high",
+   "L": 600,
+   "len_a": 594,
+   "len_b": 580,
+   "d": 14,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "B"
+  },
+  "M05": {
+   "tier": "high",
+   "L": 450,
+   "len_a": 434,
+   "len_b": 449,
+   "d": 15,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M06": {
+   "tier": "high",
+   "L": 700,
+   "len_a": 684,
+   "len_b": 685,
+   "d": 1,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M07": {
+   "tier": "high",
+   "L": 650,
+   "len_a": 650,
+   "len_b": 641,
+   "d": 9,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M08": {
+   "tier": "high",
+   "L": 500,
+   "len_a": 492,
+   "len_b": 491,
+   "d": 1,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M09": {
+   "tier": "high",
+   "L": 600,
+   "len_a": 578,
+   "len_b": 590,
+   "d": 12,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M10": {
+   "tier": "high",
+   "L": 750,
+   "len_a": 747,
+   "len_b": 749,
+   "d": 2,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M11": {
+   "tier": "high",
+   "L": 600,
+   "len_a": 581,
+   "len_b": 600,
+   "d": 19,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  },
+  "M12": {
+   "tier": "high",
+   "L": 550,
+   "len_a": 543,
+   "len_b": 536,
+   "d": 7,
+   "nl_a": 0,
+   "nl_b": 0,
+   "human_side": "A"
+  }
+ },
+ "records": [
+  {
+   "pid": "M01",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB把表盘比作“旧册子”且重复错乱，系机器痕迹。",
+   "err": ""
+  },
+  {
+   "pid": "M01",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA中“旧册子”指代混乱重复，B文风老练自然",
+   "err": ""
+  },
+  {
+   "pid": "M02",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nB含扫描错字与九十年代科幻腔，似出自出版物。",
+   "err": ""
+  },
+  {
+   "pid": "M02",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nA有错字与老科幻腔，B工整得像AI",
+   "err": ""
+  },
+  {
+   "pid": "M03",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA含txt抓取痕迹属真实小说，B细节堆砌句式均匀似机器",
+   "err": ""
+  },
+  {
+   "pid": "M03",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB留有txt分卷标记与错字，显系真人小说文本。",
+   "err": ""
+  },
+  {
+   "pid": "M04",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\nB有“混饨”“毛骨惊然”等扫描错字，是出版物痕迹。",
+   "err": ""
+  },
+  {
+   "pid": "M04",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\nB句式雷同、动作循环、连接词机械，机器痕迹重。",
+   "err": ""
+  },
+  {
+   "pid": "M05",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB细节过度工整且“柜台人员”称谓突兀，A的笨拙更像人写。",
+   "err": ""
+  },
+  {
+   "pid": "M05",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA中“柜台人员”与“老周”称谓错乱，动作机械循环，机味重。",
+   "err": ""
+  },
+  {
+   "pid": "M06",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA含盗版站水印与自然语病，更像人类文本",
+   "err": ""
+  },
+  {
+   "pid": "M06",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB残留“下书网”盗版水印，显系已出版的人类小说。",
+   "err": ""
+  },
+  {
+   "pid": "M07",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA含“进人”“抱子”等扫描错字，显系已出版人类作品。",
+   "err": ""
+  },
+  {
+   "pid": "M07",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB带扫描错字与老派科幻的生硬感，A过于工整。",
+   "err": ""
+  },
+  {
+   "pid": "M08",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nB句句雕琢、结构刻意似模板，A杂乱自然更像人写。",
+   "err": ""
+  },
+  {
+   "pid": "M08",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nA过于工整、比喻套路化，B细节松散自然有年代感。",
+   "err": ""
+  },
+  {
+   "pid": "M09",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA有扫描错字和九十年代叙事质感，更像真人旧作。",
+   "err": ""
+  },
+  {
+   "pid": "M09",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB有时代细节与真实错漏，A动作重复、用词机械",
+   "err": ""
+  },
+  {
+   "pid": "M10",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA有真实笔误与老派科幻腔，B动作重复过于工整。",
+   "err": ""
+  },
+  {
+   "pid": "M10",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB是王晋康式老科幻，含扫描错字，人类痕迹明显",
+   "err": ""
+  },
+  {
+   "pid": "M11",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA带旧派生硬考据腔，B过于圆滑工整",
+   "err": ""
+  },
+  {
+   "pid": "M11",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB有旧科幻腔和史实小误，A手势描写太套路。",
+   "err": ""
+  },
+  {
+   "pid": "M12",
+   "model": "glm",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\nA叙事自然有出版痕迹，B节奏雷同太工整。",
+   "err": ""
+  },
+  {
+   "pid": "M12",
+   "model": "glm",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\nB出自真实小说（含OCR错字），A的重复微动作是AI典型笔法。",
+   "err": ""
+  },
+  {
+   "pid": "M01",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥”？“攥",
+   "err": ""
+  },
+  {
+   "pid": "M01",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节克制，动作心理自然。",
+   "err": ""
+  },
+  {
+   "pid": "M02",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\n细节克制，动作心理自然。",
+   "err": ""
+  },
+  {
+   "pid": "M02",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "短促的吱呀”有点怪（玻璃门轴？），但整体自然。A 的“汉字二维”“拼音文字一维”像人类科幻点子，叙述有时代感。机器生成也可能有错字？通常不会这么多错字，除非故意。人类作家片段可能来自旧书 OCR，错字多。题目可能测试识别机器生成：B 过度精致、细节密集、动作循环，像AI。A 虽粗糙但有叙事推进和设定，像人类。\n\n需要只回答 A 或 B。理由不超过20字。若选 A：理由“错字像旧作扫描，叙事有时代感",
+   "err": ""
+  },
+  {
+   "pid": "M03",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n细节克制，动作与心理更自然。",
+   "err": ""
+  },
+  {
+   "pid": "M03",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节自然，动作有层次。",
+   "err": ""
+  },
+  {
+   "pid": "M04",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\n细节克制，动作心理自然。",
+   "err": ""
+  },
+  {
+   "pid": "M04",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "A",
+   "raw": "B\n细节克制，动作心理自然。",
+   "err": ""
+  },
+  {
+   "pid": "M05",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "？用户：他攥得指节发白？原文“他攥得指节发白”？我看到“他攥得指节发白”？是“攥”？文本：他攥得指节发白？实际是“攥”？用户写“他攥得指节发白”？复制：他攥得指节发白？是“攥”？不，用户文本：“他攥得指节发白”？我看到“他攥得指节发白”？原文是“他攥得指节发白”？Wait: “他攥得指节发白”？用户：他攥得指节发白？显示“攥”？是“攥”？文本：他攥得指节发白？可能错字“攥”？用户写“攥”？“攥”是",
+   "err": ""
+  },
+  {
+   "pid": "M05",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节克制，动作有心理层次。",
+   "err": ""
+  },
+  {
+   "pid": "M06",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n细节自然，动作心理连贯。",
+   "err": ""
+  },
+  {
+   "pid": "M06",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节自然，叙事有张力。",
+   "err": ""
+  },
+  {
+   "pid": "M07",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n细节克制，动作心理自然。",
+   "err": ""
+  },
+  {
+   "pid": "M07",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节自然，动作心理有层次。",
+   "err": ""
+  },
+  {
+   "pid": "M08",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\n对话自然，细节有生活气息。",
+   "err": ""
+  },
+  {
+   "pid": "M08",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "\n考虑机器生成特征：A 有过度文学化、意象堆叠、动作反复、抽象比喻“旧时光”，但整体连贯，细节有物理逻辑。B 有对话格式混乱：没有引号，人称/名字切换“教授”“索雷尔”“江志丽”“志丽”，可能人类早期小说？B 有“NO，NO”“异乡美味”“中间商”“家产过亿”等，像人类通俗小说/报告文学。机器生成可能更平滑，不会这样有时代语病？但B也可能机器生成模仿翻译腔，且“西方化”等概念化。\n\nA 中“当铺”",
+   "err": ""
+  },
+  {
+   "pid": "M09",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "A",
+   "raw": "A\n粗糙错字与时代感更像人类。",
+   "err": ""
+  },
+  {
+   "pid": "M09",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "类一段机器。机器生成可能更平滑，A平滑；B有粗糙错误，更像人类。选B。\n\n理由不超过20字：例如“B有时代细节与粗糙笔误，更像人写。” 字数：B(1?) 中文字数？“B有时代细节与粗糙笔误，更像人写。” 约16字。可以。\n\n最终只两行：B\nB有时代细节与粗糙笔误，更像人写。\n\n确保理由不超过20字。计数：B(1)有2时3代4细5节6与7粗8糙9笔10误11，更12像13人14写15。标点不算？可以",
+   "err": ""
+  },
+  {
+   "pid": "M10",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n细节克制，动作有心理层次。",
+   "err": ""
+  },
+  {
+   "pid": "M10",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节克制，动作反复有文学质感。",
+   "err": ""
+  },
+  {
+   "pid": "M11",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n细节克制，叙事有留白。",
+   "err": ""
+  },
+  {
+   "pid": "M11",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节具体，动作留白有文学质感。",
+   "err": ""
+  },
+  {
+   "pid": "M12",
+   "model": "qwen-flash",
+   "order": "AB",
+   "rep": 0,
+   "answer": "B",
+   "side_ab": "B",
+   "raw": "B\n细节自然，动作反复有心理层次。",
+   "err": ""
+  },
+  {
+   "pid": "M12",
+   "model": "qwen-flash",
+   "order": "BA",
+   "rep": 0,
+   "answer": "A",
+   "side_ab": "B",
+   "raw": "A\n细节自然，动作心理含蓄。",
+   "err": ""
+  }
+ ],
+ "summary": {
+  "glm": {
+   "acc": 1.0,
+   "k": 24,
+   "n": 24,
+   "ci": [
+    86.2,
+    100.0
+   ],
+   "pair_acc": [
+    12,
+    12
+   ],
+   "self_agree": [
+    12,
+    12
+   ],
+   "empty": [
+    0,
+    24
+   ],
+   "empty_pct": 0.0,
+   "d942": 0.042,
+   "r2": "与排版、长度双双无关 ⇒ 写入交付能力表"
+  },
+  "qwen-flash": {
+   "acc": 0.208,
+   "k": 5,
+   "n": 24,
+   "ci": [
+    9.2,
+    40.5
+   ],
+   "pair_acc": [
+    5,
+    12
+   ],
+   "self_agree": [
+    7,
+    12
+   ],
+   "empty": [
+    0,
+    24
+   ],
+   "empty_pct": 0.0,
+   "d942": -0.084,
+   "r2": "系统性反向（不得翻转）"
+  }
+ },
+ "tag": "a_m2_p1m2",
+ "pairs": 12
+}
