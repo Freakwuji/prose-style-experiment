@@ -56,3 +56,11 @@ Desktop.ini
 
 # 池生成日志
 /results/_pool_gen.log
+
+# ---- 不入库：agent 与临时产物（2026-12-09；只忽略、不删除，磁盘上原样保留） ----
+/_agent/
+/.tmp_b2/
+/_scratch_lk1/
+/results/_*.log
+/results/_featcache/
+/results/_fm3/
