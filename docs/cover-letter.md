@@ -25,7 +25,8 @@ templates lifts accuracy from 0.6367 to **0.7683**, Δ **+0.1317** (+0.1033 to +
 This direction matches Quinn (2026) at the stock-vehicle layer; we do not claim construct equivalence.
 
 **Why it is not an incremental addition.** (i) **14 of the 20 criteria we report are pre-registered** (6 are post-hoc,
-labelled as such) and **13 of the 20 failed**, all printed with their thresholds. (ii) We publish a **judge-health diagnostic**
+labelled as such) and **13 of the 20 failed**, all printed with their thresholds — only 2 passed; the other 5 were
+undecidable, never run, hit-but-not-adopted, or not triggered. (ii) We publish a **judge-health diagnostic**
 (`code/qq_judge_health.py`) that shows the widely used "two presentation orders agree" statistic is an *identity*
 in this design and therefore cannot be evidence; on that basis our second judge is reported as **undecidable rather
 than null**. (iii) We ship the **per-judgment raw records** (19,200 + 1,080 calls) so every Δ and both

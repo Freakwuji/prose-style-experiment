@@ -77,18 +77,18 @@ P163 +0.1317），按绝对值这是最大的效应**；与另一窗集的主效
 
 **Abstract.** Does metaphor density (axis C) change an LLM judge's ability to tell machine from human prose?
 Single judge (`deepseek-flash`), self-preference inseparable (§6 item 1); claims are scoped to it. 2AFC on Chinese
-sci-fi shorts: 8 batches x 2,400 = 19,200 judgments; unit = judgment, not replicate. **Main result (3 pooled
+sci-fi shorts: 8 x 2,400 = 19,200 judgments; unit = judgment, not replicate. **Main result (3 pooled
 batches, 7,200 judgments):** banning metaphor with its bundled rewrites raises detection accuracy by **+0.0911**
 (item-cluster +0.0633 to +0.1200; two-way +0.0563 to +0.1308), family-level signs consistent under both authors —
-fixed stimuli, not replicates. Length-matched removal alone gives +0.0350 (5/6; +0.0092 to +0.0608; +0.0025 to
+fixed stimuli, not replicate. Length-matched removal alone gives +0.0350 (5/6; +0.0092 to +0.0608; +0.0025 to
 +0.0667), lower bound 0.0025 from zero; no equal-strength arm leaves the remainder unattributable — we do not
 decompose. Adding metaphor back, length held: -0.0175, intervals spanning zero, orders of opposite sign — **no
 detected effect, not no effect**. Unregulated, both additions are negative, both intervals excluding zero
-(-0.0425, -0.0692). A second judge failed (600 judgments, -0.0067; positional, `acc_gap` -0.2667): undecidable, not
+(-0.0425, -0.0692). A second judge failed its pre-registered gate (600 judgments, -0.0067; positional, `acc_gap` -0.2667): undecidable, not
 null; the same model gives +0.233 prompt-level. The largest within-window effect is which metaphor, not whether:
-stock-template vehicles (791 to 812 spans) lift accuracy 0.6367 to **0.7683**, delta **+0.1317** (6/6; +0.1033 to
+stock-template vehicles (spans 791–812) lift accuracy 0.6367 to **0.7683**, delta **+0.1317** (6/6; +0.1033 to
 +0.1608; +0.0883 to +0.1767) — point-estimate ranking only; two-way half-width 0.0373 > 0.03. The substitution cut
-semantic fit (unmeasured here) and moves C and C2: the ceiling is "effect of stock-phrase vehicles", not "causal
+semantic fit (unmeasured) and moves C and C2: the ceiling is "effect of stock-phrase vehicles", not "causal
 effect of support structure". The direction matches Quinn (2026) only at the stock-vehicle layer — he annotates
 support networks, we count cross-item vehicle repetition; construct equivalence is untested.
 
@@ -912,10 +912,9 @@ python -X utf8 code/check_paper.py                                   # 对账（
   「两半差 ÷ 2」会差一点：P162 的两半是取整值 +0.007 / −0.042，其差 0.049、除 2 得 0.0245，
   而未取整的四格表给出 **+0.0242**。以 `+0.0242` 为准。
 
-⚠️ **复现边界**：人类原文不再分发（只有 `results/sample_sha256.json` 的 11 个文件指纹与派生特征），
-第三方要**复算人类侧七轴**须自备同一批语料；机器侧文本与提示词可复现。
+⚠️ **复现边界**：人类原文不再分发——人类侧只发七轴派生特征（`results/pool_n19/`）；`results/sample_sha256.json` 的 11 个文件**不含人类片段**（见 §7.1），第三方要**复算人类侧七轴**须自备同一批语料；机器侧文本与提示词可复现。
 
-样本指纹：`results/sample_sha256.json`；台账：`results/results.json` 的 `batches` 段；
+结果文件指纹：`results/sample_sha256.json`；台账：`results/results.json` 的 `batches` 段；
 数字溯源表：`docs/trace.md` 阶段 III。
 
 ---

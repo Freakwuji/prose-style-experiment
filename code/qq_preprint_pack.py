@@ -116,7 +116,7 @@ python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在
 | `tables.md` | 表 1–5 | **是**（`code/qq_paper_tables.py`，禁手改） |
 | `appendix_p163_replacements.md` | P163 附录：全 120 篇逐篇表 + 改写项频次表 + 口径警告 | **是**（`code/qq_p163_examples.py`） |
 | `fig1_forest.png` / `.txt` | 主图与其数值 | **是**（`code/qq_fig_forest.py`） |
-| `zenodo_metadata.json` | 著录项（人读版，含判据要求的全部字段） | **是**（`code/qq_preprint_pack.py`） |
+| `zenodo_metadata.json` | 著录项（人读版，含判据要求的全部字段；**上传请用下一行 payload**） | **是**（`code/qq_preprint_pack.py`） |
 | `zenodo_deposit_payload.json` | 上传用 payload（纯 Zenodo 合法字段） | **是** |
 | `md5.txt` | 上面每个内容文件的校验和 | **是** |
 | `PLACEHOLDERS.md` | 上传前必须替换的占位符 | **是** |
@@ -130,8 +130,8 @@ python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在
 
 ## 不随包分发的东西
 
-人类参照片段因版权**不再分发原文**，只发派生量与结果文件指纹（`results/sample_sha256.json`，
-11 个结果文件的 SHA-256 前 16 位，以文件内 `frozen_at` 为准）。若需核对特定条目，可在同版本文本上
+人类参照片段因版权**不再分发原文**，只发派生量与文件指纹（`results/sample_sha256.json`，
+11 个文件的 SHA-256 前 16 位 = 10 个 `results/*.json` + `docs/literature.json`，以文件内 `frozen_at` 为准）。若需核对特定条目，可在同版本文本上
 复算七轴指纹后比对。
 
 ## 边界（读之前先看）
@@ -139,7 +139,7 @@ python -X utf8 code/check_paper.py              # 3) 正文每个数字须能在
 单判官（`deepseek-flash`）；无跨判官稳健性；**无等强度对照臂** ⇒ C 的独立贡献不可识别；
 最强臂（P163）是**复合操纵**（喻体通用化 ＋ 不可分离的语义贴切度下降）⇒ 只写「套话化喻体的效应」。
 正文 §6 有 **12 条**局限、§8 是「能主张/不能主张」逐条；`docs/外审摘要-两页.md` 的八条是这 12 条的摘录
-（未摘 §6-2 非单轴、§6-7 剂量率、§6-11 三批无具名预注册、§6-12 2AFC 边界）。
+（§6-1 已在正文 §6 第 1 条与前言带过、不重复列；未单列 §6-2 非单轴、§6-7 剂量率、§6-12 2AFC 边界）。
 正文里 `../plans/480b-…md` 的链接指向仓库 `plans/`（本包不含），离线读时请按 README 顶部地址取仓库。
 """
 
