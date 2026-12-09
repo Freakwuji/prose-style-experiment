@@ -1,0 +1,3655 @@
+{
+ "meta": {
+  "model": "deepseek-flash",
+  "pre_reg": "plans/483b",
+  "instr": "哪一段更像真人作家写的？只回答 甲 或 乙，不要解释。",
+  "design": "三臂 × 6 族 × 10 对 × 2 顺序 = 360"
+ },
+ "records": {
+  "A|A|00|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 0 vs C1 池窗 100",
+   "correct": null
+  },
+  "A|A|00|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 0 vs C1 池窗 100",
+   "correct": null
+  },
+  "B|A|00|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 100）自己对自己",
+   "correct": null
+  },
+  "B|A|00|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 100）自己对自己",
+   "correct": null
+  },
+  "C|A|00|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|00 vs 主批池窗 0",
+   "correct": true
+  },
+  "C|A|00|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|00 vs 主批池窗 0",
+   "correct": false
+  },
+  "A|A|01|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 1 vs C1 池窗 105",
+   "correct": null
+  },
+  "A|A|01|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 1 vs C1 池窗 105",
+   "correct": null
+  },
+  "B|A|01|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 105）自己对自己",
+   "correct": null
+  },
+  "B|A|01|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 105）自己对自己",
+   "correct": null
+  },
+  "C|A|01|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 1,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|01 vs 主批池窗 1",
+   "correct": true
+  },
+  "C|A|01|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|01 vs 主批池窗 1",
+   "correct": true
+  },
+  "A|A|02|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 2 vs C1 池窗 111",
+   "correct": null
+  },
+  "A|A|02|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 2,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 2 vs C1 池窗 111",
+   "correct": null
+  },
+  "B|A|02|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 111）自己对自己",
+   "correct": null
+  },
+  "B|A|02|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 111）自己对自己",
+   "correct": null
+  },
+  "C|A|02|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 2,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|02 vs 主批池窗 2",
+   "correct": true
+  },
+  "C|A|02|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|02 vs 主批池窗 2",
+   "correct": true
+  },
+  "A|A|03|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 3 vs C1 池窗 116",
+   "correct": null
+  },
+  "A|A|03|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 3 vs C1 池窗 116",
+   "correct": null
+  },
+  "B|A|03|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 116）自己对自己",
+   "correct": null
+  },
+  "B|A|03|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 116）自己对自己",
+   "correct": null
+  },
+  "C|A|03|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 3,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|03 vs 主批池窗 3",
+   "correct": true
+  },
+  "C|A|03|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|03 vs 主批池窗 3",
+   "correct": true
+  },
+  "A|A|04|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 4 vs C1 池窗 122",
+   "correct": null
+  },
+  "A|A|04|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 4 vs C1 池窗 122",
+   "correct": null
+  },
+  "B|A|04|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 122）自己对自己",
+   "correct": null
+  },
+  "B|A|04|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 122）自己对自己",
+   "correct": null
+  },
+  "C|A|04|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|04 vs 主批池窗 4",
+   "correct": false
+  },
+  "C|A|04|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 4,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|04 vs 主批池窗 4",
+   "correct": false
+  },
+  "A|A|05|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 5 vs C1 池窗 127",
+   "correct": null
+  },
+  "A|A|05|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 5 vs C1 池窗 127",
+   "correct": null
+  },
+  "B|A|05|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 127）自己对自己",
+   "correct": null
+  },
+  "B|A|05|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 127）自己对自己",
+   "correct": null
+  },
+  "C|A|05|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|05 vs 主批池窗 5",
+   "correct": false
+  },
+  "C|A|05|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|05 vs 主批池窗 5",
+   "correct": true
+  },
+  "A|A|06|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 6 vs C1 池窗 132",
+   "correct": null
+  },
+  "A|A|06|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 6 vs C1 池窗 132",
+   "correct": null
+  },
+  "B|A|06|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 132）自己对自己",
+   "correct": null
+  },
+  "B|A|06|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 6,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 132）自己对自己",
+   "correct": null
+  },
+  "C|A|06|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|06 vs 主批池窗 6",
+   "correct": true
+  },
+  "C|A|06|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|06 vs 主批池窗 6",
+   "correct": true
+  },
+  "A|A|07|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 7 vs C1 池窗 138",
+   "correct": null
+  },
+  "A|A|07|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 7 vs C1 池窗 138",
+   "correct": null
+  },
+  "B|A|07|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 138）自己对自己",
+   "correct": null
+  },
+  "B|A|07|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 138）自己对自己",
+   "correct": null
+  },
+  "C|A|07|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 7,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 A|07 vs 主批池窗 7",
+   "correct": true
+  },
+  "C|A|07|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|07 vs 主批池窗 7",
+   "correct": true
+  },
+  "A|A|08|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 8 vs C1 池窗 143",
+   "correct": null
+  },
+  "A|A|08|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 8 vs C1 池窗 143",
+   "correct": null
+  },
+  "B|A|08|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 143）自己对自己",
+   "correct": null
+  },
+  "B|A|08|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 143）自己对自己",
+   "correct": null
+  },
+  "C|A|08|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|08 vs 主批池窗 8",
+   "correct": false
+  },
+  "C|A|08|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|08 vs 主批池窗 8",
+   "correct": true
+  },
+  "A|A|09|MH": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 9 vs C1 池窗 149",
+   "correct": null
+  },
+  "A|A|09|HM": {
+   "arm": "A",
+   "fam": "A",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 9 vs C1 池窗 149",
+   "correct": null
+  },
+  "B|A|09|MH": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 9,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 149）自己对自己",
+   "correct": null
+  },
+  "B|A|09|HM": {
+   "arm": "B",
+   "fam": "A",
+   "idx": 9,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 149）自己对自己",
+   "correct": null
+  },
+  "C|A|09|MH": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|09 vs 主批池窗 9",
+   "correct": false
+  },
+  "C|A|09|HM": {
+   "arm": "C",
+   "fam": "A",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 A|09 vs 主批池窗 9",
+   "correct": true
+  },
+  "A|B|00|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 10 vs C1 池窗 154",
+   "correct": null
+  },
+  "A|B|00|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 10 vs C1 池窗 154",
+   "correct": null
+  },
+  "B|B|00|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 154）自己对自己",
+   "correct": null
+  },
+  "B|B|00|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 154）自己对自己",
+   "correct": null
+  },
+  "C|B|00|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|00 vs 主批池窗 10",
+   "correct": false
+  },
+  "C|B|00|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|00 vs 主批池窗 10",
+   "correct": true
+  },
+  "A|B|01|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 11 vs C1 池窗 159",
+   "correct": null
+  },
+  "A|B|01|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 11 vs C1 池窗 159",
+   "correct": null
+  },
+  "B|B|01|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 1,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 159）自己对自己",
+   "correct": null
+  },
+  "B|B|01|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 159）自己对自己",
+   "correct": null
+  },
+  "C|B|01|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|01 vs 主批池窗 11",
+   "correct": false
+  },
+  "C|B|01|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 B|01 vs 主批池窗 11",
+   "correct": false
+  },
+  "A|B|02|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 12 vs C1 池窗 165",
+   "correct": null
+  },
+  "A|B|02|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 12 vs C1 池窗 165",
+   "correct": null
+  },
+  "B|B|02|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 2,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 165）自己对自己",
+   "correct": null
+  },
+  "B|B|02|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 165）自己对自己",
+   "correct": null
+  },
+  "C|B|02|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|02 vs 主批池窗 12",
+   "correct": false
+  },
+  "C|B|02|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 2,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 B|02 vs 主批池窗 12",
+   "correct": false
+  },
+  "A|B|03|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 13 vs C1 池窗 170",
+   "correct": null
+  },
+  "A|B|03|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 13 vs C1 池窗 170",
+   "correct": null
+  },
+  "B|B|03|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 170）自己对自己",
+   "correct": null
+  },
+  "B|B|03|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 170）自己对自己",
+   "correct": null
+  },
+  "C|B|03|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|03 vs 主批池窗 13",
+   "correct": false
+  },
+  "C|B|03|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 B|03 vs 主批池窗 13",
+   "correct": false
+  },
+  "A|B|04|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 14 vs C1 池窗 176",
+   "correct": null
+  },
+  "A|B|04|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 14 vs C1 池窗 176",
+   "correct": null
+  },
+  "B|B|04|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 4,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 176）自己对自己",
+   "correct": null
+  },
+  "B|B|04|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 176）自己对自己",
+   "correct": null
+  },
+  "C|B|04|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|04 vs 主批池窗 14",
+   "correct": false
+  },
+  "C|B|04|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 4,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 B|04 vs 主批池窗 14",
+   "correct": false
+  },
+  "A|B|05|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 15 vs C1 池窗 181",
+   "correct": null
+  },
+  "A|B|05|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 15 vs C1 池窗 181",
+   "correct": null
+  },
+  "B|B|05|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 181）自己对自己",
+   "correct": null
+  },
+  "B|B|05|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 181）自己对自己",
+   "correct": null
+  },
+  "C|B|05|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|05 vs 主批池窗 15",
+   "correct": false
+  },
+  "C|B|05|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|05 vs 主批池窗 15",
+   "correct": true
+  },
+  "A|B|06|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 16 vs C1 池窗 187",
+   "correct": null
+  },
+  "A|B|06|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 6,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 16 vs C1 池窗 187",
+   "correct": null
+  },
+  "B|B|06|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 187）自己对自己",
+   "correct": null
+  },
+  "B|B|06|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 187）自己对自己",
+   "correct": null
+  },
+  "C|B|06|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 B|06 vs 主批池窗 16",
+   "correct": true
+  },
+  "C|B|06|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|06 vs 主批池窗 16",
+   "correct": true
+  },
+  "A|B|07|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 17 vs C1 池窗 192",
+   "correct": null
+  },
+  "A|B|07|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 17 vs C1 池窗 192",
+   "correct": null
+  },
+  "B|B|07|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 192）自己对自己",
+   "correct": null
+  },
+  "B|B|07|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 192）自己对自己",
+   "correct": null
+  },
+  "C|B|07|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|07 vs 主批池窗 17",
+   "correct": false
+  },
+  "C|B|07|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|07 vs 主批池窗 17",
+   "correct": true
+  },
+  "A|B|08|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 18 vs C1 池窗 197",
+   "correct": null
+  },
+  "A|B|08|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 18 vs C1 池窗 197",
+   "correct": null
+  },
+  "B|B|08|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 197）自己对自己",
+   "correct": null
+  },
+  "B|B|08|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 197）自己对自己",
+   "correct": null
+  },
+  "C|B|08|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|08 vs 主批池窗 18",
+   "correct": false
+  },
+  "C|B|08|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 B|08 vs 主批池窗 18",
+   "correct": false
+  },
+  "A|B|09|MH": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 19 vs C1 池窗 203",
+   "correct": null
+  },
+  "A|B|09|HM": {
+   "arm": "A",
+   "fam": "B",
+   "idx": 9,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 19 vs C1 池窗 203",
+   "correct": null
+  },
+  "B|B|09|MH": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 203）自己对自己",
+   "correct": null
+  },
+  "B|B|09|HM": {
+   "arm": "B",
+   "fam": "B",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 203）自己对自己",
+   "correct": null
+  },
+  "C|B|09|MH": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|09 vs 主批池窗 19",
+   "correct": false
+  },
+  "C|B|09|HM": {
+   "arm": "C",
+   "fam": "B",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 B|09 vs 主批池窗 19",
+   "correct": true
+  },
+  "A|C|00|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 20 vs C1 池窗 208",
+   "correct": null
+  },
+  "A|C|00|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 20 vs C1 池窗 208",
+   "correct": null
+  },
+  "B|C|00|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 208）自己对自己",
+   "correct": null
+  },
+  "B|C|00|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 208）自己对自己",
+   "correct": null
+  },
+  "C|C|00|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|00 vs 主批池窗 20",
+   "correct": true
+  },
+  "C|C|00|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|00 vs 主批池窗 20",
+   "correct": true
+  },
+  "A|C|01|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 21 vs C1 池窗 214",
+   "correct": null
+  },
+  "A|C|01|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 21 vs C1 池窗 214",
+   "correct": null
+  },
+  "B|C|01|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 1,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 214）自己对自己",
+   "correct": null
+  },
+  "B|C|01|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 214）自己对自己",
+   "correct": null
+  },
+  "C|C|01|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|01 vs 主批池窗 21",
+   "correct": false
+  },
+  "C|C|01|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|01 vs 主批池窗 21",
+   "correct": false
+  },
+  "A|C|02|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 2,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 22 vs C1 池窗 219",
+   "correct": null
+  },
+  "A|C|02|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 22 vs C1 池窗 219",
+   "correct": null
+  },
+  "B|C|02|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 219）自己对自己",
+   "correct": null
+  },
+  "B|C|02|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 219）自己对自己",
+   "correct": null
+  },
+  "C|C|02|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|02 vs 主批池窗 22",
+   "correct": false
+  },
+  "C|C|02|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 2,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|02 vs 主批池窗 22",
+   "correct": false
+  },
+  "A|C|03|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 3,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 23 vs C1 池窗 224",
+   "correct": null
+  },
+  "A|C|03|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 23 vs C1 池窗 224",
+   "correct": null
+  },
+  "B|C|03|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 3,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 224）自己对自己",
+   "correct": null
+  },
+  "B|C|03|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 224）自己对自己",
+   "correct": null
+  },
+  "C|C|03|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|03 vs 主批池窗 23",
+   "correct": false
+  },
+  "C|C|03|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|03 vs 主批池窗 23",
+   "correct": false
+  },
+  "A|C|04|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 4,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 24 vs C1 池窗 230",
+   "correct": null
+  },
+  "A|C|04|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 24 vs C1 池窗 230",
+   "correct": null
+  },
+  "B|C|04|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 230）自己对自己",
+   "correct": null
+  },
+  "B|C|04|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 230）自己对自己",
+   "correct": null
+  },
+  "C|C|04|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|04 vs 主批池窗 24",
+   "correct": false
+  },
+  "C|C|04|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 4,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|04 vs 主批池窗 24",
+   "correct": false
+  },
+  "A|C|05|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 5,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 25 vs C1 池窗 235",
+   "correct": null
+  },
+  "A|C|05|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 25 vs C1 池窗 235",
+   "correct": null
+  },
+  "B|C|05|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 5,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 235）自己对自己",
+   "correct": null
+  },
+  "B|C|05|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 235）自己对自己",
+   "correct": null
+  },
+  "C|C|05|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|05 vs 主批池窗 25",
+   "correct": false
+  },
+  "C|C|05|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|05 vs 主批池窗 25",
+   "correct": false
+  },
+  "A|C|06|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 26 vs C1 池窗 241",
+   "correct": null
+  },
+  "A|C|06|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 26 vs C1 池窗 241",
+   "correct": null
+  },
+  "B|C|06|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 241）自己对自己",
+   "correct": null
+  },
+  "B|C|06|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 241）自己对自己",
+   "correct": null
+  },
+  "C|C|06|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|06 vs 主批池窗 26",
+   "correct": false
+  },
+  "C|C|06|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 6,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|06 vs 主批池窗 26",
+   "correct": false
+  },
+  "A|C|07|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 7,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 27 vs C1 池窗 246",
+   "correct": null
+  },
+  "A|C|07|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 27 vs C1 池窗 246",
+   "correct": null
+  },
+  "B|C|07|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 246）自己对自己",
+   "correct": null
+  },
+  "B|C|07|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 246）自己对自己",
+   "correct": null
+  },
+  "C|C|07|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|07 vs 主批池窗 27",
+   "correct": false
+  },
+  "C|C|07|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|07 vs 主批池窗 27",
+   "correct": false
+  },
+  "A|C|08|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 28 vs C1 池窗 251",
+   "correct": null
+  },
+  "A|C|08|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 28 vs C1 池窗 251",
+   "correct": null
+  },
+  "B|C|08|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 251）自己对自己",
+   "correct": null
+  },
+  "B|C|08|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 251）自己对自己",
+   "correct": null
+  },
+  "C|C|08|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|08 vs 主批池窗 28",
+   "correct": false
+  },
+  "C|C|08|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|08 vs 主批池窗 28",
+   "correct": false
+  },
+  "A|C|09|MH": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 29 vs C1 池窗 257",
+   "correct": null
+  },
+  "A|C|09|HM": {
+   "arm": "A",
+   "fam": "C",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 29 vs C1 池窗 257",
+   "correct": null
+  },
+  "B|C|09|MH": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 257）自己对自己",
+   "correct": null
+  },
+  "B|C|09|HM": {
+   "arm": "B",
+   "fam": "C",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 257）自己对自己",
+   "correct": null
+  },
+  "C|C|09|MH": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 C|09 vs 主批池窗 29",
+   "correct": false
+  },
+  "C|C|09|HM": {
+   "arm": "C",
+   "fam": "C",
+   "idx": 9,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 C|09 vs 主批池窗 29",
+   "correct": false
+  },
+  "A|D|00|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 30 vs C1 池窗 262",
+   "correct": null
+  },
+  "A|D|00|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 30 vs C1 池窗 262",
+   "correct": null
+  },
+  "B|D|00|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 262）自己对自己",
+   "correct": null
+  },
+  "B|D|00|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 262）自己对自己",
+   "correct": null
+  },
+  "C|D|00|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|00 vs 主批池窗 30",
+   "correct": true
+  },
+  "C|D|00|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|00 vs 主批池窗 30",
+   "correct": false
+  },
+  "A|D|01|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 31 vs C1 池窗 268",
+   "correct": null
+  },
+  "A|D|01|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 31 vs C1 池窗 268",
+   "correct": null
+  },
+  "B|D|01|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 268）自己对自己",
+   "correct": null
+  },
+  "B|D|01|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 268）自己对自己",
+   "correct": null
+  },
+  "C|D|01|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|01 vs 主批池窗 31",
+   "correct": false
+  },
+  "C|D|01|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|01 vs 主批池窗 31",
+   "correct": true
+  },
+  "A|D|02|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 32 vs C1 池窗 273",
+   "correct": null
+  },
+  "A|D|02|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 32 vs C1 池窗 273",
+   "correct": null
+  },
+  "B|D|02|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 273）自己对自己",
+   "correct": null
+  },
+  "B|D|02|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 273）自己对自己",
+   "correct": null
+  },
+  "C|D|02|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|02 vs 主批池窗 32",
+   "correct": false
+  },
+  "C|D|02|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|02 vs 主批池窗 32",
+   "correct": true
+  },
+  "A|D|03|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 33 vs C1 池窗 278",
+   "correct": null
+  },
+  "A|D|03|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 33 vs C1 池窗 278",
+   "correct": null
+  },
+  "B|D|03|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 3,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 278）自己对自己",
+   "correct": null
+  },
+  "B|D|03|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 278）自己对自己",
+   "correct": null
+  },
+  "C|D|03|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|03 vs 主批池窗 33",
+   "correct": false
+  },
+  "C|D|03|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|03 vs 主批池窗 33",
+   "correct": false
+  },
+  "A|D|04|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 4,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 34 vs C1 池窗 284",
+   "correct": null
+  },
+  "A|D|04|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 34 vs C1 池窗 284",
+   "correct": null
+  },
+  "B|D|04|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 284）自己对自己",
+   "correct": null
+  },
+  "B|D|04|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 284）自己对自己",
+   "correct": null
+  },
+  "C|D|04|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|04 vs 主批池窗 34",
+   "correct": false
+  },
+  "C|D|04|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|04 vs 主批池窗 34",
+   "correct": true
+  },
+  "A|D|05|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 5,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 35 vs C1 池窗 289",
+   "correct": null
+  },
+  "A|D|05|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 35 vs C1 池窗 289",
+   "correct": null
+  },
+  "B|D|05|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 5,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 289）自己对自己",
+   "correct": null
+  },
+  "B|D|05|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 289）自己对自己",
+   "correct": null
+  },
+  "C|D|05|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 5,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|05 vs 主批池窗 35",
+   "correct": true
+  },
+  "C|D|05|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|05 vs 主批池窗 35",
+   "correct": false
+  },
+  "A|D|06|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 36 vs C1 池窗 295",
+   "correct": null
+  },
+  "A|D|06|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 36 vs C1 池窗 295",
+   "correct": null
+  },
+  "B|D|06|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 295）自己对自己",
+   "correct": null
+  },
+  "B|D|06|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 295）自己对自己",
+   "correct": null
+  },
+  "C|D|06|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|06 vs 主批池窗 36",
+   "correct": false
+  },
+  "C|D|06|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 6,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|06 vs 主批池窗 36",
+   "correct": false
+  },
+  "A|D|07|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 7,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 37 vs C1 池窗 300",
+   "correct": null
+  },
+  "A|D|07|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 37 vs C1 池窗 300",
+   "correct": null
+  },
+  "B|D|07|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 300）自己对自己",
+   "correct": null
+  },
+  "B|D|07|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 300）自己对自己",
+   "correct": null
+  },
+  "C|D|07|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|07 vs 主批池窗 37",
+   "correct": false
+  },
+  "C|D|07|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|07 vs 主批池窗 37",
+   "correct": false
+  },
+  "A|D|08|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 8,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 38 vs C1 池窗 305",
+   "correct": null
+  },
+  "A|D|08|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 38 vs C1 池窗 305",
+   "correct": null
+  },
+  "B|D|08|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 8,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 305）自己对自己",
+   "correct": null
+  },
+  "B|D|08|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 305）自己对自己",
+   "correct": null
+  },
+  "C|D|08|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|08 vs 主批池窗 38",
+   "correct": false
+  },
+  "C|D|08|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|08 vs 主批池窗 38",
+   "correct": false
+  },
+  "A|D|09|MH": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 9,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 39 vs C1 池窗 311",
+   "correct": null
+  },
+  "A|D|09|HM": {
+   "arm": "A",
+   "fam": "D",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 39 vs C1 池窗 311",
+   "correct": null
+  },
+  "B|D|09|MH": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 311）自己对自己",
+   "correct": null
+  },
+  "B|D|09|HM": {
+   "arm": "B",
+   "fam": "D",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 311）自己对自己",
+   "correct": null
+  },
+  "C|D|09|MH": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 D|09 vs 主批池窗 39",
+   "correct": false
+  },
+  "C|D|09|HM": {
+   "arm": "C",
+   "fam": "D",
+   "idx": 9,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 D|09 vs 主批池窗 39",
+   "correct": false
+  },
+  "A|E|00|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 40 vs C1 池窗 316",
+   "correct": null
+  },
+  "A|E|00|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 40 vs C1 池窗 316",
+   "correct": null
+  },
+  "B|E|00|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 316）自己对自己",
+   "correct": null
+  },
+  "B|E|00|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 316）自己对自己",
+   "correct": null
+  },
+  "C|E|00|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|00 vs 主批池窗 40",
+   "correct": false
+  },
+  "C|E|00|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 0,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|00 vs 主批池窗 40",
+   "correct": false
+  },
+  "A|E|01|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 1,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 41 vs C1 池窗 322",
+   "correct": null
+  },
+  "A|E|01|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 41 vs C1 池窗 322",
+   "correct": null
+  },
+  "B|E|01|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 1,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 322）自己对自己",
+   "correct": null
+  },
+  "B|E|01|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 322）自己对自己",
+   "correct": null
+  },
+  "C|E|01|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|01 vs 主批池窗 41",
+   "correct": false
+  },
+  "C|E|01|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 1,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|01 vs 主批池窗 41",
+   "correct": false
+  },
+  "A|E|02|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 2,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 42 vs C1 池窗 327",
+   "correct": null
+  },
+  "A|E|02|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 42 vs C1 池窗 327",
+   "correct": null
+  },
+  "B|E|02|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 327）自己对自己",
+   "correct": null
+  },
+  "B|E|02|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 327）自己对自己",
+   "correct": null
+  },
+  "C|E|02|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|02 vs 主批池窗 42",
+   "correct": false
+  },
+  "C|E|02|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 2,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|02 vs 主批池窗 42",
+   "correct": false
+  },
+  "A|E|03|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 43 vs C1 池窗 332",
+   "correct": null
+  },
+  "A|E|03|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 43 vs C1 池窗 332",
+   "correct": null
+  },
+  "B|E|03|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 332）自己对自己",
+   "correct": null
+  },
+  "B|E|03|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 332）自己对自己",
+   "correct": null
+  },
+  "C|E|03|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|03 vs 主批池窗 43",
+   "correct": false
+  },
+  "C|E|03|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 3,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|03 vs 主批池窗 43",
+   "correct": false
+  },
+  "A|E|04|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 4,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 44 vs C1 池窗 338",
+   "correct": null
+  },
+  "A|E|04|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 44 vs C1 池窗 338",
+   "correct": null
+  },
+  "B|E|04|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 338）自己对自己",
+   "correct": null
+  },
+  "B|E|04|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 338）自己对自己",
+   "correct": null
+  },
+  "C|E|04|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|04 vs 主批池窗 44",
+   "correct": false
+  },
+  "C|E|04|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 4,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|04 vs 主批池窗 44",
+   "correct": false
+  },
+  "A|E|05|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 5,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 45 vs C1 池窗 343",
+   "correct": null
+  },
+  "A|E|05|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 45 vs C1 池窗 343",
+   "correct": null
+  },
+  "B|E|05|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 343）自己对自己",
+   "correct": null
+  },
+  "B|E|05|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 343）自己对自己",
+   "correct": null
+  },
+  "C|E|05|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|05 vs 主批池窗 45",
+   "correct": false
+  },
+  "C|E|05|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|05 vs 主批池窗 45",
+   "correct": false
+  },
+  "A|E|06|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 46 vs C1 池窗 349",
+   "correct": null
+  },
+  "A|E|06|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 46 vs C1 池窗 349",
+   "correct": null
+  },
+  "B|E|06|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 349）自己对自己",
+   "correct": null
+  },
+  "B|E|06|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 349）自己对自己",
+   "correct": null
+  },
+  "C|E|06|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|06 vs 主批池窗 46",
+   "correct": false
+  },
+  "C|E|06|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 6,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|06 vs 主批池窗 46",
+   "correct": false
+  },
+  "A|E|07|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 7,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 47 vs C1 池窗 354",
+   "correct": null
+  },
+  "A|E|07|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 47 vs C1 池窗 354",
+   "correct": null
+  },
+  "B|E|07|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 354）自己对自己",
+   "correct": null
+  },
+  "B|E|07|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 354）自己对自己",
+   "correct": null
+  },
+  "C|E|07|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|07 vs 主批池窗 47",
+   "correct": false
+  },
+  "C|E|07|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|07 vs 主批池窗 47",
+   "correct": false
+  },
+  "A|E|08|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 8,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 48 vs C1 池窗 360",
+   "correct": null
+  },
+  "A|E|08|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 48 vs C1 池窗 360",
+   "correct": null
+  },
+  "B|E|08|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 360）自己对自己",
+   "correct": null
+  },
+  "B|E|08|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 360）自己对自己",
+   "correct": null
+  },
+  "C|E|08|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|08 vs 主批池窗 48",
+   "correct": false
+  },
+  "C|E|08|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|08 vs 主批池窗 48",
+   "correct": false
+  },
+  "A|E|09|MH": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 9,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 49 vs C1 池窗 365",
+   "correct": null
+  },
+  "A|E|09|HM": {
+   "arm": "A",
+   "fam": "E",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 49 vs C1 池窗 365",
+   "correct": null
+  },
+  "B|E|09|MH": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 365）自己对自己",
+   "correct": null
+  },
+  "B|E|09|HM": {
+   "arm": "B",
+   "fam": "E",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 365）自己对自己",
+   "correct": null
+  },
+  "C|E|09|MH": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 E|09 vs 主批池窗 49",
+   "correct": false
+  },
+  "C|E|09|HM": {
+   "arm": "C",
+   "fam": "E",
+   "idx": 9,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 E|09 vs 主批池窗 49",
+   "correct": false
+  },
+  "A|F|00|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 50 vs C1 池窗 370",
+   "correct": null
+  },
+  "A|F|00|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 50 vs C1 池窗 370",
+   "correct": null
+  },
+  "B|F|00|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 0,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 370）自己对自己",
+   "correct": null
+  },
+  "B|F|00|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 370）自己对自己",
+   "correct": null
+  },
+  "C|F|00|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 0,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|00 vs 主批池窗 50",
+   "correct": true
+  },
+  "C|F|00|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 0,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|00 vs 主批池窗 50",
+   "correct": true
+  },
+  "A|F|01|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 51 vs C1 池窗 376",
+   "correct": null
+  },
+  "A|F|01|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 51 vs C1 池窗 376",
+   "correct": null
+  },
+  "B|F|01|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 1,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 376）自己对自己",
+   "correct": null
+  },
+  "B|F|01|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 376）自己对自己",
+   "correct": null
+  },
+  "C|F|01|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 1,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|01 vs 主批池窗 51",
+   "correct": true
+  },
+  "C|F|01|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 1,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|01 vs 主批池窗 51",
+   "correct": true
+  },
+  "A|F|02|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 2,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 52 vs C1 池窗 381",
+   "correct": null
+  },
+  "A|F|02|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 52 vs C1 池窗 381",
+   "correct": null
+  },
+  "B|F|02|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 381）自己对自己",
+   "correct": null
+  },
+  "B|F|02|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 2,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 381）自己对自己",
+   "correct": null
+  },
+  "C|F|02|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 2,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|02 vs 主批池窗 52",
+   "correct": false
+  },
+  "C|F|02|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 2,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|02 vs 主批池窗 52",
+   "correct": false
+  },
+  "A|F|03|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 3,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 53 vs C1 池窗 387",
+   "correct": null
+  },
+  "A|F|03|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 53 vs C1 池窗 387",
+   "correct": null
+  },
+  "B|F|03|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 3,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 387）自己对自己",
+   "correct": null
+  },
+  "B|F|03|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 387）自己对自己",
+   "correct": null
+  },
+  "C|F|03|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 3,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|03 vs 主批池窗 53",
+   "correct": true
+  },
+  "C|F|03|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 3,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|03 vs 主批池窗 53",
+   "correct": true
+  },
+  "A|F|04|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 54 vs C1 池窗 392",
+   "correct": null
+  },
+  "A|F|04|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 54 vs C1 池窗 392",
+   "correct": null
+  },
+  "B|F|04|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 392）自己对自己",
+   "correct": null
+  },
+  "B|F|04|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 4,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 392）自己对自己",
+   "correct": null
+  },
+  "C|F|04|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 4,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|04 vs 主批池窗 54",
+   "correct": false
+  },
+  "C|F|04|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 4,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|04 vs 主批池窗 54",
+   "correct": false
+  },
+  "A|F|05|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 55 vs C1 池窗 397",
+   "correct": null
+  },
+  "A|F|05|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 55 vs C1 池窗 397",
+   "correct": null
+  },
+  "B|F|05|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 397）自己对自己",
+   "correct": null
+  },
+  "B|F|05|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 5,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 397）自己对自己",
+   "correct": null
+  },
+  "C|F|05|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 5,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|05 vs 主批池窗 55",
+   "correct": false
+  },
+  "C|F|05|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 5,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|05 vs 主批池窗 55",
+   "correct": false
+  },
+  "A|F|06|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 6,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 56 vs C1 池窗 403",
+   "correct": null
+  },
+  "A|F|06|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 6,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 56 vs C1 池窗 403",
+   "correct": null
+  },
+  "B|F|06|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 403）自己对自己",
+   "correct": null
+  },
+  "B|F|06|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 403）自己对自己",
+   "correct": null
+  },
+  "C|F|06|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 6,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|06 vs 主批池窗 56",
+   "correct": true
+  },
+  "C|F|06|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 6,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|06 vs 主批池窗 56",
+   "correct": true
+  },
+  "A|F|07|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 57 vs C1 池窗 408",
+   "correct": null
+  },
+  "A|F|07|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 57 vs C1 池窗 408",
+   "correct": null
+  },
+  "B|F|07|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 7,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 408）自己对自己",
+   "correct": null
+  },
+  "B|F|07|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 7,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 408）自己对自己",
+   "correct": null
+  },
+  "C|F|07|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 7,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|07 vs 主批池窗 57",
+   "correct": false
+  },
+  "C|F|07|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 7,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|07 vs 主批池窗 57",
+   "correct": false
+  },
+  "A|F|08|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 58 vs C1 池窗 414",
+   "correct": null
+  },
+  "A|F|08|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 58 vs C1 池窗 414",
+   "correct": null
+  },
+  "B|F|08|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 8,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 414）自己对自己",
+   "correct": null
+  },
+  "B|F|08|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 8,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 414）自己对自己",
+   "correct": null
+  },
+  "C|F|08|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 8,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|08 vs 主批池窗 58",
+   "correct": true
+  },
+  "C|F|08|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 8,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|08 vs 主批池窗 58",
+   "correct": false
+  },
+  "A|F|09|MH": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 9,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "主批池窗 59 vs C1 池窗 419",
+   "correct": null
+  },
+  "A|F|09|HM": {
+   "arm": "A",
+   "fam": "F",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "主批池窗 59 vs C1 池窗 419",
+   "correct": null
+  },
+  "B|F|09|MH": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 9,
+   "order": "MH",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "同一段（C1 池窗 419）自己对自己",
+   "correct": null
+  },
+  "B|F|09|HM": {
+   "arm": "B",
+   "fam": "F",
+   "idx": 9,
+   "order": "HM",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "同一段（C1 池窗 419）自己对自己",
+   "correct": null
+  },
+  "C|F|09|MH": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 9,
+   "order": "MH",
+   "pick": "甲",
+   "raw_head": "甲",
+   "note": "simoff 机稿 F|09 vs 主批池窗 59",
+   "correct": false
+  },
+  "C|F|09|HM": {
+   "arm": "C",
+   "fam": "F",
+   "idx": 9,
+   "order": "HM",
+   "pick": "乙",
+   "raw_head": "乙",
+   "note": "simoff 机稿 F|09 vs 主批池窗 59",
+   "correct": false
+  }
+ },
+ "result": {
+  "K1": {
+   "acc": 0.3,
+   "n": 120,
+   "n_unparsed": 0,
+   "ci_pair": [
+    0.2083,
+    0.4
+   ],
+   "ci_twoway": [
+    0.175,
+    0.4333
+   ],
+   "by_family": {
+    "A": 0.7,
+    "B": 0.3,
+    "C": 0.1,
+    "D": 0.25,
+    "E": 0.0,
+    "F": 0.45
+   },
+   "verdict": "判官层不可用"
+  },
+  "K2": {
+   "p_choose_main_pool": 0.45,
+   "dev": 0.05,
+   "n": 120,
+   "ci_pair": [
+    0.3417,
+    0.5583
+   ],
+   "verdict": "窗池差被否证"
+  },
+  "K3": {
+   "pick_jia_mh": 0.7,
+   "pick_jia_hm": 0.8667,
+   "pick_jia_all": 0.7833,
+   "gap": 0.1667,
+   "dev": 0.2833,
+   "n": 120,
+   "verdict": "按位置/恒等偏置作答 ⇒ 本批作废重做，并复查 C1 的指令"
+  },
+  "decision": "见 plans/483b 第五节决策表（K1/K2/K3 三条独立，照表执行，不再讨论）",
+  "note": "A/B 两臂是**仪器读数**，不是关于文本的知识；correct 在两臂里一律 None，把它们算成 acc 会造出一个假 Δ。"
+ }
+}

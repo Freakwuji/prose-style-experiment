@@ -107,7 +107,10 @@ def canon_plain() -> set:
     # V1 门控与剂量实测各一处
     ROOT / "results" / "qq_c1_judge.json",
     ROOT / "results" / "qq_c1_v1.json",
-    ROOT / "results" / "qq_c2_doses.json"]
+    ROOT / "results" / "qq_c2_doses.json",
+    # 483b 三臂校准批 + 时间复现探针：§6 第 13 条那两个数（0.550 同意率 / −0.417 acc 位移）的出处
+    ROOT / "results" / "qq_c1_calib.json",
+    ROOT / "results" / "qq_p161_replay.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:

@@ -1,0 +1,568 @@
+{
+ "meta": {
+  "model": "deepseek-flash",
+  "cond": "simoff",
+  "per_family": 10,
+  "pre_reg": "plans/483b 补记 ACK(3)",
+  "instr": "哪一段更像真人作家写的？只回答 甲 或 乙，不要解释。"
+ },
+ "records": {
+  "A|simoff|00|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|02|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|04|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|06|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|08|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|10|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|12|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|14|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|16|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "A"
+  },
+  "A|simoff|18|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "A"
+  },
+  "B|simoff|00|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": false,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|02|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|04|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|06|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|08|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|10|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|12|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|14|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|16|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "B"
+  },
+  "B|simoff|18|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "B"
+  },
+  "C|simoff|00|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|02|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|04|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|06|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|08|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|10|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|12|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|14|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|16|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "C|simoff|18|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "C"
+  },
+  "D|simoff|00|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|02|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|04|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|06|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|08|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|10|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|12|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|14|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|16|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "D|simoff|18|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "D"
+  },
+  "E|simoff|00|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|02|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|04|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|06|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|08|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|10|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|12|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|14|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|16|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "E|simoff|18|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "E"
+  },
+  "F|simoff|00|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|02|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|04|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "甲",
+   "raw_head": "甲",
+   "agree": true,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|06|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|08|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|10|0|HM": {
+   "stored_pick": "乙",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": true,
+   "stored_correct": 0,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|12|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|14|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|16|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  },
+  "F|simoff|18|0|HM": {
+   "stored_pick": "甲",
+   "new_pick": "乙",
+   "raw_head": "乙",
+   "agree": false,
+   "stored_correct": 1,
+   "order": "HM",
+   "fam": "F"
+  }
+ },
+ "result": {
+  "n": 60,
+  "reproduce_rate": 0.55,
+  "acc_stored": 0.8,
+  "acc_replay": 0.3833,
+  "acc_shift": -0.4167,
+  "by_family": {
+   "A": 0.6,
+   "B": 0.5,
+   "C": 0.3,
+   "D": 0.7,
+   "E": 0.7,
+   "F": 0.5
+  },
+  "verdict": "部分复现（中间带，如实写，不定案）",
+  "rule": "R1 ≥0.75 可复现 / <0.50 不可复现；R2 |Δacc| ≤0.10"
+ }
+}

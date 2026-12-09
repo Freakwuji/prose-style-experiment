@@ -54,6 +54,10 @@ STEPS = [
     # 两臂是不是只差插入的触发词、correct 字段语义有没有写反、raw_head 有没有落盘、
     # Δ/CI 与 canonical 是否同源。本闸在 C1 上抓出过两次**自查脚本自己**的错，故留在闸门里。
     ("插删自查", ["code/qq_c1_selfcheck.py"], False),
+    # 第 21 道闸：行尾卫生。裸 CR / CR 串是「补丁脚本把换行翻译了两遍」的指纹——
+    # 2026-12-10 一天之内被同一类 bug 咬两次（pack 源文件混裸 CR；main.md 被写三遍积出 3391 个裸 CR，
+    # 症状却是「贡献列表正则不命中」，看起来像内容坏了）。
+    ("行尾卫生", ["code/qq_eol_hygiene.py"], False),
     ("文献实访", ["code/qq_refs_check.py"], True),
 ]
 

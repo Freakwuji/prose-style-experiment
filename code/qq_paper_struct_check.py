@@ -179,7 +179,11 @@ def main() -> int:
     for f in docs:
         if f.exists():
             cited |= {int(x) for x in re.findall(r"§6 第 (\d+) 条", f.read_text(encoding="utf-8"))}
-    chk("§6 条目数 = 12", n_items == 12, "%d 条" % n_items)
+    # 条数**不硬写**（今天已第三次被过期计数反咬）：只要求编号从 1 起连续无缺号
+    _nums = [int(x) for x in re.findall(r"^(\d+)\. \*\*", sec6, re.M)]
+    chk("§6 编号从 1 起连续无缺号", bool(_nums) and _nums == list(range(1, len(_nums) + 1)),
+        "%d 条：%d…%d" % (len(_nums), _nums[0], _nums[-1]) if _nums else "空")
+    n_items = len(_nums)
     chk("所有被引条目号 ≤ 12 且 ≥1", bool(cited) and max(cited) <= n_items and min(cited) >= 1,
         "被引 %s" % sorted(cited))
 
@@ -220,7 +224,13 @@ def main() -> int:
         chk("含稿件元信息段", "## 〇、稿件" in w)
         chk("含「请打这四处」", "请打这四处" in w)
         chk("标了 P165 不在 canonical", "唯一例外是门控批 P165" in w)
-        chk("局限与 §6 十二条的对应写明", "§6 十二条的摘录" in w)
+        # 自报的中文条数必须等于 §6 实数（原来硬写"十二条"，加一条局限就反咬）
+        def _cn(k):
+            u = "零一二三四五六七八九"
+            return (u[k] if k < 10 else "十" if k == 10 else
+                    "十" + u[k % 10] if k < 20 else u[k // 10] + "十" + (u[k % 10] if k % 10 else ""))
+        chk("两页摘要自报的局限条数 = §6 实数", ("§6 %s条的摘录" % _cn(n_items)) in w,
+            "§6 实为 %d 条（中文序数「%s条」）" % (n_items, _cn(n_items)))
         _am = re.search(r"\*\*Abstract\.\*\*(.*?)(?=\n\n)", _tm, re.S)
         _em = re.search(r"英文题摘 \*\*(\d+) 词\*\*", w)
         _real = len(_am.group(1).split()) if _am else -1
