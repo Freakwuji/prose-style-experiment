@@ -1,0 +1,72 @@
+{
+ "tag_a": "a_x3base",
+ "tag_b": "a_x3pg",
+ "n": 10,
+ "rows": [
+  {
+   "file": "s3c01.md",
+   "a_first": true,
+   "pick": "B",
+   "winner": "a_x3pg"
+  },
+  {
+   "file": "s3c02.md",
+   "a_first": false,
+   "pick": "A",
+   "winner": "a_x3pg"
+  },
+  {
+   "file": "s3c03.md",
+   "a_first": true,
+   "pick": "A",
+   "winner": "a_x3base"
+  },
+  {
+   "file": "s3c04.md",
+   "a_first": false,
+   "pick": "A",
+   "winner": "a_x3pg"
+  },
+  {
+   "file": "s3c05.md",
+   "a_first": true,
+   "pick": "A",
+   "winner": "a_x3base"
+  },
+  {
+   "file": "s3c06.md",
+   "a_first": false,
+   "pick": "A",
+   "winner": "a_x3pg"
+  },
+  {
+   "file": "s3c07.md",
+   "a_first": true,
+   "pick": "A",
+   "winner": "a_x3base"
+  },
+  {
+   "file": "s3c08.md",
+   "a_first": false,
+   "pick": "A",
+   "winner": "a_x3pg"
+  },
+  {
+   "file": "s3c09.md",
+   "a_first": true,
+   "pick": "A",
+   "winner": "a_x3base"
+  },
+  {
+   "file": "s3c10.md",
+   "a_first": false,
+   "pick": "A",
+   "winner": "a_x3pg"
+  }
+ ],
+ "win_a": 4,
+ "win_b": 6,
+ "ties": 0,
+ "unparsed": 0,
+ "pos_first_rate": 0.4
+}
