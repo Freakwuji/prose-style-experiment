@@ -1,0 +1,33 @@
+{
+ "scene": 2,
+ "kmax": 10,
+ "rep": 200,
+ "mean_sw": 0.24,
+ "mean_win": 0.5191,
+ "mean_strict": 0.4674,
+ "piece_sw": 0.2432,
+ "piece_win": 0.5193,
+ "piece_strict": 0.468,
+ "ci_win": [
+  0.4392,
+  0.6057
+ ],
+ "ci_sw": [
+  0.1765,
+  0.324
+ ],
+ "mde": 0.1511,
+ "verdict": "未能证明（CI 覆盖 51.3%）",
+ "chosen0": [
+  "a_c3list3_s2",
+  "a_qwf_chainb_s2",
+  "a_p17_s2_base",
+  "a_lenG_s2_1800",
+  "a_lenL_s2_600",
+  "a_p17_s2_nodense",
+  "a_q5_s2_c",
+  "a_q5_s2_ch",
+  "a_qwf_c3list_s2",
+  "a_qwf_chainh_s2"
+ ]
+}

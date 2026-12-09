@@ -1,0 +1,33 @@
+{
+ "scene": 4,
+ "kmax": 10,
+ "rep": 200,
+ "mean_sw": 0.2079,
+ "mean_win": 0.5312,
+ "mean_strict": 0.4062,
+ "piece_sw": 0.2099,
+ "piece_win": 0.5304,
+ "piece_strict": 0.4068,
+ "ci_win": [
+  0.4578,
+  0.6034
+ ],
+ "ci_sw": [
+  0.1517,
+  0.2716
+ ],
+ "mde": 0.151,
+ "verdict": "未能证明（CI 覆盖 51.3%）",
+ "chosen0": [
+  "a_s4_len2",
+  "a_p16_s4_null",
+  "a_q5_s4_cg48_tk",
+  "a_p14_s4_dense4",
+  "a_p14b_nodense",
+  "a_lenD_1800",
+  "a_p24_s4_d4",
+  "a_p33b_s4_nodense",
+  "a_lenC_floor700",
+  "a_lenI_s4_sent45"
+ ]
+}

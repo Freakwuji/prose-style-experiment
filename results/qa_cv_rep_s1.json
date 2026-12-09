@@ -1,0 +1,33 @@
+{
+ "scene": 1,
+ "kmax": 10,
+ "rep": 200,
+ "mean_sw": 0.2562,
+ "mean_win": 0.6528,
+ "mean_strict": 0.4086,
+ "piece_sw": 0.2561,
+ "piece_win": 0.6542,
+ "piece_strict": 0.4068,
+ "ci_win": [
+  0.5891,
+  0.7154
+ ],
+ "ci_sw": [
+  0.1965,
+  0.315
+ ],
+ "mde": 0.146,
+ "verdict": "可断言超过人类（CI 下界 58.9% > 51.3%）",
+ "chosen0": [
+  "a_w1_c3l2",
+  "a_s1_w6",
+  "a_weave_s1",
+  "a_p22_s1_base",
+  "a_sk_plain_s1_2400",
+  "a_p22_s1_null",
+  "a_p25_s1_null",
+  "a_p35_s1_base",
+  "a_p22_s1_ch2",
+  "a_q2_s1_ch36"
+ ]
+}
