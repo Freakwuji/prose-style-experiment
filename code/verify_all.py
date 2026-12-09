@@ -42,6 +42,7 @@ STEPS = [
     ("§8 自证", ["code/qq_s8_verify.py"], False),
     ("key 护卫", ["code/qq_keyguard.py"], False),
     ("文档口径", ["code/qq_doc_check.py"], False),
+    ("引用存在", ["code/qq_cite_check.py"], False),
     ("文献实访", ["code/qq_refs_check.py"], True),
 ]
 
