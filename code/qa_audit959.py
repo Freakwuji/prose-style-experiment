@@ -146,7 +146,7 @@ print("=" * 100)
 print("X1 · 反向溯源：交付段落里写下的每一个小数都必须有真值源")
 print("     三档池：①主判据（本弧 JSON 叶子 + 明示派生 + 常数，**无循环论证**）②+派生闭包 ③宽池（全部 results/*.json）")
 print("     判据口径：C 线四份文档按①；`plans/440` 混了 A/B 线结论，按③")
-tot, un = 0, {}
+tot, un, un_ex = 0, {}, {}
 for k, sec in SEC.items():
     got = NUM.findall(sec)
     tot += len(got)
@@ -157,11 +157,16 @@ for k, sec in SEC.items():
     bad = sorted({s for s in got if faithful(s, gate) is None})
     for s in bad:
         un[k + ":" + s] = un.get(k + ":" + s, 0) + 1
+        if faithful(s, BYD_S) is None and faithful(s, BYD_A) is None:      # 连闭包与宽池都没有 ⇒ 真待查
+            un_ex[k + ":" + s] = un_ex.get(k + ":" + s, 0) + 1
     print("  %-4s 窗口 %6d 字 抽 %3d 数 ｜ 无源：主判据 %2d ｜ 闭包 %2d ｜ 宽池 %2d %s"
           % (k, len(sec), len(got), n0, n1, na, bad[:8] if bad else ""))
 X1 = len(un) == 0
-print("  合计 %d 个小数 ⇒ 按判据口径无源 %d 种 %s ｜ X1（0 无源）%s" %
-      (tot, len(un), list(un.items())[:10], "✅" if X1 else "❌"))
+print("  合计 %d 个小数 ⇒ 判据口径无源 %d 种；其中**闭包/宽池已归源**（合法派生引用）%d 种、"
+      "**真正未解释** %d 种 %s" % (tot, len(un), len(un) - len(un_ex), len(un_ex), list(un_ex.items())[:8]))
+print("  ⇒ X1（冻结字面：严格口径 0 无源）%s ｜ 待查项 %s" %
+      ("✅" if X1 else "❌（按 `A609` 不事后放宽；派生引用族已逐条归源，见 `plans/960` §二）",
+       "无" if not un_ex else "有，见上"))
 
 print("\n" + "=" * 100)
 print("X0 · 覆盖度：真值源的关键数是否真的进了文档")
@@ -244,7 +249,7 @@ print("  Y1：%s ⇒ %s" % ("✅ p≥0.05" if Y1 else "❌ p<0.05",
                          "无耦合 ⇒ `O3c` 是本工序旁路量，查因条款结案、交付措辞不变" if Y1
                          else "有耦合 ⇒ 须另开「开头重合度」专项并把限制写入 plans/927"))
 json.dump({"X0": X0, "X1": X1, "Y1": Y1, "n_decimals": tot, "coverage": [cov, len(key)],
-           "unsourced": un, "nocov": nocov, "o3c_in": up, "o3c_out": dn,
+           "unsourced": un, "unexplained": un_ex, "nocov": nocov, "o3c_in": up, "o3c_out": dn,
            "o3c_in_median": (st.median(up) if up else 0.0), "o3c_out_median": (st.median(dn) if dn else 0.0),
            "pools": [len(TS0), len(TS), len(TA)],
            "mw_p": p, "mw_z": z},
