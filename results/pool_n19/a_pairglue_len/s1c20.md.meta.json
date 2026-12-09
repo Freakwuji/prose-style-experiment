@@ -1,0 +1,10 @@
+{
+ "file": "s1c20.md",
+ "tag": "a_pairglue_len",
+ "skel": "chain",
+ "fill": "base",
+ "pairglue": true,
+ "len_line": "全文 700 到 850 汉字",
+ "n_cjk": 989,
+ "generated_at": "2026-12-09T09:53:14+0800"
+}
