@@ -218,7 +218,7 @@ def main() -> int:
     if WS.exists():
         w = WS.read_text(encoding="utf-8")
         chk("含稿件元信息段", "## 〇、稿件" in w)
-        chk("含「请在意见里打这四处」", "请在意见里打这四处" in w)
+        chk("含「请打这四处」", "请打这四处" in w)
         chk("标了 P165 不在 canonical", "唯一例外是门控批 P165" in w)
         chk("局限与 §6 十二条的对应写明", "§6 十二条的摘录" in w)
 
