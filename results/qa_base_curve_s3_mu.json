@@ -1,0 +1,87 @@
+{
+ "scene": 3,
+ "target": 786,
+ "order": "mu",
+ "rows": [
+  {
+   "k": 1,
+   "add": "a_qwf_c3weave_q4_s3",
+   "n_idx": 120,
+   "chain": 1,
+   "strict": 0.492,
+   "win": 0.033,
+   "sw": 0.025,
+   "mu": 783.5
+  },
+  {
+   "k": 2,
+   "add": "a_qwf_w1_weave_q4_s3",
+   "n_idx": 120,
+   "chain": 1,
+   "strict": 0.492,
+   "win": 0.083,
+   "sw": 0.058,
+   "mu": 787.9
+  },
+  {
+   "k": 3,
+   "add": "a_q4_s3_c_s40",
+   "n_idx": 41,
+   "chain": 1,
+   "strict": 0.512,
+   "win": 0.098,
+   "sw": 0.049,
+   "mu": 769.0
+  },
+  {
+   "k": 4,
+   "add": "a_qwf_w1_weave_c3list_q4_s3",
+   "n_idx": 41,
+   "chain": 1,
+   "strict": 0.537,
+   "win": 0.098,
+   "sw": 0.073,
+   "mu": 771.3
+  },
+  {
+   "k": 5,
+   "add": "a_q5_s3_cg36_c1",
+   "n_idx": 41,
+   "chain": 1,
+   "strict": 0.366,
+   "win": 0.195,
+   "sw": 0.049,
+   "mu": 763.3
+  },
+  {
+   "k": 6,
+   "add": "a_ds_weave2_q4_s3",
+   "n_idx": 41,
+   "chain": 3,
+   "strict": 0.415,
+   "win": 0.268,
+   "sw": 0.098,
+   "mu": 776.0
+  },
+  {
+   "k": 7,
+   "add": "a_ds_lenfix_q4_s3",
+   "n_idx": 41,
+   "chain": 2,
+   "strict": 0.39,
+   "win": 0.268,
+   "sw": 0.098,
+   "mu": 775.8
+  },
+  {
+   "k": 8,
+   "add": "a_q4_s3_cg24_c3_rep",
+   "n_idx": 41,
+   "chain": 1,
+   "strict": 0.512,
+   "win": 0.366,
+   "sw": 0.22,
+   "mu": 783.5
+  }
+ ]
+}

@@ -46,6 +46,7 @@ def main() -> int:
     ap.add_argument("--topk", type=int, default=12)
     ap.add_argument("--target", type=int, default=786)
     ap.add_argument("--min", type=int, default=100)
+    ap.add_argument("--order", default="strict", choices=["strict", "mu"])
     ap.add_argument("--dst", default="")
     a = ap.parse_args()
     pref = "s%dc" % a.scene
@@ -94,13 +95,23 @@ def main() -> int:
         v = list(arms[t].values())
         return sum(1 for x in v if x["strict"]) / len(v)
 
+    def mu(t):
+        return st.mean([x["n"] for x in arms[t].values()])
+
     reps = []
     for c in clusters.values():
-        best = max(c, key=sr)
+        if a.order == "mu":
+            # 取离目标字数最近的成员做代表（`plans/797` 的 A402：按严格率排会漏掉右尾底稿）
+            best = min(c, key=lambda t: abs(mu(t) - a.target))
+        else:
+            best = max(c, key=sr)
         reps.append((best, sr(best), len(c)))
-    reps.sort(key=lambda x: -x[1])
-    print("场景 %d：%d 个生成臂 ⇒ **%d 个独立底稿**（同源按 provenance ≥0.8 归并）\n" %
-          (a.scene, len(arms), len(reps)))
+    if a.order == "mu":
+        reps.sort(key=lambda x: abs(mu(x[0]) - a.target))
+    else:
+        reps.sort(key=lambda x: -x[1])
+    print("场景 %d（排序=%s）：%d 个生成臂 ⇒ **%d 个独立底稿**（同源按 provenance ≥0.8 归并）\n" %
+          (a.scene, a.order, len(arms), len(reps)))
     print("%-3s %-26s %4s ｜%5s ｜%6s ｜%5s ｜%5s ｜%6s" %
           ("k", "新加入的底稿", "n", "链长", "严格", "落窗", "严格∧落窗", "μ"))
     sel, rows = [], []
@@ -129,7 +140,7 @@ def main() -> int:
 
     dst = a.dst or "results/qa_base_curve_s%d.json" % a.scene
     with open(os.path.join(ROOT, dst), "w", encoding="utf-8") as fh:
-        json.dump(dict(scene=a.scene, target=a.target, rows=rows), fh,
+        json.dump(dict(scene=a.scene, target=a.target, order=a.order, rows=rows), fh,
                   ensure_ascii=False, indent=1)
     print("\n→", dst)
     return 0

@@ -1,0 +1,87 @@
+{
+ "scene": 2,
+ "target": 786,
+ "order": "mu",
+ "rows": [
+  {
+   "k": 1,
+   "add": "a_qwf_w3b_s2",
+   "n_idx": 120,
+   "chain": 2,
+   "strict": 0.842,
+   "win": 0.142,
+   "sw": 0.125,
+   "mu": 730.0
+  },
+  {
+   "k": 2,
+   "add": "a_qwf_chainh_s2",
+   "n_idx": 120,
+   "chain": 4,
+   "strict": 0.833,
+   "win": 0.142,
+   "sw": 0.125,
+   "mu": 728.8
+  },
+  {
+   "k": 3,
+   "add": "a_lenG_s2_1800",
+   "n_idx": 120,
+   "chain": 1,
+   "strict": 0.65,
+   "win": 0.217,
+   "sw": 0.133,
+   "mu": 754.9
+  },
+  {
+   "k": 4,
+   "add": "a_s2_f1",
+   "n_idx": 120,
+   "chain": 2,
+   "strict": 0.65,
+   "win": 0.242,
+   "sw": 0.133,
+   "mu": 750.5
+  },
+  {
+   "k": 5,
+   "add": "a_s2_f2",
+   "n_idx": 120,
+   "chain": 3,
+   "strict": 0.65,
+   "win": 0.242,
+   "sw": 0.133,
+   "mu": 750.5
+  },
+  {
+   "k": 6,
+   "add": "a_qwf_len2_s2",
+   "n_idx": 120,
+   "chain": 4,
+   "strict": 0.642,
+   "win": 0.25,
+   "sw": 0.133,
+   "mu": 754.0
+  },
+  {
+   "k": 7,
+   "add": "a_qwf_final_s2",
+   "n_idx": 120,
+   "chain": 2,
+   "strict": 0.592,
+   "win": 0.267,
+   "sw": 0.108,
+   "mu": 752.9
+  },
+  {
+   "k": 8,
+   "add": "a_c3list3_s2",
+   "n_idx": 120,
+   "chain": 2,
+   "strict": 0.617,
+   "win": 0.392,
+   "sw": 0.217,
+   "mu": 777.9
+  }
+ ]
+}
