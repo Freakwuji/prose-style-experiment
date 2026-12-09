@@ -1,0 +1,64 @@
+{
+ "src_tag": "a_x3pgL",
+ "dst_tag": "a_x3pgL_w4",
+ "n": 10,
+ "rows": [
+  {
+   "file": "s3c01.md",
+   "src": 5,
+   "dst": 3
+  },
+  {
+   "file": "s3c02.md",
+   "src": 5,
+   "dst": 3
+  },
+  {
+   "file": "s3c03.md",
+   "src": 4,
+   "dst": 3
+  },
+  {
+   "file": "s3c04.md",
+   "src": 4,
+   "dst": 3
+  },
+  {
+   "file": "s3c05.md",
+   "src": 5,
+   "dst": 2
+  },
+  {
+   "file": "s3c06.md",
+   "src": 4,
+   "dst": 3
+  },
+  {
+   "file": "s3c07.md",
+   "src": 4,
+   "dst": 3
+  },
+  {
+   "file": "s3c08.md",
+   "src": 4,
+   "dst": 3
+  },
+  {
+   "file": "s3c09.md",
+   "src": 4,
+   "dst": 3
+  },
+  {
+   "file": "s3c10.md",
+   "src": 5,
+   "dst": 3
+  }
+ ],
+ "mean_src": 4.4,
+ "mean_dst": 2.9,
+ "mean_diff": -1.5,
+ "n_worse": 10,
+ "n_better": 0,
+ "n_tie": 0,
+ "n_pairs": 10
+}
