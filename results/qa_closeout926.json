@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=568 uniq=568"
+   "detail": "rows=569 uniq=569"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=568"
+   "detail": "max=569"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "568/568"
+   "detail": "569/569"
   },
   {
    "name": "① 9 格齐",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 346 行"
+   "detail": "主表 569 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 171, '工程': 46, '边界': 133}"
+   "detail": "{'统计': 276, '工程': 71, '边界': 226}"
   },
   {
    "name": "④ 主表每行有证据",
@@ -90,7 +90,7 @@
   {
    "name": "纪律：本会话写入范围内无未推送提交",
    "ok": true,
-   "detail": "origin/main..HEAD = 1；未推送提交 1 个（属他人范围 1）：['e9a719a5e 第②项：逐对门槛 0.17 查错重算']"
+   "detail": "origin/main..HEAD = 0；未推送提交 0 个（属他人范围 0）：[]"
   }
  ],
  "fail": 0

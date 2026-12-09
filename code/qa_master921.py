@@ -12,7 +12,9 @@
   · 结论 = 其余单元格里**最长**的那一格
 类型：**边界**（措辞/适用性修正）｜**统计**（有 MDE/CI/p/n/pp）｜**工程**（calls/脚本/管道）。
 """
+import os
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(".").resolve()
@@ -25,7 +27,10 @@ refs = set()
 for f in ("plans/893-成品率配方交付主表v3定稿-四场景x三门x落窗x成本x语体档-2026-12-15.md",
           "plans/407-B线交付报告v4-2026-12-07.md"):
     refs |= set(re.findall(r"A(\d+)", (ROOT / f).read_text(encoding="utf-8")))
-pick = sorted([a for a in claims if int(a[1:]) >= 500 or a[1:] in refs], key=lambda a: int(a[1:]))
+ALL = os.environ.get("QA_MASTER_ALL", "") == "1" or "--all" in sys.argv
+pick = (sorted(claims, key=lambda a: int(a[1:])) if ALL else
+        sorted([a for a in claims if int(a[1:]) >= 500 or a[1:] in refs],
+               key=lambda a: int(a[1:])))
 
 
 def clean(t, n):
@@ -86,7 +91,8 @@ out = ["# 921 · 交付主表 v4（五列）：claim × 证据 × MDE × 边界 
        "> 2026-12-17 19:50（北京）。**0 calls**，由 `code/qa_master921.py` 从 `plans/440` 自动重组。"
        "上承 `plans/912` 缺陷 **P3**：旧主表把「需 MDE 的统计结论」与「工程/边界结论」混在一起，"
        "读者无法一眼判断该不该要效应量。\n",
-       "> 选条（写死）：① 被 `plans/893`/`plans/407` 引用的编号；② **A500 起全部**。"
+       "> 选条（写死）：① 被 `plans/893`/`plans/407` 引用的编号；② **A500 起全部**；"
+       "`--all` 时=**全部编号**（当前版本见下表行数与 §类型分布）。"
        "类型：**边界**（措辞/适用性修正）｜**统计**（有 MDE/CI/p/n）｜**工程**（calls/脚本/管道）。"
        "**本表不新增编号，编号可回查 `plans/440`**。\n",
        "| claim | 一句话结论 | 证据 | **MDE / 统计口径** | **边界** | **类型** | 评级 |",
