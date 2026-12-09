@@ -1,0 +1,17 @@
+{
+ "file": "s3c16.md",
+ "tag": "a_x3k6",
+ "k": 6,
+ "arms": [
+  "a_x3full_rs",
+  "a_x3f3",
+  "a_x3f4",
+  "a_x3f5",
+  "a_x3f6",
+  "a_x3f7"
+ ],
+ "picked_from": "a_x3f3",
+ "target": 786,
+ "len_picked": 823,
+ "selected_at": "2026-12-09T15:32:23+0800"
+}
