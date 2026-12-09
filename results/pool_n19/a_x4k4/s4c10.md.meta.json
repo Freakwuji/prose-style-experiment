@@ -1,0 +1,15 @@
+{
+ "file": "s4c10.md",
+ "tag": "a_x4k4",
+ "k": 4,
+ "arms": [
+  "a_x4pgsoft",
+  "a_x4ext_soft",
+  "a_x4d3",
+  "a_x4d4"
+ ],
+ "picked_from": "a_x4pgsoft",
+ "target": 786,
+ "len_picked": 765,
+ "selected_at": "2026-12-09T14:56:08+0800"
+}
