@@ -33,14 +33,20 @@ def gates(t):
 
 
 def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--suffix", default="761")
+    ap.add_argument("--scenes", default="1,2,3,4")
+    ap.add_argument("--out", default="qa_sent_trim.json")
+    args = ap.parse_args()
     res = {}
     print("%-5s %4s ｜%7s ｜%6s ｜%13s ｜%13s ｜%8s" %
           ("场景", "篇", "μ", "σ", "落窗 原→修", "∧ 原→修", "C3=0"))
     print("-" * 74)
-    for sc in (1, 2, 3, 4):
-        d = os.path.join(POOL, "a_s%d_sent761" % sc)
+    for sc in [int(x) for x in args.scenes.split(",")]:
+        d = os.path.join(POOL, "a_s%d_sent%s" % (sc, args.suffix))
         if not os.path.isdir(d):
-            print("场景 %d：无 SENT 稿" % sc)
+            print("场景 %d：无 SENT 稿（%s）" % (sc, args.suffix))
             continue
         pref = "s%dc" % sc
         o, t = [], []
@@ -69,9 +75,9 @@ def main() -> int:
                                win0=round(w0, 4), win1=round(w1, 4),
                                sw0=round(s0, 4), sw1=round(s1, 4),
                                c3zero0=round(c0, 4), c3zero1=round(c1, 4))
-    json.dump(res, open(os.path.join(ROOT, "results", "qa_sent_trim.json"), "w", encoding="utf-8"),
+    json.dump(res, open(os.path.join(ROOT, "results", args.out), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
-    print("→ results/qa_sent_trim.json")
+    print("→ results/%s" % args.out)
     return 0
 
 
