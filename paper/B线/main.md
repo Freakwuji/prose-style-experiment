@@ -17,7 +17,7 @@
 在中文科幻短篇上做被迫二选一（2AFC，机器文本 vs 真人作家片段）判定，**8 批共 19 200 次**
 （每批 2400 次 = 6 个固定题面族 × 20 篇 × 2 条件 × 2 顺序 × 5 窗；计数单位是**判定**，
 不是独立重复——独立单位只有 2 位参照作者 × 6 个固定族，见 §6 第 10 条）。
-主结果是：
+主结果是（**P153–P155 三批合并、共 7 200 次判定**；其余五批用于消融与 P163）：
 **禁掉比喻这一提示词干预（连带 S1 −0.27 SD、ci +0.27 SD 的改写）后，判官识破机器文本的准确率提高 +0.0911**
 （篇聚类 95%CI +0.0633~+0.1200；
 双向聚类 95%CI +0.0563~+0.1308），在两位不同参照作者下各自 6/6 同向成立
@@ -76,21 +76,21 @@ P163 +0.1317），按绝对值这是最大的效应**；与另一窗集的主效
 **English title**: *Banning Metaphor (and Its Bundled Rewrites) Makes Machine Text Easier to Spot: On a Single Flash-Class Judge, Stock-Phrase Vehicles Yield the Largest Within-Window Effect*
 
 **Abstract.** Does metaphor density (axis C) change an LLM judge's ability to tell machine from human prose?
-The judge is fixed to `deepseek-flash` — one judge, self-preference inseparable (§6.1) — scoping every claim to
-it. In 2AFC on Chinese sci-fi shorts we collect 8 batches x 2,400 = 19,200 judgments; unit = judgment, not
-replicate. **Main result (3 pooled batches, 7,200 judgments):** banning metaphor with its bundled rewrites raises
-detection accuracy by **+0.0911** (item-cluster +0.0633 to +0.1200; two-way +0.0563 to +0.1308), family-level
-signs consistent under both reference authors — fixed stimuli, not six replicates. Length-matched removal alone
-gives +0.0350 (5/6; +0.0092 to +0.0608; +0.0025 to +0.0667), its lower bound 0.0025 from zero; no equal-strength
-arm leaves the remainder unattributable, and we do not decompose. Adding metaphor back, length held, gives
--0.0175 (both intervals span zero; orders of opposite sign): **no detected effect, not no effect**. Unregulated,
-both additions are negative, neither interval touching zero (-0.0425, -0.0692). A second judge failed its gate
-(600 judgments, -0.0067; positional, `acc_gap` -0.2667): that contrast is undecidable, not null; the same model
-gives +0.233 prompt-level. The largest within-window effect is *which* metaphors, not *whether*: stock-template
-vehicles (spans 791 to 812) lift accuracy from 0.6367 to **0.7683**, delta **+0.1317** (6/6; +0.1033 to +0.1608;
-+0.0883 to +0.1767) — point-estimate ranking only, two-way half-width 0.0373 exceeding the 0.03 target. The
-substitution also cut semantic fit, unmeasured by our instrument, and moves C and C2: the ceiling is "effect of
-stock-phrase vehicles", not "causal effect of support structure".
+Single judge (`deepseek-flash`), self-preference inseparable (§6 item 1); claims are scoped to it. 2AFC on Chinese
+sci-fi shorts: 8 batches x 2,400 = 19,200 judgments; unit = judgment, not replicate. **Main result (3 pooled
+batches, 7,200 judgments):** banning metaphor with its bundled rewrites raises detection accuracy by **+0.0911**
+(item-cluster +0.0633 to +0.1200; two-way +0.0563 to +0.1308), family-level signs consistent under both authors —
+fixed stimuli, not replicates. Length-matched removal alone gives +0.0350 (5/6; +0.0092 to +0.0608; +0.0025 to
++0.0667), lower bound 0.0025 from zero; no equal-strength arm leaves the remainder unattributable — we do not
+decompose. Adding metaphor back, length held: -0.0175, intervals spanning zero, orders of opposite sign — **no
+detected effect, not no effect**. Unregulated, both additions are negative, both intervals excluding zero
+(-0.0425, -0.0692). A second judge failed (600 judgments, -0.0067; positional, `acc_gap` -0.2667): undecidable, not
+null; the same model gives +0.233 prompt-level. The largest within-window effect is which metaphor, not whether:
+stock-template vehicles (791 to 812 spans) lift accuracy 0.6367 to **0.7683**, delta **+0.1317** (6/6; +0.1033 to
++0.1608; +0.0883 to +0.1767) — point-estimate ranking only; two-way half-width 0.0373 > 0.03. The substitution cut
+semantic fit (unmeasured here) and moves C and C2: the ceiling is "effect of stock-phrase vehicles", not "causal
+effect of support structure". The direction matches Quinn (2026) only at the stock-vehicle layer — he annotates
+support networks, we count cross-item vehicle repetition; construct equivalence is untested.
 
 **关键词**：机器文本检测；LLM 判官；被迫二选一（2AFC）；比喻；套话化；文风计量；预注册；可复现性
 
@@ -883,7 +883,7 @@ python -X utf8 code/check_paper.py                                   # 对账（
 - **人类参照片段**：取自何夕、王晋康已发表的公开作品，仅用于本研究的内部对照，
   **不在仓库中再分发原文**；仓库只保留由片段算出的七轴特征（`results/pool_n19/` 的派生量）
   与结果文件指纹（`results/sample_sha256.json`，11 个文件（10 个 `results/*.json` + `docs/literature.json`）的 sha256 前 16 位，以文件内 `frozen_at` 为准：2026-12-09T09:15:25）。
-  需要复核者可依指纹定位版本后自行获取原书。
+  这些指纹只能核对「你拿到的结果文件与本文一致」，**不能**用于定位人类原文的版次——`sample_sha256.json` 的 11 个文件里没有一个是人类片段，人类原文须自备同批语料。
 - **生成文本**：全部由 `deepseek-flash` 经活动 key 生成，提示词原文与温度见各 `plans/` 预注册文件：
   P161 `plans/465-P161预注册-从simback里只拆比喻的长度匹配单轴检验-2026-12-06.md`、
   P162 `plans/468-P162预注册-在simoff上加回比喻按住篇幅-判定P161是不对称假象否-2026-12-06.md`、
@@ -1039,7 +1039,7 @@ P163 已经把这一问答到「方向明确、因果不净」的程度：**套�
 **(b) 只动支撑结构的操纵**，仪器无此维（§6-8）；
 **(c) 判官一般性**需换模型重试，600 次门控见待批清单。
 
-方法上最该带走一句：力气不在造效应，而在把口径与不可主张处写清——13 条判据未过；
+方法上最该带走一句：力气不在造效应，而在把口径与不可主张处写清——20 条判据 13 条未过；
 若被推翻，入口是 §3.6 与 §6-3。
 
 ---
