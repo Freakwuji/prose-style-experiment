@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "a_x4pgsoft",
+  "n": 30,
+  "med": 43.75,
+  "mean": 44.99,
+  "sd": 13.82,
+  "band": 0.7,
+  "len_med": 874,
+  "lengate": 0.467,
+  "win": 0.067,
+  "c3": 0.367,
+  "clean": 0.2,
+  "strict": 0.133
+ },
+ {
+  "tag": "a_x4soft_rs",
+  "n": 30,
+  "med": 53.75,
+  "mean": 54.53,
+  "sd": 21.01,
+  "band": 0.667,
+  "len_med": 758,
+  "lengate": 0.867,
+  "win": 0.1,
+  "c3": 0.3,
+  "clean": 0.267,
+  "strict": 0.2
+ },
+ {
+  "tag": "a_x4soft_rs_c3",
+  "n": 30,
+  "med": 53.4,
+  "mean": 54.5,
+  "sd": 21.02,
+  "band": 0.667,
+  "len_med": 762,
+  "lengate": 0.867,
+  "win": 0.1,
+  "c3": 0.933,
+  "clean": 0.8,
+  "strict": 0.533
+ }
+]

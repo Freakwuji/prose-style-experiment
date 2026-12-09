@@ -1,6 +1,6 @@
 {
- "src": "a_state_pg",
- "dst": "a_state_pg_rs",
+ "src": "a_x4pgsoft",
+ "dst": "a_x4soft_rs",
  "todo": 16,
- "ok": 13
+ "ok": 12
 }
