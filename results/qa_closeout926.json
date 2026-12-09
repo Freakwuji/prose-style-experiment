@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=576 uniq=576"
+   "detail": "rows=579 uniq=579"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=576"
+   "detail": "max=579"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "576/576"
+   "detail": "579/579"
   },
   {
    "name": "① 9 格齐",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 576 行"
+   "detail": "主表 579 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 278, '工程': 75, '边界': 227}"
+   "detail": "{'统计': 278, '工程': 77, '边界': 228}"
   },
   {
    "name": "④ 主表每行有证据",
@@ -90,7 +90,7 @@
   {
    "name": "纪律：本会话写入范围内无未推送提交",
    "ok": true,
-   "detail": "origin/main..HEAD = 0；未推送提交 0 个（属他人范围 0）：[]"
+   "detail": "origin/main..HEAD = 1；未推送提交 1 个（属他人范围 1）：['3e5c49dea 第②项精度补正 + C1 偏离登记（']"
   }
  ],
  "fail": 0
