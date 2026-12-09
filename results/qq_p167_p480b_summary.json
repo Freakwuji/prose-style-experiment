@@ -11,8 +11,8 @@
  "n_valid": 2400,
  "format_rate": 1.0,
  "acc": {
-  "simback": 0.6467,
-  "simoff": 0.6525
+  "c_lo": 0.6467,
+  "c_hi": 0.6525
  },
  "delta": 0.0058,
  "ci_item": [
@@ -39,5 +39,6 @@
  "cond_ctrl": "c_lo",
  "n_families_same_sign": 2,
  "v1_ref": "results/qq_p480b_v1.json",
- "verdict": "H3 未检出：只能说『在 ΔC≈1.27/千字 等强度操纵下未检出』，不得说 C 无作用"
+ "verdict": "H3 未检出：只能说『在 ΔC≈1.27/千字 等强度操纵下未检出』，不得说 C 无作用",
+ "acc_key_note": "旧版键名误写成 simback/simoff（P161 残留）；c_lo=控制端、c_hi=处理端"
 }

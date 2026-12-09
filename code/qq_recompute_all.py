@@ -118,10 +118,29 @@ def main() -> int:
         hx = PB.paired_ci_multi(tri[:2], "nosim", "lean6", pairs=PAIRS, n_boot=NB, seed=SEED)
         hxt = twoway({**tri[0], **tri[1]}, "nosim", "lean6")
         res["HEXI2"] = {"batches": ["P153", "P154"], "n_call": len(tri[0]) + len(tri[1]),
+
                         "delta": hx["delta"], "ci_item": hx["ci"], "hw_item": hx["half_width"],
                         "ci_twoway": hxt["ci"], "hw_twoway": hxt["half_width"]}
         print("何夕两批合并 Δ %+.4f | 篇 %s (%.4f) | 双向 %s (%.4f)" % (
             hx["delta"], hx["ci"], hx["half_width"], hxt["ci"], hxt["half_width"]))
+
+
+    # 两批后加实验也走同一入口（**不进八批台账**，只供 CI 溯源）
+    for _key, _f, _treat, _ctrl in (("P166", "qq_p166_pilot_glm.json", "simoff", "simback"),
+                                    ("P167", "qq_p167_p480b.json", "c_hi", "c_lo")):
+        _p = ROOT / "results" / _f
+        if not _p.exists():
+            continue
+        _rec = json.loads(_p.read_text(encoding="utf-8"))["records"]
+        if _key == "P166":   # 585 有效口径：截断条目（pick == "?"）先剔除
+            _rec = {k: v for k, v in _rec.items() if v.get("pick") in ("甲", "乙")}
+        _ci = PB.paired_ci(_rec, _treat, _ctrl, pairs=PAIRS, n_boot=NB, seed=SEED)
+        _ct = twoway(_rec, _treat, _ctrl, n_boot=NB, seed=SEED)
+        res[_key] = {"batches": [_key], "n_call": len(_rec), "treat": _treat, "ctrl": _ctrl,
+                     "delta": round(float(_ci["delta"]), 4),
+                     "ci_item": [round(float(x), 4) for x in _ci["ci"]],
+                     "ci_twoway": [round(float(x), 4) for x in _ct["ci"]],
+                     "note": "后加实验，不进八批台账；与 results/%s 的主字段须逐位一致" % _f}
 
     OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n已写 %s" % OUT)

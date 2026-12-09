@@ -302,5 +302,41 @@
    0.1421
   ],
   "hw_twoway": 0.0485
+ },
+ "P166": {
+  "batches": [
+   "P166"
+  ],
+  "n_call": 585,
+  "treat": "simoff",
+  "ctrl": "simback",
+  "delta": -0.0033,
+  "ci_item": [
+   -0.0185,
+   0.0115
+  ],
+  "ci_twoway": [
+   -0.0278,
+   0.0233
+  ],
+  "note": "后加实验，不进八批台账；与 results/qq_p166_pilot_glm.json 的主字段须逐位一致"
+ },
+ "P167": {
+  "batches": [
+   "P167"
+  ],
+  "n_call": 2400,
+  "treat": "c_hi",
+  "ctrl": "c_lo",
+  "delta": 0.0058,
+  "ci_item": [
+   -0.01,
+   0.0225
+  ],
+  "ci_twoway": [
+   -0.0158,
+   0.0267
+  ],
+  "note": "后加实验，不进八批台账；与 results/qq_p167_p480b.json 的主字段须逐位一致"
  }
 }

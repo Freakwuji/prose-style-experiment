@@ -508,11 +508,21 @@ def main() -> int:
             RULES = [
                 ("480b", ("跑完", "未检出", "第 21 条", "2400 次"),
                  ("未执行", "本文不跑", "未跑", "只写不跑")),
-                ("glm", None, ("未跑", "未执行")),
-                ("P166", None, ("未跑", "未执行")),
+                ("glm", None, ()),
+                ("P166", None, ()),
+                # ⚠️ glm/P166 的禁止词只查「近距离同指」：同一段里另有「P160 未执行」这种无关表述时不该报
+                ("PROX:glm", None, ()),
             ]
             bad14 = []
+            PROX = [r"glm[^\n]{0,40}(未跑|未执行)", r"P166[^\n]{0,40}(未跑|未执行)"]
+            for b in blocks:
+                for pat in PROX:
+                    m = re.search(pat, b)
+                    if m:
+                        bad14.append("近距离同指：%r…" % m.group(0)[:40])
             for trig, must, forbid in RULES:
+                if trig.startswith("PROX:"):
+                    continue
                 for b in blocks:
                     if trig not in b:
                         continue
@@ -526,6 +536,36 @@ def main() -> int:
         except Exception as e:
             warns.append("第 14 项执行失败：%r" % (e,))
             print("  ⚠️ %r" % (e,))
+
+    # 15 — 后加实验的 CI 必须同时出现在唯一权威文件与各自 summary 里（逐位一致）
+    print("\n[15] ci_canonical 与 P166/P167 的 summary 逐位一致")
+    try:
+        CAN = ROOT / "results" / "ci_canonical.json"
+        pairs15 = [("P166", "qq_p166_pilot_glm_summary.json"),
+                   ("P167", "qq_p167_p480b_summary.json")]
+        if not CAN.exists():
+            warns.append("第 15 项：ci_canonical.json 不存在")
+            print("  ⚠️ 缺 ci_canonical.json")
+        else:
+            can = json.loads(CAN.read_text(encoding="utf-8"))
+            bad15 = []
+            for key, fn in pairs15:
+                sp = ROOT / "results" / fn
+                if key not in can or not sp.exists():
+                    bad15.append("%s 缺键或缺 summary" % key)
+                    continue
+                su = json.loads(sp.read_text(encoding="utf-8"))
+                for field, c_field in (("delta", "delta"), ("ci_item", "ci_item"), ("ci_twoway", "ci_twoway")):
+                    a = [round(float(x), 4) for x in can[key][c_field]] if isinstance(
+                        can[key][c_field], list) else round(float(can[key][c_field]), 4)
+                    b = [round(float(x), 4) for x in su[field]] if isinstance(
+                        su[field], list) else round(float(su[field]), 4)
+                    if a != b:
+                        bad15.append("%s.%s：canonical %s ≠ summary %s" % (key, field, a, b))
+            ok(not bad15, "两批后加实验的 CI 同源%s" % ("" if not bad15 else "，问题 %s" % bad15[:4]))
+    except Exception as e:
+        warns.append("第 15 项执行失败：%r" % (e,))
+        print("  ⚠️ %r" % (e,))
 
     print("\n=== 结果：%d 项失败，%d 项告警 ===" % (len(fails), len(warns)))
     if fails:
