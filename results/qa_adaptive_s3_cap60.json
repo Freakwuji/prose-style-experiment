@@ -1,15 +1,15 @@
 {
  "n": 60,
  "tg": 950,
- "base": 0.8333,
+ "base": 0.85,
  "adaptive": 0.9667,
- "delta": 0.1333,
+ "delta": 0.1167,
  "trig": 9,
- "fixed": 8,
- "calls": 0,
- "calls_per": 0.0,
+ "fixed": 7,
+ "calls": 9,
+ "calls_per": 0.15,
  "b_only": 0,
- "c_only": 8,
- "p": 0.00781,
- "mde": 0.1495
+ "c_only": 7,
+ "p": 0.01562,
+ "mde": 0.1445
 }

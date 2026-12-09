@@ -15,11 +15,13 @@ import qa_v5_lexical as LEX       # noqa: E402
 import band_twoside as BS         # noqa: E402
 
 AD.CAP[0] = 60
-D = os.path.join(ROOT, "results", "pool_n19", "a_mat2_p1")
+import argparse
+_ap = argparse.ArgumentParser(); _ap.add_argument("--tag", default="a_mat2_p1"); _ap.add_argument("--n", type=int, default=30); _a = _ap.parse_args()
+D = os.path.join(ROOT, "results", "pool_n19", _a.tag)
 WIN, GATE, BAND = (764, 809), (600, 900), (39.13, 78.26)
 
 rows = []
-for k in range(1, 31):
+for k in range(1, _a.n + 1):
     f = os.path.join(D, "m%02d.md" % k)
     f2 = os.path.join(D, "m%02d_r2.md" % k)
     if os.path.exists(f2) and os.path.getsize(f2) > 100:
@@ -62,6 +64,6 @@ json.dump(dict(rows=rows, summary=dict(
     n=n, cliche=mean("cliche"), head=mean("head"), qe=mean("qe"),
     win=pct("win"), c3=pct("c3"), o3band=pct("o3band"), sw=pct("sw"),
     ci=[round(100 * (ctr - half), 1), round(100 * (ctr + half), 1)])),
-    open(os.path.join(ROOT, "results", "qa_matvar_p1.json"), "w", encoding="utf-8"),
+    open(os.path.join(ROOT, "results", "qa_matvar_%s.json" % _a.tag), "w", encoding="utf-8"),
     ensure_ascii=False, indent=1)
-print("→ results/qa_matvar_p1.json")
+print("→ results/qa_matvar_%s.json" % _a.tag)
