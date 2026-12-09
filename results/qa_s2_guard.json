@@ -1,0 +1,50 @@
+[
+ {
+  "tag": "a_x2full_rs",
+  "n": 30,
+  "med": 44.3,
+  "band": 0.5,
+  "len_med": 926,
+  "lengate": 0.467,
+  "c3": 0.3,
+  "clean": 0.267,
+  "strict": 0.233,
+  "n_short": 0,
+  "short": []
+ },
+ {
+  "tag": "a_x2full_rs_c3",
+  "n": 30,
+  "med": 44.3,
+  "band": 0.5,
+  "len_med": 905,
+  "lengate": 0.433,
+  "c3": 0.833,
+  "clean": 0.4,
+  "strict": 0.3,
+  "n_short": 2,
+  "short": [
+   [
+    "s2c21.md",
+    148
+   ],
+   [
+    "s2c27.md",
+    247
+   ]
+  ]
+ },
+ {
+  "tag": "a_x2full_rs_c3b",
+  "n": 30,
+  "med": 44.5,
+  "band": 0.5,
+  "len_med": 925,
+  "lengate": 0.467,
+  "c3": 0.9,
+  "clean": 0.433,
+  "strict": 0.333,
+  "n_short": 0,
+  "short": []
+ }
+]

@@ -45,6 +45,7 @@ def main() -> int:
     dst_tag = opt("--dst-tag", "a_qwf_chain3_q4_s3")
     window = opt("--window", "680,830")
     lo_soft, hi_soft = [int(x) for x in window.split(",")]
+    max_del = int(opt("--max-del", "40"))     # 护栏（`plans/757`）：输出比原稿少 >max_del 汉字即拒收
     model = opt("--model", "qwen-flash")
 
     src_dir, dst_dir = BASE / src_tag, BASE / dst_tag
@@ -94,7 +95,18 @@ def main() -> int:
             continue
         dst.write_text(out, encoding="utf-8")
         n2 = CD.cue_c3(out)[0]
-        print("  %-11s C3 %d → %d ｜字 %4d → %4d" % (name, n0, n2, G.CJK(t), G.CJK(out)))
+        n_out, n_in = G.CJK(out), G.CJK(t)
+        if n_out < n_in - max_del:                      # 护栏：删字超限 ⇒ 回滚原稿（`plans/757`）
+            dst.write_text(t, encoding="utf-8")
+            print("  %-11s **拒收**（字 %4d → %4d，删 %d > %d）｜保留原稿 ｜C3 仍 %d"
+                  % (name, n_in, n_out, n_in - n_out, max_del, n0))
+            (dst_dir / (name + ".meta.json")).write_text(json.dumps(
+                {"c3fix": False, "rejected": True, "reason": "max_del", "max_del": max_del,
+                 "n_in": n_in, "n_out": n_out, "c3": n0},
+                ensure_ascii=False, indent=1), encoding="utf-8")
+            done += 1
+            continue
+        print("  %-11s C3 %d → %d ｜字 %4d → %4d" % (name, n0, n2, n_in, n_out))
         (dst_dir / (name + ".meta.json")).write_text(json.dumps(
             {"c3fix": True, "model": model, "c3_before": n0, "c3_after": n2},
             ensure_ascii=False, indent=1), encoding="utf-8")
