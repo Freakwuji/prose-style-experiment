@@ -1,0 +1,15 @@
+{
+ "file": "s2c26.md",
+ "tag": "a_x2k2",
+ "k_select": 2,
+ "from": [
+  "a_x2full",
+  "a_x2ext"
+ ],
+ "picked_from": "a_x2ext",
+ "target": 750,
+ "len_a": 1139,
+ "len_b": 962,
+ "len_picked": 962,
+ "selected_at": "2026-12-09T14:25:17+0800"
+}

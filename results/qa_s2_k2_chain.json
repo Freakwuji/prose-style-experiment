@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "a_x2k2",
+  "n": 30,
+  "med": 50.0,
+  "band": 0.6,
+  "len_mu": 840.6,
+  "len_sd": 140.1,
+  "len_med": 809,
+  "lengate": 0.7,
+  "c3": 0.2,
+  "strict": 0.167,
+  "n_strict": 5,
+  "short": []
+ },
+ {
+  "tag": "a_x2k2_rs",
+  "n": 30,
+  "med": 50.6,
+  "band": 0.633,
+  "len_mu": 830.7,
+  "len_sd": 141.4,
+  "len_med": 798,
+  "lengate": 0.767,
+  "c3": 0.2,
+  "strict": 0.167,
+  "n_strict": 5,
+  "short": []
+ },
+ {
+  "tag": "a_x2k2_rs_c3",
+  "n": 30,
+  "med": 50.6,
+  "band": 0.633,
+  "len_mu": 830.9,
+  "len_sd": 140.9,
+  "len_med": 797,
+  "lengate": 0.767,
+  "c3": 0.833,
+  "strict": 0.5,
+  "n_strict": 15,
+  "short": []
+ }
+]

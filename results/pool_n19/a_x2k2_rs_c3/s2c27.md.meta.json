@@ -1,0 +1,9 @@
+{
+ "c3fix": false,
+ "rejected": true,
+ "reason": "max_del",
+ "max_del": 40,
+ "n_in": 1132,
+ "n_out": 108,
+ "c3": 1
+}
