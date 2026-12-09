@@ -75,6 +75,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--scenes", default="2,3,4")
     ap.add_argument("--suffix", default="conf60")
+    ap.add_argument("--tg", type=int, default=880)
     ap.add_argument("--out", default="qa_trim2.json")
     a = ap.parse_args()
     res = {}
@@ -82,7 +83,7 @@ def main() -> int:
           ("场景", "篇", "落窗 句→子句", "∧ 句→子句", "O3c带 句→子句", "C3=0", "删字数"))
     print("-" * 76)
     for sc in [int(x) for x in a.scenes.split(",")]:
-        d = os.path.join(POOL, "a_s%d_sent880%s" % (sc, a.suffix))
+        d = os.path.join(POOL, "a_s%d_sent%d%s" % (sc, a.tg, a.suffix))
         if not os.path.isdir(d):
             continue
         pref = "s%dc" % sc

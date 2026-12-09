@@ -99,6 +99,7 @@ def gates(t):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--suffix", default="")
+    ap.add_argument("--tg", type=int, default=880)
     ap.add_argument("--scenes", default="1,2,3,4")
     ap.add_argument("--cap", type=int, default=44)
     ap.add_argument("--out", default="qa_o3merge.json")
@@ -108,7 +109,7 @@ def main() -> int:
           ("场景", "篇", "O3c带 原→合", "C3=0 原→合", "∧ 原→合", "落窗", "步数", "句数"))
     print("-" * 88)
     for sc in [int(x) for x in a.scenes.split(",")]:
-        d = os.path.join(POOL, "a_s%d_sent880%s" % (sc, a.suffix))
+        d = os.path.join(POOL, "a_s%d_sent%d%s" % (sc, a.tg, a.suffix))
         if not os.path.isdir(d):
             continue
         pref = "s%dc" % sc

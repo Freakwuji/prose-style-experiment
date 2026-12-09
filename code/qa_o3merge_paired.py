@@ -40,6 +40,7 @@ def wilson(k: int, n: int):
 import argparse
 ap = argparse.ArgumentParser()
 ap.add_argument('--suffix', default='')
+ap.add_argument('--tg', type=int, default=880)
 ap.add_argument('--scenes', default='1,2,3,4')
 ap.add_argument('--cap', type=int, default=44)
 ap.add_argument('--out', default='qa_o3merge_paired.json')
@@ -49,7 +50,7 @@ print("%-5s %4s |%7s |%7s |%6s |%6s |%7s |%8s |%8s" %
       ("场景", "篇", "A(基线)", "B(合并)", "b_only", "c_only", "Δpp", "精确p", "MDE≈"))
 print("-" * 74)
 for sc in [int(x) for x in _a.scenes.split(',')]:
-    d = os.path.join(POOL, "a_s%d_sent880%s" % (sc, _a.suffix))
+    d = os.path.join(POOL, "a_s%d_sent%d%s" % (sc, _a.tg, _a.suffix))
     if not os.path.isdir(d):
         continue
     pref = "s%dc" % sc
