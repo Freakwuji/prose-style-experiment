@@ -1,0 +1,67 @@
+{
+ "cells": [
+  {
+   "tag": "a_m2_p1m2",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 19
+  },
+  {
+   "tag": "a_m2_p1m3",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 15
+  },
+  {
+   "tag": "a_mat2_p2",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 22
+  },
+  {
+   "tag": "a_m2_p2m2",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 23
+  },
+  {
+   "tag": "a_m2_p2m3",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 6
+  },
+  {
+   "tag": "a_mat2_p3",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 8
+  },
+  {
+   "tag": "a_m2_p3m2",
+   "n": 54,
+   "one_para_raw": 0,
+   "one_para_piped": 21
+  },
+  {
+   "tag": "a_m2_p3m3",
+   "n": 20,
+   "one_para_raw": 0,
+   "one_para_piped": 3
+  },
+  {
+   "tag": "a_mat2_p1",
+   "n": 60,
+   "one_para_raw": 0,
+   "one_para_piped": 32
+  }
+ ],
+ "total": {
+  "n": 494,
+  "raw": 0,
+  "piped": 149
+ },
+ "human": {
+  "n": 300,
+  "one_para": 0
+ }
+}
