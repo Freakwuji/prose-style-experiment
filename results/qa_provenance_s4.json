@@ -1,0 +1,483 @@
+{
+ "scene": 4,
+ "min": 60,
+ "rows": [
+  {
+   "tag": "a_lenA_600",
+   "n": 109,
+   "op": "生成",
+   "metas": 109,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_lenB_1800",
+   "n": 116,
+   "op": "生成",
+   "metas": 116,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_lenC_floor700",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_lenD_1800",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_lenI_s4_sent45",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_lenJ_s4_sent45_1800",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_lenK_s4_2400",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p13_s4_base",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p13_s4_long2",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p14_s4_dense4",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p14b_base",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p14b_nodense",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p14b_null",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p16_s4_nodense",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p16_s4_nohead",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p16_s4_null",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p24_s4_d4",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p24_s4_nd",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p24_s4_null",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p28_s4_base",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p28_s4_d4_chk",
+   "n": 112,
+   "op": "生成",
+   "metas": 112,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p28_s4_d4base",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p28_s4_nd_chk",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p28_s4_null",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p31_s4_base",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p31_s4_null",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p31_s4_only",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p32_s4_base",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p32_s4_null",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p32_s4_sq",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p33_s4_nodense",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p33b_s4_nodense",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p6_ch_b",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_p6_ch_d4",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_q3_s4_2400",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_q3_s4_c",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_q5_s4_cg24",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": "a_s4_len1",
+   "src_frac": 0.592,
+   "src_hits": 71
+  },
+  {
+   "tag": "a_q5_s4_cg36",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_q5_s4_cg48",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_q5_s4_cg48_tk",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_s4_c3l1",
+   "n": 120,
+   "op": "生成",
+   "metas": 68,
+   "src": "a_s4_w2_1",
+   "src_frac": 0.958,
+   "src_hits": 115
+  },
+  {
+   "tag": "a_s4_c3l2",
+   "n": 120,
+   "op": "生成",
+   "metas": 14,
+   "src": "a_s4_w5",
+   "src_frac": 0.967,
+   "src_hits": 116
+  },
+  {
+   "tag": "a_s4_dw1",
+   "n": 120,
+   "op": "生成",
+   "metas": 22,
+   "src": "a_s4_len2",
+   "src_frac": 0.908,
+   "src_hits": 109
+  },
+  {
+   "tag": "a_s4_len1",
+   "n": 120,
+   "op": "生成",
+   "metas": 49,
+   "src": "a_q5_s4_cg24",
+   "src_frac": 0.592,
+   "src_hits": 71
+  },
+  {
+   "tag": "a_s4_len2",
+   "n": 120,
+   "op": "生成",
+   "metas": 15,
+   "src": "a_s4_dw1",
+   "src_frac": 0.908,
+   "src_hits": 109
+  },
+  {
+   "tag": "a_s4_long2",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_s4_long2_short2",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_s4_w2_1",
+   "n": 120,
+   "op": "生成",
+   "metas": 5,
+   "src": "a_s4_w3_1",
+   "src_frac": 0.983,
+   "src_hits": 118
+  },
+  {
+   "tag": "a_s4_w3_1",
+   "n": 120,
+   "op": "生成",
+   "metas": 2,
+   "src": "a_s4_w2_1",
+   "src_frac": 0.983,
+   "src_hits": 118
+  },
+  {
+   "tag": "a_s4_w5",
+   "n": 120,
+   "op": "生成",
+   "metas": 4,
+   "src": "a_s4_c3l2",
+   "src_frac": 0.967,
+   "src_hits": 116
+  },
+  {
+   "tag": "a_sk_conn1g_s4_1200",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_sk_conn1h_s4_1200",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  },
+  {
+   "tag": "a_sk_conn1h_s4_2400",
+   "n": 120,
+   "op": "生成",
+   "metas": 120,
+   "src": null,
+   "src_frac": 0.0,
+   "src_hits": 0
+  }
+ ]
+}
