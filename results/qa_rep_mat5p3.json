@@ -1,0 +1,39 @@
+{
+ "cell": "a_mat5_p3_rep",
+ "base": "a_mat5_p3",
+ "rep": {
+  "n": 60,
+  "mu": 1.423,
+  "sd": 1.416,
+  "mde": 0.724,
+  "ratio": 0.473,
+  "pct_764": 100.0,
+  "c3_zero": 100.0,
+  "o3c_in": 88.3,
+  "len_win": 63.3,
+  "cjk_mean": 767.4,
+  "cjk_min": 610,
+  "cjk_max": 986
+ },
+ "base_stats": {
+  "n": 60,
+  "mu": 1.068,
+  "sd": 1.148,
+  "mde": 0.587,
+  "ratio": 0.355,
+  "pct_764": 100.0,
+  "c3_zero": 100.0,
+  "o3c_in": 91.7,
+  "len_win": 58.3,
+  "cjk_mean": 754.9,
+  "cjk_min": 627,
+  "cjk_max": 831
+ },
+ "delta_rep": 0.355,
+ "ci95": 0.659,
+ "ci_contains_0": true,
+ "C3_ok": true,
+ "C4_ok": true,
+ "C1_ok": true,
+ "verdict": "复现通过：生成噪声 < 1.405 材料带"
+}
