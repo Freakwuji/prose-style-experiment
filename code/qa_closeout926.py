@@ -115,8 +115,13 @@ for line in subs:
     if any(any(f.strip().startswith(m) for m in MY) for f in files if f.strip()):
         mine_up.append(line)
 add("纪律：本会话写入范围内无未推送提交", not mine_up,
-    "origin/main..HEAD = %s；未推送提交 %d 个（属他人范围 %d）：%s"
-    % (cnt_up, len(subs), len(subs) - len(mine_up), [s[:28] for s in subs]))
+    # 真值文件只存**稳定量**：判据（ok）与「属本会话范围的未推送提交」个数。
+    # 不存 HEAD 与 commit 哈希列表——多会话共用这个仓库时，别人每提交一次、每推送一次，这两个数就变一次，
+    # 于是 results/qa_closeout926.json 每 15 分钟被对方心跳改写成脏真值（2026-12-20 实测：一轮里记录到对方 3 个未推送）。
+    # 完整明细改打到 stdout，供人看；真值只留可复现的那部分。
+    "属本会话范围的未推送提交 %d 个（判据只看这一项；他人提交明细见终端输出）" % len(mine_up))
+print("[明细] origin/main..HEAD = %s ｜ 未推送 %d 个（属他人 %d）：%s"
+      % (cnt_up, len(subs), len(subs) - len(mine_up), [s[:28] for s in subs]))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 sys.path.insert(0, os.path.join(ROOT, "code"))
 from qa_truthguard import save_json                        # A617 写前守卫：已入库真值不许静默覆写
