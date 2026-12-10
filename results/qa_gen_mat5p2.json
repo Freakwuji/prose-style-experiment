@@ -1,0 +1,54 @@
+{
+ "cell": "a_mat5_p2",
+ "premise_sha": "042111cd132fc8bc",
+ "cells": {
+  "a_mat5_p2": {
+   "n": 60,
+   "mu": 0.278,
+   "sd": 0.581,
+   "mde": 0.297,
+   "ratio": 0.092,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 95.0,
+   "len_win": 65.0,
+   "cjk_mean": 761.3,
+   "cjk_min": 626,
+   "cjk_max": 809
+  },
+  "a_mat2_p2": {
+   "n": 60,
+   "mu": 1.502,
+   "sd": 1.464,
+   "mde": 0.748,
+   "ratio": 0.499,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 91.7,
+   "len_win": 80.0,
+   "cjk_mean": 784.6,
+   "cjk_min": 680,
+   "cjk_max": 1069
+  },
+  "a_mat5_p1": {
+   "n": 60,
+   "mu": 0.48,
+   "sd": 0.863,
+   "mde": 0.441,
+   "ratio": 0.16,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 91.7,
+   "len_win": 65.0,
+   "cjk_mean": 768.8,
+   "cjk_min": 684,
+   "cjk_max": 809
+  }
+ },
+ "delta_material": -1.224,
+ "C3_material_in_band": true,
+ "delta_premise": -0.202,
+ "structure_ratio": 0.17,
+ "C4_mde_ok": true,
+ "C1_ok": true
+}

@@ -45,7 +45,10 @@ MAT_BAND = 1.405
 PRI = ["_r2d", "_r2c", "_lay"]
 CALLS_MAX = 200
 RESCUE_CAP = 30
-OUT = os.path.join(ROOT, "results", "qa_stage_fill977.json")
+OUT_DEFAULT = os.path.join(ROOT, "results", "qa_stage_fill977.json")
+OUT = OUT_DEFAULT          # 可在 main 里被 --out 覆盖（新批次必须显式改，见 plans/985l）
+CALLS_OUT_DEFAULT = os.path.join(ROOT, "results", "qa_stage_fill977_calls.json")
+CALLS_OUT = CALLS_OUT_DEFAULT
 
 
 def rd(p: str) -> str:
@@ -126,7 +129,16 @@ def main() -> int:
     ap.add_argument("--lay", action="store_true")
     ap.add_argument("--report", action="store_true")
     ap.add_argument("--cells", nargs="*", default=CELLS)
+    ap.add_argument("--out", default=None, help="读数输出路径（新批次必须给，防覆盖旧真值）")
+    ap.add_argument("--calls-out", dest="calls_out", default=None)
     a = ap.parse_args()
+    global OUT, CALLS_OUT
+    if a.out:
+        OUT = a.out if os.path.isabs(a.out) else os.path.join(ROOT, a.out)
+    if a.calls_out:
+        CALLS_OUT = a.calls_out if os.path.isabs(a.calls_out) else os.path.join(ROOT, a.calls_out)
+    elif a.out:
+        CALLS_OUT = OUT.replace(".json", "_calls.json")
     tags = a.cells
 
     if a.lay:
