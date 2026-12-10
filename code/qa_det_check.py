@@ -19,7 +19,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 import qa_matvar as MV                                # noqa: E402
 
-CELL = "a_mat3_p2"
+CELL = os.environ.get("DET_CELL", "a_mat3_p2")
 POOL = os.path.join(ROOT, "results", "pool_n19", CELL)
 OUT = os.path.join(ROOT, "_agent", "runs", "2026-12-21-night", "det")
 KS = (1, 2, 3)
