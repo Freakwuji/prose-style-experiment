@@ -23,7 +23,7 @@ PRE = ("440-", "921-", "927-", "407-")
 LOW = 950
 PLANS = os.path.join(ROOT, "plans")
 P_CODE = re.compile(r"code/([A-Za-z0-9_]+\.py)")
-P_PLAN = re.compile(r"plans/(\d{3,4})")
+P_PLAN = re.compile(r"plans/(\d{3,4}[a-z]?)")
 
 
 def git(*a):
@@ -58,7 +58,7 @@ for ln in git("status", "--porcelain=v1", "--untracked-files=no", "--", "code").
         dirty.add(ln[3:].strip().replace("\\", "/"))
 have_plans = set()
 for f in os.listdir(PLANS):
-    m = re.match(r"(\d{3,4})-", f)
+    m = re.match(r"(\d{3,4}[a-z]?)-", f)
     if m:
         have_plans.add(m.group(1))
 
