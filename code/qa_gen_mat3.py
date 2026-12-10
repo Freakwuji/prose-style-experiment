@@ -14,7 +14,7 @@
     python -X utf8 code/qa_gen_mat3.py --cell a_mat4_p1 --score                # 读数（0 calls）
 
 参照口径（`--ref`）：
-    stage（默认）  与 `a_mat2_p1` **原稿阶段**比（`plans/975` 写死：新格只有原稿 ⇒ 阶段必须对齐）
+    stage（默认）  与 `a_mat2_p1` **原稿阶段**比（`plans/975l` 写死：新格只有原稿 ⇒ 阶段必须对齐）
     table          与九格表 μ=1.563 比（`plans/971` 的冻结判据用的就是这个 ⇒ 复现 971 时必须用 `--ref table`）
 """
 from __future__ import annotations
@@ -126,7 +126,7 @@ def stage_of(cell: str, n: int = 60) -> dict:
     """**0 calls** 某池格「只用原稿」（`m01..mNN.md`）的读法。
 
     九格表的 μ 走取稿优先级（`_r2d > _r2c > _lay > 原稿`），新格往往只有原稿 ⇒ 跨阶段相减的差里混着
-    改写工序的降幅。要比就同阶段比（`plans/971` §三 的做法，`plans/975` 直接写死为口径）。
+    改写工序的降幅。要比就同阶段比（`plans/971` §三 的做法，`plans/975l` 直接写死为口径）。
     """
     d = os.path.join(POOL, cell)
     cl = []
