@@ -1,0 +1,72 @@
+{
+ "schema": "qq_ve_rewrite_r23/1",
+ "human_baseline": {
+  "n": 300,
+  "comma_per_1k": 56.4,
+  "clause_len": 9.75,
+  "sent_len": 22.95,
+  "bc_per_1k": 3.491,
+  "ci": 77.48
+ },
+ "note": "M3（plans/989）：R1 补主语 / R2L 受限把字句 / R3 逗号合并 的 Bc- ci 交换比（同批 AI 稿）",
+ "n_docs": 1796,
+ "lines": {
+  "R1": {
+   "rewrite_rate_pct": 55.3,
+   "bc_before": 4.645,
+   "bc_after": 3.097,
+   "dbc": -1.548,
+   "ci_before": 72.55,
+   "ci_after": 82.93,
+   "dci": 10.38,
+   "exchange_ratio": 6.71,
+   "c3_zero_after_pct": 58.6,
+   "s1_delta": -0.026,
+   "o3c_delta": 0.042,
+   "comma_before": 59.97,
+   "comma_after": 59.86,
+   "clause_before": 9.39,
+   "clause_after": 9.41,
+   "sent_before": 21.48,
+   "sent_after": 21.51
+  },
+  "R2L": {
+   "rewrite_rate_pct": 3.0,
+   "bc_before": 4.645,
+   "bc_after": 4.563,
+   "dbc": -0.082,
+   "ci_before": 72.55,
+   "ci_after": 72.546,
+   "dci": -0.004,
+   "exchange_ratio": -0.05,
+   "c3_zero_after_pct": 57.6,
+   "s1_delta": 0.0,
+   "o3c_delta": 0.054,
+   "comma_before": 59.97,
+   "comma_after": 59.96,
+   "clause_before": 9.39,
+   "clause_after": 9.4,
+   "sent_before": 21.48,
+   "sent_after": 21.5
+  },
+  "R3": {
+   "rewrite_rate_pct": 86.8,
+   "bc_before": 4.645,
+   "bc_after": 2.094,
+   "dbc": -2.551,
+   "ci_before": 72.55,
+   "ci_after": 74.271,
+   "dci": 1.721,
+   "exchange_ratio": 0.67,
+   "c3_zero_after_pct": 59.2,
+   "s1_delta": 0.0,
+   "o3c_delta": 0.0,
+   "comma_before": 59.97,
+   "comma_after": 57.43,
+   "clause_before": 9.39,
+   "clause_after": 9.61,
+   "sent_before": 21.48,
+   "sent_after": 21.48
+  }
+ }
+}
