@@ -183,8 +183,9 @@ def main() -> int:
         res[k] = dict(before=round(a0, 3), after=round(a1, 3), delta=round(a1 - a0, 3), ci=ci)
         print("%-8s %10.3f %10.3f %+10.3f   CI[%.3f,%.3f]" % (k, a0, a1, a1 - a0, ci[0], ci[1]))
     p = os.path.join(ROOT, "results", "qa_after_m7m8p_" + TAG + ".json")
-    with open(p, "w", encoding="utf-8") as fh:
-        json.dump(dict(hits=hits, n=n, strict=sok / n, feats=res), fh, ensure_ascii=False, indent=1)
+    sys.path.insert(0, os.path.join(ROOT, "code"))
+    from qa_truthguard import save_json                    # A617 写前守卫：已入库真值不许静默覆写
+    save_json(p, dict(hits=hits, n=n, strict=sok / n, feats=res))
     print("→ %s" % os.path.relpath(p, ROOT))
     return 0
 

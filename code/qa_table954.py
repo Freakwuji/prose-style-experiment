@@ -73,6 +73,7 @@ print("MDE 全表范围 %.3f–%.3f；≤1.50 者 %d/9，≤0.90 者 %d/9" %
 print("∧ 全表范围 %.1f–%.1f%%" % (min(win), max(win)))
 print("SD/μ 比例：%.2f–%.2f（中位 %.2f）⇒ `A593` 的比例式在低 μ 端失效（见 `A604`）" %
       (min(ratio), max(ratio), st.median(ratio)))
-json.dump(rows, open(os.path.join(ROOT, "results", "qa_table954.json"), "w", encoding="utf-8"),
-          ensure_ascii=False, indent=1)
+sys.path.insert(0, os.path.join(ROOT, "code"))
+from qa_truthguard import save_json                        # A617 写前守卫
+save_json(os.path.join(ROOT, "results", "qa_table954.json"), rows)
 print("→ results/qa_table954.json")

@@ -90,9 +90,10 @@ def main() -> int:
             print("  %-10s %4d → %4d %s" % (m["file"], m["n_old"], m["n_new"],
                                             "换" if m["kept"] else "留原稿"), flush=True)
     print("重采样成功 %d / %d（%.1f 分钟）" % (ok_n, len(todo), (time.time() - t0) / 60.0))
-    with open(os.path.join(ROOT, "results", "qa_resample.json"), "w", encoding="utf-8") as fh:
-        json.dump({"src": a.src, "dst": a.dst, "todo": len(todo), "ok": ok_n}, fh,
-                  ensure_ascii=False, indent=1)
+    sys.path.insert(0, os.path.join(ROOT, "code"))
+    from qa_truthguard import save_json                    # A617 写前守卫：这个文件名不带参数 tag，
+    save_json(os.path.join(ROOT, "results", "qa_resample.json"),
+              {"src": a.src, "dst": a.dst, "todo": len(todo), "ok": ok_n})
     return 0
 
 

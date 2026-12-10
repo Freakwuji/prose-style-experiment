@@ -1,0 +1,27 @@
+{
+ "ok": false,
+ "fast": true,
+ "gates": [
+  {
+   "id": "0a",
+   "name": "真值完整性",
+   "script": "code/qa_truthintegrity964.py",
+   "exit": 1,
+   "verdict": "长期修法：**生成脚本的输出名必须带 tag**，否则后批必然静默覆盖前批真值。"
+  },
+  {
+   "id": "0b",
+   "name": "稿件层完整性",
+   "script": "code/qa_manuscript965.py",
+   "exit": 0,
+   "verdict": "判据 V3（540 个交付稿件全部已入库且与已提交一致）：✅ 通过"
+  },
+  {
+   "id": "0c",
+   "name": "引用完整性",
+   "script": "code/qa_refintegrity966.py",
+   "exit": 1,
+   "verdict": "判据 V4（代码 0 缺失/0 未入库/0 不一致 且 plans 0 悬空）：❌ 不通过"
+  }
+ ]
+}

@@ -248,11 +248,13 @@ print("  入带组 n=%d Δ汉字中位 %.1f ｜ 出带组 n=%d Δ汉字中位 %.
 print("  Y1：%s ⇒ %s" % ("✅ p≥0.05" if Y1 else "❌ p<0.05",
                          "无耦合 ⇒ `O3c` 是本工序旁路量，查因条款结案、交付措辞不变" if Y1
                          else "有耦合 ⇒ 须另开「开头重合度」专项并把限制写入 plans/927"))
-json.dump({"X0": X0, "X1": X1, "Y1": Y1, "n_decimals": tot, "coverage": [cov, len(key)],
+sys.path.insert(0, os.path.join(ROOT, "code"))
+from qa_truthguard import save_json                        # A617 写前守卫
+save_json(os.path.join(RES, "qa_audit959.json"),
+          {"X0": X0, "X1": X1, "Y1": Y1, "n_decimals": tot, "coverage": [cov, len(key)],
            "unsourced": un, "unexplained": un_ex, "nocov": nocov, "o3c_in": up, "o3c_out": dn,
            "o3c_in_median": (st.median(up) if up else 0.0), "o3c_out_median": (st.median(dn) if dn else 0.0),
            "pools": [len(TS0), len(TS), len(TA)],
-           "mw_p": p, "mw_z": z},
-          open(os.path.join(RES, "qa_audit959.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+           "mw_p": p, "mw_z": z}, force=True, tag="gate-rerun")
 print("\n总判：X0 %s ｜ X1 %s ｜ Y1 %s" % tuple("✅" if x else "❌" for x in (X0, X1, Y1)))
 print("→ results/qa_audit959.json")

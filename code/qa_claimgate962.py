@@ -155,8 +155,9 @@ print("D0（≥13 条且含 C6/C11）%s ｜ D1（全过）%s ｜ 失败：%s" %
       ("✅" if D0 else "❌", "✅" if D1 else "❌", [x["id"] for x in res if not x["pass"]] or "无"))
 D2 = all(v == 60 for v in npick.values())
 print("D2（n 根基）%s" % ("✅ 九格全部 n=60，可继续对外引用" if D2 else "❌ 立即停止一切对外引用"))
-json.dump({"D0": D0, "D1": D1, "D2": D2, "claims": res, "nbase": nbase, "npick": npick,
-           "calc": calc, "c13": [len(have), len(up)]},
-          open(os.path.join(ROOT, "results", "qa_claimgate962.json"), "w", encoding="utf-8"),
-          ensure_ascii=False, indent=1)
+sys.path.insert(0, os.path.join(ROOT, "code"))
+from qa_truthguard import save_json                        # A617 写前守卫
+save_json(os.path.join(ROOT, "results", "qa_claimgate962.json"),
+          {"D0": D0, "D1": D1, "D2": D2, "claims": res, "nbase": nbase, "npick": npick,
+           "calc": calc, "c13": [len(have), len(up)]}, force=True, tag="gate-rerun")
 print("→ results/qa_claimgate962.json")

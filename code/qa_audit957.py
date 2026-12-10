@@ -249,7 +249,9 @@ def main():
         jd_a = ("⚠️ W1 成立但门控项 %s 未达 ⇒ 按冻结总判第三支：**只降级、不改措辞、另开批查因**"
                 "（注：`_r2c` 与 `_r2d` 两集合互斥 ⇒ 降级是 **no-op**，九格表不变）" % "、".join(miss))
     print("\n总判：A 部分 %s ｜ B 部分 W5 %s" % (jd_a, "✅ 加性项非零" if W5 else "❌ 未能证明"))
-    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    sys.path.insert(0, os.path.join(ROOT, "code"))
+    from qa_truthguard import save_json                    # A617 写前守卫
+    save_json(OUT, out)
     print("→ results/qa_audit957.json")
 
 

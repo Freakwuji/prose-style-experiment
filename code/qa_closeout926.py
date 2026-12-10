@@ -118,6 +118,8 @@ add("纪律：本会话写入范围内无未推送提交", not mine_up,
     "origin/main..HEAD = %s；未推送提交 %d 个（属他人范围 %d）：%s"
     % (cnt_up, len(subs), len(subs) - len(mine_up), [s[:28] for s in subs]))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
-json.dump(res, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+sys.path.insert(0, os.path.join(ROOT, "code"))
+from qa_truthguard import save_json                        # A617 写前守卫：已入库真值不许静默覆写
+save_json(OUT, res, force=True, tag="gate-rerun")
 print("\n==== %d 项检查，失败 %d 项 → %s" % (len(res["checks"]), res["fail"], OUT))
 sys.exit(1 if res["fail"] else 0)
