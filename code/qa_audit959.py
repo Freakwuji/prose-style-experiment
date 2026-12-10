@@ -254,7 +254,9 @@ save_json(os.path.join(RES, "qa_audit959.json"),
           {"X0": X0, "X1": X1, "Y1": Y1, "n_decimals": tot, "coverage": [cov, len(key)],
            "unsourced": un, "unexplained": un_ex, "nocov": nocov, "o3c_in": up, "o3c_out": dn,
            "o3c_in_median": (st.median(up) if up else 0.0), "o3c_out_median": (st.median(dn) if dn else 0.0),
-           "pools": [len(TS0), len(TS), len(TA)],
+           # 注意：池规模（主判据 / 闭包 / 宽池）**只在 stdout 打印、不写进本文件**。
+           # 宽池是 glob(results/*.json) 的长度 ⇒ 只要提交任何一个读数它就变；
+           # 写进真值文件就等于「每提交一次，本文件自己脏一次」，⓪a 会永远红（A617 实测踩到）。
            "mw_p": p, "mw_z": z}, force=True, tag="gate-rerun")
 print("\n总判：X0 %s ｜ X1 %s ｜ Y1 %s" % tuple("✅" if x else "❌" for x in (X0, X1, Y1)))
 print("→ results/qa_audit959.json")
