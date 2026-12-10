@@ -30,8 +30,22 @@ NUM = re.compile(r"(?<![\d.])\d+\.\d+")
 
 
 def doc(key):
+    """读编号为 key 的文档。
+
+    选择规则**必须是确定性的**：同一编号可能有多份文件（例如 `plans/407` 既有 `407-B线交付报告…` 又有
+    `407-P113全池普查结果…`）。旧实现按 `os.path.getmtime` 取「最近改过的」——本机看着对，**换个目录就变**：
+    冷启动演练里全部文件的 mtime 都是检出的时刻，于是抽中的是另一份 407，读数跟着漂（`A618` 实测抓到的第二条）。
+    现在改成「文件最大者优先，名字作次序」，并且多份命中时打印一行，便于事后核对。
+    """
     f = glob.glob(os.path.join(PL, key + "-*.md"))
-    return open(max(f, key=os.path.getmtime), encoding="utf-8-sig").read()
+    if not f:
+        raise RuntimeError("plans 里没有 %s-*.md" % key)
+    f = sorted(f, key=lambda p: (-os.path.getsize(p), os.path.basename(p)))
+    if len(f) > 1:
+        print("  ⚠️ 编号 %s 有 %d 份文件，取最大者：%s（其余：%s）"
+              % (key, len(f), os.path.basename(f[0]),
+                 "、".join(os.path.basename(x) for x in f[1:])))
+    return open(f[0], encoding="utf-8-sig").read()
 
 
 D954, D958, D927, D440, D407, D961 = (doc(k) for k in ("954", "958", "927", "440", "407", "961"))
