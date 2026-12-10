@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=632 uniq=632"
+   "detail": "rows=633 uniq=633"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=632"
+   "detail": "max=633"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "632/632"
+   "detail": "633/633"
   },
   {
    "name": "① 9 格齐",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 632 行"
+   "detail": "主表 633 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 304, '工程': 96, '边界': 236}"
+   "detail": "{'统计': 304, '工程': 96, '边界': 237}"
   },
   {
    "name": "④ 主表每行有证据",
