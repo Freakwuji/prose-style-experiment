@@ -1,0 +1,127 @@
+{
+ "law": {
+  "a": 1.254,
+  "b": 0.443,
+  "note": "SD(mu)=a+b*mu，A607",
+  "r": 0.866
+ },
+ "mde": {
+  "k": 2.8,
+  "formula": "k*sd*sqrt(2/n)"
+ },
+ "floor": 0.64,
+ "human": 3.0113,
+ "delta_target": 0.6,
+ "ok": true,
+ "max_dev": 0.001,
+ "cells": [
+  {
+   "tag": "a_mat2_p1",
+   "n": 60,
+   "mu": 1.563,
+   "sd_obs": 1.63,
+   "sd_law": 1.946,
+   "mde_obs": 0.833,
+   "mde_law": 0.995,
+   "mde_recorded": 0.833,
+   "n_for_delta": 166,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_m2_p1m2",
+   "n": 60,
+   "mu": 2.876,
+   "sd_obs": 2.454,
+   "sd_law": 2.528,
+   "mde_obs": 1.255,
+   "mde_law": 1.292,
+   "mde_recorded": 1.254,
+   "n_for_delta": 279,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_m2_p1m3",
+   "n": 60,
+   "mu": 1.304,
+   "sd_obs": 1.9,
+   "sd_law": 1.832,
+   "mde_obs": 0.971,
+   "mde_law": 0.936,
+   "mde_recorded": 0.972,
+   "n_for_delta": 147,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_mat2_p2",
+   "n": 60,
+   "mu": 1.502,
+   "sd_obs": 1.464,
+   "sd_law": 1.919,
+   "mde_obs": 0.748,
+   "mde_law": 0.981,
+   "mde_recorded": 0.748,
+   "n_for_delta": 161,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_m2_p2m2",
+   "n": 60,
+   "mu": 1.888,
+   "sd_obs": 2.514,
+   "sd_law": 2.09,
+   "mde_obs": 1.285,
+   "mde_law": 1.069,
+   "mde_recorded": 1.285,
+   "n_for_delta": 191,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_m2_p2m3",
+   "n": 60,
+   "mu": 1.022,
+   "sd_obs": 1.211,
+   "sd_law": 1.707,
+   "mde_obs": 0.619,
+   "mde_law": 0.873,
+   "mde_recorded": 0.619,
+   "n_for_delta": 127,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_mat2_p3",
+   "n": 60,
+   "mu": 1.912,
+   "sd_obs": 1.758,
+   "sd_law": 2.101,
+   "mde_obs": 0.899,
+   "mde_law": 1.074,
+   "mde_recorded": 0.898,
+   "n_for_delta": 193,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_m2_p3m2",
+   "n": 60,
+   "mu": 1.253,
+   "sd_obs": 1.409,
+   "sd_law": 1.809,
+   "mde_obs": 0.72,
+   "mde_law": 0.925,
+   "mde_recorded": 0.72,
+   "n_for_delta": 143,
+   "floor_hit": true
+  },
+  {
+   "tag": "a_m2_p3m3",
+   "n": 60,
+   "mu": 1.388,
+   "sd_obs": 1.31,
+   "sd_law": 1.869,
+   "mde_obs": 0.67,
+   "mde_law": 0.955,
+   "mde_recorded": 0.67,
+   "n_for_delta": 153,
+   "floor_hit": true
+  }
+ ]
+}
