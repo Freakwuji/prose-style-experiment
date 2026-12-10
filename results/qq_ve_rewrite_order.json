@@ -1,0 +1,79 @@
+{
+ "schema": "qq_ve_rewrite_order/1",
+ "note": "M3c（plans/991）：顺序对照（R1 先 / R3 先 / 单独）；ci 方向朝人锚",
+ "n_docs": 372,
+ "human_baseline": {
+  "bc": 3.491,
+  "ci": 77.48,
+  "comma": 56.4,
+  "clause": 9.75
+ },
+ "rows": {
+  "orig": {
+   "bc": 4.512,
+   "ci": 70.387,
+   "comma": 59.273,
+   "clause": 9.431,
+   "c2": 142.472,
+   "o3c": 41.178,
+   "bc_off": 1.021,
+   "ci_off": -7.093,
+   "in_band_2axis": false
+  },
+  "R1_0.35": {
+   "bc": 4.005,
+   "ci": 73.22,
+   "comma": 59.235,
+   "clause": 9.436,
+   "c2": 142.317,
+   "o3c": 41.192,
+   "bc_off": 0.514,
+   "ci_off": -4.26,
+   "in_band_2axis": false
+  },
+  "R1_0.25+r3_0.39": {
+   "bc": 3.314,
+   "ci": 73.104,
+   "comma": 58.411,
+   "clause": 9.506,
+   "c2": 140.371,
+   "o3c": 41.192,
+   "bc_off": -0.177,
+   "ci_off": -4.376,
+   "in_band_2axis": false
+  },
+  "R1_0.15+r3_0.39": {
+   "bc": 3.416,
+   "ci": 72.301,
+   "comma": 58.388,
+   "clause": 9.508,
+   "c2": 140.713,
+   "o3c": 41.192,
+   "bc_off": -0.075,
+   "ci_off": -5.179,
+   "in_band_2axis": false
+  },
+  "r3_0.39": {
+   "bc": 3.61,
+   "ci": 70.965,
+   "comma": 58.38,
+   "clause": 9.506,
+   "c2": 141.517,
+   "o3c": 41.178,
+   "bc_off": 0.119,
+   "ci_off": -6.515,
+   "in_band_2axis": false
+  },
+  "R1_0.25": {
+   "bc": 4.145,
+   "ci": 72.527,
+   "comma": 59.246,
+   "clause": 9.435,
+   "c2": 142.335,
+   "o3c": 41.192,
+   "bc_off": 0.654,
+   "ci_off": -4.953,
+   "in_band_2axis": false
+  }
+ }
+}
