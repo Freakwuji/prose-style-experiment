@@ -20,6 +20,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -35,6 +36,7 @@ import qq_c1_judge as C                    # noqa: E402
 OUT = ROOT / "results" / "qq_483c_replay.json"
 C1OUT = ROOT / "results" / "qq_c1_judge.json"
 T2_SAMPLE = 720
+T2_MIN_GAP = 90 * 60          # t2 与 t1 最后写盘的**最小**间隔（秒）：预注册承诺 ≥90 分钟
 A1_TOL, A2_TOL, A3_HI, A3_LO, B1_HI, B1_LO = 0.05, 0.03, 0.75, 0.50, 0.85, 0.50
 
 
@@ -91,6 +93,23 @@ def run(stage, limit=None):
         pairs = [(rk, p) for rk, p in pairs if rk in keep]
     st = load()
     rec = st["records"]
+
+    # ── t2 的两道硬闸（判据靠它们成立，**不许靠心跳自觉**）──
+    if stage == "t2":
+        n_t1 = sum(1 for k in rec if k.startswith("t1|"))
+        if n_t1 < len(base):
+            print("!! t1 未跑满（%d/%d）⇒ 不起 t2" % (n_t1, len(base)))
+            return 1
+        # 完成时间取**结果文件的最后写盘时刻**：meta.t1_finished_at 可能被冒烟/断点盖成假值
+        # （2026-12-10 实况：冒烟 4 次把 t1 盖成 13:34 已完成，若照它算间隔会提前 90 分钟起 t2）
+        fin = os.path.getmtime(OUT)
+        gap = time.time() - fin
+        if gap < T2_MIN_GAP:
+            print("… 距 t1 最后写盘 %.0f 分钟 < %d 分钟 ⇒ 本轮不起 t2（差 %.0f 分钟）"
+                  % (gap / 60, T2_MIN_GAP // 60, (T2_MIN_GAP - gap) / 60))
+            return 1
+        print("✔ 间隔 %.0f 分钟 ≥ %d 分钟，起 t2" % (gap / 60, T2_MIN_GAP // 60))
+
     todo = [(rk, p) for rk, p in pairs if ("%s|%s" % (stage, rk)) not in rec]
     print("== %s：目标 %d 条，已完成 %d，本次待跑 %d" % (stage, len(pairs), len(pairs) - len(todo), len(todo)))
     if limit:
