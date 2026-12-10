@@ -1,0 +1,35 @@
+{
+ "n_docs": 9426,
+ "n_arms": 98,
+ "o3c_only_pct": 44.9,
+ "joint_axes_pct": 0.1,
+ "strict_pct": 0.0,
+ "clean_pct": 29.5,
+ "human_clean_pct": 76.7,
+ "human_strict_pct": 42.6,
+ "axis_out_pct": {
+  "Bc": 80.4,
+  "C": 75.9,
+  "S1": 70.3,
+  "C2": 68.1,
+  "O3c": 55.1,
+  "ci": 53.0,
+  "O3": 11.8
+ },
+ "src": "results/qa_arm_features.json",
+ "canon": {
+  "gate_len": [
+   600,
+   900
+  ],
+  "H_O3c": 55.9,
+  "band_o3c": [
+   39.13,
+   78.26
+  ],
+  "human_clean_pct": 76.7,
+  "human_strict_pct": 42.6,
+  "boot_seed": 20261205,
+  "mde_k": 2.8
+ }
+}
