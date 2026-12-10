@@ -90,7 +90,7 @@
   {
    "name": "纪律：本会话写入范围内无未推送提交",
    "ok": true,
-   "detail": "origin/main..HEAD = 1；未推送提交 1 个（属他人范围 1）：['fd6beb9e8 483c 判据链重构为可离线测试：g']"
+   "detail": "origin/main..HEAD = 0；未推送提交 0 个（属他人范围 0）：[]"
   }
  ],
  "fail": 0

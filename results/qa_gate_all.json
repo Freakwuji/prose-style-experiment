@@ -1,6 +1,6 @@
 {
  "ok": false,
- "fast": true,
+ "fast": false,
  "gates": [
   {
    "id": "0a",
@@ -20,8 +20,29 @@
    "id": "0c",
    "name": "引用完整性",
    "script": "code/qa_refintegrity966.py",
-   "exit": 1,
-   "verdict": "判据 V4（代码 0 缺失/0 未入库/0 不一致 且 plans 0 悬空）：❌ 不通过"
+   "exit": 0,
+   "verdict": "判据 V4（代码 0 缺失/0 未入库/0 不一致 且 plans 0 悬空）：✅ 通过"
+  },
+  {
+   "id": "1",
+   "name": "数字存在性",
+   "script": "code/qa_audit959.py",
+   "exit": 0,
+   "verdict": "总判：X0 ✅ ｜ X1 ❌ ｜ Y1 ✅"
+  },
+  {
+   "id": "2",
+   "name": "断言级闸门",
+   "script": "code/qa_claimgate962.py",
+   "exit": 0,
+   "verdict": "D2（n 根基）✅ 九格全部 n=60，可继续对外引用"
+  },
+  {
+   "id": "3",
+   "name": "纪律收口",
+   "script": "code/qa_closeout926.py",
+   "exit": 0,
+   "verdict": "==== 18 项检查，失败 0 项 → D:\\My World\\Study\\项目\\文风\\results\\qa_closeout926.json"
   }
  ]
 }
