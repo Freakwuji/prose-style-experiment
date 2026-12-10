@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import os
 import statistics as st
+import time
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -70,9 +71,16 @@ def gen(n: int, workers: int) -> int:
         f = os.path.join(d, "m%02d.md" % k)
         if os.path.exists(f) and os.path.getsize(f) > 200:
             return k, 0
-        t = MV.one(prem, k, 1200, "")
-        open(f, "w", encoding="utf-8").write(t + "\n")
-        return k, 1
+        # 429 退避：`MV.one` 内部重试很短，撞上限会抛 SystemExit；这里包住并 68 秒退避重试。
+        for attempt in range(4):
+            try:
+                t = MV.one(prem, k, 1200, "")
+                open(f, "w", encoding="utf-8").write(t + "\n")
+                return k, 1
+            except BaseException as e:                     # noqa: BLE001 (含 SystemExit)
+                print("  m%02d 第 %d 次失败：%s" % (k, attempt + 1, type(e).__name__), flush=True)
+                time.sleep(68)
+        return k, -1
 
     done = calls = 0
     with ThreadPoolExecutor(max_workers=workers) as ex:
@@ -87,6 +95,26 @@ def gen(n: int, workers: int) -> int:
                 break
     print("→ %s  n=%d ｜ 本批 calls=%d（上限 %d）" % (d, n, calls, CALLS_MAX))
     return 0
+
+
+def stage_of(cell: str, n: int = 60) -> dict:
+    """**0 calls** 同阶段对照：把参照格也只用「原稿」重算一遍（`m01..mNN.md`）。
+
+    为什么需要：九格表的 μ 走的是「取稿优先级 `_r2d > _r2c > _lay > 原稿`」⇒ 参照格里有一部分篇目用的是
+    改写后的稿子，而本格**只有原稿**。直接把两者相减，差里混着「改写带来的降幅」。所以冻结判据 C3 照判
+    （口径不动），同时必须报一份**同阶段**的 Δ 作为诚实对照。
+    """
+    d = os.path.join(POOL, cell)
+    cl = []
+    for k in range(1, n + 1):
+        f = os.path.join(d, "m%02d.md" % k)
+        if os.path.exists(f):
+            cl.append(measure(scrub(AD.pipe(open(f, encoding="utf-8-sig").read().strip()))[0])["cliche"])
+    if not cl:
+        return {}
+    sd = st.stdev(cl) if len(cl) > 1 else 0.0
+    return dict(cell=cell, stage="原稿", n=len(cl), mu=round(st.mean(cl), 3), sd=round(sd, 3),
+                mde=round(2.8 * sd / (len(cl) ** 0.5), 3))
 
 
 def score(n: int) -> int:
@@ -122,6 +150,14 @@ def score(n: int) -> int:
     else:
         c3 = "外推失效（|Δ| > 1.405）"
 
+    # 同阶段对照（0 calls）：参照格也只用原稿重算，供诚实对照用，不参与 C1/C2/C3 判定。
+    ref_st = stage_of(REF_CELL)
+    if ref_st:
+        d_stage = mu - ref_st["mu"]
+        ci_stage = 2.8 * ((sd ** 2 + ref_st["sd"] ** 2) / n) ** 0.5
+    else:
+        d_stage = ci_stage = None
+
     print("=" * 78)
     print("格 %s ｜ n=%d ｜ 交付口径 scrub(pipe(raw))，与九格同口径" % (CELL, n))
     print("  μ（套话密度） = %.3f ｜ SD = %.3f ｜ MDE = %.3f ｜ ×人类 = %.2f" % (mu, sd, mde, mu / HUMAN))
@@ -132,6 +168,10 @@ def score(n: int) -> int:
     print("  C1 功效 MDE ≤ 1.50 ：%s（%.3f）" % ("✅" if c1 else "❌ 本格不进入任何对外句子，只报功效不足", mde))
     print("  C2 方向 μ < 3.0113 ：%s（%.3f）" % ("✅" if c2 else "❌ 只能写「未能证明」", mu))
     print("  C3 外推判据        ：%s" % c3)
+    if d_stage is not None:
+        print("  （诚实对照）同阶段 Δ = %+.3f（95%% CI ±%.3f）｜ 参照格 %s 只用原稿：μ = %.3f ｜ SD = %.3f"
+              % (d_stage, ci_stage, REF_CELL, ref_st["mu"], ref_st["sd"]))
+        print("      ↑ 冻结判据 C3 用的是表内 μ（混合阶段），这一行是**同阶段**对照；两个都报，结论按 C3 判。")
     print("=" * 78)
 
     res = dict(cell=CELL, n=n, mu=round(mu, 3), sd=round(sd, 3), mde=round(mde, 3),
@@ -139,6 +179,9 @@ def score(n: int) -> int:
                ref=dict(cell=REF_CELL, mu=REF_MU, sd=REF_SD), delta=round(delta, 3),
                ci95=round(ci, 3),
                verdict=dict(C1=c1, C2=c2, C3=c3),
+               stage_matched=dict(delta=round(d_stage, 3) if d_stage is not None else None,
+                                  ci95=round(ci_stage, 3) if ci_stage is not None else None,
+                                  ref=ref_st or None),
                per_doc=[dict(k=r["k"], cliche=round(r["cliche"], 3), cjk=r["cjk"],
                              win=r["win"], band=r["band"]) for r in rows])
     save_json(os.path.join(d, "_readings.json"), res, force=True, tag="970-mat3-score")

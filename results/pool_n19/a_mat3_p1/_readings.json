@@ -1,0 +1,456 @@
+{
+ "cell": "a_mat3_p1",
+ "n": 60,
+ "mu": 0.911,
+ "sd": 1.081,
+ "mde": 0.391,
+ "ratio_human": 0.3,
+ "win_pct": 28.3,
+ "band_pct": 28.3,
+ "ref": {
+  "cell": "a_mat2_p1",
+  "mu": 1.563,
+  "sd": 1.63
+ },
+ "delta": -0.652,
+ "ci95": 0.707,
+ "verdict": {
+  "C1": true,
+  "C2": true,
+  "C3": "外推成立（Δ 的 95% CI 含 0）"
+ },
+ "stage_matched": {
+  "delta": -0.748,
+  "ci95": 0.718,
+  "ref": {
+   "cell": "a_mat2_p1",
+   "stage": "原稿",
+   "n": 60,
+   "mu": 1.659,
+   "sd": 1.666,
+   "mde": 0.602
+  }
+ },
+ "per_doc": [
+  {
+   "k": 1,
+   "cliche": 1.681,
+   "cjk": 595,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 2,
+   "cliche": 0.0,
+   "cjk": 703,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 3,
+   "cliche": 0.0,
+   "cjk": 460,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 4,
+   "cliche": 1.689,
+   "cjk": 592,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 5,
+   "cliche": 1.247,
+   "cjk": 802,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 6,
+   "cliche": 0.0,
+   "cjk": 655,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 7,
+   "cliche": 0.0,
+   "cjk": 579,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 8,
+   "cliche": 1.575,
+   "cjk": 635,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 9,
+   "cliche": 4.121,
+   "cjk": 728,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 10,
+   "cliche": 0.0,
+   "cjk": 684,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 11,
+   "cliche": 1.468,
+   "cjk": 681,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 12,
+   "cliche": 1.25,
+   "cjk": 800,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 13,
+   "cliche": 0.0,
+   "cjk": 671,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 14,
+   "cliche": 0.0,
+   "cjk": 671,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 15,
+   "cliche": 1.299,
+   "cjk": 770,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 16,
+   "cliche": 2.528,
+   "cjk": 791,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 17,
+   "cliche": 0.0,
+   "cjk": 538,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 18,
+   "cliche": 1.247,
+   "cjk": 802,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 19,
+   "cliche": 0.0,
+   "cjk": 637,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 20,
+   "cliche": 1.256,
+   "cjk": 796,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 21,
+   "cliche": 0.0,
+   "cjk": 560,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 22,
+   "cliche": 0.0,
+   "cjk": 685,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 23,
+   "cliche": 0.0,
+   "cjk": 628,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 24,
+   "cliche": 2.497,
+   "cjk": 801,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 25,
+   "cliche": 1.513,
+   "cjk": 661,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 26,
+   "cliche": 0.0,
+   "cjk": 630,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 27,
+   "cliche": 1.362,
+   "cjk": 734,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 28,
+   "cliche": 3.713,
+   "cjk": 808,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 29,
+   "cliche": 1.29,
+   "cjk": 775,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 30,
+   "cliche": 1.271,
+   "cjk": 787,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 31,
+   "cliche": 0.0,
+   "cjk": 585,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 32,
+   "cliche": 0.0,
+   "cjk": 740,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 33,
+   "cliche": 0.0,
+   "cjk": 644,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 34,
+   "cliche": 0.0,
+   "cjk": 447,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 35,
+   "cliche": 0.0,
+   "cjk": 797,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 36,
+   "cliche": 1.325,
+   "cjk": 755,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 37,
+   "cliche": 1.52,
+   "cjk": 658,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 38,
+   "cliche": 1.374,
+   "cjk": 728,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 39,
+   "cliche": 1.946,
+   "cjk": 514,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 40,
+   "cliche": 0.0,
+   "cjk": 673,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 41,
+   "cliche": 1.748,
+   "cjk": 572,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 42,
+   "cliche": 0.0,
+   "cjk": 710,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 43,
+   "cliche": 0.0,
+   "cjk": 524,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 44,
+   "cliche": 3.115,
+   "cjk": 642,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 45,
+   "cliche": 0.0,
+   "cjk": 736,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 46,
+   "cliche": 3.722,
+   "cjk": 806,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 47,
+   "cliche": 1.464,
+   "cjk": 683,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 48,
+   "cliche": 0.0,
+   "cjk": 785,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 49,
+   "cliche": 0.0,
+   "cjk": 805,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 50,
+   "cliche": 0.0,
+   "cjk": 501,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 51,
+   "cliche": 0.0,
+   "cjk": 608,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 52,
+   "cliche": 0.0,
+   "cjk": 794,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 53,
+   "cliche": 0.0,
+   "cjk": 479,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 54,
+   "cliche": 1.253,
+   "cjk": 798,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 55,
+   "cliche": 0.0,
+   "cjk": 733,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 56,
+   "cliche": 0.0,
+   "cjk": 796,
+   "win": true,
+   "band": true
+  },
+  {
+   "k": 57,
+   "cliche": 1.359,
+   "cjk": 736,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 58,
+   "cliche": 1.608,
+   "cjk": 622,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 59,
+   "cliche": 1.718,
+   "cjk": 582,
+   "win": false,
+   "band": false
+  },
+  {
+   "k": 60,
+   "cliche": 1.49,
+   "cjk": 671,
+   "win": false,
+   "band": false
+  }
+ ]
+}
