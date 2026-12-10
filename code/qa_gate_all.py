@@ -10,6 +10,7 @@
     ⓪a 真值完整性      code/qa_truthintegrity964.py     172 个被引真值：存在 / 已入库 / 未被后批覆写
     ⓪b 稿件层完整性    code/qa_manuscript965.py          540 份交付稿件全部已入库且与已提交一致
     ⓪c 引用完整性      code/qa_refintegrity966.py        被引代码脚本 + 被引 plans 编号
+    ⓪d 真值删除审计    code/qa_truthindex.py            入库清单快照里 0 删除（守卫不拦删除的补丁）
     ①  数字存在性      code/qa_audit959.py               文档里每个数字都能溯源（unexplained=0）
     ②  断言级闸门      code/qa_claimgate962.py           13 条对外结论逐条复核 + D0/D1/D2
     ③  纪律收口        code/qa_closeout926.py            18 项纪律自查
@@ -17,7 +18,7 @@
 用法：
     python -X utf8 code/qa_gate_all.py            # 六层全跑（约 5–7 分钟，0 calls），**默认不落盘**
     python -X utf8 code/qa_gate_all.py --json     # 同上，并把本次读数写入 results/qa_gate_all.json
-    python -X utf8 code/qa_gate_all.py --fast     # 只跑 ⓪a/⓪b/⓪c（秒级，心跳哨兵用）
+    python -X utf8 code/qa_gate_all.py --fast     # 只跑 ⓪a/⓪b/⓪c/⓪d（秒级，心跳哨兵用）
     python -X utf8 code/qa_gate_all.py --list     # 只列层次与脚本
 
 为什么默认不落盘：`results/qa_gate_all.json` 被活文档引用 ⇒ 会进 ⓪a 真值清单；若每次运行都重写它，
@@ -39,6 +40,7 @@ GATES = [
     ("0a", "真值完整性", "code/qa_truthintegrity964.py", ("判据", "缺失", "未入库", "覆盖")),
     ("0b", "稿件层完整性", "code/qa_manuscript965.py", ("判据", "判据 V3", "已入库")),
     ("0c", "引用完整性", "code/qa_refintegrity966.py", ("判据", "悬空")),
+    ("0d", "真值删除审计", "code/qa_truthindex.py", ("判据 V5", "删除")),
     ("1", "数字存在性", "code/qa_audit959.py", ("总判", "unexplained")),
     ("2", "断言级闸门", "code/qa_claimgate962.py", ("D2", "D1", "失败")),
     ("3", "纪律收口", "code/qa_closeout926.py", ("项检查", "失败")),
