@@ -162,10 +162,13 @@ def score(cell: str, n: int, ref: str = "stage") -> int:
     win = 100.0 * st.mean([1.0 if r["win"] else 0.0 for r in rows])
     band = 100.0 * st.mean([1.0 if r["band"] else 0.0 for r in rows])
 
-    # 参照：stage（默认，plans/972 口径）或 table（plans/971 口径）
-    ref_st = stage_of(REF_CELL) if ref == "stage" else {}
-    r_mu = ref_st["mu"] if ref_st else REF_TABLE_MU
-    r_sd = ref_st["sd"] if ref_st else REF_TABLE_SD
+    # 参照：stage（默认，plans/972 口径）或 table（plans/971 口径）。
+    # 两支**都算**（stage_of 是 0 calls 的重算），`--ref` 只决定哪一支驱动 C3 与打印，读数文件里两支都留档。
+    ref_st = stage_of(REF_CELL)
+    if ref == "stage":
+        r_mu, r_sd = (ref_st or {}).get("mu", REF_TABLE_MU), (ref_st or {}).get("sd", REF_TABLE_SD)
+    else:
+        r_mu, r_sd = REF_TABLE_MU, REF_TABLE_SD
 
     delta = mu - r_mu
     ci = 2.8 * ((sd ** 2 + r_sd ** 2) / n) ** 0.5
@@ -194,6 +197,15 @@ def score(cell: str, n: int, ref: str = "stage") -> int:
                ratio_human=round(mu / HUMAN, 2), win_pct=round(win, 1), band_pct=round(band, 1),
                ref=dict(cell=REF_CELL, basis=ref, mu=round(r_mu, 3), sd=round(r_sd, 3)),
                delta=round(delta, 3), ci95=round(ci, 3),
+               # 两个参照都存：`--ref` 只决定哪一支驱动 C3，读数文件里两支都要留档，
+               # 否则换个 --ref 重跑就把另一支的证据抹掉了（2026-12-20 踩过一次）。
+               refs=dict(
+                   table=dict(mu=REF_TABLE_MU, sd=REF_TABLE_SD,
+                              delta=round(mu - REF_TABLE_MU, 3),
+                              ci95=round(2.8 * ((sd ** 2 + REF_TABLE_SD ** 2) / n) ** 0.5, 3)),
+                   stage=dict(mu=(ref_st or {}).get("mu"), sd=(ref_st or {}).get("sd"),
+                              delta=(round(mu - ref_st["mu"], 3) if ref_st else None),
+                              ci95=(round(2.8 * ((sd ** 2 + ref_st["sd"] ** 2) / n) ** 0.5, 3) if ref_st else None))),
                verdict=dict(C1=c1, C2=c2, C3=c3),
                per_doc=[dict(k=r["k"], cliche=round(r["cliche"], 3), cjk=r["cjk"],
                              win=r["win"], band=r["band"]) for r in rows])
