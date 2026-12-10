@@ -1,0 +1,167 @@
+{
+ "schema": "qq_o3c_recalib/1",
+ "note": "D2（plans/979）：条件 O3c 分档 + 人锚重估。只报读数，不改冻结判据。",
+ "clean_subsets": {
+  "humanA_n": 235,
+  "humanA_total": 300,
+  "humanB_n": 306,
+  "humanB_total": 399,
+  "ai_n": 2777,
+  "ai_total": 9426
+ },
+ "buckets": {
+  "labels": [
+   "<28",
+   "28–39",
+   "39–78（旧带内）",
+   "78–110",
+   ">110"
+  ],
+  "edges": [
+   [
+    0,
+    28.0
+   ],
+   [
+    28.0,
+    39.13
+   ],
+   [
+    39.13,
+    78.26
+   ],
+   [
+    78.26,
+    110.0
+   ],
+   [
+    110.0,
+    1000000000.0
+   ]
+  ],
+  "humanA_pct": [
+   22.6,
+   19.1,
+   53.6,
+   3.0,
+   1.7
+  ],
+  "humanB_pct": [
+   10.8,
+   25.5,
+   55.6,
+   6.9,
+   1.3
+  ],
+  "ai_pct": [
+   30.6,
+   29.2,
+   37.8,
+   2.2,
+   0.1
+  ]
+ },
+ "position": {
+  "humanA_median": 42.2,
+  "humanA_ci": [
+   40.5,
+   44.3
+  ],
+  "humanB_median": 45.45,
+  "humanB_ci": [
+   42.25,
+   47.75
+  ],
+  "ai_median": 35.1,
+  "ai_ci": [
+   34.5,
+   35.8
+  ],
+  "ks_humanA_ai": 0.188,
+  "ks_humanB_ai": 0.249,
+  "ks_humanA_humanB": 0.139,
+  "boot_seed": 20261205,
+  "nboot": 2000
+ },
+ "anchor": {
+  "H_old": 55.9,
+  "pct_rank_of_55.9_人类A": 80.9,
+  "pct_rank_of_55.9_人类B": 69.0,
+  "pct_rank_of_55.9_AI": 85.5,
+  "candidates": {
+   "人类A_median": 42.2,
+   "人类B_median": 45.45,
+   "人类A_mean": 43.25,
+   "人类A_p25": 29.45,
+   "人类A_p75": 53.35
+  }
+ },
+ "recalibration_consequences": [
+  {
+   "anchor": "旧 55.9",
+   "H": 55.9,
+   "band": [
+    39.13,
+    78.26
+   ],
+   "humanA_pct": 53.6,
+   "humanB_pct": 55.6,
+   "ai_pct": 37.8
+  },
+  {
+   "anchor": "H′=人类A_median",
+   "H": 42.2,
+   "band": [
+    29.54,
+    59.08
+   ],
+   "humanA_pct": 56.6,
+   "humanB_pct": 60.8,
+   "ai_pct": 53.7
+  },
+  {
+   "anchor": "H′=人类B_median",
+   "H": 45.45,
+   "band": [
+    31.82,
+    63.63
+   ],
+   "humanA_pct": 57.0,
+   "humanB_pct": 61.8,
+   "ai_pct": 50.6
+  },
+  {
+   "anchor": "H′=人类A_mean",
+   "H": 43.25,
+   "band": [
+    30.27,
+    60.55
+   ],
+   "humanA_pct": 56.2,
+   "humanB_pct": 61.4,
+   "ai_pct": 53.0
+  },
+  {
+   "anchor": "H′=人类A_p25",
+   "H": 29.45,
+   "band": [
+    20.61,
+    41.23
+   ],
+   "humanA_pct": 34.5,
+   "humanB_pct": 39.5,
+   "ai_pct": 49.7
+  },
+  {
+   "anchor": "H′=人类A_p75",
+   "H": 53.35,
+   "band": [
+    37.34,
+    74.69
+   ],
+   "humanA_pct": 56.6,
+   "humanB_pct": 56.9,
+   "ai_pct": 40.9
+  }
+ ]
+}
