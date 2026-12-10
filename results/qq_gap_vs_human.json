@@ -1,0 +1,195 @@
+{
+ "schema": "qq_gap_vs_human/1",
+ "note": "AI vs 人类三作者窗口级分布对照（plans/977 P1）。只存读数。",
+ "ai_source": "results/qa_arm_features.json（98 臂 9426 篇，含早期失败臂）",
+ "human_source": "results/qq_human_axes.json::caliber_A_window::pooled（300 篇）",
+ "axes": [
+  {
+   "axis": "O3c",
+   "band": [
+    39.13,
+    78.26
+   ],
+   "human": {
+    "median": 42.45,
+    "p10": 19.6,
+    "p90": 67.51,
+    "in_band_pct": 54.3
+   },
+   "ai": {
+    "median": 38.7,
+    "p10": 19.9,
+    "p90": 66.0,
+    "in_band_pct": 44.9
+   },
+   "median_diff_ai_minus_human": -3.75,
+   "p10p90_overlap": 0.962,
+   "band_narrower_than_human_p10p90": true
+  },
+  {
+   "axis": "O3",
+   "band": [
+    445.34,
+    890.68
+   ],
+   "human": {
+    "median": 800.0,
+    "p10": 612.482,
+    "p90": 914.524,
+    "in_band_pct": 79.7
+   },
+   "ai": {
+    "median": 750.0,
+    "p10": 555.556,
+    "p90": 883.721,
+    "in_band_pct": 88.2
+   },
+   "median_diff_ai_minus_human": -50.0,
+   "p10p90_overlap": 0.756,
+   "band_narrower_than_human_p10p90": true
+  },
+  {
+   "axis": "S1",
+   "band": [
+    28.0,
+    56.0
+   ],
+   "human": {
+    "median": 30.303,
+    "p10": 0.0,
+    "p90": 77.231,
+    "in_band_pct": 29.3
+   },
+   "ai": {
+    "median": 33.333,
+    "p10": 0.0,
+    "p90": 88.235,
+    "in_band_pct": 29.7
+   },
+   "median_diff_ai_minus_human": 3.03,
+   "p10p90_overlap": 0.875,
+   "band_narrower_than_human_p10p90": true
+  },
+  {
+   "axis": "C2",
+   "band": [
+    89.67,
+    179.34
+   ],
+   "human": {
+    "median": 172.525,
+    "p10": 42.138,
+    "p90": 322.609,
+    "in_band_pct": 32.3
+   },
+   "ai": {
+    "median": 130.897,
+    "p10": 0.0,
+    "p90": 294.118,
+    "in_band_pct": 31.9
+   },
+   "median_diff_ai_minus_human": -41.628,
+   "p10p90_overlap": 0.781,
+   "band_narrower_than_human_p10p90": true
+  },
+  {
+   "axis": "C",
+   "band": [
+    0.973,
+    1.946
+   ],
+   "human": {
+    "median": 1.317,
+    "p10": 0.0,
+    "p90": 5.225,
+    "in_band_pct": 29.0
+   },
+   "ai": {
+    "median": 1.976,
+    "p10": 0.0,
+    "p90": 5.002,
+    "in_band_pct": 24.1
+   },
+   "median_diff_ai_minus_human": 0.659,
+   "p10p90_overlap": 0.957,
+   "band_narrower_than_human_p10p90": true
+  },
+  {
+   "axis": "Bc",
+   "band": [
+    1.393,
+    2.786
+   ],
+   "human": {
+    "median": 2.663,
+    "p10": 1.212,
+    "p90": 6.545,
+    "in_band_pct": 25.3
+   },
+   "ai": {
+    "median": 4.11,
+    "p10": 1.275,
+    "p90": 8.723,
+    "in_band_pct": 19.6
+   },
+   "median_diff_ai_minus_human": 1.447,
+   "p10p90_overlap": 0.702,
+   "band_narrower_than_human_p10p90": true
+  },
+  {
+   "axis": "ci",
+   "band": [
+    40.81,
+    81.62
+   ],
+   "human": {
+    "median": 72.73,
+    "p10": 23.529,
+    "p90": 132.61,
+    "in_band_pct": 33.3
+   },
+   "ai": {
+    "median": 68.493,
+    "p10": 30.769,
+    "p90": 113.924,
+    "in_band_pct": 47.0
+   },
+   "median_diff_ai_minus_human": -4.237,
+   "p10p90_overlap": 0.762,
+   "band_narrower_than_human_p10p90": true
+  }
+ ],
+ "composite_human": {
+  "len_gate_pct": 100.0,
+  "c3_zero_pct": 78.3,
+  "clean_pct": 78.3,
+  "o3c_band_pct": 54.3,
+  "strict_single_axis_pct": 42.0,
+  "seven_axes_only_pct": 0.0,
+  "strict_seven_axis_pct": 0.0
+ },
+ "composite_ai": {
+  "len_gate_pct": 52.0,
+  "c3_zero_pct": 59.6,
+  "clean_pct": 29.5,
+  "o3c_band_pct": 44.9,
+  "strict_single_axis_pct": 11.1,
+  "seven_axes_only_pct": 0.1,
+  "strict_seven_axis_pct": 0.0
+ },
+ "band_narrower_than_human_on": [
+  "O3c",
+  "O3",
+  "S1",
+  "C2",
+  "C",
+  "Bc",
+  "ci"
+ ],
+ "verdict": {
+  "c2_band_narrower": true,
+  "human_seven_axis_pct": 0.0,
+  "ai_seven_axis_pct": 0.0,
+  "note": "若人类自身七轴口径也≈0，则七轴联合集不是『人类带』"
+ }
+}
