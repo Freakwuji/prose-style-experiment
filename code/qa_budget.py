@@ -70,6 +70,22 @@ def main():
     delta = 0.60
     if "--delta" in args:
         delta = float(args[args.index("--delta") + 1])
+    if "--stage" in args:
+        # 同阶段对照（0 calls）：某个池格**只用原稿**（m01..mNN.md）重算 μ/SD/MDE。
+        # 为什么需要它：九格表的 μ 走「取稿优先级」，一部分篇目用的是改写后的稿子；新格往往只有原稿。
+        # 直接把两者相减，差里混着「改写带来的降幅」。要比就同阶段比（plans/971 §三 的做法，现固化为工具）。
+        cell = args[args.index("--stage") + 1]
+        n = int(args[args.index("--n") + 1]) if "--n" in args else 60
+        from qa_gen_mat3 import stage_of
+        st = stage_of(cell, n)
+        if not st:
+            print("✗ %s 里没有可评的原稿" % cell)
+            return 1
+        print("格 %s ｜ 阶段=%s ｜ n=%d" % (st["cell"], st["stage"], st["n"]))
+        print("  μ = %.3f ｜ SD = %.3f ｜ MDE = %.3f ｜ ×人类 = %.2f ｜ 律预测 SD = %.3f"
+              % (st["mu"], st["sd"], st["mde"], st["mu"] / HUM, sd_law(st["mu"])))
+        print("比对规则：**同阶段才能相减**；跨阶段相减的差里混着改写工序的降幅，只能当上界读。")
+        return 0
     if "--mu" in args:
         mu = float(args[args.index("--mu") + 1])
         n = int(args[args.index("--n") + 1]) if "--n" in args else 60
