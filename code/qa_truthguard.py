@@ -123,6 +123,10 @@ def guard_write_text(path, text, force=None, tag=None):
     if kind != "missing":
         with open(path, "r", encoding=enc, newline="") as fh:
             old = fh.read()
+        # 行尾对齐：原文件是 CRLF 就按 CRLF 比与写。否则「守卫自己把 640 行全改成 LF」会被当成内容变更
+        # （实测 plans/921 就这样触发过一次误报：640 行全变，只差行尾）。
+        if "\r\n" in old and "\r\n" not in text:
+            text = text.replace("\n", "\r\n")
         if old == text:
             print("SKIP truthguard：%s 重跑字节一致 ⇒ 不写盘（%d 字节，%s）" % (rel, len(text), note))
             return "skip"
@@ -200,8 +204,17 @@ def cmd_selftest():
     print("%s 回执1（重跑字节一致 ⇒ 通过）action=%s ｜ 哈希不变=%s ｜ %s"
           % ("✅" if r1 else "❌", act, h0 == h1, _rel(target)))
 
-    # ---- 回执 2：同一真值喂入被篡改的内容 ⇒ 必须拒绝，且文件哈希仍不变
-    tampered = same[:-2] + "  }" if len(same) > 2 else same + " "
+    # ---- 回执 2：同一真值喂入**数值被改过**的内容 ⇒ 必须拒绝，且文件哈希仍不变
+    # 注意：篡改必须动**值**，不能只动空白——只动空白会被 R4b（仅版式不同）正确放过。
+    obj = json.loads(same)
+    if isinstance(obj, dict) and obj:
+        k0 = sorted(obj)[0]
+        obj[k0] = "TAMPERED" if not isinstance(obj[k0], (int, float)) else obj[k0] + 1
+    elif isinstance(obj, list):
+        obj.append("TAMPERED")
+    else:
+        obj = ["TAMPERED"]
+    tampered = json.dumps(obj, ensure_ascii=False, indent=1)
     refused = False
     try:
         guard_write_text(target, tampered)

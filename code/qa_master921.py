@@ -115,5 +115,7 @@ out += ["", "## 类型分布\n", "| 类型 | 条数 | 读法 |", "|---|---|---|"
         "2. **工程**结论不能支持「配方更好」这类语体判断；",
         "3. **边界**结论只能改措辞；",
         "4. 本表与 `plans/440` 一一对应，编号不增不减。"]
-OUT.write_text("\n".join(out) + "\n", encoding="utf-8")
+sys.path.insert(0, os.path.join(str(ROOT), "code"))
+from qa_truthguard import guard_write_text                 # A617 写前守卫（本文件产物是 markdown，走文本守卫）
+guard_write_text(str(OUT), "\n".join(out) + "\n")
 print("rows=%d 统计=%d 工程=%d 边界=%d" % (len(pick), counts["统计"], counts["工程"], counts["边界"]))
