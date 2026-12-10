@@ -15,9 +15,13 @@
     ③  纪律收口        code/qa_closeout926.py            18 项纪律自查
 
 用法：
-    python -X utf8 code/qa_gate_all.py            # 六层全跑（约 5–7 分钟，0 calls）
+    python -X utf8 code/qa_gate_all.py            # 六层全跑（约 5–7 分钟，0 calls），**默认不落盘**
+    python -X utf8 code/qa_gate_all.py --json     # 同上，并把本次读数写入 results/qa_gate_all.json
     python -X utf8 code/qa_gate_all.py --fast     # 只跑 ⓪a/⓪b/⓪c（秒级，心跳哨兵用）
     python -X utf8 code/qa_gate_all.py --list     # 只列层次与脚本
+
+为什么默认不落盘：`results/qa_gate_all.json` 被活文档引用 ⇒ 会进 ⓪a 真值清单；若每次运行都重写它，
+它自己就会天天变成「已被后批覆盖」的脏真值，一键闸门永远红。落盘只在**要留证据时**显式加 `--json`。
 
 退出码：0 = 全绿；1 = 有层失败；2 = 有脚本缺失。
 """
@@ -89,14 +93,16 @@ def main():
 
     ok = bad == 0 and missing == 0
     out = {"ok": ok, "fast": fast, "gates": rows}
-    try:
-        sys.path.insert(0, os.path.join(ROOT, "code"))
-        from qa_truthguard import save_json
-        action = save_json(OUT, out)
-    except Exception as e:                                    # 守卫不可用不应掩盖总判
-        with open(OUT, "w", encoding="utf-8", newline="") as fh:
-            fh.write(json.dumps(out, ensure_ascii=False, indent=1))
-        action = "write（直接写，守卫异常：%s）" % e
+    action = "未写（默认不落盘：本文件被活文档引用，天天重写会把它变成脏真值）"
+    if "--json" in args:
+        try:
+            sys.path.insert(0, os.path.join(ROOT, "code"))
+            from qa_truthguard import save_json
+            action = save_json(OUT, out, force=True, tag="gate-rerun")   # 测量类：按本次实际读数写
+        except Exception as e:                                # 守卫不可用不应掩盖总判
+            with open(OUT, "w", encoding="utf-8", newline="") as fh:
+                fh.write(json.dumps(out, ensure_ascii=False, indent=1))
+            action = "write（直接写，守卫异常：%s）" % e
 
     print("总判：%s ｜ %d 层全绿 ｜ 失败 %d ｜ 缺失 %d ｜ 读数 %s（%s）"
           % ("✅ 全绿" if ok else "❌ 未通过", sum(1 for r in rows if r["exit"] == 0),
