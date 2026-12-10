@@ -27,6 +27,20 @@
    "cjk_mean": 754.9,
    "cjk_min": 627,
    "cjk_max": 831
+  },
+  "a_mat4_p3": {
+   "n": 60,
+   "mu": 1.965,
+   "sd": 1.419,
+   "mde": 0.725,
+   "ratio": 0.653,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 100.0,
+   "len_win": 60.0,
+   "cjk_mean": 757.2,
+   "cjk_min": 637,
+   "cjk_max": 809
   }
  },
  "refs": {
@@ -47,15 +61,18 @@
  },
  "delta_material": {
   "a_mat3_p3": -0.141,
-  "a_mat5_p3": -0.844
+  "a_mat5_p3": -0.844,
+  "a_mat4_p3": 0.053
  },
  "ci95_material": {
   "a_mat3_p3": 0.868,
-  "a_mat5_p3": 0.759
+  "a_mat5_p3": 0.759,
+  "a_mat4_p3": 0.817
  },
  "abs_dmat_ok": {
   "a_mat3_p3": true,
-  "a_mat5_p3": true
+  "a_mat5_p3": true,
+  "a_mat4_p3": true
  },
  "order": [
   1.912,
