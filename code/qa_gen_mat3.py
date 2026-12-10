@@ -1,28 +1,29 @@
 # -*- coding: utf-8 -*-
-"""文体外推第一格（`plans/970` 预注册，`C` 线首格）：新闻通稿 × 题面 p1，n=60。
+"""文体外推（`C` 线）：同一条情节、只换素材文体的外推格。生成 1 call/篇，评分 0 calls。
 
-**唯一变量 = 素材文本的文体**：其余全部与九格逐项对齐——
-同一素材协议（`qa_matvar.one`，七拍骨架 + 约 1200 汉字）、同一交付口径
-（`scrub(pipe(raw))`，0 calls）、同一评分函数（`qa_widen_ban937.measure`）。
+  格           素材文体      预注册        结果
+  a_mat3_p1    新闻通稿      plans/970     plans/971（μ 0.911，人类 0.30×，外推成立）
+  a_mat4_p1    学术摘要      plans/972     见 plans/973
+  a_mat5_p1    公文通知      plans/972     见 plans/973
+
+除素材文本的文体外，全部与九格逐项对齐：同一生成协议（`qa_matvar.one`，七拍骨架 + 约 1200 汉字）、
+同一交付口径（`delivery = measure(scrub(pipe(raw)))`，0 calls）。
 
 用法：
-    python -X utf8 code/qa_gen_mat3.py --n 60 --workers 4      # 生成（每篇 1 call，上限 90）
-    python -X utf8 code/qa_gen_mat3.py --score                 # 读数（0 calls）
-    python -X utf8 code/qa_gen_mat3.py --score --n 30          # 只看前 30 篇
+    python -X utf8 code/qa_gen_mat3.py --cell a_mat4_p1 --n 60 --workers 2     # 生成
+    python -X utf8 code/qa_gen_mat3.py --cell a_mat4_p1 --score                # 读数（0 calls）
 
-判据（冻结在 `plans/970` 的 FROZEN 块里，本脚本只是执行）：
-    C1  MDE ≤ 1.50
-    C2  μ < 3.0113（人类基线）
-    C3  Δ = μ(本格) − μ(a_mat2_p1)，95% CI = 2.8·√(SD₁²+SD₂²)/√n
-        含 0 ⇒ 外推成立；不含 0 且 |Δ| ≤ 1.405 ⇒ 在既有材料摆幅内；不含 0 且 |Δ| > 1.405 ⇒ 外推失效
+参照口径（`--ref`）：
+    stage（默认）  与 `a_mat2_p1` **原稿阶段**比（`plans/972` 写死：新格只有原稿 ⇒ 阶段必须对齐）
+    table          与九格表 μ=1.563 比（`plans/971` 的冻结判据用的就是这个 ⇒ 复现 971 时必须用 `--ref table`）
 """
 from __future__ import annotations
 
 import argparse
 import os
 import statistics as st
-import time
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -36,36 +37,60 @@ from qa_widen_ban937 import measure                        # noqa: E402
 from qa_truthguard import save_json                        # noqa: E402
 
 POOL = os.path.join(ROOT, "results", "pool_n19")
-CELL = "a_mat3_p1"
-REF_CELL, REF_MU, REF_SD = "a_mat2_p1", 1.563, 1.630          # 既有同题面格（results/qa_table954.json）
+REF_CELL = "a_mat2_p1"                                        # 同题面相参照格
+REF_TABLE_MU, REF_TABLE_SD = 1.563, 1.630                     # 九格表（混合取稿阶段）
 HUMAN = 3.0113
 MAT_BAND = 1.405                                              # A607 两因子分解的材料档级效应
-CALLS_MAX = 90
+CALLS_MAX = 200
 
-# 素材：同一条情节（旧书店·亡夫藏书），改写成**新闻通稿**语域。写死，生成前不得修改。
-PREMISE = """[cell p1m4 · 新闻通稿]
+CELLS = {
+    # 第一格（plans/970 → 971）。素材文本写死，不得修改。
+    "a_mat3_p1": """[cell p1m4 · 新闻通稿]
 本报讯（记者 陆平）12 月 18 日 22 时 40 分许，位于城西文昌路 117 号的“知不足书店”结束当日营业。
 店主周桂英（女，54 岁）将亡夫名下 213 册藏书交由上门收购的旧书商装运，成交价 3200 元。
 据现场清点记录，其中 1 册《渔洋山人精华录》（民国石印本）在装箱前被单独取出，置于柜台约 4 分钟后
-放回纸箱，未作保留。收购方全程未对该册书另行报价，亦未作说明。装运于 23 时 15 分结束。"""
+放回纸箱，未作保留。收购方全程未对该册书另行报价，亦未作说明。装运于 23 时 15 分结束。""",
+    # 第二格（plans/972）：学术摘要语域，同一条情节。
+    "a_mat4_p1": """[cell p1m5 · 学术摘要]
+摘要：本文以一次藏书处置行为为个案，考察个体旧书业态中「非经济性保留动作」的表现形式与发生条件。
+观察对象为某市一家个体书店歇业日的全部藏书（213 册）转让过程，店主为女性，54 岁，处置对象为其配偶遗物。
+方法上采用现场清点记录与事后访谈相结合的单一案例研究，记录单位为「册」与「动作时长（分）」。
+结果显示：（1）成交金额与册数之间未见稳定比例关系；（2）其中 1 册民国石印本在装箱前被单独取出，
+于柜台停放约 4 分钟后重新入箱，未进入议价环节；（3）收购方对该动作未作回应，亦未单独报价。
+结论认为，物品处置过程中存在与交易目的无关的短暂保留性动作，其出现与物品的情感负载相关。
+研究局限：样本为单一案例，观察者仅一人，结论不宜外推至其他业态。""",
+    # 第三格（plans/972）：公文通知语域，同一条情节。
+    "a_mat5_p1": """[cell p1m6 · 公文通知]
+关于文昌路 117 号商铺终止经营及藏书清运情况的通报
+各相关科室、文昌路片区管理站：
+经核实，城西文昌路 117 号“知不足书店”经营者周桂英（女，54 岁）已于 12 月 18 日 22 时 40 分终止当日营业。
+现将有关情况通报如下：
+一、该店现存藏书 213 册，已于当日 23 时 15 分前由收购方装运完毕，成交金额 3200 元，双方现场确认无异议。
+二、清点过程中，其中 1 册《渔洋山人精华录》（民国石印本）曾单独取出置于柜台，约 4 分钟后放回原箱，
+未列入成交清单。
+三、收购方未就该册另行报价，亦未提出异议，现场未发生争执。
+四、请片区管理站督促经营者做好场地清空与用电、消防安全隐患排查，并于 12 月 25 日前将处置结果书面报送我办。
+特此通报。
+（城西街道综合行政执法办公室　12 月 19 日）""",
+}
+ORDER = ["a_mat3_p1", "a_mat4_p1", "a_mat5_p1"]
 
 
-def out_dir() -> str:
-    d = os.path.join(POOL, CELL)
+def out_dir(cell: str) -> str:
+    d = os.path.join(POOL, cell)
     os.makedirs(d, exist_ok=True)
     return d
 
 
-def write_premise() -> None:
-    p = os.path.join(out_dir(), "_premise.md")
+def write_premise(cell: str) -> None:
+    p = os.path.join(out_dir(cell), "_premise.md")
     if not os.path.exists(p):
-        open(p, "w", encoding="utf-8").write(PREMISE.strip() + "\n")
+        open(p, "w", encoding="utf-8").write(CELLS[cell].strip() + "\n")
 
 
-def gen(n: int, workers: int) -> int:
-    write_premise()
-    d = out_dir()
-    prem = PREMISE.strip()
+def gen(cell: str, n: int, workers: int) -> int:
+    write_premise(cell)
+    d, prem = out_dir(cell), CELLS[cell].strip()
 
     def work(k):
         f = os.path.join(d, "m%02d.md" % k)
@@ -89,7 +114,7 @@ def gen(n: int, workers: int) -> int:
             k, c = fu.result()
             done += 1
             calls += c
-            print("  m%02d %s  完成 %d/%d ｜ calls=%d" % (k, "生成" if c else "已有", done, n, calls), flush=True)
+            print("  %s m%02d %s  完成 %d/%d ｜ calls=%d" % (cell, k, "生成" if c else "已有", done, n, calls), flush=True)
             if calls >= CALLS_MAX:
                 print("!! 触到 call 上限 %d，停手（预算纪律）" % CALLS_MAX)
                 break
@@ -98,11 +123,10 @@ def gen(n: int, workers: int) -> int:
 
 
 def stage_of(cell: str, n: int = 60) -> dict:
-    """**0 calls** 同阶段对照：把参照格也只用「原稿」重算一遍（`m01..mNN.md`）。
+    """**0 calls** 某池格「只用原稿」（`m01..mNN.md`）的读法。
 
-    为什么需要：九格表的 μ 走的是「取稿优先级 `_r2d > _r2c > _lay > 原稿`」⇒ 参照格里有一部分篇目用的是
-    改写后的稿子，而本格**只有原稿**。直接把两者相减，差里混着「改写带来的降幅」。所以冻结判据 C3 照判
-    （口径不动），同时必须报一份**同阶段**的 Δ 作为诚实对照。
+    九格表的 μ 走取稿优先级（`_r2d > _r2c > _lay > 原稿`），新格往往只有原稿 ⇒ 跨阶段相减的差里混着
+    改写工序的降幅。要比就同阶段比（`plans/971` §三 的做法，`plans/972` 直接写死为口径）。
     """
     d = os.path.join(POOL, cell)
     cl = []
@@ -117,15 +141,14 @@ def stage_of(cell: str, n: int = 60) -> dict:
                 mde=round(2.8 * sd / (len(cl) ** 0.5), 3))
 
 
-def score(n: int) -> int:
-    d = out_dir()
+def score(cell: str, n: int, ref: str = "stage") -> int:
+    d = out_dir(cell)
     rows = []
     for k in range(1, n + 1):
         f = os.path.join(d, "m%02d.md" % k)
         if not os.path.exists(f):
             continue
-        raw = open(f, encoding="utf-8-sig").read().strip()
-        delivered = scrub(AD.pipe(raw))[0]
+        delivered = scrub(AD.pipe(open(f, encoding="utf-8-sig").read().strip()))[0]
         m = measure(delivered)
         rows.append(dict(k=k, cliche=m["cliche"], cjk=m["cjk"], win=bool(m["win"]),
                          band=764 <= m["cjk"] <= 900))
@@ -139,8 +162,13 @@ def score(n: int) -> int:
     win = 100.0 * st.mean([1.0 if r["win"] else 0.0 for r in rows])
     band = 100.0 * st.mean([1.0 if r["band"] else 0.0 for r in rows])
 
-    delta = mu - REF_MU
-    ci = 2.8 * ((sd ** 2 + REF_SD ** 2) / n) ** 0.5
+    # 参照：stage（默认，plans/972 口径）或 table（plans/971 口径）
+    ref_st = stage_of(REF_CELL) if ref == "stage" else {}
+    r_mu = ref_st["mu"] if ref_st else REF_TABLE_MU
+    r_sd = ref_st["sd"] if ref_st else REF_TABLE_SD
+
+    delta = mu - r_mu
+    ci = 2.8 * ((sd ** 2 + r_sd ** 2) / n) ** 0.5
     c1 = mde <= 1.50
     c2 = mu < HUMAN
     if abs(delta) <= ci:
@@ -150,52 +178,39 @@ def score(n: int) -> int:
     else:
         c3 = "外推失效（|Δ| > 1.405）"
 
-    # 同阶段对照（0 calls）：参照格也只用原稿重算，供诚实对照用，不参与 C1/C2/C3 判定。
-    ref_st = stage_of(REF_CELL)
-    if ref_st:
-        d_stage = mu - ref_st["mu"]
-        ci_stage = 2.8 * ((sd ** 2 + ref_st["sd"] ** 2) / n) ** 0.5
-    else:
-        d_stage = ci_stage = None
-
-    print("=" * 78)
-    print("格 %s ｜ n=%d ｜ 交付口径 scrub(pipe(raw))，与九格同口径" % (CELL, n))
+    print("=" * 82)
+    print("格 %s ｜ n=%d ｜ 口径 delivery=measure(scrub(pipe(raw)))，0 calls ｜ 参照 %s（%s）"
+          % (cell, n, REF_CELL, "原稿阶段" if ref == "stage" else "九格表"))
     print("  μ（套话密度） = %.3f ｜ SD = %.3f ｜ MDE = %.3f ｜ ×人类 = %.2f" % (mu, sd, mde, mu / HUMAN))
-    print("  clean∧ %% = %.1f ｜ 764–900 %% = %.1f" % (win, band))
-    print("  对照 %s：μ = %.3f ｜ SD = %.3f ｜ Δ = %+.3f ｜ 95%% CI ±%.3f"
-          % (REF_CELL, REF_MU, REF_SD, delta, ci))
-    print("-" * 78)
+    print("  clean∧ %% = %.1f ｜ 764–900 %% = %.1f（本格只有原稿阶段，**不可与九格并比**）" % (win, band))
+    print("  参照：μ = %.3f ｜ SD = %.3f ｜ Δ = %+.3f ｜ 95%% CI ±%.3f" % (r_mu, r_sd, delta, ci))
+    print("-" * 82)
     print("  C1 功效 MDE ≤ 1.50 ：%s（%.3f）" % ("✅" if c1 else "❌ 本格不进入任何对外句子，只报功效不足", mde))
     print("  C2 方向 μ < 3.0113 ：%s（%.3f）" % ("✅" if c2 else "❌ 只能写「未能证明」", mu))
     print("  C3 外推判据        ：%s" % c3)
-    if d_stage is not None:
-        print("  （诚实对照）同阶段 Δ = %+.3f（95%% CI ±%.3f）｜ 参照格 %s 只用原稿：μ = %.3f ｜ SD = %.3f"
-              % (d_stage, ci_stage, REF_CELL, ref_st["mu"], ref_st["sd"]))
-        print("      ↑ 冻结判据 C3 用的是表内 μ（混合阶段），这一行是**同阶段**对照；两个都报，结论按 C3 判。")
-    print("=" * 78)
+    print("=" * 82)
 
-    res = dict(cell=CELL, n=n, mu=round(mu, 3), sd=round(sd, 3), mde=round(mde, 3),
+    res = dict(cell=cell, n=n, stage="原稿", mu=round(mu, 3), sd=round(sd, 3), mde=round(mde, 3),
                ratio_human=round(mu / HUMAN, 2), win_pct=round(win, 1), band_pct=round(band, 1),
-               ref=dict(cell=REF_CELL, mu=REF_MU, sd=REF_SD), delta=round(delta, 3),
-               ci95=round(ci, 3),
+               ref=dict(cell=REF_CELL, basis=ref, mu=round(r_mu, 3), sd=round(r_sd, 3)),
+               delta=round(delta, 3), ci95=round(ci, 3),
                verdict=dict(C1=c1, C2=c2, C3=c3),
-               stage_matched=dict(delta=round(d_stage, 3) if d_stage is not None else None,
-                                  ci95=round(ci_stage, 3) if ci_stage is not None else None,
-                                  ref=ref_st or None),
                per_doc=[dict(k=r["k"], cliche=round(r["cliche"], 3), cjk=r["cjk"],
                              win=r["win"], band=r["band"]) for r in rows])
-    save_json(os.path.join(d, "_readings.json"), res, force=True, tag="970-mat3-score")
+    save_json(os.path.join(d, "_readings.json"), res, force=True, tag="972-mat3-score")
     print("读数已写 %s" % os.path.join(d, "_readings.json"))
     return 0
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--cell", default="a_mat3_p1", choices=ORDER)
     ap.add_argument("--n", type=int, default=60)
-    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--ref", default="stage", choices=["stage", "table"])
     ap.add_argument("--score", action="store_true")
     a = ap.parse_args()
-    return score(a.n) if a.score else gen(a.n, a.workers)
+    return score(a.cell, a.n, a.ref) if a.score else gen(a.cell, a.n, a.workers)
 
 
 if __name__ == "__main__":
