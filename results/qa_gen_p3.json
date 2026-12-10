@@ -1,0 +1,72 @@
+{
+ "cells": {
+  "a_mat3_p3": {
+   "n": 60,
+   "mu": 1.771,
+   "sd": 1.635,
+   "mde": 0.836,
+   "ratio": 0.588,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 93.3,
+   "len_win": 51.7,
+   "cjk_mean": 737.9,
+   "cjk_min": 578,
+   "cjk_max": 809
+  },
+  "a_mat5_p3": {
+   "n": 60,
+   "mu": 1.068,
+   "sd": 1.148,
+   "mde": 0.587,
+   "ratio": 0.355,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 91.7,
+   "len_win": 58.3,
+   "cjk_mean": 754.9,
+   "cjk_min": 627,
+   "cjk_max": 831
+  }
+ },
+ "refs": {
+  "a_mat2_p3": {
+   "n": 60,
+   "mu": 1.912,
+   "sd": 1.758,
+   "mde": 0.898,
+   "ratio": 0.635,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 91.7,
+   "len_win": 65.0,
+   "cjk_mean": 758.7,
+   "cjk_min": 585,
+   "cjk_max": 806
+  }
+ },
+ "delta_material": {
+  "a_mat3_p3": -0.141,
+  "a_mat5_p3": -0.844
+ },
+ "ci95_material": {
+  "a_mat3_p3": 0.868,
+  "a_mat5_p3": 0.759
+ },
+ "abs_dmat_ok": {
+  "a_mat3_p3": true,
+  "a_mat5_p3": true
+ },
+ "order": [
+  1.912,
+  1.771,
+  1.068
+ ],
+ "S1_hold": true,
+ "gap_2_3": 0.703,
+ "ci95_gap_2_3": 0.722,
+ "gap_significant": false,
+ "S1_verdict": "序成立但新闻/公文相邻差不显著",
+ "S2_ok": true,
+ "S4_ok": true
+}
