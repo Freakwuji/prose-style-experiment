@@ -87,7 +87,7 @@ def one(prompt):
 def run(stage, limit=None):
     pairs = build()
     base = [rk for rk, _ in pairs]
-    if stage == "gen2":                                  # 等距抽 720/1680：每 7 取 3
+    if stage in ("gen2", "t2"):                          # 等距抽 720/1680：每 7 取 3（BUG 修正：gen2 经 __main__ 映射成 stage="t2"，原判断只认 "gen2" ⇒ 抽样分支不可达，1 680 全跑）
         keep = {rk for j, rk in enumerate(base) if j % 7 in (0, 1, 2)}
         assert len(keep) == T2_SAMPLE, len(keep)
         pairs = [(rk, p) for rk, p in pairs if rk in keep]
@@ -95,7 +95,9 @@ def run(stage, limit=None):
     rec = st["records"]
 
     # ── t2 的两道硬闸（判据靠它们成立，**不许靠心跳自觉**）──
-    if stage == "t2":
+    if stage == "t2" and not any(k.startswith("t2|") for k in rec):
+        # 一旦 t2 已经合法起跑过（有 t2 记录），续跑不再重复过闸：
+        # 否则任何一次记账性写盘（如清理越界记录）都会把 mtime 顶新，让续跑被 90 分钟闸误挡。
         n_t1 = sum(1 for k in rec if k.startswith("t1|"))
         if n_t1 < len(base):
             print("!! t1 未跑满（%d/%d）⇒ 不起 t2" % (n_t1, len(base)))

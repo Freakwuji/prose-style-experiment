@@ -110,7 +110,9 @@ def canon_plain() -> set:
     ROOT / "results" / "qq_c2_doses.json",
     # 483b 三臂校准批 + 时间复现探针：§6 第 13 条那两个数（0.550 同意率 / −0.417 acc 位移）的出处
     ROOT / "results" / "qq_c1_calib.json",
-    ROOT / "results" / "qq_p161_replay.json"]
+    ROOT / "results" / "qq_p161_replay.json",
+    # 483c 同装配复问 + 日内二次采样：§6 第 13 条新数（0.7488/0.7500/0.3673/0.0012/0.9472/0.6089）的出处
+    ROOT / "results" / "qq_483c_replay.json"]
     srcs += sorted((ROOT / "results").glob("qq_p*_summary.json"))
     used = []
     for f in srcs:
@@ -323,7 +325,7 @@ def main() -> int:
                 pass
         for name in ("dose_rates.json", "mainarm_axes.json", "qq_order_test.json",
                      "qq_sametext_drift.json", "qq_p165_order.json", "qq_judge_health.json",
-                     "qq_p163_qc.json", "qq_did_163_vs_arms.json",
+                     "qq_p163_qc.json", "qq_did_163_vs_arms.json", "qq_483c_replay.json",
  "qq_layer_dispersion.json"):
             fp = ROOT / "results" / name
             if fp.exists():
