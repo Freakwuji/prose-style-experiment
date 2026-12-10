@@ -110,6 +110,12 @@ def run(stage, limit=None):
         if n % 50 == 0 or n == len(todo):
             save(st)
             print("   %d/%d" % (n, len(todo)), flush=True)
+    done = sum(1 for k in rec if k.startswith(stage + "|"))
+    if done < len(pairs):
+        save(st)
+        print("… %s 未跑满（%d/%d）⇒ 不写 *_finished_at（冒烟与断点都不许盖章）"
+              % (stage, done, len(pairs)))
+        return 0
     st["meta"]["%s_finished_at" % stage] = time.strftime("%Y-%m-%dT%H:%M:%S")
     save(st)
     print("✔ %s 完成，累计记录 %d" % (stage, len(rec)))
