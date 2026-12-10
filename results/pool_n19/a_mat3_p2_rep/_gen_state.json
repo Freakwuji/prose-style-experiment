@@ -1,0 +1,9 @@
+{
+ "cell": "a_mat3_p2_rep",
+ "base": "a_mat3_p2",
+ "premise_sha": "93b126c497a967b6",
+ "k0": 60,
+ "calls": 24,
+ "fail": 0,
+ "files": 60
+}
