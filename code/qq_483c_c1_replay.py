@@ -146,6 +146,29 @@ def acc_side(recs, cond):
     return (sum(v) / len(v) if v else float("nan")), len(v)
 
 
+def grade_a1(x):
+    return "过" if x <= A1_TOL else ("中间带" if x <= 0.15 else "不过")
+
+
+def grade_a2(x):
+    return "过" if x <= A2_TOL else ("中间带" if x <= 0.06 else "不过")
+
+
+def grade_rate(x, hi, lo):
+    return "过" if x >= hi else ("中间带" if x >= lo else "不过")
+
+
+def decide(v):
+    """决策表（plans/483c 第三节）的唯一实现；纯函数，可离线测。"""
+    if v["A2"] == "不过" or v["B1"] == "不过":
+        return "第 3/4 条：连 Δ 都不能跨时段外推 ⇒ 表 5 第 23 行与 §1/§6 降级"
+    if v["A2"] == "过" and v["A1"] == "过" and v["A3"] == "过" and v["B1"] in ("过", "未跑"):
+        return "第 1 条：位移是日际事件，日内 Δ 与 acc 都可读 ⇒ 表 5 不动，§6-13② 收紧"
+    if v["B1"] == "中间带":
+        return "第 5 条：小时级过程 ⇒ 按第 2 条处理并写明「同日不同小时亦不可比」"
+    return "第 2 条：Δ 稳、绝对 acc 不稳（现状假设）⇒ 表 5 不动，§6-13① 升级为实测"
+
+
 def report():
     st = load()
     rec = st["records"]
@@ -182,26 +205,10 @@ def report():
             v = [r["pick"] for r in dd.values() if r.get("order") == o and r["pick"] in "甲乙"]
             res["jia_%s_%s" % (tag, o)] = (v.count("甲") / len(v)) if v else float("nan")
 
-    def grade_a1(x):
-        return "过" if x <= A1_TOL else ("中间带" if x <= 0.15 else "不过")
-
-    def grade_a2(x):
-        return "过" if x <= A2_TOL else ("中间带" if x <= 0.06 else "不过")
-
-    def grade_rate(x, hi, lo):
-        return "过" if x >= hi else ("中间带" if x >= lo else "不过")
-
     v = {"A1": grade_a1(res["A1_abs_acc_shift"]), "A2": grade_a2(res["A2_abs_delta_shift"]),
          "A3": grade_rate(res["A3_agree"], A3_HI, A3_LO)}
     v["B1"] = grade_rate(res["B1_agree"], B1_HI, B1_LO) if "B1_agree" in res else "未跑"
-    if v["A2"] == "不过" or v["B1"] == "不过":
-        v["decision"] = "第 3/4 条：连 Δ 都不能跨时段外推 ⇒ 表 5 第 23 行与 §1/§6 降级"
-    elif v["A2"] == "过" and v["A1"] == "过" and v["A3"] == "过" and v["B1"] in ("过", "未跑"):
-        v["decision"] = "第 1 条：位移是日际事件，日内 Δ 与 acc 都可读 ⇒ 表 5 不动，§6-13②收紧"
-    elif v["B1"] == "中间带":
-        v["decision"] = "第 5 条：小时级过程 ⇒ 按第 2 条处理并写明「同日不同小时亦不可比」"
-    else:
-        v["decision"] = "第 2 条：Δ 稳、绝对 acc 不稳（现状假设）⇒ 表 5 不动，§6-13① 升级为实测"
+    v["decision"] = decide(v)
     res["verdict"] = v
     st["result"] = res
     save(st)
