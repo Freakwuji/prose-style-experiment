@@ -1,0 +1,58 @@
+{
+ "cell": "a_mat3_p2",
+ "cells": {
+  "a_mat3_p2": {
+   "n": 60,
+   "mu": 0.341,
+   "sd": 0.702,
+   "mde": 0.359,
+   "ratio": 0.113,
+   "pct_764": 98.3,
+   "c3_zero": 100.0,
+   "o3c_in": 93.3,
+   "len_win": 68.3,
+   "cjk_mean": 759.8,
+   "cjk_min": 618,
+   "cjk_max": 809
+  },
+  "a_mat2_p2": {
+   "n": 60,
+   "mu": 1.502,
+   "sd": 1.464,
+   "mde": 0.748,
+   "ratio": 0.499,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 91.7,
+   "len_win": 80.0,
+   "cjk_mean": 784.6,
+   "cjk_min": 680,
+   "cjk_max": 1069
+  },
+  "a_mat3_p1": {
+   "n": 60,
+   "mu": 0.781,
+   "sd": 1.069,
+   "mde": 0.547,
+   "ratio": 0.259,
+   "pct_764": 100.0,
+   "c3_zero": 100.0,
+   "o3c_in": 95.0,
+   "len_win": 50.0,
+   "cjk_mean": 743.1,
+   "cjk_min": 628,
+   "cjk_max": 809
+  }
+ },
+ "delta_material": -1.161,
+ "ci95_material": 0.587,
+ "ci_contains_0_material": false,
+ "delta_premise": -0.44,
+ "ci95_premise": 0.462,
+ "ci_contains_0_premise": true,
+ "structure_ratio": 0.38,
+ "verdict": "低套话语域共性（题面效应 CI 含 0）",
+ "C3_ok": true,
+ "C4_ok": true,
+ "C1_ok": true
+}

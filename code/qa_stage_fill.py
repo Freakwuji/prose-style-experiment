@@ -10,6 +10,8 @@
 
 用法：
     python -X utf8 code/qa_stage_fill.py --dry                     # 0 calls：只报每格需扩写几篇
+# 纪律：非默认 --cells 且不给 --out 时，输出名自动变成 qa_stage_fill_<tag>.json，
+#       绝不覆盖 977（A622 真值）。新增批次一律显式 --out 更清楚。
     python -X utf8 code/qa_stage_fill.py --workers 2               # 跑扩写（三格，硬上限 200 calls）
     python -X utf8 code/qa_stage_fill.py --lay                     # 0 calls：写 _lay（格内 + 格子目录各一份）
     python -X utf8 code/qa_stage_fill.py --report                  # 0 calls：同工序读数 + 与九格并比
@@ -133,13 +135,16 @@ def main() -> int:
     ap.add_argument("--calls-out", dest="calls_out", default=None)
     a = ap.parse_args()
     global OUT, CALLS_OUT
+    tags = a.cells
     if a.out:
         OUT = a.out if os.path.isabs(a.out) else os.path.join(ROOT, a.out)
+    elif tags != CELLS:
+        # 非默认批次：绝不写 977 那份（A622 的真值），按 tag 自动命名
+        OUT = os.path.join(ROOT, "results", "qa_stage_fill_%s.json" % "_".join(tags))
     if a.calls_out:
         CALLS_OUT = a.calls_out if os.path.isabs(a.calls_out) else os.path.join(ROOT, a.calls_out)
-    elif a.out:
+    else:
         CALLS_OUT = OUT.replace(".json", "_calls.json")
-    tags = a.cells
 
     if a.lay:
         do_lay(tags)
