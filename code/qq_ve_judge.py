@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "code"))
 import program_r53 as P            # noqa: E402
 import qq_paired_boot as PB        # noqa: E402
-from qq_recompute_all import twoway  # noqa: E402
+
 
 TEXTS = ROOT / "results" / "qq_ve_judge_texts.json"
 OUT = ROOT / "results" / "qq_ve_judge.json"
@@ -35,6 +35,31 @@ NCAP = 5
 INSTR = "哪一段更像真人作家写的？只回答 甲 或 乙，不要解释。"
 BAD = ("目录", "访谈", "请谈谈", "创作谈", "后记", "前言", "作品集", "自序", "答问", "问：")
 STAGE = sys.argv[1] if len(sys.argv) > 1 else "gen"
+
+
+def twoway(rec: dict, treat: str, ctrl: str, pairs, n_boot: int = 8000, seed: int = 0) -> dict:
+    """双向聚类（臂 × 篇）bootstrap——自带实现，不依赖 `qq_recompute_all.PAIRS`。"""
+    by: dict = {}
+    for r in rec.values():
+        by.setdefault((r["pair"], r["cond"]), {}).setdefault(r["item"], []).append(r["correct"])
+    present = [p for p in pairs if (p, treat) in by and (p, ctrl) in by]
+    rng = np.random.default_rng(seed)
+    out = []
+    for _ in range(n_boot):
+        tot = []
+        for pi in rng.integers(0, len(present), len(present)):
+            p = present[pi]
+            gt, gc = by[(p, treat)], by[(p, ctrl)]
+            ks = [k for k in gt if k in gc]
+            if not ks:
+                continue
+            sel = [ks[i] for i in rng.integers(0, len(ks), len(ks))]
+            tot.append(np.mean([np.mean(gt[k]) for k in sel]) - np.mean([np.mean(gc[k]) for k in sel]))
+        if tot:
+            out.append(float(np.mean(tot)))
+    lo, hi = np.percentile(out, [2.5, 97.5])
+    return {"delta": round(float(np.mean(out)), 4), "ci": [round(float(lo), 4), round(float(hi), 4)],
+            "half_width": round(float((hi - lo) / 2), 4), "n_pairs_present": len(present)}
 
 
 def is_fiction(t: str) -> bool:
@@ -147,7 +172,7 @@ def stage_report() -> int:
         return 0
 
     r = PB.paired_ci(rec, "ve", "orig", pairs=pairs, n_boot=8000, seed=0)
-    t = twoway(rec, "ve", "orig")
+    t = twoway(rec, "ve", "orig", pairs)
     print("Δ = %+.4f ｜ 篇聚类 CI [%+.4f,%+.4f]（半宽 %.4f）｜ 双向 CI [%+.4f,%+.4f]（半宽 %.4f）"
           % (r["delta"], r["ci"][0], r["ci"][1], r["half_width"], t["ci"][0], t["ci"][1], t["half_width"]))
     print("同向臂 %d/%d" % (r["n_pos"], r["n_pos"] + r["n_neg"]))

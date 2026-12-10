@@ -1,0 +1,54 @@
+{
+ "schema": "qq_ve_r5/1",
+ "human_medians": {
+  "clause_len": 9.29,
+  "comma": 57.26,
+  "Bc": 2.663,
+  "ci": 72.73
+ },
+ "n_docs": 194,
+ "rows": {
+  "R5_0.00": {
+   "clause_len": 9.5,
+   "comma": 58.22,
+   "Bc": 4.481,
+   "ci": 67.117,
+   "rewrite_rate_pct": 0.0
+  },
+  "R5_0.20": {
+   "clause_len": 9.44,
+   "comma": 59.2,
+   "Bc": 4.535,
+   "ci": 66.3,
+   "rewrite_rate_pct": 7.1
+  },
+  "R5_0.35": {
+   "clause_len": 9.3,
+   "comma": 60.71,
+   "Bc": 4.553,
+   "ci": 65.076,
+   "rewrite_rate_pct": 12.1
+  },
+  "R5_0.50": {
+   "clause_len": 9.21,
+   "comma": 61.59,
+   "Bc": 4.553,
+   "ci": 64.368,
+   "rewrite_rate_pct": 18.5
+  },
+  "R5_0.70": {
+   "clause_len": 9.05,
+   "comma": 62.81,
+   "Bc": 4.564,
+   "ci": 63.915,
+   "rewrite_rate_pct": 26.3
+  },
+  "R5_1.00": {
+   "clause_len": 8.93,
+   "comma": 64.52,
+   "Bc": 4.564,
+   "ci": 63.56,
+   "rewrite_rate_pct": 37.1
+  }
+ }
+}
