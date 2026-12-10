@@ -100,6 +100,20 @@ add("④ 类型三分齐", all(v > 0 for v in cnt.values()), str(cnt))
 noev = [l for l in mt.split("\n") if l.startswith("| **A") and "`" not in l]
 add("④ 主表每行有证据", not noev, "缺证据 %d 行" % len(noev))
 
+# ---------- ⑤ plans 编号同号留痕（**不阻断**） ----------
+# 2026-12-20 我自己撞过一次号（972/973 与他人同日文件同号）才发现：本仓库 plan 编号**从来没有被检查过**，
+# 106–480 段有大量历史同号。历史名不擅自动（属他人范围），这里只**计数留痕**，不判失败。
+import glob as _g
+from collections import Counter
+nums = Counter()
+for _f in _g.glob("plans/*.md"):
+    _b = os.path.basename(_f)
+    if len(_b) > 3 and _b[:3].isdigit() and _b[3] == "-":
+        nums[int(_b[:3])] += 1
+dups = sorted(n for n, c in nums.items() if c > 1)
+add("⑤ plans 编号同号留痕（不阻断，只计数）", True,
+    "同号 %d 处（最大号 %d）：%s" % (len(dups), max(nums) if nums else 0, dups[:12]))
+
 # ---------- 纪律 ----------
 FORB = ("code/gen_pool_n19.py", "code/band_twoside.py", "code/qq_", "results/qq_", "协作/")
 log = sh('git log --since=2026-12-15 --name-only --pretty=format:').split("\n")
