@@ -3,12 +3,12 @@
   {
    "name": "registry 无重复",
    "ok": true,
-   "detail": "rows=620 uniq=620"
+   "detail": "rows=621 uniq=621"
   },
   {
    "name": "registry 无断号",
    "ok": true,
-   "detail": "max=620"
+   "detail": "max=621"
   },
   {
    "name": "registry 无乱码",
@@ -18,7 +18,7 @@
   {
    "name": "registry 每条有证据路径",
    "ok": true,
-   "detail": "620/620"
+   "detail": "621/621"
   },
   {
    "name": "① 9 格齐",
@@ -55,7 +55,7 @@
   {
    "name": "② retro:false 预注册全部有 ACK 落进报告",
    "ok": true,
-   "detail": "配对 20 组，缺 ACK 0 组：[]"
+   "detail": "配对 21 组，缺 ACK 0 组：[]"
   },
   {
    "name": "③ 判官四条结论入表",
@@ -70,12 +70,12 @@
   {
    "name": "④ 主表编号都在 440 里",
    "ok": true,
-   "detail": "主表 620 行"
+   "detail": "主表 621 行"
   },
   {
    "name": "④ 类型三分齐",
    "ok": true,
-   "detail": "{'统计': 296, '工程': 92, '边界': 236}"
+   "detail": "{'统计': 296, '工程': 93, '边界': 236}"
   },
   {
    "name": "④ 主表每行有证据",
@@ -89,9 +89,9 @@
   },
   {
    "name": "纪律：本会话写入范围内无未推送提交",
-   "ok": true,
-   "detail": "属本会话范围的未推送提交 0 个（判据只看这一项；他人提交明细见终端输出）"
+   "ok": false,
+   "detail": "属本会话范围的未推送提交 1 个（判据只看这一项；他人提交明细见终端输出）"
   }
  ],
- "fail": 0
+ "fail": 1
 }
