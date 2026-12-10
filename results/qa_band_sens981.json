@@ -1,0 +1,145 @@
+{
+ "windows": [
+  "W1_764_900",
+  "W2_700_900",
+  "W3_764_809",
+  "W4_全带"
+ ],
+ "cells": {
+  "a_mat2_p1": {
+   "n": 60,
+   "clean": {
+    "W1_764_900": 73.3,
+    "W2_700_900": 83.3,
+    "W3_764_809": 73.3,
+    "W4_全带": 90.0
+   },
+   "cjk_mean": 782.2,
+   "cjk_min": 650,
+   "cjk_max": 1156,
+   "c3_zero": 100.0,
+   "o3c_in": 90.0
+  },
+  "a_mat3_p1": {
+   "n": 60,
+   "clean": {
+    "W1_764_900": 50.0,
+    "W2_700_900": 68.3,
+    "W3_764_809": 50.0,
+    "W4_全带": 95.0
+   },
+   "cjk_mean": 743.1,
+   "cjk_min": 628,
+   "cjk_max": 809,
+   "c3_zero": 100.0,
+   "o3c_in": 95.0
+  },
+  "a_mat4_p1": {
+   "n": 60,
+   "clean": {
+    "W1_764_900": 80.0,
+    "W2_700_900": 95.0,
+    "W3_764_809": 80.0,
+    "W4_全带": 96.7
+   },
+   "cjk_mean": 781.3,
+   "cjk_min": 696,
+   "cjk_max": 809,
+   "c3_zero": 100.0,
+   "o3c_in": 96.7
+  },
+  "a_mat5_p1": {
+   "n": 60,
+   "clean": {
+    "W1_764_900": 61.7,
+    "W2_700_900": 90.0,
+    "W3_764_809": 61.7,
+    "W4_全带": 91.7
+   },
+   "cjk_mean": 768.8,
+   "cjk_min": 684,
+   "cjk_max": 809,
+   "c3_zero": 100.0,
+   "o3c_in": 91.7
+  }
+ },
+ "verdict": {
+  "W1_764_900": {
+   "deltas": {
+    "a_mat3_p1": -23.3,
+    "a_mat4_p1": 6.7,
+    "a_mat5_p1": -11.6
+   },
+   "signs": {
+    "a_mat3_p1": -1,
+    "a_mat4_p1": 1,
+    "a_mat5_p1": -1
+   },
+   "rank": [
+    "a_mat4_p1",
+    "a_mat2_p1",
+    "a_mat5_p1",
+    "a_mat3_p1"
+   ],
+   "sign_stable": false
+  },
+  "W2_700_900": {
+   "deltas": {
+    "a_mat3_p1": -15.0,
+    "a_mat4_p1": 11.7,
+    "a_mat5_p1": 6.7
+   },
+   "signs": {
+    "a_mat3_p1": -1,
+    "a_mat4_p1": 1,
+    "a_mat5_p1": 1
+   },
+   "rank": [
+    "a_mat4_p1",
+    "a_mat5_p1",
+    "a_mat2_p1",
+    "a_mat3_p1"
+   ],
+   "sign_stable": false
+  },
+  "W3_764_809": {
+   "deltas": {
+    "a_mat3_p1": -23.3,
+    "a_mat4_p1": 6.7,
+    "a_mat5_p1": -11.6
+   },
+   "signs": {
+    "a_mat3_p1": -1,
+    "a_mat4_p1": 1,
+    "a_mat5_p1": -1
+   },
+   "rank": [
+    "a_mat4_p1",
+    "a_mat2_p1",
+    "a_mat5_p1",
+    "a_mat3_p1"
+   ],
+   "sign_stable": false
+  },
+  "W4_全带": {
+   "deltas": {
+    "a_mat3_p1": 5.0,
+    "a_mat4_p1": 6.7,
+    "a_mat5_p1": 1.7
+   },
+   "signs": {
+    "a_mat3_p1": 1,
+    "a_mat4_p1": 1,
+    "a_mat5_p1": 1
+   },
+   "rank": [
+    "a_mat4_p1",
+    "a_mat3_p1",
+    "a_mat5_p1",
+    "a_mat2_p1"
+   ],
+   "sign_stable": true
+  }
+ },
+ "verdict_all_stable": false
+}
