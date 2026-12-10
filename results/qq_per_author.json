@@ -1,0 +1,91 @@
+{
+ "schema": "qq_per_author/1",
+ "note": "N3（plans/987）：人类侧逐作者的 C3/Bc 分型；口径与 plans/981、982 逐字相同。只读。",
+ "bands": "s1c001-100 王晋康 ｜ s1c101-200 何夕 ｜ s1c201-300 韩松",
+ "authors": {
+  "王晋康": {
+   "n_docs": 100,
+   "c3_zero_pct": 69.0,
+   "c3_only_k1_pct": 11.0,
+   "c3_has_k2plus_pct": 20.0,
+   "c3_per_1k": 0.554,
+   "c3_k_share": {
+    "1": 47.7,
+    "2": 43.2,
+    "3": 4.5,
+    "4": 4.5
+   },
+   "bc_per_1k_mean": 3.738,
+   "bc_per_1k_median": 3.776,
+   "bc_type_share": {
+    "E": 62.4,
+    "V": 36.9,
+    "V∩E": 0.7
+   },
+   "cjk_median": 782.0
+  },
+  "何夕": {
+   "n_docs": 100,
+   "c3_zero_pct": 78.0,
+   "c3_only_k1_pct": 3.0,
+   "c3_has_k2plus_pct": 19.0,
+   "c3_per_1k": 0.328,
+   "c3_k_share": {
+    "1": 19.2,
+    "2": 46.2,
+    "3": 19.2,
+    "4": 15.4
+   },
+   "bc_per_1k_mean": 2.769,
+   "bc_per_1k_median": 2.584,
+   "bc_type_share": {
+    "E": 77.3,
+    "V": 21.8,
+    "V∩E": 0.9
+   },
+   "cjk_median": 778.0
+  },
+  "韩松": {
+   "n_docs": 100,
+   "c3_zero_pct": 88.0,
+   "c3_only_k1_pct": 8.0,
+   "c3_has_k2plus_pct": 4.0,
+   "c3_per_1k": 0.165,
+   "c3_k_share": {
+    "1": 61.5,
+    "2": 15.4,
+    "3": 15.4,
+    "4": 7.7
+   },
+   "bc_per_1k_mean": 3.965,
+   "bc_per_1k_median": 3.783,
+   "bc_type_share": {
+    "E": 73.2,
+    "V": 25.9,
+    "V∩E": 1.0
+   },
+   "cjk_median": 778.0
+  }
+ },
+ "all": {
+  "n_docs": 300,
+  "c3_zero_pct": 78.3,
+  "c3_only_k1_pct": 7.3,
+  "c3_has_k2plus_pct": 14.3,
+  "c3_per_1k": 0.349,
+  "c3_k_share": {
+   "1": 41.0,
+   "2": 39.8,
+   "3": 10.8,
+   "4": 8.4
+  },
+  "bc_per_1k_mean": 3.491,
+  "bc_per_1k_median": 2.663,
+  "bc_type_share": {
+   "E": 70.4,
+   "V": 28.8,
+   "V∩E": 0.8
+  },
+  "cjk_median": 779.0
+ }
+}

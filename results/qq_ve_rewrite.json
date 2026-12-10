@@ -1,0 +1,231 @@
+{
+ "schema": "qq_ve_rewrite/1",
+ "note": "N1（plans/985）：V 型无主句补主语改写的离线可行性；不生成、0 calls。",
+ "rule": "对 no_subject ∧ 首字∈VERBS_B 的小句，在句首补上文最近一次 SUBJ 命中；不改其他字与标点",
+ "fallback": "skip",
+ "seed": 20261205,
+ "nboot": 2000,
+ "criterion": "plans/983 H1：Bc 降 ≥0.5/千字 且 CI 不含 0，且 C3==0 回退 ≤5pp",
+ "human": {
+  "n_docs": 300,
+  "v_targets": 278,
+  "rewritten": 268,
+  "fallback_skipped": 10,
+  "rewrite_rate_pct": 96.4,
+  "docs_with_targets_pct": 53.7,
+  "bc_per_1k_before": 3.491,
+  "bc_per_1k_after": 2.512,
+  "bc_delta": -0.978,
+  "bc_delta_ci": [
+   -1.125,
+   -0.829
+  ],
+  "bc_median_before": 2.663,
+  "bc_median_after": 2.558,
+  "c3_zero_before_pct": 78.3,
+  "c3_zero_after_pct": 78.3,
+  "len_mean_before": 791.6,
+  "len_mean_after": 792.6,
+  "side_axes": {
+   "O3c": {
+    "before": 43.926,
+    "after": 43.952,
+    "n": 300
+   },
+   "O3": {
+    "before": 773.063,
+    "after": 772.528,
+    "n": 300
+   },
+   "S1": {
+    "before": 34.387,
+    "after": 34.203,
+    "n": 300
+   },
+   "C2": {
+    "before": 182.938,
+    "after": 183.566,
+    "n": 300
+   },
+   "C3": {
+    "before": 3.259,
+    "after": 3.222,
+    "n": 300
+   },
+   "C": {
+    "before": 2.253,
+    "after": 2.251,
+    "n": 300
+   },
+   "Bc": {
+    "before": 3.491,
+    "after": 2.512,
+    "n": 300
+   },
+   "ci": {
+    "before": 77.482,
+    "after": 83.051,
+    "n": 300
+   },
+   "len": {
+    "before": 791.62,
+    "after": 792.59,
+    "n": 300
+   }
+  }
+ },
+ "ai": {
+  "n_docs": 9786,
+  "v_targets": 19231,
+  "rewritten": 10302,
+  "fallback_skipped": 8929,
+  "rewrite_rate_pct": 53.6,
+  "docs_with_targets_pct": 82.1,
+  "bc_per_1k_before": 4.552,
+  "bc_per_1k_after": 3.072,
+  "bc_delta": -1.48,
+  "bc_delta_ci": [
+   -1.512,
+   -1.446
+  ],
+  "bc_median_before": 4.082,
+  "bc_median_after": 2.656,
+  "c3_zero_before_pct": 59.7,
+  "c3_zero_after_pct": 60.2,
+  "len_mean_before": 692.5,
+  "len_mean_after": 693.6,
+  "side_axes": {
+   "O3c": {
+    "before": 41.888,
+    "after": 41.927,
+    "n": 987
+   },
+   "O3": {
+    "before": 727.735,
+    "after": 727.37,
+    "n": 987
+   },
+   "S1": {
+    "before": 37.426,
+    "after": 37.426,
+    "n": 987
+   },
+   "C2": {
+    "before": 143.247,
+    "after": 142.437,
+    "n": 987
+   },
+   "C3": {
+    "before": 7.596,
+    "after": 7.454,
+    "n": 987
+   },
+   "C": {
+    "before": 2.329,
+    "after": 2.326,
+    "n": 987
+   },
+   "Bc": {
+    "before": 4.509,
+    "after": 3.01,
+    "n": 987
+   },
+   "ci": {
+    "before": 72.108,
+    "after": 82.1,
+    "n": 987
+   },
+   "len": {
+    "before": 686.012,
+    "after": 687.142,
+    "n": 987
+   }
+  }
+ },
+ "families": {
+  "s1": {
+   "n_docs": 3080,
+   "v_targets": 4868,
+   "rewritten": 2641,
+   "fallback_skipped": 2227,
+   "rewrite_rate_pct": 54.3,
+   "docs_with_targets_pct": 76.6,
+   "bc_per_1k_before": 3.33,
+   "bc_per_1k_after": 2.27,
+   "bc_delta": -1.06,
+   "bc_delta_ci": [
+    -1.106,
+    -1.013
+   ],
+   "bc_median_before": 3.102,
+   "bc_median_after": 1.98,
+   "c3_zero_before_pct": 62.5,
+   "c3_zero_after_pct": 62.9,
+   "len_mean_before": 746.7,
+   "len_mean_after": 747.6
+  },
+  "s2": {
+   "n_docs": 540,
+   "v_targets": 1259,
+   "rewritten": 581,
+   "fallback_skipped": 678,
+   "rewrite_rate_pct": 46.1,
+   "docs_with_targets_pct": 82.4,
+   "bc_per_1k_before": 4.662,
+   "bc_per_1k_after": 3.292,
+   "bc_delta": -1.37,
+   "bc_delta_ci": [
+    -1.522,
+    -1.226
+   ],
+   "bc_median_before": 4.199,
+   "bc_median_after": 2.89,
+   "c3_zero_before_pct": 55.4,
+   "c3_zero_after_pct": 55.4,
+   "len_mean_before": 729.5,
+   "len_mean_after": 730.6
+  },
+  "s3": {
+   "n_docs": 798,
+   "v_targets": 1670,
+   "rewritten": 732,
+   "fallback_skipped": 938,
+   "rewrite_rate_pct": 43.8,
+   "docs_with_targets_pct": 79.1,
+   "bc_per_1k_before": 4.437,
+   "bc_per_1k_after": 3.147,
+   "bc_delta": -1.291,
+   "bc_delta_ci": [
+    -1.398,
+    -1.174
+   ],
+   "bc_median_before": 3.724,
+   "bc_median_after": 2.741,
+   "c3_zero_before_pct": 59.5,
+   "c3_zero_after_pct": 60.0,
+   "len_mean_before": 702.4,
+   "len_mean_after": 703.4
+  },
+  "s4": {
+   "n_docs": 2932,
+   "v_targets": 7103,
+   "rewritten": 4157,
+   "fallback_skipped": 2946,
+   "rewrite_rate_pct": 58.5,
+   "docs_with_targets_pct": 90.7,
+   "bc_per_1k_before": 6.152,
+   "bc_per_1k_after": 3.94,
+   "bc_delta": -2.212,
+   "bc_delta_ci": [
+    -2.284,
+    -2.141
+   ],
+   "bc_median_before": 5.91,
+   "bc_median_after": 3.597,
+   "c3_zero_before_pct": 56.5,
+   "c3_zero_after_pct": 57.5,
+   "len_mean_before": 626.5,
+   "len_mean_after": 628.1
+  }
+ }
+}
