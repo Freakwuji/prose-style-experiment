@@ -84,12 +84,39 @@ def main() -> int:
         else:
             print("✅ %-22s 已抄入清单（去空格后命中）" % "判定总量入清单")
 
+    # 5. plans/ 短号引用索引：正文每个 plans/<号> 必须在 docs/plans-索引.md 左列有一行，
+    #    且右列写出的文件必须真实存在（plans/ 有 278 个重号，短号本身无法定位到文件）
+    idx = ROOT / "docs" / "plans-索引.md"
+    if not idx.exists():
+        fails.append("缺 docs/plans-索引.md（正文里有 plans/ 短号引用时必须登记索引）")
+    else:
+        it = rd(idx)
+        refs = sorted(set(re.findall(r"plans/([0-9]{2,4}[a-z]?)", mn)))
+        rows_idx = {}
+        for line in it.splitlines():
+            mm = re.match(r"\|\s*`plans/([0-9]{2,4}[a-z]?)`\s*\|", line)
+            if mm:
+                rows_idx[mm.group(1)] = line
+        miss = [r for r in refs if r not in rows_idx]
+        if miss:
+            fails.append("索引缺这些引用：%s" % "、".join("plans/" + r for r in miss))
+        badf = []
+        for r, line in rows_idx.items():
+            for fn in re.findall(r"`([^`]+\.(?:md|txt))`", line):
+                if not (ROOT / "plans" / fn).exists():
+                    badf.append("plans/%s → %s" % (r, fn))
+        if badf:
+            fails.append("索引右列有不存在文件：%s" % "；".join(badf))
+        if not miss and not badf:
+            print("✅ %-22s 正文 %d 个短号全部有登记，右列文件全部存在"
+                  % ("plans 引用索引", len(refs)))
+
     for f in fails:
         print("❌", f)
     if fails:
         print("\n修法：改**文档里的抄写**去对齐文件真值；若真值本身不对，那是上游闸的事，别在这里改数。")
         return 1
-    print("清单口径一致：%d 项现读对账全过。" % 6)
+    print("清单口径一致：全部现读项对账通过（逐项见上，不再自报项数——会漂）。")
     return 0
 
 
