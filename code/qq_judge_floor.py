@@ -105,7 +105,7 @@ def stage_gen() -> int:
                     continue
                 txt = (raw or "").strip()
                 pick = next((c for c in "甲乙" if c in txt[:6]), "?")
-                rec[key] = {"pick": pick, "want": want, "cond": cond, "pair": pi, "order": order,
+                rec[key] = {"pick": pick, "raw_head": txt[:24], "want": want, "cond": cond, "pair": pi, "order": order,
                             "correct": (pick == want) if pick != "?" else None}
                 added += 1
                 if added % 50 == 0:
