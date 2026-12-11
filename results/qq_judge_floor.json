@@ -1,0 +1,4810 @@
+{
+ "records": {
+  "000|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 0,
+   "order": "T1",
+   "correct": true
+  },
+  "000|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 0,
+   "order": "T2",
+   "correct": true
+  },
+  "000|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 0,
+   "order": "T1",
+   "correct": false
+  },
+  "000|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 0,
+   "order": "T2",
+   "correct": false
+  },
+  "001|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 1,
+   "order": "T1",
+   "correct": false
+  },
+  "001|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 1,
+   "order": "T2",
+   "correct": true
+  },
+  "002|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 2,
+   "order": "T1",
+   "correct": false
+  },
+  "002|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 2,
+   "order": "T2",
+   "correct": false
+  },
+  "002|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 2,
+   "order": "T1",
+   "correct": false
+  },
+  "002|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 2,
+   "order": "T2",
+   "correct": false
+  },
+  "003|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 3,
+   "order": "T1",
+   "correct": false
+  },
+  "003|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 3,
+   "order": "T2",
+   "correct": false
+  },
+  "004|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 4,
+   "order": "T1",
+   "correct": true
+  },
+  "004|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 4,
+   "order": "T2",
+   "correct": true
+  },
+  "004|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 4,
+   "order": "T1",
+   "correct": false
+  },
+  "004|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 4,
+   "order": "T2",
+   "correct": false
+  },
+  "005|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 5,
+   "order": "T1",
+   "correct": true
+  },
+  "005|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 5,
+   "order": "T2",
+   "correct": true
+  },
+  "006|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 6,
+   "order": "T1",
+   "correct": false
+  },
+  "006|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 6,
+   "order": "T2",
+   "correct": true
+  },
+  "006|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 6,
+   "order": "T1",
+   "correct": false
+  },
+  "006|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 6,
+   "order": "T2",
+   "correct": false
+  },
+  "007|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 7,
+   "order": "T1",
+   "correct": false
+  },
+  "007|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 7,
+   "order": "T2",
+   "correct": false
+  },
+  "008|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 8,
+   "order": "T1",
+   "correct": true
+  },
+  "008|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 8,
+   "order": "T2",
+   "correct": true
+  },
+  "008|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 8,
+   "order": "T1",
+   "correct": false
+  },
+  "008|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 8,
+   "order": "T2",
+   "correct": true
+  },
+  "009|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 9,
+   "order": "T1",
+   "correct": true
+  },
+  "009|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 9,
+   "order": "T2",
+   "correct": true
+  },
+  "010|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 10,
+   "order": "T1",
+   "correct": true
+  },
+  "010|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 10,
+   "order": "T2",
+   "correct": true
+  },
+  "010|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 10,
+   "order": "T1",
+   "correct": true
+  },
+  "010|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 10,
+   "order": "T2",
+   "correct": false
+  },
+  "011|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 11,
+   "order": "T1",
+   "correct": true
+  },
+  "011|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 11,
+   "order": "T2",
+   "correct": true
+  },
+  "012|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 12,
+   "order": "T1",
+   "correct": true
+  },
+  "012|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 12,
+   "order": "T2",
+   "correct": true
+  },
+  "012|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 12,
+   "order": "T1",
+   "correct": false
+  },
+  "012|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 12,
+   "order": "T2",
+   "correct": false
+  },
+  "013|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 13,
+   "order": "T1",
+   "correct": false
+  },
+  "013|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 13,
+   "order": "T2",
+   "correct": false
+  },
+  "014|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 14,
+   "order": "T1",
+   "correct": true
+  },
+  "014|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 14,
+   "order": "T2",
+   "correct": true
+  },
+  "014|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 14,
+   "order": "T1",
+   "correct": true
+  },
+  "014|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 14,
+   "order": "T2",
+   "correct": true
+  },
+  "015|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 15,
+   "order": "T1",
+   "correct": true
+  },
+  "015|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 15,
+   "order": "T2",
+   "correct": false
+  },
+  "016|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 16,
+   "order": "T1",
+   "correct": true
+  },
+  "016|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 16,
+   "order": "T2",
+   "correct": true
+  },
+  "016|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 16,
+   "order": "T1",
+   "correct": true
+  },
+  "016|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 16,
+   "order": "T2",
+   "correct": true
+  },
+  "017|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 17,
+   "order": "T1",
+   "correct": false
+  },
+  "017|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 17,
+   "order": "T2",
+   "correct": true
+  },
+  "018|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 18,
+   "order": "T1",
+   "correct": true
+  },
+  "018|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 18,
+   "order": "T2",
+   "correct": true
+  },
+  "018|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 18,
+   "order": "T1",
+   "correct": false
+  },
+  "018|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 18,
+   "order": "T2",
+   "correct": false
+  },
+  "019|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 19,
+   "order": "T1",
+   "correct": true
+  },
+  "019|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 19,
+   "order": "T2",
+   "correct": true
+  },
+  "020|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 20,
+   "order": "T1",
+   "correct": true
+  },
+  "020|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 20,
+   "order": "T2",
+   "correct": false
+  },
+  "020|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 20,
+   "order": "T1",
+   "correct": false
+  },
+  "020|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 20,
+   "order": "T2",
+   "correct": false
+  },
+  "021|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 21,
+   "order": "T1",
+   "correct": false
+  },
+  "021|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 21,
+   "order": "T2",
+   "correct": false
+  },
+  "022|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 22,
+   "order": "T1",
+   "correct": true
+  },
+  "022|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 22,
+   "order": "T2",
+   "correct": true
+  },
+  "022|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 22,
+   "order": "T1",
+   "correct": false
+  },
+  "022|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 22,
+   "order": "T2",
+   "correct": false
+  },
+  "023|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 23,
+   "order": "T1",
+   "correct": false
+  },
+  "023|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 23,
+   "order": "T2",
+   "correct": true
+  },
+  "024|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 24,
+   "order": "T1",
+   "correct": true
+  },
+  "024|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 24,
+   "order": "T2",
+   "correct": true
+  },
+  "024|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 24,
+   "order": "T1",
+   "correct": false
+  },
+  "024|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 24,
+   "order": "T2",
+   "correct": false
+  },
+  "025|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 25,
+   "order": "T1",
+   "correct": false
+  },
+  "025|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 25,
+   "order": "T2",
+   "correct": false
+  },
+  "026|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 26,
+   "order": "T1",
+   "correct": false
+  },
+  "026|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 26,
+   "order": "T2",
+   "correct": true
+  },
+  "026|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 26,
+   "order": "T1",
+   "correct": false
+  },
+  "026|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 26,
+   "order": "T2",
+   "correct": false
+  },
+  "027|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 27,
+   "order": "T1",
+   "correct": false
+  },
+  "027|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 27,
+   "order": "T2",
+   "correct": true
+  },
+  "028|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 28,
+   "order": "T1",
+   "correct": true
+  },
+  "028|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 28,
+   "order": "T2",
+   "correct": true
+  },
+  "028|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 28,
+   "order": "T1",
+   "correct": false
+  },
+  "028|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 28,
+   "order": "T2",
+   "correct": false
+  },
+  "029|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 29,
+   "order": "T1",
+   "correct": false
+  },
+  "029|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 29,
+   "order": "T2",
+   "correct": true
+  },
+  "030|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 30,
+   "order": "T1",
+   "correct": true
+  },
+  "030|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 30,
+   "order": "T2",
+   "correct": true
+  },
+  "030|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 30,
+   "order": "T1",
+   "correct": false
+  },
+  "030|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 30,
+   "order": "T2",
+   "correct": true
+  },
+  "031|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 31,
+   "order": "T1",
+   "correct": false
+  },
+  "031|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 31,
+   "order": "T2",
+   "correct": true
+  },
+  "032|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 32,
+   "order": "T1",
+   "correct": true
+  },
+  "032|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 32,
+   "order": "T2",
+   "correct": true
+  },
+  "032|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 32,
+   "order": "T1",
+   "correct": false
+  },
+  "032|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 32,
+   "order": "T2",
+   "correct": true
+  },
+  "033|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 33,
+   "order": "T1",
+   "correct": false
+  },
+  "033|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 33,
+   "order": "T2",
+   "correct": false
+  },
+  "034|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 34,
+   "order": "T1",
+   "correct": true
+  },
+  "034|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 34,
+   "order": "T2",
+   "correct": true
+  },
+  "034|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 34,
+   "order": "T1",
+   "correct": false
+  },
+  "034|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 34,
+   "order": "T2",
+   "correct": true
+  },
+  "035|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 35,
+   "order": "T1",
+   "correct": false
+  },
+  "035|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 35,
+   "order": "T2",
+   "correct": false
+  },
+  "036|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 36,
+   "order": "T1",
+   "correct": true
+  },
+  "036|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 36,
+   "order": "T2",
+   "correct": true
+  },
+  "036|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 36,
+   "order": "T1",
+   "correct": false
+  },
+  "036|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 36,
+   "order": "T2",
+   "correct": false
+  },
+  "037|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 37,
+   "order": "T1",
+   "correct": false
+  },
+  "037|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 37,
+   "order": "T2",
+   "correct": true
+  },
+  "038|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 38,
+   "order": "T1",
+   "correct": true
+  },
+  "038|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 38,
+   "order": "T2",
+   "correct": true
+  },
+  "038|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 38,
+   "order": "T1",
+   "correct": false
+  },
+  "038|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 38,
+   "order": "T2",
+   "correct": false
+  },
+  "039|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 39,
+   "order": "T1",
+   "correct": true
+  },
+  "039|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 39,
+   "order": "T2",
+   "correct": true
+  },
+  "040|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 40,
+   "order": "T1",
+   "correct": true
+  },
+  "040|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 40,
+   "order": "T2",
+   "correct": true
+  },
+  "040|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 40,
+   "order": "T1",
+   "correct": false
+  },
+  "040|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 40,
+   "order": "T2",
+   "correct": true
+  },
+  "041|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 41,
+   "order": "T1",
+   "correct": true
+  },
+  "041|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 41,
+   "order": "T2",
+   "correct": true
+  },
+  "042|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 42,
+   "order": "T1",
+   "correct": true
+  },
+  "042|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 42,
+   "order": "T2",
+   "correct": true
+  },
+  "042|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 42,
+   "order": "T1",
+   "correct": true
+  },
+  "042|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 42,
+   "order": "T2",
+   "correct": false
+  },
+  "043|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 43,
+   "order": "T1",
+   "correct": true
+  },
+  "043|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 43,
+   "order": "T2",
+   "correct": true
+  },
+  "044|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 44,
+   "order": "T1",
+   "correct": true
+  },
+  "044|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 44,
+   "order": "T2",
+   "correct": true
+  },
+  "044|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 44,
+   "order": "T1",
+   "correct": false
+  },
+  "044|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 44,
+   "order": "T2",
+   "correct": false
+  },
+  "045|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 45,
+   "order": "T1",
+   "correct": true
+  },
+  "045|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 45,
+   "order": "T2",
+   "correct": true
+  },
+  "046|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 46,
+   "order": "T1",
+   "correct": true
+  },
+  "046|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 46,
+   "order": "T2",
+   "correct": true
+  },
+  "046|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 46,
+   "order": "T1",
+   "correct": false
+  },
+  "046|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 46,
+   "order": "T2",
+   "correct": false
+  },
+  "047|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 47,
+   "order": "T1",
+   "correct": true
+  },
+  "047|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 47,
+   "order": "T2",
+   "correct": true
+  },
+  "048|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 48,
+   "order": "T1",
+   "correct": true
+  },
+  "048|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 48,
+   "order": "T2",
+   "correct": true
+  },
+  "048|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 48,
+   "order": "T1",
+   "correct": true
+  },
+  "048|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 48,
+   "order": "T2",
+   "correct": true
+  },
+  "049|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 49,
+   "order": "T1",
+   "correct": true
+  },
+  "049|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 49,
+   "order": "T2",
+   "correct": true
+  },
+  "050|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 50,
+   "order": "T1",
+   "correct": true
+  },
+  "050|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 50,
+   "order": "T2",
+   "correct": true
+  },
+  "050|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 50,
+   "order": "T1",
+   "correct": false
+  },
+  "050|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 50,
+   "order": "T2",
+   "correct": true
+  },
+  "051|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 51,
+   "order": "T1",
+   "correct": true
+  },
+  "051|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 51,
+   "order": "T2",
+   "correct": true
+  },
+  "052|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 52,
+   "order": "T1",
+   "correct": true
+  },
+  "052|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 52,
+   "order": "T2",
+   "correct": true
+  },
+  "052|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 52,
+   "order": "T1",
+   "correct": true
+  },
+  "052|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 52,
+   "order": "T2",
+   "correct": true
+  },
+  "053|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 53,
+   "order": "T1",
+   "correct": false
+  },
+  "053|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 53,
+   "order": "T2",
+   "correct": true
+  },
+  "054|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 54,
+   "order": "T1",
+   "correct": true
+  },
+  "054|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 54,
+   "order": "T2",
+   "correct": true
+  },
+  "054|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 54,
+   "order": "T1",
+   "correct": true
+  },
+  "054|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 54,
+   "order": "T2",
+   "correct": true
+  },
+  "055|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 55,
+   "order": "T1",
+   "correct": true
+  },
+  "055|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 55,
+   "order": "T2",
+   "correct": true
+  },
+  "056|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 56,
+   "order": "T1",
+   "correct": true
+  },
+  "056|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 56,
+   "order": "T2",
+   "correct": true
+  },
+  "056|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 56,
+   "order": "T1",
+   "correct": false
+  },
+  "056|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 56,
+   "order": "T2",
+   "correct": true
+  },
+  "057|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 57,
+   "order": "T1",
+   "correct": true
+  },
+  "057|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 57,
+   "order": "T2",
+   "correct": true
+  },
+  "058|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 58,
+   "order": "T1",
+   "correct": true
+  },
+  "058|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 58,
+   "order": "T2",
+   "correct": true
+  },
+  "058|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 58,
+   "order": "T1",
+   "correct": true
+  },
+  "058|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 58,
+   "order": "T2",
+   "correct": true
+  },
+  "059|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 59,
+   "order": "T1",
+   "correct": true
+  },
+  "059|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 59,
+   "order": "T2",
+   "correct": true
+  },
+  "060|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 60,
+   "order": "T1",
+   "correct": true
+  },
+  "060|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 60,
+   "order": "T2",
+   "correct": true
+  },
+  "060|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 60,
+   "order": "T1",
+   "correct": false
+  },
+  "060|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 60,
+   "order": "T2",
+   "correct": true
+  },
+  "061|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 61,
+   "order": "T1",
+   "correct": false
+  },
+  "061|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 61,
+   "order": "T2",
+   "correct": true
+  },
+  "062|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 62,
+   "order": "T1",
+   "correct": true
+  },
+  "062|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 62,
+   "order": "T2",
+   "correct": true
+  },
+  "062|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 62,
+   "order": "T1",
+   "correct": true
+  },
+  "062|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 62,
+   "order": "T2",
+   "correct": true
+  },
+  "063|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 63,
+   "order": "T1",
+   "correct": false
+  },
+  "063|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 63,
+   "order": "T2",
+   "correct": false
+  },
+  "064|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 64,
+   "order": "T1",
+   "correct": true
+  },
+  "064|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 64,
+   "order": "T2",
+   "correct": true
+  },
+  "064|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 64,
+   "order": "T1",
+   "correct": true
+  },
+  "064|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 64,
+   "order": "T2",
+   "correct": true
+  },
+  "065|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 65,
+   "order": "T1",
+   "correct": false
+  },
+  "065|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 65,
+   "order": "T2",
+   "correct": false
+  },
+  "066|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 66,
+   "order": "T1",
+   "correct": false
+  },
+  "066|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 66,
+   "order": "T2",
+   "correct": true
+  },
+  "066|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 66,
+   "order": "T1",
+   "correct": false
+  },
+  "066|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 66,
+   "order": "T2",
+   "correct": false
+  },
+  "067|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 67,
+   "order": "T1",
+   "correct": false
+  },
+  "067|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 67,
+   "order": "T2",
+   "correct": true
+  },
+  "068|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 68,
+   "order": "T1",
+   "correct": false
+  },
+  "068|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 68,
+   "order": "T2",
+   "correct": true
+  },
+  "068|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 68,
+   "order": "T1",
+   "correct": false
+  },
+  "068|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 68,
+   "order": "T2",
+   "correct": true
+  },
+  "069|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 69,
+   "order": "T1",
+   "correct": false
+  },
+  "069|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 69,
+   "order": "T2",
+   "correct": true
+  },
+  "070|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 70,
+   "order": "T1",
+   "correct": true
+  },
+  "070|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 70,
+   "order": "T2",
+   "correct": true
+  },
+  "070|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 70,
+   "order": "T1",
+   "correct": false
+  },
+  "070|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 70,
+   "order": "T2",
+   "correct": true
+  },
+  "071|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 71,
+   "order": "T1",
+   "correct": true
+  },
+  "071|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 71,
+   "order": "T2",
+   "correct": true
+  },
+  "072|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 72,
+   "order": "T1",
+   "correct": true
+  },
+  "072|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 72,
+   "order": "T2",
+   "correct": true
+  },
+  "072|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 72,
+   "order": "T1",
+   "correct": true
+  },
+  "072|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 72,
+   "order": "T2",
+   "correct": true
+  },
+  "073|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 73,
+   "order": "T1",
+   "correct": false
+  },
+  "073|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 73,
+   "order": "T2",
+   "correct": true
+  },
+  "074|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 74,
+   "order": "T1",
+   "correct": false
+  },
+  "074|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 74,
+   "order": "T2",
+   "correct": true
+  },
+  "074|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 74,
+   "order": "T1",
+   "correct": false
+  },
+  "074|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 74,
+   "order": "T2",
+   "correct": false
+  },
+  "075|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 75,
+   "order": "T1",
+   "correct": false
+  },
+  "075|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 75,
+   "order": "T2",
+   "correct": false
+  },
+  "076|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 76,
+   "order": "T1",
+   "correct": true
+  },
+  "076|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 76,
+   "order": "T2",
+   "correct": true
+  },
+  "076|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 76,
+   "order": "T1",
+   "correct": false
+  },
+  "076|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 76,
+   "order": "T2",
+   "correct": true
+  },
+  "077|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 77,
+   "order": "T1",
+   "correct": false
+  },
+  "077|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 77,
+   "order": "T2",
+   "correct": false
+  },
+  "078|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 78,
+   "order": "T1",
+   "correct": false
+  },
+  "078|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 78,
+   "order": "T2",
+   "correct": false
+  },
+  "078|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 78,
+   "order": "T1",
+   "correct": false
+  },
+  "078|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 78,
+   "order": "T2",
+   "correct": false
+  },
+  "079|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 79,
+   "order": "T1",
+   "correct": false
+  },
+  "079|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 79,
+   "order": "T2",
+   "correct": true
+  },
+  "080|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 80,
+   "order": "T1",
+   "correct": false
+  },
+  "080|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 80,
+   "order": "T2",
+   "correct": true
+  },
+  "080|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 80,
+   "order": "T1",
+   "correct": false
+  },
+  "080|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 80,
+   "order": "T2",
+   "correct": true
+  },
+  "081|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 81,
+   "order": "T1",
+   "correct": false
+  },
+  "081|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 81,
+   "order": "T2",
+   "correct": false
+  },
+  "082|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 82,
+   "order": "T1",
+   "correct": false
+  },
+  "082|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 82,
+   "order": "T2",
+   "correct": false
+  },
+  "082|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 82,
+   "order": "T1",
+   "correct": false
+  },
+  "082|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 82,
+   "order": "T2",
+   "correct": false
+  },
+  "083|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 83,
+   "order": "T1",
+   "correct": false
+  },
+  "083|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 83,
+   "order": "T2",
+   "correct": true
+  },
+  "084|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 84,
+   "order": "T1",
+   "correct": false
+  },
+  "084|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 84,
+   "order": "T2",
+   "correct": true
+  },
+  "084|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 84,
+   "order": "T1",
+   "correct": false
+  },
+  "084|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 84,
+   "order": "T2",
+   "correct": false
+  },
+  "085|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 85,
+   "order": "T1",
+   "correct": false
+  },
+  "085|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 85,
+   "order": "T2",
+   "correct": true
+  },
+  "086|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 86,
+   "order": "T1",
+   "correct": true
+  },
+  "086|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 86,
+   "order": "T2",
+   "correct": true
+  },
+  "086|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 86,
+   "order": "T1",
+   "correct": false
+  },
+  "086|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 86,
+   "order": "T2",
+   "correct": false
+  },
+  "087|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 87,
+   "order": "T1",
+   "correct": false
+  },
+  "087|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 87,
+   "order": "T2",
+   "correct": true
+  },
+  "088|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 88,
+   "order": "T1",
+   "correct": true
+  },
+  "088|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 88,
+   "order": "T2",
+   "correct": true
+  },
+  "088|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 88,
+   "order": "T1",
+   "correct": false
+  },
+  "088|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 88,
+   "order": "T2",
+   "correct": false
+  },
+  "089|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 89,
+   "order": "T1",
+   "correct": true
+  },
+  "089|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 89,
+   "order": "T2",
+   "correct": true
+  },
+  "090|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 90,
+   "order": "T1",
+   "correct": false
+  },
+  "090|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 90,
+   "order": "T2",
+   "correct": true
+  },
+  "090|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 90,
+   "order": "T1",
+   "correct": false
+  },
+  "090|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 90,
+   "order": "T2",
+   "correct": false
+  },
+  "091|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 91,
+   "order": "T1",
+   "correct": false
+  },
+  "091|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 91,
+   "order": "T2",
+   "correct": false
+  },
+  "092|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 92,
+   "order": "T1",
+   "correct": true
+  },
+  "092|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 92,
+   "order": "T2",
+   "correct": true
+  },
+  "092|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 92,
+   "order": "T1",
+   "correct": false
+  },
+  "092|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 92,
+   "order": "T2",
+   "correct": false
+  },
+  "093|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 93,
+   "order": "T1",
+   "correct": false
+  },
+  "093|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 93,
+   "order": "T2",
+   "correct": true
+  },
+  "094|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 94,
+   "order": "T1",
+   "correct": true
+  },
+  "094|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 94,
+   "order": "T2",
+   "correct": true
+  },
+  "094|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 94,
+   "order": "T1",
+   "correct": false
+  },
+  "094|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 94,
+   "order": "T2",
+   "correct": false
+  },
+  "095|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 95,
+   "order": "T1",
+   "correct": true
+  },
+  "095|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 95,
+   "order": "T2",
+   "correct": true
+  },
+  "096|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 96,
+   "order": "T1",
+   "correct": true
+  },
+  "096|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 96,
+   "order": "T2",
+   "correct": true
+  },
+  "096|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 96,
+   "order": "T1",
+   "correct": false
+  },
+  "096|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 96,
+   "order": "T2",
+   "correct": true
+  },
+  "097|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 97,
+   "order": "T1",
+   "correct": true
+  },
+  "097|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 97,
+   "order": "T2",
+   "correct": true
+  },
+  "098|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 98,
+   "order": "T1",
+   "correct": true
+  },
+  "098|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 98,
+   "order": "T2",
+   "correct": true
+  },
+  "098|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 98,
+   "order": "T1",
+   "correct": false
+  },
+  "098|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 98,
+   "order": "T2",
+   "correct": false
+  },
+  "099|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 99,
+   "order": "T1",
+   "correct": false
+  },
+  "099|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 99,
+   "order": "T2",
+   "correct": true
+  },
+  "100|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 100,
+   "order": "T1",
+   "correct": true
+  },
+  "100|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 100,
+   "order": "T2",
+   "correct": true
+  },
+  "100|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 100,
+   "order": "T1",
+   "correct": false
+  },
+  "100|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 100,
+   "order": "T2",
+   "correct": false
+  },
+  "101|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 101,
+   "order": "T1",
+   "correct": false
+  },
+  "101|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 101,
+   "order": "T2",
+   "correct": false
+  },
+  "102|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 102,
+   "order": "T1",
+   "correct": false
+  },
+  "102|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 102,
+   "order": "T2",
+   "correct": true
+  },
+  "102|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 102,
+   "order": "T1",
+   "correct": false
+  },
+  "102|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 102,
+   "order": "T2",
+   "correct": false
+  },
+  "103|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 103,
+   "order": "T1",
+   "correct": true
+  },
+  "103|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 103,
+   "order": "T2",
+   "correct": false
+  },
+  "104|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 104,
+   "order": "T1",
+   "correct": true
+  },
+  "104|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 104,
+   "order": "T2",
+   "correct": true
+  },
+  "104|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 104,
+   "order": "T1",
+   "correct": true
+  },
+  "104|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 104,
+   "order": "T2",
+   "correct": true
+  },
+  "105|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 105,
+   "order": "T1",
+   "correct": true
+  },
+  "105|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 105,
+   "order": "T2",
+   "correct": true
+  },
+  "106|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 106,
+   "order": "T1",
+   "correct": true
+  },
+  "106|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 106,
+   "order": "T2",
+   "correct": true
+  },
+  "106|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 106,
+   "order": "T1",
+   "correct": true
+  },
+  "106|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 106,
+   "order": "T2",
+   "correct": true
+  },
+  "107|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 107,
+   "order": "T1",
+   "correct": true
+  },
+  "107|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 107,
+   "order": "T2",
+   "correct": true
+  },
+  "108|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 108,
+   "order": "T1",
+   "correct": false
+  },
+  "108|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 108,
+   "order": "T2",
+   "correct": false
+  },
+  "108|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 108,
+   "order": "T1",
+   "correct": false
+  },
+  "108|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 108,
+   "order": "T2",
+   "correct": false
+  },
+  "109|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 109,
+   "order": "T1",
+   "correct": false
+  },
+  "109|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 109,
+   "order": "T2",
+   "correct": true
+  },
+  "110|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 110,
+   "order": "T1",
+   "correct": false
+  },
+  "110|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 110,
+   "order": "T2",
+   "correct": true
+  },
+  "110|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 110,
+   "order": "T1",
+   "correct": true
+  },
+  "110|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 110,
+   "order": "T2",
+   "correct": true
+  },
+  "111|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 111,
+   "order": "T1",
+   "correct": false
+  },
+  "111|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 111,
+   "order": "T2",
+   "correct": false
+  },
+  "112|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 112,
+   "order": "T1",
+   "correct": true
+  },
+  "112|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 112,
+   "order": "T2",
+   "correct": true
+  },
+  "112|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 112,
+   "order": "T1",
+   "correct": false
+  },
+  "112|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 112,
+   "order": "T2",
+   "correct": true
+  },
+  "113|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 113,
+   "order": "T1",
+   "correct": false
+  },
+  "113|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 113,
+   "order": "T2",
+   "correct": false
+  },
+  "114|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 114,
+   "order": "T1",
+   "correct": true
+  },
+  "114|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 114,
+   "order": "T2",
+   "correct": true
+  },
+  "114|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 114,
+   "order": "T1",
+   "correct": false
+  },
+  "114|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 114,
+   "order": "T2",
+   "correct": true
+  },
+  "115|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 115,
+   "order": "T1",
+   "correct": false
+  },
+  "115|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 115,
+   "order": "T2",
+   "correct": false
+  },
+  "116|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 116,
+   "order": "T1",
+   "correct": false
+  },
+  "116|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 116,
+   "order": "T2",
+   "correct": true
+  },
+  "116|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 116,
+   "order": "T1",
+   "correct": false
+  },
+  "116|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 116,
+   "order": "T2",
+   "correct": true
+  },
+  "117|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 117,
+   "order": "T1",
+   "correct": false
+  },
+  "117|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 117,
+   "order": "T2",
+   "correct": false
+  },
+  "118|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 118,
+   "order": "T1",
+   "correct": true
+  },
+  "118|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 118,
+   "order": "T2",
+   "correct": true
+  },
+  "118|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 118,
+   "order": "T1",
+   "correct": false
+  },
+  "118|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 118,
+   "order": "T2",
+   "correct": false
+  },
+  "119|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 119,
+   "order": "T1",
+   "correct": false
+  },
+  "119|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 119,
+   "order": "T2",
+   "correct": false
+  },
+  "120|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 120,
+   "order": "T1",
+   "correct": true
+  },
+  "120|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 120,
+   "order": "T2",
+   "correct": true
+  },
+  "120|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 120,
+   "order": "T1",
+   "correct": true
+  },
+  "120|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 120,
+   "order": "T2",
+   "correct": true
+  },
+  "121|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 121,
+   "order": "T1",
+   "correct": true
+  },
+  "121|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 121,
+   "order": "T2",
+   "correct": true
+  },
+  "122|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 122,
+   "order": "T1",
+   "correct": false
+  },
+  "122|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 122,
+   "order": "T2",
+   "correct": true
+  },
+  "122|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 122,
+   "order": "T1",
+   "correct": false
+  },
+  "122|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 122,
+   "order": "T2",
+   "correct": false
+  },
+  "123|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 123,
+   "order": "T1",
+   "correct": true
+  },
+  "123|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 123,
+   "order": "T2",
+   "correct": true
+  },
+  "124|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 124,
+   "order": "T1",
+   "correct": true
+  },
+  "124|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 124,
+   "order": "T2",
+   "correct": true
+  },
+  "124|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 124,
+   "order": "T1",
+   "correct": true
+  },
+  "124|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 124,
+   "order": "T2",
+   "correct": false
+  },
+  "125|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 125,
+   "order": "T1",
+   "correct": false
+  },
+  "125|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 125,
+   "order": "T2",
+   "correct": true
+  },
+  "126|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 126,
+   "order": "T1",
+   "correct": false
+  },
+  "126|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 126,
+   "order": "T2",
+   "correct": true
+  },
+  "126|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 126,
+   "order": "T1",
+   "correct": false
+  },
+  "126|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 126,
+   "order": "T2",
+   "correct": false
+  },
+  "127|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 127,
+   "order": "T1",
+   "correct": false
+  },
+  "127|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 127,
+   "order": "T2",
+   "correct": false
+  },
+  "128|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 128,
+   "order": "T1",
+   "correct": true
+  },
+  "128|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 128,
+   "order": "T2",
+   "correct": false
+  },
+  "128|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 128,
+   "order": "T1",
+   "correct": false
+  },
+  "128|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 128,
+   "order": "T2",
+   "correct": false
+  },
+  "129|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 129,
+   "order": "T1",
+   "correct": true
+  },
+  "129|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 129,
+   "order": "T2",
+   "correct": true
+  },
+  "130|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 130,
+   "order": "T1",
+   "correct": false
+  },
+  "130|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 130,
+   "order": "T2",
+   "correct": false
+  },
+  "130|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 130,
+   "order": "T1",
+   "correct": false
+  },
+  "130|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 130,
+   "order": "T2",
+   "correct": false
+  },
+  "131|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 131,
+   "order": "T1",
+   "correct": false
+  },
+  "131|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 131,
+   "order": "T2",
+   "correct": false
+  },
+  "132|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 132,
+   "order": "T1",
+   "correct": true
+  },
+  "132|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 132,
+   "order": "T2",
+   "correct": true
+  },
+  "132|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 132,
+   "order": "T1",
+   "correct": false
+  },
+  "132|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 132,
+   "order": "T2",
+   "correct": false
+  },
+  "133|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 133,
+   "order": "T1",
+   "correct": true
+  },
+  "133|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 133,
+   "order": "T2",
+   "correct": true
+  },
+  "134|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 134,
+   "order": "T1",
+   "correct": true
+  },
+  "134|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 134,
+   "order": "T2",
+   "correct": true
+  },
+  "134|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 134,
+   "order": "T1",
+   "correct": true
+  },
+  "134|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 134,
+   "order": "T2",
+   "correct": true
+  },
+  "135|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 135,
+   "order": "T1",
+   "correct": false
+  },
+  "135|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 135,
+   "order": "T2",
+   "correct": false
+  },
+  "136|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 136,
+   "order": "T1",
+   "correct": true
+  },
+  "136|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 136,
+   "order": "T2",
+   "correct": true
+  },
+  "136|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 136,
+   "order": "T1",
+   "correct": false
+  },
+  "136|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 136,
+   "order": "T2",
+   "correct": false
+  },
+  "137|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 137,
+   "order": "T1",
+   "correct": false
+  },
+  "137|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 137,
+   "order": "T2",
+   "correct": false
+  },
+  "138|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 138,
+   "order": "T1",
+   "correct": true
+  },
+  "138|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 138,
+   "order": "T2",
+   "correct": true
+  },
+  "138|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 138,
+   "order": "T1",
+   "correct": false
+  },
+  "138|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 138,
+   "order": "T2",
+   "correct": false
+  },
+  "139|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 139,
+   "order": "T1",
+   "correct": true
+  },
+  "139|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 139,
+   "order": "T2",
+   "correct": true
+  },
+  "140|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 140,
+   "order": "T1",
+   "correct": false
+  },
+  "140|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 140,
+   "order": "T2",
+   "correct": true
+  },
+  "140|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 140,
+   "order": "T1",
+   "correct": false
+  },
+  "140|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 140,
+   "order": "T2",
+   "correct": false
+  },
+  "141|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 141,
+   "order": "T1",
+   "correct": false
+  },
+  "141|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 141,
+   "order": "T2",
+   "correct": false
+  },
+  "142|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 142,
+   "order": "T1",
+   "correct": true
+  },
+  "142|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 142,
+   "order": "T2",
+   "correct": true
+  },
+  "142|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 142,
+   "order": "T1",
+   "correct": false
+  },
+  "142|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 142,
+   "order": "T2",
+   "correct": false
+  },
+  "143|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 143,
+   "order": "T1",
+   "correct": false
+  },
+  "143|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 143,
+   "order": "T2",
+   "correct": false
+  },
+  "144|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 144,
+   "order": "T1",
+   "correct": true
+  },
+  "144|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 144,
+   "order": "T2",
+   "correct": true
+  },
+  "144|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 144,
+   "order": "T1",
+   "correct": false
+  },
+  "144|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 144,
+   "order": "T2",
+   "correct": false
+  },
+  "145|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 145,
+   "order": "T1",
+   "correct": false
+  },
+  "145|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 145,
+   "order": "T2",
+   "correct": false
+  },
+  "146|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 146,
+   "order": "T1",
+   "correct": true
+  },
+  "146|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 146,
+   "order": "T2",
+   "correct": true
+  },
+  "146|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 146,
+   "order": "T1",
+   "correct": false
+  },
+  "146|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 146,
+   "order": "T2",
+   "correct": false
+  },
+  "147|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 147,
+   "order": "T1",
+   "correct": true
+  },
+  "147|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 147,
+   "order": "T2",
+   "correct": false
+  },
+  "148|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 148,
+   "order": "T1",
+   "correct": false
+  },
+  "148|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 148,
+   "order": "T2",
+   "correct": true
+  },
+  "148|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 148,
+   "order": "T1",
+   "correct": false
+  },
+  "148|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 148,
+   "order": "T2",
+   "correct": false
+  },
+  "149|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 149,
+   "order": "T1",
+   "correct": false
+  },
+  "149|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 149,
+   "order": "T2",
+   "correct": false
+  },
+  "150|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 150,
+   "order": "T1",
+   "correct": true
+  },
+  "150|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 150,
+   "order": "T2",
+   "correct": true
+  },
+  "150|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 150,
+   "order": "T1",
+   "correct": false
+  },
+  "150|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 150,
+   "order": "T2",
+   "correct": true
+  },
+  "151|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 151,
+   "order": "T1",
+   "correct": true
+  },
+  "151|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 151,
+   "order": "T2",
+   "correct": true
+  },
+  "152|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 152,
+   "order": "T1",
+   "correct": false
+  },
+  "152|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 152,
+   "order": "T2",
+   "correct": false
+  },
+  "152|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 152,
+   "order": "T1",
+   "correct": false
+  },
+  "152|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 152,
+   "order": "T2",
+   "correct": false
+  },
+  "153|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 153,
+   "order": "T1",
+   "correct": false
+  },
+  "153|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 153,
+   "order": "T2",
+   "correct": true
+  },
+  "154|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 154,
+   "order": "T1",
+   "correct": false
+  },
+  "154|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 154,
+   "order": "T2",
+   "correct": true
+  },
+  "154|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 154,
+   "order": "T1",
+   "correct": false
+  },
+  "154|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 154,
+   "order": "T2",
+   "correct": true
+  },
+  "155|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 155,
+   "order": "T1",
+   "correct": false
+  },
+  "155|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 155,
+   "order": "T2",
+   "correct": false
+  },
+  "156|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 156,
+   "order": "T1",
+   "correct": false
+  },
+  "156|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 156,
+   "order": "T2",
+   "correct": true
+  },
+  "156|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 156,
+   "order": "T1",
+   "correct": false
+  },
+  "156|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 156,
+   "order": "T2",
+   "correct": false
+  },
+  "157|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 157,
+   "order": "T1",
+   "correct": false
+  },
+  "157|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 157,
+   "order": "T2",
+   "correct": false
+  },
+  "158|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 158,
+   "order": "T1",
+   "correct": false
+  },
+  "158|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 158,
+   "order": "T2",
+   "correct": true
+  },
+  "158|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 158,
+   "order": "T1",
+   "correct": false
+  },
+  "158|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 158,
+   "order": "T2",
+   "correct": false
+  },
+  "159|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 159,
+   "order": "T1",
+   "correct": true
+  },
+  "159|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 159,
+   "order": "T2",
+   "correct": false
+  },
+  "160|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 160,
+   "order": "T1",
+   "correct": true
+  },
+  "160|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 160,
+   "order": "T2",
+   "correct": true
+  },
+  "160|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 160,
+   "order": "T1",
+   "correct": false
+  },
+  "160|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 160,
+   "order": "T2",
+   "correct": false
+  },
+  "161|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 161,
+   "order": "T1",
+   "correct": false
+  },
+  "161|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 161,
+   "order": "T2",
+   "correct": true
+  },
+  "162|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 162,
+   "order": "T1",
+   "correct": false
+  },
+  "162|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 162,
+   "order": "T2",
+   "correct": true
+  },
+  "162|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 162,
+   "order": "T1",
+   "correct": false
+  },
+  "162|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 162,
+   "order": "T2",
+   "correct": false
+  },
+  "163|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 163,
+   "order": "T1",
+   "correct": false
+  },
+  "163|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 163,
+   "order": "T2",
+   "correct": true
+  },
+  "164|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 164,
+   "order": "T1",
+   "correct": true
+  },
+  "164|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 164,
+   "order": "T2",
+   "correct": true
+  },
+  "164|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 164,
+   "order": "T1",
+   "correct": false
+  },
+  "164|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 164,
+   "order": "T2",
+   "correct": false
+  },
+  "165|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 165,
+   "order": "T1",
+   "correct": true
+  },
+  "165|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 165,
+   "order": "T2",
+   "correct": true
+  },
+  "166|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 166,
+   "order": "T1",
+   "correct": true
+  },
+  "166|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 166,
+   "order": "T2",
+   "correct": true
+  },
+  "166|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 166,
+   "order": "T1",
+   "correct": false
+  },
+  "166|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 166,
+   "order": "T2",
+   "correct": false
+  },
+  "167|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 167,
+   "order": "T1",
+   "correct": true
+  },
+  "167|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 167,
+   "order": "T2",
+   "correct": true
+  },
+  "168|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 168,
+   "order": "T1",
+   "correct": true
+  },
+  "168|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 168,
+   "order": "T2",
+   "correct": true
+  },
+  "168|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 168,
+   "order": "T1",
+   "correct": false
+  },
+  "168|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 168,
+   "order": "T2",
+   "correct": false
+  },
+  "169|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 169,
+   "order": "T1",
+   "correct": false
+  },
+  "169|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 169,
+   "order": "T2",
+   "correct": true
+  },
+  "170|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 170,
+   "order": "T1",
+   "correct": false
+  },
+  "170|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 170,
+   "order": "T2",
+   "correct": true
+  },
+  "170|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 170,
+   "order": "T1",
+   "correct": false
+  },
+  "170|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 170,
+   "order": "T2",
+   "correct": false
+  },
+  "171|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 171,
+   "order": "T1",
+   "correct": true
+  },
+  "171|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 171,
+   "order": "T2",
+   "correct": true
+  },
+  "172|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 172,
+   "order": "T1",
+   "correct": true
+  },
+  "172|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 172,
+   "order": "T2",
+   "correct": true
+  },
+  "172|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 172,
+   "order": "T1",
+   "correct": false
+  },
+  "172|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 172,
+   "order": "T2",
+   "correct": false
+  },
+  "173|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 173,
+   "order": "T1",
+   "correct": false
+  },
+  "173|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 173,
+   "order": "T2",
+   "correct": true
+  },
+  "174|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 174,
+   "order": "T1",
+   "correct": true
+  },
+  "174|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 174,
+   "order": "T2",
+   "correct": true
+  },
+  "174|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 174,
+   "order": "T1",
+   "correct": false
+  },
+  "174|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 174,
+   "order": "T2",
+   "correct": false
+  },
+  "175|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 175,
+   "order": "T1",
+   "correct": false
+  },
+  "175|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 175,
+   "order": "T2",
+   "correct": false
+  },
+  "176|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 176,
+   "order": "T1",
+   "correct": true
+  },
+  "176|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 176,
+   "order": "T2",
+   "correct": false
+  },
+  "176|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 176,
+   "order": "T1",
+   "correct": false
+  },
+  "176|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 176,
+   "order": "T2",
+   "correct": false
+  },
+  "177|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 177,
+   "order": "T1",
+   "correct": true
+  },
+  "177|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 177,
+   "order": "T2",
+   "correct": false
+  },
+  "178|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 178,
+   "order": "T1",
+   "correct": false
+  },
+  "178|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 178,
+   "order": "T2",
+   "correct": false
+  },
+  "178|K_wang|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 178,
+   "order": "T1",
+   "correct": true
+  },
+  "178|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 178,
+   "order": "T2",
+   "correct": true
+  },
+  "179|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 179,
+   "order": "T1",
+   "correct": true
+  },
+  "179|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 179,
+   "order": "T2",
+   "correct": false
+  },
+  "180|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 180,
+   "order": "T1",
+   "correct": false
+  },
+  "180|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 180,
+   "order": "T2",
+   "correct": false
+  },
+  "180|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 180,
+   "order": "T1",
+   "correct": false
+  },
+  "180|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 180,
+   "order": "T2",
+   "correct": false
+  },
+  "181|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 181,
+   "order": "T1",
+   "correct": false
+  },
+  "181|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 181,
+   "order": "T2",
+   "correct": false
+  },
+  "182|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 182,
+   "order": "T1",
+   "correct": false
+  },
+  "182|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 182,
+   "order": "T2",
+   "correct": false
+  },
+  "182|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 182,
+   "order": "T1",
+   "correct": false
+  },
+  "182|K_wang|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 182,
+   "order": "T2",
+   "correct": true
+  },
+  "183|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 183,
+   "order": "T1",
+   "correct": false
+  },
+  "183|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 183,
+   "order": "T2",
+   "correct": false
+  },
+  "184|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 184,
+   "order": "T1",
+   "correct": true
+  },
+  "184|X_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 184,
+   "order": "T2",
+   "correct": true
+  },
+  "184|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 184,
+   "order": "T1",
+   "correct": false
+  },
+  "184|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 184,
+   "order": "T2",
+   "correct": false
+  },
+  "185|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 185,
+   "order": "T1",
+   "correct": false
+  },
+  "185|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 185,
+   "order": "T2",
+   "correct": true
+  },
+  "186|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 186,
+   "order": "T1",
+   "correct": true
+  },
+  "186|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 186,
+   "order": "T2",
+   "correct": false
+  },
+  "186|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 186,
+   "order": "T1",
+   "correct": false
+  },
+  "186|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 186,
+   "order": "T2",
+   "correct": false
+  },
+  "187|S_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 187,
+   "order": "T1",
+   "correct": true
+  },
+  "187|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 187,
+   "order": "T2",
+   "correct": true
+  },
+  "188|X_hex|T1": {
+   "pick": "甲",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 188,
+   "order": "T1",
+   "correct": true
+  },
+  "188|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 188,
+   "order": "T2",
+   "correct": false
+  },
+  "188|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 188,
+   "order": "T1",
+   "correct": false
+  },
+  "188|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 188,
+   "order": "T2",
+   "correct": false
+  },
+  "189|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 189,
+   "order": "T1",
+   "correct": false
+  },
+  "189|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 189,
+   "order": "T2",
+   "correct": true
+  },
+  "190|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 190,
+   "order": "T1",
+   "correct": false
+  },
+  "190|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 190,
+   "order": "T2",
+   "correct": false
+  },
+  "190|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 190,
+   "order": "T1",
+   "correct": false
+  },
+  "190|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 190,
+   "order": "T2",
+   "correct": false
+  },
+  "191|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 191,
+   "order": "T1",
+   "correct": false
+  },
+  "191|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 191,
+   "order": "T2",
+   "correct": false
+  },
+  "192|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 192,
+   "order": "T1",
+   "correct": false
+  },
+  "192|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 192,
+   "order": "T2",
+   "correct": false
+  },
+  "192|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 192,
+   "order": "T1",
+   "correct": false
+  },
+  "192|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 192,
+   "order": "T2",
+   "correct": false
+  },
+  "193|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 193,
+   "order": "T1",
+   "correct": false
+  },
+  "193|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 193,
+   "order": "T2",
+   "correct": false
+  },
+  "194|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 194,
+   "order": "T1",
+   "correct": false
+  },
+  "194|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 194,
+   "order": "T2",
+   "correct": false
+  },
+  "194|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 194,
+   "order": "T1",
+   "correct": false
+  },
+  "194|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 194,
+   "order": "T2",
+   "correct": false
+  },
+  "195|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 195,
+   "order": "T1",
+   "correct": false
+  },
+  "195|S_hex|T2": {
+   "pick": "乙",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 195,
+   "order": "T2",
+   "correct": true
+  },
+  "196|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 196,
+   "order": "T1",
+   "correct": false
+  },
+  "196|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 196,
+   "order": "T2",
+   "correct": false
+  },
+  "196|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 196,
+   "order": "T1",
+   "correct": false
+  },
+  "196|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 196,
+   "order": "T2",
+   "correct": false
+  },
+  "197|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 197,
+   "order": "T1",
+   "correct": false
+  },
+  "197|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 197,
+   "order": "T2",
+   "correct": false
+  },
+  "198|X_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "X_hex",
+   "pair": 198,
+   "order": "T1",
+   "correct": false
+  },
+  "198|X_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "X_hex",
+   "pair": 198,
+   "order": "T2",
+   "correct": false
+  },
+  "198|K_wang|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "K_wang",
+   "pair": 198,
+   "order": "T1",
+   "correct": false
+  },
+  "198|K_wang|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "K_wang",
+   "pair": 198,
+   "order": "T2",
+   "correct": false
+  },
+  "199|S_hex|T1": {
+   "pick": "乙",
+   "want": "甲",
+   "cond": "S_hex",
+   "pair": 199,
+   "order": "T1",
+   "correct": false
+  },
+  "199|S_hex|T2": {
+   "pick": "甲",
+   "want": "乙",
+   "cond": "S_hex",
+   "pair": 199,
+   "order": "T2",
+   "correct": false
+  }
+ },
+ "meta": {
+  "model": "deepseek-flash",
+  "design": "plans/996 噪声底",
+  "npair": 100,
+  "pre_reg": "plans/996"
+ }
+}
