@@ -59,6 +59,31 @@ def twoway(rec: dict, treat: str, ctrl: str, pairs, n_boot: int = 8000, seed: in
             "half_width": round(float((hi - lo) / 2), 4), "n_pairs_present": len(present)}
 
 
+def paired_safe(rec: dict, treat: str, ctrl: str, pairs, n_boot: int = 8000, seed: int = 0) -> dict:
+    """篇聚类 bootstrap，**对缺失 item 稳健**（每对只用两条件都有的 item）。"""
+    by: dict = {}
+    for r in rec.values():
+        by.setdefault((r["pair"], r["cond"]), {}).setdefault(r["item"], []).append(r["correct"])
+    d = {}
+    for p in pairs:
+        gt, gc = by[(p, treat)], by[(p, ctrl)]
+        ks = [k for k in gt if k in gc]
+        if not ks:
+            continue
+        d[p] = float(np.mean([np.mean(gt[k]) for k in ks]) - np.mean([np.mean(gc[k]) for k in ks]))
+    ks = list(d)
+    rng = np.random.default_rng(seed)
+    boot = []
+    for _ in range(n_boot):
+        sel = [ks[i] for i in rng.integers(0, len(ks), len(ks))]
+        boot.append(float(np.mean([d[k] for k in sel])))
+    lo, hi = np.percentile(boot, [2.5, 97.5])
+    pos = sum(1 for v in d.values() if v > 0)
+    neg = sum(1 for v in d.values() if v < 0)
+    return {"delta": round(float(np.mean(list(d.values()))), 4),
+            "ci": [round(float(lo), 4), round(float(hi), 4)], "n_pos": pos, "n_neg": neg}
+
+
 def is_fiction(t: str) -> bool:
     return not any(b in t[:400] for b in BAD) and len(t) >= 400 and ("“" in t or t.count("他") >= 5)
 
@@ -151,12 +176,16 @@ def stage_report() -> int:
         a, n = acc(c)
         print("  %-5s %.4f (n=%d)  Δ vs orig %+.4f" % (c, a, n, a - base))
     if missing:
-        print("\n未跑完：缺 %d 个 (臂,条件) ⇒ 不跑 CI" % len(missing))
+        print("\n注意：有 %d 个 (臂,条件) 完全没有记录（多为 422 瞬时失败）⇒ CI 只在**齐备的臂**上算" % len(missing))
+        print("      齐备的臂：%s" % ", ".join(sorted({p for p in pairs if all((p, c) in have for c in CONDS)})))
+    ready = [p for p in pairs if all((p, c) in have for c in CONDS)]
+    if not ready:
+        print("⇒ 没有一条臂三条件齐备，无法出 CI")
         return 0
     print()
     for c in CONDS[1:]:
-        r = PB.paired_ci(rec, c, "orig", pairs=pairs, n_boot=8000, seed=0)
-        t = twoway(rec, c, "orig", pairs)
+        r = paired_safe(rec, c, "orig", ready)
+        t = twoway(rec, c, "orig", ready)
         e1 = r["ci"][0] > 0 or r["ci"][1] < 0
         e2 = t["ci"][0] > 0 or t["ci"][1] < 0
         print("%-5s Δ %+.4f ｜ 篇聚类 CI [%+.4f,%+.4f] ｜ 双向 CI [%+.4f,%+.4f] ｜ 同向臂 %d/%d ｜ %s"
